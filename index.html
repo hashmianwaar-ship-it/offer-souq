@@ -133,6 +133,25 @@ fieldset{border:0;padding:0;margin:0}
 label.chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:600}label.chip input{width:16px;height:16px;min-height:0;flex:none;margin:0}
 .colhead{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.colhead>div{flex:1;min-width:240px}legend{font-weight:700;margin-bottom:6px}
 .tile .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:8px}
+
+/* illustrated item art */
+.tile:has(svg.art){background:radial-gradient(circle closest-side at 50% 52%,color-mix(in srgb,var(--k) 55%,#fff) 0 82%,transparent 83%),color-mix(in srgb,var(--k) 12%,#fff)}
+.tile svg.art{width:58%;max-width:none;height:auto;max-height:88%;color:inherit;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18));animation:artbob 4.2s ease-in-out infinite}
+.detail .tile svg.art{width:46%;max-width:none}
+.mic svg.art{width:100%;height:100%;animation:none;filter:none}
+.art .shine{animation:artshine 3.6s ease-in-out infinite}
+.art .steam{animation:artsteam 2.6s ease-in-out infinite}
+.art .pulse{animation:artpulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.art .bubble{animation:artbubble 3s ease-in-out infinite}
+.art .wave{animation:artwave 2.4s ease-in-out infinite}
+.card:hover .tile svg.art{animation-duration:1.6s}
+@keyframes artbob{0%,100%{transform:translateY(3px) rotate(-1.5deg)}50%{transform:translateY(-4px) rotate(1.5deg)}}
+@keyframes artshine{0%,60%,100%{opacity:0}75%{opacity:1}}
+@keyframes artsteam{0%{opacity:0;transform:translateY(4px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes artpulse{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes artbubble{0%{opacity:0;transform:translateY(6px)}30%{opacity:.9}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes artwave{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}
+@media (prefers-reduced-motion:reduce){.tile svg.art,.art *{animation:none!important}}
 .dropb{position:absolute;bottom:8px;inset-inline-start:8px;background:#0f8a4a;color:#fff;font-weight:800;font-size:12px;padding:3px 7px;border-radius:6px}
 .foot a{color:inherit;font-weight:700}
 .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
@@ -847,6 +866,78 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
 
 </script>
 <script>
+// Offer Souq: original illustrated item art (no photos, no brand marks). Each offer gets a drawing of
+// its kind of product, picked from its title, with a gentle float animation (off for reduced motion).
+const ART_RULES = [
+  ['soundbar', /soundbar|home theat/i], ['tv', /\b(tv|television|oled|qled|uhd|led tv)\b/i],
+  ['earbuds', /earbud|freebuds|earphone|earpods|freeclip/i], ['headphones', /headphone/i], ['speaker', /speaker/i],
+  ['watch', /smartwatch|\bwatch\b/i], ['laptop', /laptop|vivobook|notebook|macbook/i], ['tablet', /tablet|\bpad\b|ipad/i],
+  ['phone', /smartphone|\bphone\b|iphone|galaxy [asz]/i], ['camera', /camera|osmo|gopro/i],
+  ['microwave', /microwave|\boven\b/i], ['vacuum', /vacuum/i], ['dryer', /airwrap|styler|hair ?dryer/i],
+  ['pan', /cookware|frypan|fry pan|\bpan\b|\bwok\b|pressure cooker|crepe/i], ['plates', /dinner set|plate/i],
+  ['sunglasses', /sunglass/i], ['pool', /\bpool\b|float|play balls/i], ['pen', /\bpens?\b|pencil|marker|correction/i],
+  ['detergent', /detergent|laundry|softener|washing (gel|powder)/i], ['cleaner', /cleaner|toilet|bleach|disinfect/i],
+  ['jar', /sauce|paste|jam|\bjar\b/i], ['noodles', /noodle|pasta|spaghetti/i],
+  ['icecream', /ice cream/i], ['dessert', /dessert|danette|pudding|yogh?urt/i], ['milk', /\bmilk\b|laban/i],
+  ['cheese', /cheese|mozzarella/i], ['butter', /butter|cooking cream|\bcream\b/i], ['egg', /\beggs?\b/i],
+  ['fish', /\bfish\b|shrimp|prawn|salmon/i], ['meat', /chicken|nugget|strips|beef|mince|meat|veal|lamb|mutton|tikka/i],
+  ['bread', /bread|samoon|croissant|cake|cookie|biscuit|pastry|swiss roll|ma'?amoul/i], ['fries', /\bfries\b/i],
+  ['fruit', /apple|orange|clementine|grape|guava|persimmon|coconut|\blime\b|lemon|avocado|banana|mango/i],
+  ['veg', /tomato|onion|potato|pumpkin|lettuce|beetroot|capsicum|mushroom|corn|ginger|drumstick|snaps?\b|beans|okra|chill?i|vegetable|tofu/i],
+  ['rice', /\brice\b/i], ['honey', /honey/i], ['coffee', /coffee/i], ['tea', /\btea\b|teabag/i],
+];
+const ART_BY_CAT = { elec: 'tv', mobile: 'phone', appl: 'microwave', home: 'pan', fresh: 'veg', bev: 'tea', house: 'cleaner', beau: 'dryer', stat: 'pen', kids: 'pool', sports: 'pool', fash: 'sunglasses', groc: 'basket' };
+const artKind = (o) => { const t0 = String(o.title || ''); for (const [k, re] of ART_RULES) if (re.test(t0)) return k; return ART_BY_CAT[o.cat] || 'basket'; };
+
+const W = '#fff', I = '#1c1b22', G = '#e7e7ee', Y = '#ffd200', R = '#d7141a';
+const ART = {
+  tv: `<rect x="10" y="20" width="80" height="50" rx="5" fill="${I}"/><rect x="14" y="24" width="72" height="42" rx="2" fill="#3b4cc0"/><path d="M14 66 L52 24 H86 V30 L34 66Z" fill="#fff" opacity=".18" class="shine"/><rect x="44" y="70" width="12" height="7" fill="${I}"/><rect x="32" y="77" width="36" height="5" rx="2.5" fill="${I}"/>`,
+  soundbar: `<rect x="8" y="44" width="84" height="16" rx="8" fill="${I}"/><circle cx="24" cy="52" r="4" fill="#555"/><circle cx="76" cy="52" r="4" fill="#555"/><rect x="40" y="50" width="20" height="4" rx="2" fill="#555"/><path d="M50 30 q8 -8 16 0 M44 24 q14 -14 28 0" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round" class="pulse"/>`,
+  earbuds: `<rect x="22" y="40" width="56" height="34" rx="16" fill="${W}"/><path d="M22 54 H78" stroke="${G}" stroke-width="3"/><circle cx="50" cy="54" r="2.5" fill="#4caf50"/><path d="M34 22 a8 8 0 1 1 0 14 v10" stroke="${W}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M66 22 a8 8 0 1 0 0 14 v10" stroke="${W}" stroke-width="7" fill="none" stroke-linecap="round"/>`,
+  headphones: `<path d="M22 60 V48 a28 28 0 0 1 56 0 V60" stroke="${I}" stroke-width="7" fill="none"/><rect x="14" y="54" width="18" height="26" rx="8" fill="${W}"/><rect x="68" y="54" width="18" height="26" rx="8" fill="${W}"/>`,
+  speaker: `<rect x="28" y="16" width="44" height="68" rx="10" fill="${I}"/><circle cx="50" cy="58" r="14" fill="#444"/><circle cx="50" cy="58" r="6" fill="${G}" class="pulse"/><circle cx="50" cy="30" r="6" fill="#444"/>`,
+  watch: `<rect x="40" y="10" width="20" height="80" rx="6" fill="${I}"/><rect x="28" y="28" width="44" height="44" rx="12" fill="${I}"/><rect x="32" y="32" width="36" height="36" rx="9" fill="#0d1b3e"/><path d="M50 50 V39 M50 50 L58 54" stroke="${Y}" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="50" r="2" fill="${W}"/>`,
+  laptop: `<rect x="20" y="22" width="60" height="40" rx="3" fill="${I}"/><rect x="24" y="26" width="52" height="32" fill="#4a6cf7"/><path d="M24 58 L44 26 H60 L40 58Z" fill="#fff" opacity=".18" class="shine"/><path d="M10 66 H90 L84 74 H16Z" fill="${G}"/>`,
+  tablet: `<rect x="22" y="12" width="56" height="76" rx="7" fill="${I}"/><rect x="27" y="18" width="46" height="62" rx="2" fill="#5a7bff"/><circle cx="50" cy="84" r="2" fill="#555"/><path d="M27 80 L58 18 H73 V30 L44 80Z" fill="#fff" opacity=".18" class="shine"/>`,
+  phone: `<rect x="32" y="10" width="36" height="80" rx="9" fill="${I}"/><rect x="36" y="18" width="28" height="62" rx="3" fill="#2a9df4"/><rect x="45" y="13" width="10" height="2.5" rx="1.2" fill="#444"/><path d="M36 80 L58 18 H64 V34 L46 80Z" fill="#fff" opacity=".2" class="shine"/>`,
+  camera: `<rect x="16" y="32" width="68" height="44" rx="8" fill="${I}"/><rect x="30" y="24" width="18" height="10" rx="3" fill="${I}"/><circle cx="50" cy="54" r="15" fill="#333"/><circle cx="50" cy="54" r="9" fill="#2a6df4"/><circle cx="46" cy="50" r="3" fill="${W}" opacity=".7"/><circle cx="74" cy="40" r="3" fill="${R}" class="pulse"/>`,
+  microwave: `<rect x="10" y="24" width="80" height="52" rx="6" fill="${W}"/><rect x="16" y="30" width="52" height="40" rx="3" fill="#333"/><rect x="20" y="34" width="44" height="32" rx="2" fill="#ffb84d" class="pulse"/><rect x="72" y="32" width="12" height="6" rx="2" fill="${I}"/><circle cx="78" cy="48" r="3" fill="${G}"/><circle cx="78" cy="58" r="3" fill="${G}"/>`,
+  vacuum: `<rect x="44" y="10" width="7" height="56" rx="3" fill="${I}"/><rect x="38" y="30" width="20" height="26" rx="8" fill="${Y}"/><rect x="30" y="66" width="40" height="12" rx="6" fill="${I}"/><rect x="40" y="8" width="16" height="8" rx="4" fill="${I}"/>`,
+  dryer: `<rect x="44" y="12" width="12" height="70" rx="6" fill="#c38b6b"/><rect x="40" y="12" width="20" height="18" rx="9" fill="#e9b996"/><path d="M28 16 q-6 8 0 16 M72 16 q6 8 0 16" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round" class="pulse"/><rect x="46" y="60" width="8" height="10" rx="2" fill="#8a5a43"/>`,
+  pan: `<ellipse cx="44" cy="56" rx="32" ry="20" fill="${I}"/><ellipse cx="44" cy="53" rx="26" ry="14" fill="#444"/><rect x="70" y="50" width="26" height="8" rx="4" fill="#8d6e63" transform="rotate(-12 70 54)"/><ellipse cx="44" cy="53" rx="10" ry="5" fill="${Y}"/><path d="M36 30 q4 -8 0 -14 M48 30 q4 -8 0 -14" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round" class="steam"/>`,
+  plates: `<ellipse cx="50" cy="64" rx="38" ry="12" fill="${G}"/><ellipse cx="50" cy="58" rx="38" ry="12" fill="${W}"/><ellipse cx="50" cy="58" rx="24" ry="7" fill="${G}"/><ellipse cx="50" cy="40" rx="20" ry="9" fill="${W}"/><path d="M30 40 a20 9 0 0 0 40 0" fill="${G}"/>`,
+  sunglasses: `<path d="M12 40 H88" stroke="${I}" stroke-width="5"/><path d="M14 40 h30 q0 22 -15 22 q-15 0 -15 -22Z M56 40 h30 q0 22 -15 22 q-15 0 -15 -22Z" fill="${I}"/><path d="M20 44 l8 10 M62 44 l8 10" stroke="${W}" stroke-width="3" opacity=".5" stroke-linecap="round"/>`,
+  pool: `<ellipse cx="50" cy="62" rx="38" ry="18" fill="#ff5d8f"/><ellipse cx="50" cy="60" rx="26" ry="10" fill="#4fc3f7"/><path d="M30 60 q6 -4 12 0 t12 0 t12 0" stroke="${W}" stroke-width="2.5" fill="none" class="wave"/><circle cx="80" cy="30" r="9" fill="${Y}"/>`,
+  pen: `<rect x="44" y="12" width="12" height="62" rx="3" fill="#3b82f6" transform="rotate(20 50 50)"/><path d="M58 82 l-8 10 l-2 -12Z" fill="${I}" transform="rotate(0)"/><rect x="26" y="18" width="10" height="60" rx="2" fill="${Y}" transform="rotate(-12 31 48)"/><path d="M28 80 l4 10 l4 -10Z" fill="#f5c08a" transform="rotate(-12 31 48)"/>`,
+  icecream: `<path d="M36 50 L50 90 L64 50Z" fill="#e8a65d"/><path d="M40 58 L60 58 M38 66 L58 52" stroke="#c98a45" stroke-width="2"/><circle cx="42" cy="44" r="11" fill="#ff9ec4"/><circle cx="58" cy="44" r="11" fill="#fff4d6"/><circle cx="50" cy="32" r="11" fill="#8d5a3b"/><circle cx="50" cy="20" r="4" fill="${R}"/>`,
+  dessert: `<path d="M28 40 H72 L66 82 H34Z" fill="${W}"/><path d="M28 40 H72 L70 52 H30Z" fill="#7b4a2d"/><ellipse cx="50" cy="40" rx="22" ry="5" fill="#9c6644"/><circle cx="50" cy="32" r="5" fill="${R}"/>`,
+  milk: `<path d="M38 14 H62 V24 L70 34 V86 H30 V34 L38 24Z" fill="${W}"/><rect x="38" y="10" width="24" height="7" rx="2" fill="#2196f3"/><rect x="30" y="48" width="40" height="22" fill="#2196f3"/><path d="M38 60 q6 -6 12 0 t12 0" stroke="${W}" stroke-width="2.5" fill="none"/>`,
+  cheese: `<path d="M14 64 L70 30 L86 52 V72 H14Z" fill="${Y}"/><path d="M14 64 L70 30 L86 52Z" fill="#ffe66b"/><circle cx="34" cy="66" r="4" fill="#e0b800"/><circle cx="56" cy="62" r="6" fill="#e0b800"/><circle cx="74" cy="66" r="3" fill="#e0b800"/>`,
+  butter: `<path d="M24 34 L60 22 L84 34 V68 L48 80 L24 68Z" fill="${W}"/><path d="M24 34 L60 22 L84 34 L48 46Z" fill="#fff3b0"/><path d="M48 46 V80" stroke="${G}" stroke-width="2"/><rect x="28" y="50" width="16" height="14" fill="#ffd54f"/>`,
+  egg: `<ellipse cx="38" cy="56" rx="14" ry="18" fill="#fff8e6"/><ellipse cx="62" cy="56" rx="14" ry="18" fill="#f5deb3"/><path d="M14 66 H86 V78 H14Z" fill="#c9a26b"/>`,
+  fish: `<path d="M18 50 q24 -26 52 0 q-28 26 -52 0Z" fill="#7fb3d5"/><path d="M68 50 l18 -12 v24Z" fill="#7fb3d5"/><circle cx="30" cy="46" r="3" fill="${I}"/><path d="M42 40 q6 10 0 20 M52 40 q6 10 0 20" stroke="#5d8fb3" stroke-width="2" fill="none"/>`,
+  meat: `<rect x="12" y="56" width="76" height="22" rx="6" fill="${W}"/><path d="M24 58 q8 -26 30 -20 q22 6 22 20Z" fill="#e57373"/><path d="M36 50 q10 -10 22 -4" stroke="#ffcdd2" stroke-width="3" fill="none"/><path d="M16 62 H84" stroke="#bbdefb" stroke-width="2" opacity=".8"/>`,
+  bread: `<path d="M16 54 q0 -22 34 -22 q34 0 34 22 v20 H16Z" fill="#d4a056"/><path d="M16 54 q0 -22 34 -22 q34 0 34 22 Z" fill="#e8b96b"/><path d="M34 40 l-4 10 M50 38 v12 M66 40 l4 10" stroke="#b07a35" stroke-width="3" stroke-linecap="round"/>`,
+  fries: `<path d="M38 30 l2 30 M46 22 l1 38 M54 24 l-1 36 M62 30 l-2 30" stroke="${Y}" stroke-width="6" stroke-linecap="round"/><path d="M30 50 H70 L64 88 H36Z" fill="${R}"/><path d="M38 64 q12 8 24 0" stroke="${W}" stroke-width="3" fill="none"/>`,
+  fruit: `<circle cx="38" cy="58" r="20" fill="#ff8f1f"/><circle cx="64" cy="54" r="18" fill="#e53935"/><path d="M64 36 q2 -8 8 -10" stroke="#5d4037" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M70 30 q8 -4 12 2 q-6 6 -12 -2Z" fill="#43a047"/><circle cx="32" cy="52" r="3" fill="${W}" opacity=".5"/>`,
+  veg: `<circle cx="36" cy="60" r="18" fill="#e53935"/><path d="M28 44 l8 6 l8 -6 l-4 8 l4 6 l-8 -3 l-8 3 l4 -6Z" fill="#43a047"/><path d="M60 80 L78 30 L86 34 L66 82Z" fill="#ff8f1f"/><path d="M80 30 l-4 -12 M82 30 l6 -10 M78 30 l-10 -8" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>`,
+  rice: `<path d="M26 26 H74 L80 86 H20Z" fill="#f3e5c0"/><path d="M26 26 H74 L72 20 H28Z" fill="#d7c08a"/><rect x="30" y="46" width="40" height="22" rx="3" fill="${R}"/><circle cx="50" cy="57" r="6" fill="${W}"/>`,
+  honey: `<path d="M30 34 H70 V82 q0 6 -6 6 H36 q-6 0 -6 -6Z" fill="#f2a900"/><rect x="28" y="22" width="44" height="14" rx="3" fill="#8d6e63"/><path d="M30 46 q10 6 20 0 t20 0" stroke="#ffd54f" stroke-width="3" fill="none"/><rect x="38" y="56" width="24" height="16" rx="3" fill="${W}"/>`,
+  coffee: `<path d="M24 40 H68 V66 q0 14 -14 14 H38 q-14 0 -14 -14Z" fill="${W}"/><path d="M68 46 h6 q8 0 8 9 t-8 9 h-6" stroke="${W}" stroke-width="5" fill="none"/><ellipse cx="46" cy="42" rx="20" ry="4" fill="#6d4c41"/><path d="M38 30 q4 -8 0 -14 M52 30 q4 -8 0 -14" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round" class="steam"/>`,
+  tea: `<path d="M24 44 H68 V66 q0 14 -14 14 H38 q-14 0 -14 -14Z" fill="${W}"/><path d="M68 50 h6 q8 0 8 9 t-8 9 h-6" stroke="${W}" stroke-width="5" fill="none"/><ellipse cx="46" cy="46" rx="20" ry="4" fill="#c58b3a"/><path d="M58 46 V24" stroke="${G}" stroke-width="1.5"/><rect x="54" y="18" width="10" height="8" fill="#43a047"/><path d="M40 34 q4 -8 0 -14" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round" class="steam"/>`,
+  detergent: `<path d="M30 30 H66 q6 0 6 6 V82 q0 4 -4 4 H28 q-4 0 -4 -4 V36 q0 -6 6 -6Z" fill="#26a69a"/><rect x="36" y="18" width="18" height="12" rx="2" fill="${W}"/><path d="M66 36 h8 q6 0 6 8 v10 q0 6 -6 6 h-8" stroke="#1b7f75" stroke-width="5" fill="none"/><circle cx="46" cy="58" r="10" fill="${W}"/><circle cx="46" cy="58" r="5" fill="#80deea"/><circle cx="76" cy="20" r="5" fill="${W}" opacity=".8" class="bubble"/><circle cx="84" cy="32" r="3" fill="${W}" opacity=".8" class="bubble"/>`,
+  cleaner: `<path d="M34 40 H62 V84 q0 4 -4 4 H38 q-4 0 -4 -4Z" fill="#7e57c2"/><path d="M38 40 V28 H56 V40" fill="${W}"/><path d="M56 30 H74 L70 38 H56" fill="${W}"/><rect x="38" y="54" width="20" height="18" rx="3" fill="${W}"/><circle cx="80" cy="26" r="4" fill="${W}" opacity=".85" class="bubble"/><circle cx="86" cy="38" r="2.5" fill="${W}" opacity=".85" class="bubble"/>`,
+  jar: `<path d="M30 34 H70 V80 q0 6 -6 6 H36 q-6 0 -6 -6Z" fill="#e53935"/><rect x="28" y="24" width="44" height="12" rx="3" fill="${Y}"/><rect x="36" y="50" width="28" height="18" rx="3" fill="${W}"/>`,
+  noodles: `<path d="M16 50 H84 q0 30 -34 30 q-34 0 -34 -30Z" fill="${W}"/><path d="M24 50 q6 -14 12 0 q6 -14 12 0 q6 -14 12 0 q6 -14 12 0" stroke="${Y}" stroke-width="4" fill="none"/><path d="M60 20 L76 46 M68 18 L80 44" stroke="#8d6e63" stroke-width="3" stroke-linecap="round"/>`,
+  basket: `<path d="M16 46 H84 L76 82 H24Z" fill="${W}"/><path d="M30 46 L42 22 M70 46 L58 22" stroke="${W}" stroke-width="5" stroke-linecap="round"/><path d="M30 56 V74 M42 56 V74 M54 56 V74 M66 56 V74" stroke="${G}" stroke-width="3"/><circle cx="40" cy="40" r="8" fill="#e53935"/><circle cx="56" cy="38" r="9" fill="#ff8f1f"/>`,
+};
+function art(o) {
+  const k = artKind(o), h = [...String(o.id || o.title || '')].reduce((a, c) => a + c.charCodeAt(0), 0);
+  return `<svg class="art" viewBox="0 0 100 100" aria-hidden="true" style="animation-delay:-${(h % 40) / 10}s">${ART[k] || ART.basket}</svg>`;
+}
+
+</script>
+<script>
 // Offer Souq pilot: shopper app (views and their events) and the page shell.
 
 // ---------- shell ----------
@@ -905,7 +996,7 @@ const promoPct = (o) => pct(o) || (Number(/(\d+)\s*%/.exec(o.promo || '')?.[1]) 
 function card(o) {
   const p = promoPct(o), d = left(o.end), st = storeOf(o.storeId), sv = isSaved(o.id);
   const promo = o.promo && !/^\d+\s*%\s*off$/i.test(o.promo) ? o.promo : '';
-  return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
+  return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}
   <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div></div></a>
@@ -924,7 +1015,7 @@ function flyerCard(f) {
   const pg = (f.pages || []).length, d = left(f.end), k = CATCOLOR[catKey(st?.cat)];
   const top = liveOffers().filter((o) => o.flyerId === f.id && o.now != null).sort((a, b) => promoPct(b) - promoPct(a)).slice(0, 3);
   const cover = pg ? `<img alt="" src="/_blob/${esc(f.pages[0])}" loading="lazy">`
-    : `<span class="mini" style="--k:${k}"><span class="mband"><b>${esc(st?.name || '')}</b><span>${esc(f.title || '')}</span></span>${top.map((o) => `<span class="mrow"><span class="mic" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}</span><span class="mtxt"><span class="mname">${esc(o.title)}</span><b class="shelf sm"><small>AED</small>${esc(money(o.now))}</b></span></span>`).join('')}</span>`;
+    : `<span class="mini" style="--k:${k}"><span class="mband"><b>${esc(st?.name || '')}</b><span>${esc(f.title || '')}</span></span>${top.map((o) => `<span class="mrow"><span class="mic" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}</span><span class="mtxt"><span class="mname">${esc(o.title)}</span><b class="shelf sm"><small>AED</small>${esc(money(o.now))}</b></span></span>`).join('')}</span>`;
   return `<a class="fcard" href="#fly-${esc(f.id)}"><span class="fcov">${cover}<span class="fbadges"><span class="fb">${pg ? esc(t('pages', { n: pg })) : esc(t('n_offers', { n: f.count || 0 }))}</span>${d <= 1 ? `<span class="fb hotb">${esc(endsTxt(f.end))}</span>` : ''}</span>${f.campaign && CAMPAIGNS[f.campaign] ? `<span class="camp">${esc(CAMPAIGNS[f.campaign])}</span>` : ''}</span>
   <span class="fcb"><span class="st"><i style="--k:${k}">${initials(st?.name)}</i><b>${esc(st?.name || '')}</b></span><span class="ft">${esc(f.title || '')}</span><span class="fd">${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}${d > 1 ? ' · ' + esc(endsTxt(f.end)) : ''}</span></span></a>`;
 }
@@ -1065,7 +1156,7 @@ function vOffer() {
   const rep = S.report === o.id ? `<form class="panel" id="reportForm" style="display:grid;gap:12px;margin-top:12px"><label>${esc(t('report'))}<select id="rreason">${Object.entries(REASON).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label><textarea id="rnote" maxlength="500" placeholder="…"></textarea><div class="actions"><button class="pri" type="submit">${esc(t('report'))}</button><button type="button" data-act="norep">${esc(t('close'))}</button></div></form>`
     : S.report === 'sent' ? `<p class="panel" style="margin-top:12px">✓</p>` : `<button class="ghost" data-act="report" data-o="${esc(o.id)}" style="margin-top:8px">${esc(t('report'))}</button>`;
   return `<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a> / <a href="#store-${esc(st.id)}">${esc(st.name)}</a></div></div>
-  <div class="detail"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${photo(o, st)}${p ? `<span class="tag">-${p}%</span>` : ''}${o.promo ? `<span class="promo">${esc(o.promo)}</span>` : ''}${d < 0 ? `<span class="wm">${esc(t('ended'))}</span>` : ''}</div>
+  <div class="detail"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="tag">-${p}%</span>` : ''}${o.promo ? `<span class="promo">${esc(o.promo)}</span>` : ''}${d < 0 ? `<span class="wm">${esc(t('ended'))}</span>` : ''}</div>
   <div><h1>${esc(o.title)}</h1>
   <div class="price" style="padding-top:12px">${o.now != null ? `<b style="font-size:34px"><small>AED </small>${esc(money(o.now))}</b>` : ''}${p ? `<s style="font-size:18px">AED ${esc(money(o.was))}</s>` : ''}${o.unit ? `<span class="note">${esc(o.unit)}</span>` : ''}</div>
   <div class="actions" style="margin:8px 0">${lw ? `<span class="badge ok">★ ${esc(t('lowest', { w: lw }))}</span>` : ''}${gd ? `<span class="badge">👍 ${gd}</span>` : ''}</div>
