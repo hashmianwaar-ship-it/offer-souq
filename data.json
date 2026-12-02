@@ -106,9 +106,90 @@
    "storeId": "carrefour",
    "storeName": "Carrefour",
    "title": "Fresh Savers – fruit & vegetables",
-   "sourceUrl": "https://carrefouruae.com/mafuae/en/c/fresh-savers",
+   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "status": "published",
+   "draft": [],
+   "count": 26,
+   "campaign": "",
+   "featured": false,
+   "createdAt": 1796256000000,
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
+  },
+  "crf-produce": {
+   "storeId": "carrefour",
+   "storeName": "Carrefour",
+   "title": "Fruits & Vegetables – today's deals",
+   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "status": "published",
+   "draft": [],
+   "count": 10,
+   "campaign": "",
+   "featured": false,
+   "createdAt": 1796256000000,
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
+  },
+  "crf-bakery": {
+   "storeId": "carrefour",
+   "storeName": "Carrefour",
+   "title": "Bakery, meat & fresh food deals",
+   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/00021",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "status": "published",
+   "draft": [],
+   "count": 13,
+   "campaign": "",
+   "featured": false,
+   "createdAt": 1796256000000,
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
+  },
+  "crf-tv": {
+   "storeId": "carrefour",
+   "storeName": "Carrefour",
+   "title": "UHD TV deals",
+   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/NF4080404",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -122,85 +203,12 @@
    "status": "published",
    "draft": [],
    "count": 27,
-   "campaign": "",
-   "featured": false,
-   "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
-  },
-  "crf-produce": {
-   "storeId": "carrefour",
-   "storeName": "Carrefour",
-   "title": "Fruits & Vegetables – today's deals",
-   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "emirates": [
-    "Abu Dhabi",
-    "Dubai",
-    "Sharjah",
-    "Ajman",
-    "Umm Al Quwain",
-    "Ras Al Khaimah",
-    "Fujairah"
-   ],
-   "pages": [],
-   "status": "published",
-   "draft": [],
-   "count": 3,
-   "campaign": "",
-   "featured": false,
-   "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
-  },
-  "crf-bakery": {
-   "storeId": "carrefour",
-   "storeName": "Carrefour",
-   "title": "Bakery, meat & fresh food deals",
-   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/00021",
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "emirates": [
-    "Abu Dhabi",
-    "Dubai",
-    "Sharjah",
-    "Ajman",
-    "Umm Al Quwain",
-    "Ras Al Khaimah",
-    "Fujairah"
-   ],
-   "pages": [],
-   "status": "published",
-   "draft": [],
-   "count": 16,
-   "campaign": "",
-   "featured": false,
-   "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
-  },
-  "crf-tv": {
-   "storeId": "carrefour",
-   "storeName": "Carrefour",
-   "title": "UHD TV deals",
-   "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/NF4080404",
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "emirates": [
-    "Abu Dhabi",
-    "Dubai",
-    "Sharjah",
-    "Ajman",
-    "Umm Al Quwain",
-    "Ras Al Khaimah",
-    "Fujairah"
-   ],
-   "pages": [],
-   "status": "published",
-   "draft": [],
-   "count": 18,
    "campaign": "national-day",
    "featured": false,
    "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "crf-stat": {
    "storeId": "carrefour",
@@ -208,7 +216,7 @@
    "title": "Writing supplies deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/NF1390000",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -225,7 +233,9 @@
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "crf-outdoor": {
    "storeId": "carrefour",
@@ -233,7 +243,7 @@
    "title": "Outdoor & pool toys deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/NF1411000",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -250,7 +260,9 @@
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
-   "publishedAt": 1796256000000
+   "publishedAt": 1796256000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "sdg-tv": {
    "storeId": "sharaf-dg",
@@ -281,9 +293,9 @@
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
    "title": "TV deals – sorted by discount",
-   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio",
+   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -296,11 +308,13 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 39,
+   "count": 50,
    "campaign": "national-day",
    "featured": true,
    "createdAt": 1796260000000,
-   "publishedAt": 1796260000000
+   "publishedAt": 1796260000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "lulu-elec": {
    "storeId": "lulu",
@@ -383,7 +397,7 @@
    "title": "National Day top picks",
    "sourceUrl": "https://uae.sharafdg.com/uae-national-day-offers/",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -396,11 +410,13 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 9,
+   "count": 19,
    "campaign": "national-day",
    "featured": true,
    "createdAt": 1796261000000,
-   "publishedAt": 1796261000000
+   "publishedAt": 1796261000000,
+   "auto": true,
+   "seen": "2026-12-03"
   }
  },
  "offers": {
@@ -415,7 +431,7 @@
    "unit": "per 750g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -428,7 +444,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000000
+   "createdAt": 1796256000000,
+   "gone": true
   },
   "o001": {
    "flyerId": "crf-fresh",
@@ -441,7 +458,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -454,7 +471,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000001
+   "createdAt": 1796256000001,
+   "gone": true
   },
   "o002": {
    "flyerId": "crf-fresh",
@@ -462,12 +480,12 @@
    "title": "Onion Red Premium",
    "brand": "",
    "cat": "fresh",
-   "was": 8.0,
-   "now": 5.0,
+   "was": 8,
+   "now": 5,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -480,7 +498,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000002
+   "createdAt": 1796256000002,
+   "gone": true
   },
   "o003": {
    "flyerId": "crf-fresh",
@@ -493,7 +512,7 @@
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -506,7 +525,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000003
+   "createdAt": 1796256000003,
+   "gone": true
   },
   "o004": {
    "flyerId": "crf-fresh",
@@ -519,7 +539,7 @@
    "unit": "per 750g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -532,7 +552,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000004
+   "createdAt": 1796256000004,
+   "gone": true
   },
   "o005": {
    "flyerId": "crf-fresh",
@@ -541,11 +562,11 @@
    "brand": "",
    "cat": "fresh",
    "was": 8.5,
-   "now": 7.0,
+   "now": 7,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -558,7 +579,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000005
+   "createdAt": 1796256000005,
+   "gone": true
   },
   "o006": {
    "flyerId": "crf-fresh",
@@ -571,7 +593,7 @@
    "unit": "per 1.5kg",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -584,7 +606,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000006
+   "createdAt": 1796256000006,
+   "gone": true
   },
   "o007": {
    "flyerId": "crf-fresh",
@@ -597,7 +620,7 @@
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -610,7 +633,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000007
+   "createdAt": 1796256000007,
+   "gone": true
   },
   "o008": {
    "flyerId": "crf-fresh",
@@ -623,7 +647,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -636,7 +660,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000008
+   "createdAt": 1796256000008,
+   "gone": true
   },
   "o009": {
    "flyerId": "crf-fresh",
@@ -649,7 +674,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -662,7 +687,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000009
+   "createdAt": 1796256000009,
+   "gone": true
   },
   "o010": {
    "flyerId": "crf-fresh",
@@ -675,7 +701,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -688,7 +714,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000010
+   "createdAt": 1796256000010,
+   "gone": true
   },
   "o011": {
    "flyerId": "crf-fresh",
@@ -701,7 +728,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -714,7 +741,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000011
+   "createdAt": 1796256000011,
+   "gone": true
   },
   "o012": {
    "flyerId": "crf-fresh",
@@ -727,7 +755,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -740,7 +768,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000012
+   "createdAt": 1796256000012,
+   "gone": true
   },
   "o013": {
    "flyerId": "crf-fresh",
@@ -753,7 +782,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -766,7 +795,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000013
+   "createdAt": 1796256000013,
+   "gone": true
   },
   "o014": {
    "flyerId": "crf-fresh",
@@ -779,7 +809,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -792,7 +822,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000014
+   "createdAt": 1796256000014,
+   "gone": true
   },
   "o015": {
    "flyerId": "crf-fresh",
@@ -805,7 +836,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -818,7 +849,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000015
+   "createdAt": 1796256000015,
+   "gone": true
   },
   "o016": {
    "flyerId": "crf-fresh",
@@ -831,7 +863,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -844,7 +876,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000016
+   "createdAt": 1796256000016,
+   "gone": true
   },
   "o017": {
    "flyerId": "crf-fresh",
@@ -852,12 +885,12 @@
    "title": "Carrefour Tomato Plum",
    "brand": "Carrefour",
    "cat": "fresh",
-   "was": 10.0,
+   "was": 10,
    "now": 6.5,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -870,7 +903,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000017
+   "createdAt": 1796256000017,
+   "gone": true
   },
   "o018": {
    "flyerId": "crf-fresh",
@@ -878,12 +912,12 @@
    "title": "Sweet Potato (Orange)",
    "brand": "",
    "cat": "fresh",
-   "was": 5.0,
+   "was": 5,
    "now": 3.5,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -896,7 +930,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000018
+   "createdAt": 1796256000018,
+   "gone": true
   },
   "o019": {
    "flyerId": "crf-fresh",
@@ -909,7 +944,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -922,7 +957,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000019
+   "createdAt": 1796256000019,
+   "gone": true
   },
   "o020": {
    "flyerId": "crf-fresh",
@@ -935,7 +971,7 @@
    "unit": "per 600g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -948,7 +984,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000020
+   "createdAt": 1796256000020,
+   "gone": true
   },
   "o021": {
    "flyerId": "crf-fresh",
@@ -961,7 +998,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -974,7 +1011,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000021
+   "createdAt": 1796256000021,
+   "gone": true
   },
   "o022": {
    "flyerId": "crf-fresh",
@@ -982,12 +1020,12 @@
    "title": "Clementine With Leaves",
    "brand": "",
    "cat": "fresh",
-   "was": 15.0,
+   "was": 15,
    "now": 9.5,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1000,7 +1038,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000022
+   "createdAt": 1796256000022,
+   "gone": true
   },
   "o023": {
    "flyerId": "crf-fresh",
@@ -1013,7 +1052,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1026,7 +1065,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000023
+   "createdAt": 1796256000023,
+   "gone": true
   },
   "o024": {
    "flyerId": "crf-fresh",
@@ -1034,12 +1074,12 @@
    "title": "Carrefour Avocado Ettinger",
    "brand": "Carrefour",
    "cat": "fresh",
-   "was": 11.0,
+   "was": 11,
    "now": 7.5,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1052,7 +1092,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000024
+   "createdAt": 1796256000024,
+   "gone": true
   },
   "o025": {
    "flyerId": "crf-fresh",
@@ -1060,12 +1101,12 @@
    "title": "Grapes Red Seedless",
    "brand": "",
    "cat": "fresh",
-   "was": 10.0,
-   "now": 9.0,
+   "was": 10,
+   "now": 9,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1078,7 +1119,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000025
+   "createdAt": 1796256000025,
+   "gone": true
   },
   "o026": {
    "flyerId": "crf-fresh",
@@ -1087,11 +1129,11 @@
    "brand": "Carrefour",
    "cat": "fresh",
    "was": null,
-   "now": 9.0,
+   "now": 9,
    "unit": "per 500g",
    "promo": "32% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1104,7 +1146,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000026
+   "createdAt": 1796256000026,
+   "gone": true
   },
   "o027": {
    "flyerId": "crf-produce",
@@ -1117,7 +1160,7 @@
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1130,7 +1173,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000027
+   "createdAt": 1796256000027,
+   "gone": true
   },
   "o028": {
    "flyerId": "crf-produce",
@@ -1143,7 +1187,7 @@
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1156,7 +1200,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000028
+   "createdAt": 1796256000028,
+   "gone": true
   },
   "o029": {
    "flyerId": "crf-produce",
@@ -1169,7 +1214,7 @@
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1182,7 +1227,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000029
+   "createdAt": 1796256000029,
+   "gone": true
   },
   "o030": {
    "flyerId": "crf-bakery",
@@ -1195,7 +1241,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1208,7 +1254,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000030
+   "createdAt": 1796256000030,
+   "gone": true
   },
   "o031": {
    "flyerId": "crf-bakery",
@@ -1221,7 +1268,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1234,7 +1281,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000031
+   "createdAt": 1796256000031,
+   "gone": true
   },
   "o032": {
    "flyerId": "crf-bakery",
@@ -1247,7 +1295,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1260,7 +1308,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000032
+   "createdAt": 1796256000032,
+   "gone": true
   },
   "o033": {
    "flyerId": "crf-bakery",
@@ -1273,7 +1322,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1286,7 +1335,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000033
+   "createdAt": 1796256000033,
+   "gone": true
   },
   "o034": {
    "flyerId": "crf-bakery",
@@ -1294,12 +1344,12 @@
    "title": "New Zealand Beef Shank Bone-In",
    "brand": "",
    "cat": "fresh",
-   "was": 40.0,
-   "now": 35.0,
+   "was": 40,
+   "now": 35,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1312,7 +1362,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000034
+   "createdAt": 1796256000034,
+   "gone": true
   },
   "o035": {
    "flyerId": "crf-bakery",
@@ -1325,7 +1376,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1338,7 +1389,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000035
+   "createdAt": 1796256000035,
+   "gone": true
   },
   "o036": {
    "flyerId": "crf-bakery",
@@ -1351,7 +1403,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1364,7 +1416,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000036
+   "createdAt": 1796256000036,
+   "gone": true
   },
   "o037": {
    "flyerId": "crf-bakery",
@@ -1373,11 +1426,11 @@
    "brand": "",
    "cat": "groc",
    "was": 12.6,
-   "now": 7.0,
+   "now": 7,
    "unit": "per 350g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1390,7 +1443,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000037
+   "createdAt": 1796256000037,
+   "gone": true
   },
   "o038": {
    "flyerId": "crf-bakery",
@@ -1403,7 +1457,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1416,7 +1470,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000038
+   "createdAt": 1796256000038,
+   "gone": true
   },
   "o039": {
    "flyerId": "crf-bakery",
@@ -1425,11 +1480,11 @@
    "brand": "",
    "cat": "fresh",
    "was": 8.5,
-   "now": 6.0,
+   "now": 6,
    "unit": "per 500g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1442,7 +1497,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000039
+   "createdAt": 1796256000039,
+   "gone": true
   },
   "o040": {
    "flyerId": "crf-bakery",
@@ -1455,7 +1511,7 @@
    "unit": "per 200g",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1468,7 +1524,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000040
+   "createdAt": 1796256000040,
+   "gone": true
   },
   "o041": {
    "flyerId": "crf-bakery",
@@ -1481,7 +1538,7 @@
    "unit": "",
    "promo": "31% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1494,7 +1551,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000041
+   "createdAt": 1796256000041,
+   "gone": true
   },
   "o042": {
    "flyerId": "crf-bakery",
@@ -1503,11 +1561,11 @@
    "brand": "",
    "cat": "fresh",
    "was": null,
-   "now": 22.0,
+   "now": 22,
    "unit": "per 500g",
    "promo": "13% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1520,7 +1578,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000042
+   "createdAt": 1796256000042,
+   "gone": true
   },
   "o043": {
    "flyerId": "crf-bakery",
@@ -1529,11 +1588,11 @@
    "brand": "",
    "cat": "fresh",
    "was": null,
-   "now": 49.0,
+   "now": 49,
    "unit": "per 500g",
    "promo": "36% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1546,7 +1605,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000043
+   "createdAt": 1796256000043,
+   "gone": true
   },
   "o044": {
    "flyerId": "crf-bakery",
@@ -1559,7 +1619,7 @@
    "unit": "per 500g",
    "promo": "28% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1572,7 +1632,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000044
+   "createdAt": 1796256000044,
+   "gone": true
   },
   "o045": {
    "flyerId": "crf-bakery",
@@ -1585,7 +1646,7 @@
    "unit": "per 500g",
    "promo": "40% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1598,7 +1659,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000045
+   "createdAt": 1796256000045,
+   "gone": true
   },
   "o046": {
    "flyerId": "crf-tv",
@@ -1611,7 +1673,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1624,7 +1686,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000046
+   "createdAt": 1796256000046,
+   "gone": true
   },
   "o047": {
    "flyerId": "crf-tv",
@@ -1637,7 +1700,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1650,7 +1713,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000047
+   "createdAt": 1796256000047,
+   "gone": true
   },
   "o048": {
    "flyerId": "crf-tv",
@@ -1663,7 +1727,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1676,7 +1740,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000048
+   "createdAt": 1796256000048,
+   "gone": true
   },
   "o049": {
    "flyerId": "crf-tv",
@@ -1689,7 +1754,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1702,7 +1767,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000049
+   "createdAt": 1796256000049,
+   "gone": true
   },
   "o050": {
    "flyerId": "crf-tv",
@@ -1715,7 +1781,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1728,7 +1794,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000050
+   "createdAt": 1796256000050,
+   "gone": true
   },
   "o051": {
    "flyerId": "crf-tv",
@@ -1741,7 +1808,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1754,7 +1821,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000051
+   "createdAt": 1796256000051,
+   "gone": true
   },
   "o052": {
    "flyerId": "crf-tv",
@@ -1767,7 +1835,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1780,7 +1848,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000052
+   "createdAt": 1796256000052,
+   "gone": true
   },
   "o053": {
    "flyerId": "crf-tv",
@@ -1793,7 +1862,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1806,7 +1875,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000053
+   "createdAt": 1796256000053,
+   "gone": true
   },
   "o054": {
    "flyerId": "crf-tv",
@@ -1819,7 +1889,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1832,7 +1902,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000054
+   "createdAt": 1796256000054,
+   "gone": true
   },
   "o055": {
    "flyerId": "crf-tv",
@@ -1845,7 +1916,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1858,7 +1929,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000055
+   "createdAt": 1796256000055,
+   "gone": true
   },
   "o056": {
    "flyerId": "crf-tv",
@@ -1871,7 +1943,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1884,7 +1956,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000056
+   "createdAt": 1796256000056,
+   "gone": true
   },
   "o057": {
    "flyerId": "crf-tv",
@@ -1897,7 +1970,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1910,7 +1983,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000057
+   "createdAt": 1796256000057,
+   "gone": true
   },
   "o058": {
    "flyerId": "crf-tv",
@@ -1923,7 +1997,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1936,7 +2010,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000058
+   "createdAt": 1796256000058,
+   "gone": true
   },
   "o059": {
    "flyerId": "crf-tv",
@@ -1949,7 +2024,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1962,7 +2037,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000059
+   "createdAt": 1796256000059,
+   "gone": true
   },
   "o060": {
    "flyerId": "crf-tv",
@@ -1975,7 +2051,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -1988,7 +2064,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000060
+   "createdAt": 1796256000060,
+   "gone": true
   },
   "o061": {
    "flyerId": "crf-tv",
@@ -2001,7 +2078,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2014,7 +2091,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000061
+   "createdAt": 1796256000061,
+   "gone": true
   },
   "o062": {
    "flyerId": "crf-tv",
@@ -2027,7 +2105,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2040,7 +2118,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000062
+   "createdAt": 1796256000062,
+   "gone": true
   },
   "o063": {
    "flyerId": "crf-tv",
@@ -2053,7 +2132,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2066,7 +2145,8 @@
    "campaign": "national-day",
    "page": null,
    "box": null,
-   "createdAt": 1796256000063
+   "createdAt": 1796256000063,
+   "gone": true
   },
   "o064": {
    "flyerId": "crf-stat",
@@ -2079,7 +2159,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2092,7 +2172,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000064
+   "createdAt": 1796256000064,
+   "gone": true
   },
   "o065": {
    "flyerId": "crf-stat",
@@ -2101,11 +2182,11 @@
    "brand": "Writech",
    "cat": "stat",
    "was": 48.99,
-   "now": 20.0,
+   "now": 20,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2118,7 +2199,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000065
+   "createdAt": 1796256000065,
+   "gone": true
   },
   "o066": {
    "flyerId": "crf-stat",
@@ -2131,7 +2213,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2144,7 +2226,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000066
+   "createdAt": 1796256000066,
+   "gone": true
   },
   "o067": {
    "flyerId": "crf-stat",
@@ -2153,11 +2236,11 @@
    "brand": "Pilot",
    "cat": "stat",
    "was": 49.49,
-   "now": 35.0,
+   "now": 35,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2170,7 +2253,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000067
+   "createdAt": 1796256000067,
+   "gone": true
   },
   "o068": {
    "flyerId": "crf-stat",
@@ -2179,11 +2263,11 @@
    "brand": "Maxi",
    "cat": "stat",
    "was": 22.99,
-   "now": 15.0,
+   "now": 15,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2196,7 +2280,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000068
+   "createdAt": 1796256000068,
+   "gone": true
   },
   "o069": {
    "flyerId": "crf-stat",
@@ -2205,11 +2290,11 @@
    "brand": "Staedtler",
    "cat": "stat",
    "was": 44.99,
-   "now": 35.0,
+   "now": 35,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2222,7 +2307,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000069
+   "createdAt": 1796256000069,
+   "gone": true
   },
   "o070": {
    "flyerId": "crf-stat",
@@ -2231,11 +2317,11 @@
    "brand": "Pentel",
    "cat": "stat",
    "was": 26.99,
-   "now": 16.0,
+   "now": 16,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2248,7 +2334,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000070
+   "createdAt": 1796256000070,
+   "gone": true
   },
   "o071": {
    "flyerId": "crf-stat",
@@ -2261,7 +2348,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2274,7 +2361,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000071
+   "createdAt": 1796256000071,
+   "gone": true
   },
   "o072": {
    "flyerId": "crf-stat",
@@ -2287,7 +2375,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2300,7 +2388,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000072
+   "createdAt": 1796256000072,
+   "gone": true
   },
   "o073": {
    "flyerId": "crf-stat",
@@ -2309,11 +2398,11 @@
    "brand": "Faber-Castell",
    "cat": "stat",
    "was": 32.29,
-   "now": 25.0,
+   "now": 25,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2326,7 +2415,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000073
+   "createdAt": 1796256000073,
+   "gone": true
   },
   "o074": {
    "flyerId": "crf-stat",
@@ -2335,11 +2425,11 @@
    "brand": "Uni-ball",
    "cat": "stat",
    "was": 24.79,
-   "now": 18.0,
+   "now": 18,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2352,7 +2442,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000074
+   "createdAt": 1796256000074,
+   "gone": true
   },
   "o075": {
    "flyerId": "crf-stat",
@@ -2365,7 +2456,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2378,7 +2469,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000075
+   "createdAt": 1796256000075,
+   "gone": true
   },
   "o076": {
    "flyerId": "crf-outdoor",
@@ -2386,12 +2478,12 @@
    "title": "Intex Tropical Reef Family Pool 305x183x56cm",
    "brand": "Intex",
    "cat": "sports",
-   "was": 255.0,
-   "now": 168.0,
+   "was": 255,
+   "now": 168,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2404,7 +2496,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000076
+   "createdAt": 1796256000076,
+   "gone": true
   },
   "o077": {
    "flyerId": "crf-outdoor",
@@ -2412,12 +2505,12 @@
    "title": "Intex Swim Center Family Pool 305x183x56cm",
    "brand": "Intex",
    "cat": "sports",
-   "was": 189.0,
-   "now": 160.0,
+   "was": 189,
+   "now": 160,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2430,7 +2523,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000077
+   "createdAt": 1796256000077,
+   "gone": true
   },
   "o078": {
    "flyerId": "crf-outdoor",
@@ -2443,7 +2537,7 @@
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2456,7 +2550,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000078
+   "createdAt": 1796256000078,
+   "gone": true
   },
   "o079": {
    "flyerId": "crf-outdoor",
@@ -2465,11 +2560,11 @@
    "brand": "Intex",
    "cat": "sports",
    "was": 97.99,
-   "now": 67.0,
+   "now": 67,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2482,7 +2577,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000079
+   "createdAt": 1796256000079,
+   "gone": true
   },
   "o080": {
    "flyerId": "crf-outdoor",
@@ -2491,11 +2587,11 @@
    "brand": "Intex",
    "cat": "sports",
    "was": 98.99,
-   "now": 75.0,
+   "now": 75,
    "unit": "",
    "promo": "",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2508,7 +2604,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000080
+   "createdAt": 1796256000080,
+   "gone": true
   },
   "o081": {
    "flyerId": "crf-outdoor",
@@ -2517,11 +2614,11 @@
    "brand": "Bestway",
    "cat": "kids",
    "was": null,
-   "now": 55.0,
+   "now": 55,
    "unit": "",
    "promo": "34% off",
    "start": "2026-12-03",
-   "end": "2026-12-05",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2534,7 +2631,8 @@
    "campaign": "",
    "page": null,
    "box": null,
-   "createdAt": 1796256000081
+   "createdAt": 1796256000081,
+   "gone": true
   },
   "o082": {
    "flyerId": "sdg-tv",
@@ -3018,7 +3116,7 @@
    "title": "Philadelphia Original Cheese Spread Value Pack 2 x 280 g",
    "brand": "Philadelphia",
    "cat": "fresh",
-   "was": 35.0,
+   "was": 35,
    "now": 24.9,
    "unit": "2 x 280 g",
    "promo": "29% OFF",
@@ -3043,7 +3141,7 @@
    "title": "Philadelphia Cheese Spread Light Value Pack 2 x 280 g",
    "brand": "Philadelphia",
    "cat": "fresh",
-   "was": 35.0,
+   "was": 35,
    "now": 24.9,
    "unit": "2 x 280 g",
    "promo": "29% OFF",
@@ -3219,7 +3317,7 @@
    "brand": "Harpic",
    "cat": "house",
    "was": 27.2,
-   "now": 17.0,
+   "now": 17,
    "unit": "3 x 35 g",
    "promo": "38% OFF",
    "start": "2026-12-03",
@@ -3568,8 +3666,8 @@
    "title": "Motorola Edge 70 5G Smartphone, 12 GB RAM, 512 GB Storage, Bronze Green",
    "brand": "Motorola",
    "cat": "mobile",
-   "was": 1999.0,
-   "now": 1674.0,
+   "was": 1999,
+   "now": 1674,
    "unit": "",
    "promo": "16% OFF",
    "start": "2026-12-03",
@@ -3593,8 +3691,8 @@
    "title": "Samsung A11 8.7 inch 4G Tablet, 4 GB RAM, 64 GB Storage, Silver, SM-X135GZSAMEA",
    "brand": "Samsung",
    "cat": "mobile",
-   "was": 699.0,
-   "now": 599.0,
+   "was": 699,
+   "now": 599,
    "unit": "",
    "promo": "14% OFF",
    "start": "2026-12-03",
@@ -3618,12 +3716,12 @@
    "title": "Ikon 65 inches 4K Smart QLED TV (2024), IK-VWQ65",
    "brand": "Ikon",
    "cat": "elec",
-   "was": 2499.0,
-   "now": 1599.0,
+   "was": 2499,
+   "now": 1599,
    "unit": "",
    "promo": "36% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3635,7 +3733,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-65-inches-4k-smart-qled-tv-2024-ikvwq65/p/2288620/",
-   "createdAt": 1796260000042
+   "createdAt": 1796260000042,
+   "auto": true
   },
   "l043": {
    "flyerId": "lulu-tv",
@@ -3643,12 +3742,12 @@
    "title": "Sony BRAVIA 5 75 inches 4K Smart Mini LED TV (2025), K-75XR50",
    "brand": "Sony",
    "cat": "elec",
-   "was": 7499.0,
-   "now": 6699.0,
+   "was": 7499,
+   "now": 6699,
    "unit": "",
    "promo": "11% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3660,7 +3759,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-5-75-inches-4k-smart-mini-led-tv-2025-k-75xr50/p/2522161/",
-   "createdAt": 1796260000043
+   "createdAt": 1796260000043,
+   "auto": true
   },
   "l044": {
    "flyerId": "lulu-tv",
@@ -3668,12 +3768,12 @@
    "title": "Philips 8500 Series 75 inches 4K Smart QLED TV, Black, 75PQT8530/56",
    "brand": "Philips",
    "cat": "elec",
-   "was": 3799.0,
-   "now": 2999.0,
+   "was": 3799,
+   "now": 2999,
    "unit": "",
    "promo": "21% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3685,7 +3785,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/philips-8500-series-75-inches-4k-smart-qled-tv-black-55pqt8530-56/p/2589923/",
-   "createdAt": 1796260000044
+   "createdAt": 1796260000044,
+   "auto": true
   },
   "l045": {
    "flyerId": "lulu-elec",
@@ -3693,8 +3794,8 @@
    "title": "JBL 3.1 Channel Soundbar with Wireless Subwoofer CINEMA SB550",
    "brand": "JBL",
    "cat": "elec",
-   "was": 899.0,
-   "now": 526.0,
+   "was": 899,
+   "now": 526,
    "unit": "",
    "promo": "41% OFF",
    "start": "2026-12-03",
@@ -3718,8 +3819,8 @@
    "title": "Altec Lansing WEP-2022 In-ear Type-C Wired Earphone, Black",
    "brand": "Altec Lansing",
    "cat": "elec",
-   "was": 49.0,
-   "now": 30.0,
+   "was": 49,
+   "now": 30,
    "unit": "",
    "promo": "39% OFF",
    "start": "2026-12-03",
@@ -3743,8 +3844,8 @@
    "title": "Hisense Party Rocket Bluetooth Speaker, 160W, Black, PR 160",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 499.0,
-   "now": 349.0,
+   "was": 499,
+   "now": 349,
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
@@ -3768,8 +3869,8 @@
    "title": "Huawei FreeBuds 7i In-ear True Wireless Earbud, Pink, HUW-FREEBUDS7I-PNK",
    "brand": "Huawei",
    "cat": "elec",
-   "was": 299.0,
-   "now": 269.0,
+   "was": 299,
+   "now": 269,
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
@@ -3793,8 +3894,8 @@
    "title": "Huawei FreeBuds 7i In-ear True Wireless Earbud, White, HUW-FREEBUDS7I-WHT",
    "brand": "Huawei",
    "cat": "elec",
-   "was": 299.0,
-   "now": 269.0,
+   "was": 299,
+   "now": 269,
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
@@ -3818,8 +3919,8 @@
    "title": "Sony Bravia Bluetooth Home Theatre System, 350W, Black, HT-B600",
    "brand": "Sony",
    "cat": "elec",
-   "was": 1599.0,
-   "now": 1449.0,
+   "was": 1599,
+   "now": 1449,
    "unit": "",
    "promo": "9% OFF",
    "start": "2026-12-03",
@@ -3843,8 +3944,8 @@
    "title": "JBL 5.1 CH Soundbar with Wireless Subwoofer, 750W, Black, BAR500MK2",
    "brand": "JBL",
    "cat": "elec",
-   "was": 1899.0,
-   "now": 1799.0,
+   "was": 1899,
+   "now": 1799,
    "unit": "",
    "promo": "5% OFF",
    "start": "2026-12-03",
@@ -3868,8 +3969,8 @@
    "title": "Voz In-ear True Wireless Earbud, Assorted per pc, VTB105",
    "brand": "Voz",
    "cat": "elec",
-   "was": 199.0,
-   "now": 119.0,
+   "was": 199,
+   "now": 119,
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
@@ -3893,8 +3994,8 @@
    "title": "HiFuture Gravity Two Way Portable Wireless Speaker, Blue",
    "brand": "HiFuture",
    "cat": "elec",
-   "was": 329.0,
-   "now": 249.0,
+   "was": 329,
+   "now": 249,
    "unit": "",
    "promo": "24% OFF",
    "start": "2026-12-03",
@@ -3918,8 +4019,8 @@
    "title": "HiFuture Gravity Two Way Portable Wireless Speaker, Black",
    "brand": "HiFuture",
    "cat": "elec",
-   "was": 329.0,
-   "now": 249.0,
+   "was": 329,
+   "now": 249,
    "unit": "",
    "promo": "24% OFF",
    "start": "2026-12-03",
@@ -3943,8 +4044,8 @@
    "title": "JBL Authentics 200 Smart Home Speaker with Wi-Fi & Bluetooth, Black",
    "brand": "JBL",
    "cat": "elec",
-   "was": 1499.0,
-   "now": 1099.0,
+   "was": 1499,
+   "now": 1099,
    "unit": "",
    "promo": "27% OFF",
    "start": "2026-12-03",
@@ -3968,8 +4069,8 @@
    "title": "Police Polarized Men's Sunglass Aviator SPN83K58568P Gun Metal",
    "brand": "Police",
    "cat": "fash",
-   "was": 649.0,
-   "now": 327.0,
+   "was": 649,
+   "now": 327,
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
@@ -3993,8 +4094,8 @@
    "title": "Tramontina Aluminium Non-Stick Cookware Set, 9 pcs, Assorted",
    "brand": "Tramontina",
    "cat": "home",
-   "was": 399.0,
-   "now": 180.0,
+   "was": 399,
+   "now": 180,
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
@@ -4018,8 +4119,8 @@
    "title": "Korkmaz Astra2 Stainless Steel Cookware Set, 9 pcs, KA2050",
    "brand": "Korkmaz",
    "cat": "home",
-   "was": 529.0,
-   "now": 488.0,
+   "was": 529,
+   "now": 488,
    "unit": "",
    "promo": "8% OFF",
    "start": "2026-12-03",
@@ -4043,7 +4144,7 @@
    "title": "Gigilli Aluminium Cookware Set, 7 pcs",
    "brand": "Gigilli",
    "cat": "home",
-   "was": 399.0,
+   "was": 399,
    "now": 319.2,
    "unit": "",
    "promo": "20% OFF",
@@ -4068,8 +4169,8 @@
    "title": "Gigilli Non Stick Aluminium Cookware Set, 7pcs, Black Granite",
    "brand": "Gigilli",
    "cat": "home",
-   "was": 399.0,
-   "now": 199.0,
+   "was": 399,
+   "now": 199,
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
@@ -4093,8 +4194,8 @@
    "title": "Luminarc 25 pcs Diwali Opulensa Dinner Set, X2586",
    "brand": "Luminarc",
    "cat": "home",
-   "was": 199.0,
-   "now": 89.0,
+   "was": 199,
+   "now": 89,
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
@@ -4118,8 +4219,8 @@
    "title": "Luminarc 25 pcs Diwali Oakena Peach Dinner Set, X2584",
    "brand": "Luminarc",
    "cat": "home",
-   "was": 199.0,
-   "now": 89.0,
+   "was": 199,
+   "now": 89,
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
@@ -4143,8 +4244,8 @@
    "title": "Chefline 8 pcs Marble-Coated Non-Stick Cookware Set",
    "brand": "Chefline",
    "cat": "home",
-   "was": 129.0,
-   "now": 64.0,
+   "was": 129,
+   "now": 64,
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
@@ -4168,8 +4269,8 @@
    "title": "Chefline 30 cm Granite Wok Pan, W30",
    "brand": "Chefline",
    "cat": "home",
-   "was": 79.0,
-   "now": 45.0,
+   "was": 79,
+   "now": 45,
    "unit": "",
    "promo": "43% OFF",
    "start": "2026-12-03",
@@ -4193,8 +4294,8 @@
    "title": "Chefline 28 cm Die-Cast Marble-Coated Crepe Pan",
    "brand": "Chefline",
    "cat": "home",
-   "was": 79.0,
-   "now": 45.0,
+   "was": 79,
+   "now": 45,
    "unit": "",
    "promo": "43% OFF",
    "start": "2026-12-03",
@@ -4218,8 +4319,8 @@
    "title": "Tramontina Sicilia Non-Stick Aluminum Frypan Set, 2 pcs , Black, 27899502",
    "brand": "Tramontina",
    "cat": "home",
-   "was": 89.0,
-   "now": 49.0,
+   "was": 89,
+   "now": 49,
    "unit": "",
    "promo": "45% OFF",
    "start": "2026-12-03",
@@ -4243,8 +4344,8 @@
    "title": "Chefline 12 pcs Stainless Steel Cookware Set, AS01",
    "brand": "Chefline",
    "cat": "home",
-   "was": 219.0,
-   "now": 110.0,
+   "was": 219,
+   "now": 110,
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
@@ -4268,7 +4369,7 @@
    "title": "Chefline Aluminium 3L Pressure Cooker with Tawa & Bottle",
    "brand": "Chefline",
    "cat": "home",
-   "was": 119.0,
+   "was": 119,
    "now": 71.4,
    "unit": "",
    "promo": "40% OFF",
@@ -4293,7 +4394,7 @@
    "title": "ATT Granite Coated Cookware Set, 9 pcs, AT9",
    "brand": "ATT",
    "cat": "home",
-   "was": 299.0,
+   "was": 299,
    "now": 209.3,
    "unit": "",
    "promo": "30% OFF",
@@ -4318,8 +4419,8 @@
    "title": "Chefline 9 pcs Alumnium Granite Cookware Set",
    "brand": "Chefline",
    "cat": "home",
-   "was": 179.0,
-   "now": 99.0,
+   "was": 179,
+   "now": 99,
    "unit": "",
    "promo": "45% OFF",
    "start": "2026-12-03",
@@ -4343,7 +4444,7 @@
    "title": "Vivaldi Stainless Steel Cookware Set, 9 pcs, G235",
    "brand": "Vivaldi",
    "cat": "home",
-   "was": 599.0,
+   "was": 599,
    "now": 419.3,
    "unit": "",
    "promo": "30% OFF",
@@ -4368,7 +4469,7 @@
    "title": "Korkmaz Tombik Stainless Steel Cookware Set, 9 pcs, A1800",
    "brand": "Korkmaz",
    "cat": "home",
-   "was": 519.0,
+   "was": 519,
    "now": 467.1,
    "unit": "",
    "promo": "10% OFF",
@@ -4393,12 +4494,12 @@
    "title": "Ikon 58 inches 4K Smart LED TV, IK-58A71WOS",
    "brand": "Ikon",
    "cat": "elec",
-   "was": 1699.0,
-   "now": 999.0,
+   "was": 1699,
+   "now": 999,
    "unit": "",
    "promo": "41% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4410,7 +4511,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-58-inches-4k-smart-led-tv-ik-58a71wos/p/2157374/",
-   "createdAt": 1796260000073
+   "createdAt": 1796260000073,
+   "auto": true
   },
   "l074": {
    "flyerId": "lulu-tv",
@@ -4418,12 +4520,12 @@
    "title": "Hisense Q6S 65 inch 4K Smart QLED TV, 65Q6S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 2799.0,
-   "now": 1679.0,
+   "was": 2799,
+   "now": 1679,
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4435,7 +4537,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q6s-65-inch-4k-smart-qled-tv-65q6s/p/2712563/",
-   "createdAt": 1796260000074
+   "createdAt": 1796260000074,
+   "auto": true
   },
   "l075": {
    "flyerId": "lulu-tv",
@@ -4443,12 +4546,12 @@
    "title": "Ikon 70 inches 4K Google Smart LED TV, IK-GTV70",
    "brand": "Ikon",
    "cat": "elec",
-   "was": 2499.0,
-   "now": 1599.0,
+   "was": 2499,
+   "now": 1599,
    "unit": "",
    "promo": "36% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4460,7 +4563,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-70-inches-4k-google-smart-led-tv-ik-gtv70/p/2254972/",
-   "createdAt": 1796260000075
+   "createdAt": 1796260000075,
+   "auto": true
   },
   "l076": {
    "flyerId": "lulu-tv",
@@ -4468,12 +4572,12 @@
    "title": "TCL P7L Series 65 inches 4K QLED Smart Google TV, 2026, 65P7L",
    "brand": "TCL",
    "cat": "elec",
-   "was": 2799.0,
-   "now": 1799.0,
+   "was": 2799,
+   "now": 1799,
    "unit": "",
    "promo": "36% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4485,7 +4589,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7l-series-65-inches-4k-qled-smart-google-tv-2026-65p7l/p/2688081/",
-   "createdAt": 1796260000076
+   "createdAt": 1796260000076,
+   "auto": true
   },
   "l077": {
    "flyerId": "lulu-tv",
@@ -4493,12 +4598,12 @@
    "title": "TCL P7L Series 55 inches 4K QLED Smart Google TV, 2026, 55P7L",
    "brand": "TCL",
    "cat": "elec",
-   "was": 1999.0,
-   "now": 1399.0,
+   "was": 1999,
+   "now": 1399,
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4510,7 +4615,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7l-series-55-inches-4k-qled-smart-google-tv-2026-55p7l/p/2688080/",
-   "createdAt": 1796260000077
+   "createdAt": 1796260000077,
+   "auto": true
   },
   "l078": {
    "flyerId": "lulu-tv",
@@ -4518,12 +4624,12 @@
    "title": "Ikon 65 inches 4K Smart LED TV, IK-GTV65",
    "brand": "Ikon",
    "cat": "elec",
-   "was": 1999.0,
-   "now": 1399.0,
+   "was": 1999,
+   "now": 1399,
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4535,7 +4641,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-65-inches-4k-smart-led-tv-ikgtv65/p/2194464/",
-   "createdAt": 1796260000078
+   "createdAt": 1796260000078,
+   "auto": true
   },
   "l079": {
    "flyerId": "lulu-tv",
@@ -4543,12 +4650,12 @@
    "title": "Sony Bravia 2 Ⅱ 75 inches 4K Smart LED TV (2025), K-75S20",
    "brand": "Sony",
    "cat": "elec",
-   "was": 4099.0,
-   "now": 2999.0,
+   "was": 4099,
+   "now": 2999,
    "unit": "",
    "promo": "27% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4560,7 +4667,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-2-ii-75-inches-4k-smart-led-tv-2025-k-75s20/p/2538536/",
-   "createdAt": 1796260000079
+   "createdAt": 1796260000079,
+   "auto": true
   },
   "l080": {
    "flyerId": "lulu-tv",
@@ -4568,12 +4676,12 @@
    "title": "LG 55 inch QNED AI QNED70 Mini LED 4K Smart TV Magic Remote Dolby WebOS 2026 55QNED70B6T",
    "brand": "LG",
    "cat": "elec",
-   "was": 2399.0,
-   "now": 1799.0,
+   "was": 2399,
+   "now": 1799,
    "unit": "",
    "promo": "25% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4585,7 +4693,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-55-inch-qned-ai-qned70-mini-led-4k-smart-tv-magic-remote-dolby-webos/p/2753296/",
-   "createdAt": 1796260000080
+   "createdAt": 1796260000080,
+   "auto": true
   },
   "l081": {
    "flyerId": "lulu-tv",
@@ -4593,12 +4702,12 @@
    "title": "Hisense Q71Q Series 85 inches 4K Smart QLED TV, Black, 85Q71Q",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 5999.0,
-   "now": 4599.0,
+   "was": 5999,
+   "now": 4599,
    "unit": "",
    "promo": "23% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4610,7 +4719,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q71q-series-85-inches-4k-smart-qled-tv-black-85q71q/p/2589881/",
-   "createdAt": 1796260000081
+   "createdAt": 1796260000081,
+   "auto": true
   },
   "l082": {
    "flyerId": "lulu-tv",
@@ -4618,12 +4728,12 @@
    "title": "Sony 98 inches 4K Smart LED TV, FW-98BZ50L",
    "brand": "Sony",
    "cat": "elec",
-   "was": 11499.0,
-   "now": 8999.0,
+   "was": 11499,
+   "now": 8999,
    "unit": "",
    "promo": "22% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4635,7 +4745,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-98-inches-4k-smart-led-tv-fw98bz50l/p/2163728/",
-   "createdAt": 1796260000082
+   "createdAt": 1796260000082,
+   "auto": true
   },
   "l083": {
    "flyerId": "lulu-tv",
@@ -4643,12 +4754,12 @@
    "title": "Hisense 75 inch 4K Smart QLED TV, 75Q6S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 3699.0,
-   "now": 2999.0,
+   "was": 3699,
+   "now": 2999,
    "unit": "",
    "promo": "19% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4660,7 +4771,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-75-inch-4k-smart-qled-tv-75q6s/p/2712564/",
-   "createdAt": 1796260000083
+   "createdAt": 1796260000083,
+   "auto": true
   },
   "l084": {
    "flyerId": "lulu-tv",
@@ -4668,12 +4780,12 @@
    "title": "Samsung 55 inches 4K Smart LED TV (2026), UA55U8000HUXZN",
    "brand": "Samsung",
    "cat": "elec",
-   "was": 1599.0,
-   "now": 1299.0,
+   "was": 1599,
+   "now": 1299,
    "unit": "",
    "promo": "19% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4685,7 +4797,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-55-inches-4k-smart-led-tv-2026-ua55u8000huxzn/p/2712099/",
-   "createdAt": 1796260000084
+   "createdAt": 1796260000084,
+   "auto": true
   },
   "l085": {
    "flyerId": "lulu-tv",
@@ -4693,12 +4806,12 @@
    "title": "Hisense U7Q 85 inches 4K Smart ULED TV(2025), 85U7Q",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 9499.0,
-   "now": 7799.0,
+   "was": 9499,
+   "now": 7799,
    "unit": "",
    "promo": "18% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4710,7 +4823,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-u7q-85-inches-4k-smart-uled-tv-2025-85u7q/p/2602778/",
-   "createdAt": 1796260000085
+   "createdAt": 1796260000085,
+   "auto": true
   },
   "l086": {
    "flyerId": "lulu-tv",
@@ -4718,12 +4832,12 @@
    "title": "Samsung 75 inches 4K Smart Neo QLED TV (2026), QA75QN70HAUXZN",
    "brand": "Samsung",
    "cat": "elec",
-   "was": 5499.0,
-   "now": 4579.0,
+   "was": 5499,
+   "now": 4579,
    "unit": "",
    "promo": "17% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4735,7 +4849,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-75-inches-4k-smart-neo-qled-tv-2026-qa75qn70hauxzn/p/2711429/",
-   "createdAt": 1796260000086
+   "createdAt": 1796260000086,
+   "auto": true
   },
   "l087": {
    "flyerId": "lulu-tv",
@@ -4743,12 +4858,12 @@
    "title": "Samsung 65 inches 4K Smart LED TV (2026), UA65U8000HUXZN",
    "brand": "Samsung",
    "cat": "elec",
-   "was": 1999.0,
-   "now": 1689.0,
+   "was": 1999,
+   "now": 1689,
    "unit": "",
    "promo": "16% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4760,7 +4875,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-65-inches-4k-smart-led-tv-2026-ua65u8000huxzn/p/2712098/",
-   "createdAt": 1796260000087
+   "createdAt": 1796260000087,
+   "auto": true
   },
   "l088": {
    "flyerId": "lulu-tv",
@@ -4768,12 +4884,12 @@
    "title": "Hisense U7Q 75 inches 4K Smart ULED TV(2025), 75U7Q",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 6999.0,
-   "now": 5999.0,
+   "was": 6999,
+   "now": 5999,
    "unit": "",
    "promo": "14% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4785,7 +4901,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-u7q-75-inches-4k-smart-uled-tv-2025-75u7q/p/2602779/",
-   "createdAt": 1796260000088
+   "createdAt": 1796260000088,
+   "auto": true
   },
   "l089": {
    "flyerId": "lulu-tv",
@@ -4793,12 +4910,12 @@
    "title": "Hisense 100 inches 4K Smart Mini ULED TV, 100U7Q",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 10999.0,
-   "now": 9499.0,
+   "was": 10999,
+   "now": 9499,
    "unit": "",
    "promo": "14% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4810,7 +4927,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-100-inches-4k-smart-mini-uled-tv-100u7q/p/2576665/",
-   "createdAt": 1796260000089
+   "createdAt": 1796260000089,
+   "auto": true
   },
   "l090": {
    "flyerId": "lulu-tv",
@@ -4818,12 +4936,12 @@
    "title": "LG 75 inch NANO 4K UHD AI NU85 Smart TV 2026, 75NU850B6LA",
    "brand": "LG",
    "cat": "elec",
-   "was": 2999.0,
-   "now": 2599.0,
+   "was": 2999,
+   "now": 2599,
    "unit": "",
    "promo": "13% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4835,7 +4953,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-75-inch-nano-4k-uhd-ai-nu85-smart-tv-2026/p/2747949/",
-   "createdAt": 1796260000090
+   "createdAt": 1796260000090,
+   "auto": true
   },
   "l091": {
    "flyerId": "lulu-tv",
@@ -4843,12 +4962,12 @@
    "title": "LG 65 inch OLED evo AI C6 4K Smart TV Magic Remote Dolby WebOS26, 2026 OLED65C66LA",
    "brand": "LG",
    "cat": "elec",
-   "was": 7999.0,
-   "now": 6999.0,
+   "was": 7999,
+   "now": 6999,
    "unit": "",
    "promo": "13% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4860,7 +4979,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-65-inches-oled-evo-ai-c6-4k-smart-tv-with-freesync-premium-2026/p/2709558/",
-   "createdAt": 1796260000091
+   "createdAt": 1796260000091,
+   "auto": true
   },
   "l092": {
    "flyerId": "lulu-tv",
@@ -4868,12 +4988,12 @@
    "title": "Hisense Q71Q Series 75 inches 4K Smart QLED TV, Black, 75Q71Q",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 3999.0,
-   "now": 3499.0,
+   "was": 3999,
+   "now": 3499,
    "unit": "",
    "promo": "13% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4885,7 +5005,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q71q-series-75-inches-4k-smart-qled-tv-black-75q71q/p/2586968/",
-   "createdAt": 1796260000092
+   "createdAt": 1796260000092,
+   "auto": true
   },
   "l093": {
    "flyerId": "lulu-tv",
@@ -4893,12 +5014,12 @@
    "title": "TCL C7K 115 inches 4K QD Mini QLED TV(2025), 115C7K",
    "brand": "TCL",
    "cat": "elec",
-   "was": 49999.0,
-   "now": 43999.0,
+   "was": 49999,
+   "now": 43999,
    "unit": "",
    "promo": "12% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4910,7 +5031,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7k-115-inches-4k-smart-qd-miniled-tv-2025-115c7k/p/2490872/",
-   "createdAt": 1796260000093
+   "createdAt": 1796260000093,
+   "auto": true
   },
   "l094": {
    "flyerId": "lulu-tv",
@@ -4918,12 +5040,12 @@
    "title": "Sony BRAVIA 6 65 inch 4K Smart OLED TV (2026), K-65A60",
    "brand": "Sony",
    "cat": "elec",
-   "was": 6699.0,
-   "now": 5899.0,
+   "was": 6699,
+   "now": 5899,
    "unit": "",
    "promo": "12% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4935,7 +5057,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-6-65-inch-4k-smart-oled-tv-2026-k-65a60/p/2759505/",
-   "createdAt": 1796260000094
+   "createdAt": 1796260000094,
+   "auto": true
   },
   "l095": {
    "flyerId": "lulu-tv",
@@ -4943,12 +5066,12 @@
    "title": "Skyworth 100 inches 4K UHD Smart QLED TV, 100Q7800G",
    "brand": "Skyworth",
    "cat": "elec",
-   "was": 7999.0,
-   "now": 7099.0,
+   "was": 7999,
+   "now": 7099,
    "unit": "",
    "promo": "11% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4960,7 +5083,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/skyworth-100-inches-4k-uhd-smart-qled-tv-100q7800g/p/2432098/",
-   "createdAt": 1796260000095
+   "createdAt": 1796260000095,
+   "auto": true
   },
   "l096": {
    "flyerId": "lulu-tv",
@@ -4968,12 +5092,12 @@
    "title": "Hisense A61S 75 inch 4K Smart LED TV, 75A61S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 2899.0,
-   "now": 2599.0,
+   "was": 2899,
+   "now": 2599,
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4985,7 +5109,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-a61s-75-inch-4k-smart-led-tv-75a61s/p/2711888/",
-   "createdAt": 1796260000096
+   "createdAt": 1796260000096,
+   "auto": true
   },
   "l097": {
    "flyerId": "lulu-tv",
@@ -4993,12 +5118,12 @@
    "title": "Hisense E8S 65 inches 4K Smart Mini LED TV (2026), Tarnish, 65E8S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 2999.0,
-   "now": 2699.0,
+   "was": 2999,
+   "now": 2699,
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5010,7 +5135,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-65-inches-4k-smart-mini-led-tv-2026-tarnish-65e8s/p/2708397/",
-   "createdAt": 1796260000097
+   "createdAt": 1796260000097,
+   "auto": true
   },
   "l098": {
    "flyerId": "lulu-tv",
@@ -5018,12 +5144,12 @@
    "title": "Sony Bravia 65 inch Ultra HD 4K Smart LED TV, Black, XR-65X90L",
    "brand": "Sony",
    "cat": "elec",
-   "was": 4999.0,
-   "now": 4499.0,
+   "was": 4999,
+   "now": 4499,
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5035,7 +5161,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-65-inch-ultra-hd-4k-smart-led-tv-black-xr65x90l/p/2138327/",
-   "createdAt": 1796260000098
+   "createdAt": 1796260000098,
+   "auto": true
   },
   "l099": {
    "flyerId": "lulu-tv",
@@ -5043,12 +5170,12 @@
    "title": "Samsung 85 inches 4K Smart LED TV (2026), UA85U8000HUXZN",
    "brand": "Samsung",
    "cat": "elec",
-   "was": 4299.0,
-   "now": 3899.0,
+   "was": 4299,
+   "now": 3899,
    "unit": "",
    "promo": "9% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5060,7 +5187,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-85-inches-4k-smart-led-tv-2026-ua85u8000huxzn/p/2712096/",
-   "createdAt": 1796260000099
+   "createdAt": 1796260000099,
+   "auto": true
   },
   "l108": {
    "flyerId": "lulu-tv",
@@ -5068,12 +5196,12 @@
    "title": "Hisense 65 inches 4K Mini ULED Smart TV, 65U7S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 4299.0,
-   "now": 3949.0,
+   "was": 4299,
+   "now": 3949,
    "unit": "",
    "promo": "8% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5085,7 +5213,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-65-inches-4k-mini-uled-smart-tv-65u7s/p/2726391/",
-   "createdAt": 1796260000108
+   "createdAt": 1796260000108,
+   "auto": true
   },
   "l112": {
    "flyerId": "lulu-tv",
@@ -5093,12 +5222,12 @@
    "title": "Sony Bravia 75 inches 4K Smart LED TV(2023), XR-75X90L",
    "brand": "Sony",
    "cat": "elec",
-   "was": 6499.0,
-   "now": 5999.0,
+   "was": 6499,
+   "now": 5999,
    "unit": "",
    "promo": "8% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5110,7 +5239,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-75-inches-4k-smart-led-tv-2023-xr-75x90l/p/2138181/",
-   "createdAt": 1796260000112
+   "createdAt": 1796260000112,
+   "auto": true
   },
   "l114": {
    "flyerId": "lulu-tv",
@@ -5118,12 +5248,12 @@
    "title": "Hisense E8S Series 55-inch 4K Hi-QLED MiniLED Smart TV (2026), Black, 55E8S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 2699.0,
-   "now": 2499.0,
+   "was": 2699,
+   "now": 2499,
    "unit": "",
    "promo": "7% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5135,7 +5265,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-series-55-inch-4k-hi-qled-miniled-smart-tv-2026-black-55e8s/p/2730130/",
-   "createdAt": 1796260000114
+   "createdAt": 1796260000114,
+   "auto": true
   },
   "l115": {
    "flyerId": "lulu-tv",
@@ -5143,12 +5274,12 @@
    "title": "LG 55 inch NANO 4K UHD AI NU85 Smart TV Magic Remote HDR10 Pro WebOS 2026, 55NU850B6LA",
    "brand": "LG",
    "cat": "elec",
-   "was": 1799.0,
-   "now": 1669.0,
+   "was": 1799,
+   "now": 1669,
    "unit": "",
    "promo": "7% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5160,7 +5291,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-55-inch-nano-4k-uhd-ai-nu85-smart-tv-magic-remote-hdr10-pro-webos-2026/p/2737649/",
-   "createdAt": 1796260000115
+   "createdAt": 1796260000115,
+   "auto": true
   },
   "l116": {
    "flyerId": "lulu-tv",
@@ -5168,12 +5300,12 @@
    "title": "TCL C6K 65 inches 4K Mini Smart LED TV (2025), 65C6K",
    "brand": "TCL",
    "cat": "elec",
-   "was": 4199.0,
-   "now": 3899.0,
+   "was": 4199,
+   "now": 3899,
    "unit": "",
    "promo": "7% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5185,7 +5317,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-65-inches-4k-mini-smart-led-tv-2025-65c6k/p/2468643/",
-   "createdAt": 1796260000116
+   "createdAt": 1796260000116,
+   "auto": true
   },
   "l117": {
    "flyerId": "lulu-tv",
@@ -5193,12 +5326,12 @@
    "title": "TCL P7K 85 inches 4K Smart QLED TV (2025), 85P7K",
    "brand": "TCL",
    "cat": "elec",
-   "was": 4199.0,
-   "now": 3899.0,
+   "was": 4199,
+   "now": 3899,
    "unit": "",
    "promo": "7% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5210,7 +5343,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7k-85-inches-4k-smart-qled-tv-2025-85p7k/p/2457289/",
-   "createdAt": 1796260000117
+   "createdAt": 1796260000117,
+   "auto": true
   },
   "l119": {
    "flyerId": "lulu-tv",
@@ -5218,12 +5352,12 @@
    "title": "Hisense E8S 75 inches 4K Smart Mini LED TV (2026), 75E8S",
    "brand": "Hisense",
    "cat": "elec",
-   "was": 4999.0,
-   "now": 4649.0,
+   "was": 4999,
+   "now": 4649,
    "unit": "",
    "promo": "7% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5235,7 +5369,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-75-inches-4k-smart-mini-led-tv-2026-75e8s/p/2708396/",
-   "createdAt": 1796260000119
+   "createdAt": 1796260000119,
+   "auto": true
   },
   "l120": {
    "flyerId": "lulu-groc",
@@ -5268,12 +5403,12 @@
    "title": "LG 65 inch QNED evo AI Mini LED QNED85B 4K Smart TV Magic Remote Dolby WebOS26 2026, 65QNED85B6T",
    "brand": "LG",
    "cat": "elec",
-   "was": 4099.0,
-   "now": 3999.0,
+   "was": 4099,
+   "now": 3999,
    "unit": "",
    "promo": "2% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5285,7 +5420,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-65-inches-qned-evo-ai-mini-led-qned85-4k-smart-tv-2026/p/2709562/",
-   "createdAt": 1796260000122
+   "createdAt": 1796260000122,
+   "gone": true
   },
   "l125": {
    "flyerId": "lulu-tv",
@@ -5293,12 +5429,12 @@
    "title": "Philips 65 inches 4K Smart QD Mini LED TV, 65MLED800",
    "brand": "Philips",
    "cat": "elec",
-   "was": 3449.0,
-   "now": 3299.0,
+   "was": 3449,
+   "now": 3299,
    "unit": "",
    "promo": "4% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5310,7 +5446,8 @@
    ],
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/philips-65-inches-4k-smart-qd-mini-led-tv-65mled800/p/2589911/",
-   "createdAt": 1796260000125
+   "createdAt": 1796260000125,
+   "gone": true
   },
   "s001": {
    "flyerId": "sdg-nd",
@@ -5323,7 +5460,7 @@
    "unit": "",
    "promo": "13% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5334,7 +5471,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000001
+   "createdAt": 1796261000001,
+   "gone": true
   },
   "s002": {
    "flyerId": "sdg-nd",
@@ -5347,7 +5485,7 @@
    "unit": "",
    "promo": "17% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5358,7 +5496,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000002
+   "createdAt": 1796261000002,
+   "gone": true
   },
   "s003": {
    "flyerId": "sdg-nd",
@@ -5371,7 +5510,7 @@
    "unit": "",
    "promo": "28% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5382,7 +5521,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000003
+   "createdAt": 1796261000003,
+   "gone": true
   },
   "s004": {
    "flyerId": "sdg-nd",
@@ -5395,7 +5535,7 @@
    "unit": "",
    "promo": "24% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5406,7 +5546,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000004
+   "createdAt": 1796261000004,
+   "gone": true
   },
   "s005": {
    "flyerId": "sdg-nd",
@@ -5419,7 +5560,7 @@
    "unit": "",
    "promo": "15% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5430,7 +5571,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000005
+   "createdAt": 1796261000005,
+   "gone": true
   },
   "s006": {
    "flyerId": "sdg-nd",
@@ -5443,7 +5585,7 @@
    "unit": "",
    "promo": "45% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5454,7 +5596,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000006
+   "createdAt": 1796261000006,
+   "gone": true
   },
   "s007": {
    "flyerId": "sdg-nd",
@@ -5467,7 +5610,7 @@
    "unit": "",
    "promo": "13% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5478,7 +5621,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000007
+   "createdAt": 1796261000007,
+   "gone": true
   },
   "s008": {
    "flyerId": "sdg-nd",
@@ -5491,7 +5635,7 @@
    "unit": "",
    "promo": "9% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5502,7 +5646,8 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000008
+   "createdAt": 1796261000008,
+   "auto": true
   },
   "s009": {
    "flyerId": "sdg-nd",
@@ -5515,7 +5660,7 @@
    "unit": "",
    "promo": "New launch",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5526,7 +5671,2712 @@
     "Fujairah"
    ],
    "campaign": "national-day",
-   "createdAt": 1796261000009
+   "createdAt": 1796261000009,
+   "gone": true
+  },
+  "a1wonvjm": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C6K 98 inches 4K Mini Smart LED TV (2025), 98C6K",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 10999,
+   "now": 9999,
+   "unit": "",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-98-inches-4k-mini-smart-led-tv-2025-98c6k/p/2468640/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1iubqso": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C6K 85 inches 4K Mini Smart LED TV (2025), 85C6K",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 7799,
+   "now": 7099,
+   "unit": "",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-85-inches-4k-mini-smart-led-tv-2025-85c6k/p/2474805/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1oyrzwq": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL X11L 98 inches 4K Smart SQD-Mini LED TV (2026), 98X11L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 44999,
+   "now": 40999,
+   "unit": "98X11L",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-98-inches-4k-smart-sqd-mini-led-tv-2026-98x11l/p/2672988/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "ajach5q": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL A400U 98 inches Smart QD-Mini LED TV(2026), 98A400U",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 13999,
+   "now": 12799,
+   "unit": "",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-a400u-98-inches-smart-qd-mini-led-tv-2026-98a400u/p/2719978/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "afofdfy": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL P8L 85 inches 4K Smart QD-Mini LED TV (2026), 85P8L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 6999,
+   "now": 6399,
+   "unit": "",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p8l-85-inches-4k-smart-qd-mini-led-tv-2026-85p8l/p/2700350/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1xkyunc": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL X11L 85 inches 4K Smart SQD-Mini LED TV (2026), 85X11L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 34999,
+   "now": 31999,
+   "unit": "85X11L",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-85-inches-4k-smart-sqd-mini-led-tv-2026-85x11l/p/2672991/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a16wt5ma": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C7L 85 inches 4K Smart SQD-Mini LED TV (2026), 85C7L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 11999,
+   "now": 10999,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7l-85-inches-4k-smart-sqd-mini-led-tv-2026-85c7l/p/2672993/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a10rau3r": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C7L 98 inches 4K Smart SQD-Mini LED TV (2026), 98C7L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 17999,
+   "now": 16499,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7l-98-inches-4k-smart-sqd-mini-led-tv-2026-98c7l/p/2672989/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1d8f3ak": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C8L 75 inches 4K Smart SQD-Mini LED TV (2026), 75C8L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 12499,
+   "now": 11499,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c8l-75-inches-4k-smart-sqd-mini-led-tv-2026-75c8l/p/2672995/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1f2yl5p": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C8L 98 inches 4K Smart SQD-Mini LED TV (2026), 98C8L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 24999,
+   "now": 22999,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c8l-98-inches-4k-smart-sqd-mini-led-tv-2026-98c8l/p/2672990/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1xgaw6l": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL X11L 75 inches 4K Smart SQD-Mini LED TV (2026), 75X11L",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 24999,
+   "now": 22999,
+   "unit": "75X11L",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-75-inches-4k-smart-sqd-mini-led-tv-2026-75x11l/p/2672994/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "afdves2": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "LG 83 inch OLED evo AI C6 4K Smart TV Magic Remote Dolby WebOS26 2026, OLED83C66LA",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 19999,
+   "now": 18499,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-with-x3-2-higher-peak-brightness-2026/p/2709560/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "ay6o7u8": {
+   "flyerId": "lulu-tv",
+   "storeId": "lulu",
+   "title": "TCL C6K 75 inches 4K Mini Smart LED TV (2025), 75C6K",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 5699,
+   "now": 5299,
+   "unit": "",
+   "promo": "7% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-75-inches-4k-mini-smart-led-tv-2025-75c6k/p/2457352/",
+   "auto": true,
+   "createdAt": 1796252661752
+  },
+  "a1wjihoc": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Romaine Lettuce",
+   "brand": "Romaine",
+   "cat": "fresh",
+   "was": 5.92,
+   "now": 5.09,
+   "unit": "",
+   "promo": "14% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/salads/lettuce-romaine-ep/p/449348",
+   "auto": true,
+   "createdAt": 1796252685537
+  },
+  "audh8nm": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Sugar Snaps 200g",
+   "brand": "Sugar",
+   "cat": "fresh",
+   "was": 8.99,
+   "now": 8.49,
+   "unit": "200g",
+   "promo": "6% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/beans-peas/sugar-snaps-pp/p/351791",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "aozw502": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Onion Red Premium",
+   "brand": "Onion",
+   "cat": "fresh",
+   "was": 8,
+   "now": 5,
+   "unit": "",
+   "promo": "38% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/onion-shalots/onion-red-premium/p/1791340",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "ae048x1": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Yellow Lime",
+   "brand": "Yellow",
+   "cat": "fresh",
+   "was": 3.45,
+   "now": 2.45,
+   "unit": "",
+   "promo": "29% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/lemon-lime/lime-yellow/p/446440",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "arstm83": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Beetroot",
+   "brand": "Beetroot",
+   "cat": "fresh",
+   "was": 3.29,
+   "now": 2.47,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/root-vegetables/beetroot/p/71561",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "ap89yfb": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Drumstick",
+   "brand": "Drumstick",
+   "cat": "fresh",
+   "was": 8.5,
+   "now": 7,
+   "unit": "",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/root-vegetables/drumstick/p/457767",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1cdj2ee": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Long White Pumpkin",
+   "brand": "Long",
+   "cat": "fresh",
+   "was": 8.24,
+   "now": 6.44,
+   "unit": "",
+   "promo": "22% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pumpkin-squash/pumpkin-green-white-long/p/501467",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "awn2uuu": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Large Pumpkin (Kaddoo)",
+   "brand": "Large",
+   "cat": "fresh",
+   "was": 2.25,
+   "now": 1.5,
+   "unit": "",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pumpkin-squash/pumpkin-large/p/269357",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1xoq7qz": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Whole Dry Coconut 1 Piece",
+   "brand": "Whole",
+   "cat": "fresh",
+   "was": 2.99,
+   "now": 1.99,
+   "unit": "",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/exotic-fruit/coconut-dry/p/71179",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1vuxxbe": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Barakat Grated Coconut 100g",
+   "brand": "Barakat",
+   "cat": "fresh",
+   "was": 3.99,
+   "now": 1.99,
+   "unit": "100g",
+   "promo": "50% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/packed-fruits/grated-coconut-100g-bk/p/1242193",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1cg0bon": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Tofu 500g",
+   "brand": "Tofu",
+   "cat": "fresh",
+   "was": 3.99,
+   "now": 2.99,
+   "unit": "500g",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/packed-leaves-salad/tofu-pack-uae/p/71194",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1n9qt2e": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Egg Noodle 1mm",
+   "brand": "Egg",
+   "cat": "fresh",
+   "was": 4.99,
+   "now": 2.99,
+   "unit": "",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/packed-leaves-salad/egg-noodle-1mm-/p/1092982",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "avvgpy5": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Mushroom Enoki",
+   "brand": "Mushroom",
+   "cat": "fresh",
+   "was": 4.99,
+   "now": 2.99,
+   "unit": "",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/mushrooms/mushroom-enoki-pp/p/447421",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a124vs28": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "White Mushrooms 250g",
+   "brand": "White",
+   "cat": "fresh",
+   "was": 7.99,
+   "now": 5.99,
+   "unit": "250g",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/mushrooms/white-mushroom-250g/p/2256900",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "avsy71f": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Mixed Capsicums 400g",
+   "brand": "Mixed",
+   "cat": "fresh",
+   "was": 8.89,
+   "now": 5.99,
+   "unit": "400g",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/capsicum-chilli/capsicum-mix-pack-ep/p/499954",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1yf06mm": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Pure Harvest Candy Tomatoes 350g",
+   "brand": "Pure Harvest",
+   "cat": "fresh",
+   "was": 17.99,
+   "now": 12.99,
+   "unit": "350g",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/tomato/tomato-candy-350g-ph/p/1576307",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1nr1h4v": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Carrefour Red Candy Tomato 500g",
+   "brand": "Carrefour",
+   "cat": "fresh",
+   "was": 17.99,
+   "now": 12.99,
+   "unit": "500g",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/tomato/mf-red-candy-tomato-500g/p/1801435",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a10ml4td": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Carrefour Tomato Plum",
+   "brand": "Carrefour",
+   "cat": "fresh",
+   "was": 10,
+   "now": 6.5,
+   "unit": "",
+   "promo": "35% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/tomato/mf-tomato-plum-kg/p/2292491",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1ymg748": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Sweet Potato (Orange)",
+   "brand": "Sweet",
+   "cat": "fresh",
+   "was": 5,
+   "now": 3.5,
+   "unit": "",
+   "promo": "30% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/potato/potato-sweet-import/p/458471",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a11skoo6": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Sweet Corn RTE 1 Piece",
+   "brand": "Sweet",
+   "cat": "fresh",
+   "was": 7.99,
+   "now": 4.99,
+   "unit": "",
+   "promo": "38% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/packed-fruits/rte-sweet-corn-1-pc/p/1886048",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a14u5f8j": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Royal Gala Apple",
+   "brand": "Royal",
+   "cat": "fresh",
+   "was": 5.93,
+   "now": 5.39,
+   "unit": "",
+   "promo": "9% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/apple/apple-royal-gala/p/638657",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1t1w13n": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Apple Rockit Family Pack",
+   "brand": "Apple",
+   "cat": "fresh",
+   "was": 35.99,
+   "now": 29.99,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/apple/apple-rockit-family-pack/p/1843272",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1ryew0s": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Clementine With Leaves",
+   "brand": "Clementine",
+   "cat": "fresh",
+   "was": 15,
+   "now": 9.5,
+   "unit": "",
+   "promo": "37% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/clementine-mandarin/clementine-with-leaves-morocco/p/1095388",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a101d1j4": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Carrefour Valencia Oranges 3Kg",
+   "brand": "Carrefour",
+   "cat": "fresh",
+   "was": 22.99,
+   "now": 17.99,
+   "unit": "3Kg",
+   "promo": "22% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/orange/crf-orange-valencia-3kg/p/2175463",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a18fbod1": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Carrefour Avocado Ettinger",
+   "brand": "Carrefour",
+   "cat": "fresh",
+   "was": 11,
+   "now": 7.5,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/avocado/mf-avocado-ettinger/p/2263595",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1f096zy": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Grapes Red Seedless",
+   "brand": "Grapes",
+   "cat": "fresh",
+   "was": 10,
+   "now": 9,
+   "unit": "",
+   "promo": "10% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/grapes/di-grapes-red-leb/p/2243674",
+   "auto": true,
+   "createdAt": 1796252685538
+  },
+  "a1miu822": {
+   "flyerId": "crf-produce",
+   "storeId": "carrefour",
+   "title": "Persimmon",
+   "brand": "Persimmon",
+   "cat": "fresh",
+   "was": 12.5,
+   "now": 7.5,
+   "unit": "",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/exotic-fruit/persimmon/p/456811",
+   "auto": true,
+   "createdAt": 1796252706414
+  },
+  "avf6f5s": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Guava",
+   "brand": "Guava",
+   "cat": "fresh",
+   "was": 5.45,
+   "now": 4.5,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/exotic-fruit/guava/p/446902",
+   "auto": true,
+   "createdAt": 1796252706414
+  },
+  "aoa12ak": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Red Grapes Globe Import",
+   "brand": "Red",
+   "cat": "fresh",
+   "was": 8.5,
+   "now": 6.5,
+   "unit": "",
+   "promo": "24% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/grapes/grapes-red-globe-import/p/489892",
+   "auto": true,
+   "createdAt": 1796252706414
+  },
+  "a1ofys42": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Plain Samoon 12 Pieces",
+   "brand": "Plain",
+   "cat": "fresh",
+   "was": 5.29,
+   "now": 3.99,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/arabic-bread/samoon-x-12/p/425026",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a3yzt9f": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Chicken Breast Defrosted",
+   "brand": "Chicken",
+   "cat": "fresh",
+   "was": 10,
+   "now": 7.5,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/prepared-chicken/def-chicken-breast-dc-tr-/p/1158277",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a1ocoilb": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Mini Croissant Chocolate 8-Piece Pack",
+   "brand": "Mini",
+   "cat": "fresh",
+   "was": 15.99,
+   "now": 10.99,
+   "unit": "",
+   "promo": "31% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/sweet-filled-croissants/mini-croissant-chocolate-x8-sup/p/1044673",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a17nor7v": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Carrefour Black Forest Cake 6 to 8 Persons",
+   "brand": "Carrefour",
+   "cat": "fresh",
+   "was": 36.79,
+   "now": 9.99,
+   "unit": "",
+   "promo": "73% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/celebration-cakes/black-forest-6-8-person-pc/p/68028",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a33al9f": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Chicken Cube Marinated & Lemon Pepper",
+   "brand": "Chicken",
+   "cat": "fresh",
+   "was": 12.5,
+   "now": 10,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/chicken/chicken-cube-lem-pep-eurochoce-tr-/p/1842975",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a1gtgoeg": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Sesame Dates Ma'amoul By Kg",
+   "brand": "Sesame",
+   "cat": "fresh",
+   "was": 13,
+   "now": 10,
+   "unit": "",
+   "promo": "23% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/maamoul/mamoul-date-sesame-kg/p/1240391",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "abmoabc": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Swiss Roll Pastry 5-6 Persons",
+   "brand": "Swiss",
+   "cat": "fresh",
+   "was": 10.69,
+   "now": 4.99,
+   "unit": "",
+   "promo": "53% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/sweet-filled-rolls/pastry-swiss-roll-5-6-person-pc/p/723822",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a110me1b": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Chicken Cubes Marinated Greek",
+   "brand": "Chicken",
+   "cat": "fresh",
+   "was": 15,
+   "now": 10,
+   "unit": "",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/chicken/chicken-cube-greek-eurochoice-tr-/p/1842974",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a1bgez7q": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Pakistani Veal Mince",
+   "brand": "Pakistani",
+   "cat": "fresh",
+   "was": 21.5,
+   "now": 18.5,
+   "unit": "",
+   "promo": "14% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/asian-veal/pak-veal-carcass-meat-mince-di-/p/2250161",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a3nw8p8": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Australian Beef Cubes Boneless",
+   "brand": "Australian",
+   "cat": "fresh",
+   "was": 35.5,
+   "now": 32.5,
+   "unit": "",
+   "promo": "8% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/australian-beef/aus-beef-cubes-boneless-dc-/p/264674",
+   "auto": true,
+   "createdAt": 1796252713718
+  },
+  "a1c97rl": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 65-Inch 4K Ultra HD, Smart Crystal LED TV, UA65U8000FUXZN, Black",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 2499,
+   "now": 1699,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-65-ua65u8000fuxzn/p/2249649",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "aefxtsq": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 55-Inch 4K Ultra HD, Smart LED TV, UA55U8000FUXZN, Black",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 1469,
+   "now": 1244.98,
+   "unit": "",
+   "promo": "15% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-55-ua55u8000fuxzn/p/2253069",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "ay3tz92": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Hisense A6N Series 50-Inch UHD Smart DLED TV A61N Black 2024",
+   "brand": "Hisense",
+   "cat": "elec",
+   "was": 1999,
+   "now": 999,
+   "unit": "",
+   "promo": "50% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/hisense-uhd-4k-tv-50-a61n/p/2166321",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a1pa86yt": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 75-Inch 4K Ultra HD, Smart LED TV, UA75U8000FUXZN, Black",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 3749,
+   "now": 2547,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-75-ua75u8000fuxzn/p/2253068",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "arioed6": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Philips 65-Inch 4K Ultra HD, Smart LED TV, 65PUT7330, Black",
+   "brand": "Philips",
+   "cat": "elec",
+   "was": 1999,
+   "now": 1679,
+   "unit": "",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/philips-4k-uhd-google-tv-65put7330/p/2259525",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "auih0fu": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Sony 50-Inch 4K Ultra HD, Smart LED TV, K-50S20M2, Black",
+   "brand": "Sony",
+   "cat": "elec",
+   "was": 1999,
+   "now": 1699,
+   "unit": "",
+   "promo": "15% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/sony-uhd-4k-tv-50k-50s20m2/p/2251472",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a9eua7y": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "LG 65-Inch 4K Ultra HD, Smart Nano AI TV, 65NU850B6LA, Black",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 2699,
+   "now": 1699,
+   "unit": "",
+   "promo": "37% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/lg-uhd-nano-ai-4k-tv-65nu850b6la/p/2318687",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "as2mip4": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "LG 65 inch NANO 4K UHD AI NU84 Smart TV Magic Remote HDR10 WebOS26 2026, 65NU840B6LA",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 2399,
+   "now": 1999,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/lg-nano-ai-4k-uhd-tv-65nu840b6la/p/2298098",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a1udm7cv": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Sony 98-Inch 4K Ultra HD, Smart Mini LED TV, K-98XR50, Black",
+   "brand": "Sony",
+   "cat": "elec",
+   "was": 15449,
+   "now": 12949,
+   "unit": "",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/sony-4k-mini-ledtv98k-98xr50/p/2245167",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a197ywtz": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Philips 50-Inch 4K Ultra HD, Smart LED TV, 50PUT7330, Black",
+   "brand": "Philips",
+   "cat": "elec",
+   "was": 1299,
+   "now": 1089,
+   "unit": "",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/philips-4k-uhd-google-tv-50put7330/p/2259526",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "ayalon5": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Sony BRAVIA 3 II K-75XR30M2 75-Inch 4K Ultra HD 120Hz Google TV, Black",
+   "brand": "Sony",
+   "cat": "elec",
+   "was": 5299,
+   "now": 4698,
+   "unit": "",
+   "promo": "11% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/sony-4k-google-tv-75k-75xr30m2/p/2311203",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "axu4tbh": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Hisense 75-Inch 4K Ultra HD Smart UHD TV, A61S, Black",
+   "brand": "Hisense",
+   "cat": "elec",
+   "was": 3499,
+   "now": 2399,
+   "unit": "",
+   "promo": "31% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/hisense-uhd-4k-75a61s/p/2313847",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "aish0n5": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Sony 65-Inch 4K Ultra HD, Smart LED TV, K-65S20M2, Black",
+   "brand": "Sony",
+   "cat": "elec",
+   "was": 3199,
+   "now": 3099,
+   "unit": "",
+   "promo": "3% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/sony-uhd-4k-tv-65k-65s20m2/p/2251473",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a7qobtq": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Philips UHD 4K Google Smart TV 75-Inch 75PUT7630",
+   "brand": "Philips",
+   "cat": "elec",
+   "was": 2999,
+   "now": 2599,
+   "unit": "",
+   "promo": "13% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/philips-uhd-4k-googel-tv-75put7630/p/2277729",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "atr5l9c": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Sony Bravia 3 55-Inch UHD Smart LED Google TV K-55S30 Black 2024",
+   "brand": "Sony",
+   "cat": "elec",
+   "was": 2599,
+   "now": 2439.99,
+   "unit": "",
+   "promo": "6% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/sony-uhd-4k-tv-55-k-55s30/p/2176013",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a1oz87yt": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 70-Inch 4K Ultra HD Smart Crystal UHD TV, UA70U8000HUXZN, Titanium Gray",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 2599,
+   "now": 2099,
+   "unit": "",
+   "promo": "19% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-70-ua70u8000h/p/2316034",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a1cocbsg": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung Crystal DU9000 98-Inch UHD Smart LED TV UA98DU9000UXZN Graphite Black 2024",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 6499,
+   "now": 5679,
+   "unit": "",
+   "promo": "13% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-98ua98du9000uxzn/p/2171266",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a189bsrm": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 – QA85LS03FWUXZN",
+   "brand": "SAMSUNG",
+   "cat": "elec",
+   "was": 12999,
+   "now": 9649,
+   "unit": "",
+   "promo": "26% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-85-inch-the-frame-pro-4k-vision-ai-smart-tv-2025-qa85ls03fwuxzn/p/8806097479864",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a13kn33i": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "TCL 55 Inch P61L 4K HDR Smart TV (2026 Model) TCL 55\" Ultra HD Google TV, 16GB ROM + 2GB RAM, HDR10+, 72% NTSC Color Gamut, Dolby Audio, Game Master, Voice Control - 55P61L Black",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 1799,
+   "now": 1119.6,
+   "unit": "",
+   "promo": "38% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/tcl-55-inch-p61l-4k-hdr-smart-tv-2026-model-tcl-55-ultra-hd-google-tv-16gb-rom-2gb-ram-hdr10-72-ntsc-color-gamut-dolby-audio-game-master-voice-control-55p61l-black/p/6937574881992",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "arqclw9": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 85-Inch Crystal UHD DU8000 4K Smart Tv HDR 10+, Dynamic Crystal Color, AirSlim Design With 2.0 Channel Soundbar 30W, HDMI ARC, Bluetooth, USB, MP3, FM Station",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 3999,
+   "now": 3599,
+   "unit": "",
+   "promo": "10% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-85-inch-crystal-uhd-du8000-4k-smart-tv-hdr-10-dynamic-crystal-color-airslim-design-with-2-0-channel-soundbar-30w-hdmi-arc-bluetooth-usb-mp3-fm-station/p/4655340404313",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "atvj9w8": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 65 Inch U8000H Crystal UHD 4K Smart TV, HDR 10+, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Endless Free Content, UA65U8000HUXZN (2026 - UAE Version)",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 2799,
+   "now": 1699,
+   "unit": "",
+   "promo": "39% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-65-inch-u8000h-crystal-uhd-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-endless-free-content-ua65u8000huxzn-2026-uae-version-/p/8806097956853",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "aoo5vpd": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Philips 55-Inch 4K UHD LED Google TV, 55PUT7330",
+   "brand": "Philips",
+   "cat": "elec",
+   "was": 1499,
+   "now": 1199,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/philips-4k-uhd-google-tv-55put7330/p/2286765",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "aks52dl": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "LG 65-Inch NANO 4K UHD AI Smart TV, 65NU840B6LA, Black",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 2399,
+   "now": 1999,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/lg-tv-65nu840b6la/p/2303106",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "azo8clq": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 43 Inch U8000H Crystal UHD 4K Smart TV (2026 - UAE Version) 43\" HDR Tizen Smart TV, HDR 10+, Motion Xcelerator, Dynamic Sound Pack, OTS Lite, Gaming Hub, Endless Free Content, UA43U8000HUXZN",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 1499,
+   "now": 1085,
+   "unit": "",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-43-inch-u8000h-crystal-uhd-4k-smart-tv-2026-uae-version-43-hdr-tizen-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-ots-lite-gaming-hub-endless-free-content-ua43u8000huxzn/p/8806097956570",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a11n2p98": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung Crystal UHD U9000H 98 Inch 4K Smart TV UA98U9000HUXZN, Black",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 6499,
+   "now": 6399,
+   "unit": "",
+   "promo": "2% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-98-ua98u9000huxzn/p/2318561",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a3wl821": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "TCL 65 Inch P61L 4K HDR Smart TV (2026 Model) TCL 65\" Ultra HD Google TV, 16GB ROM + 2GB RAM, HDR10+, 72% NTSC Color Gamut, Dolby Audio, Game Master, Voice Control - 65P61L Black",
+   "brand": "TCL",
+   "cat": "elec",
+   "was": 2099,
+   "now": 1568.9,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/tcl-65-inch-p61l-4k-hdr-smart-tv-2026-model-tcl-65-ultra-hd-google-tv-16gb-rom-2gb-ram-hdr10-72-ntsc-color-gamut-dolby-audio-game-master-voice-control-65p61l-black/p/5901292531966",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a9hsdzp": {
+   "flyerId": "crf-tv",
+   "storeId": "carrefour",
+   "title": "Samsung 85-Inch 4K Ultra HD, Smart LED TV, UA85U8000FUXZN, Black",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 3699,
+   "now": 3583.98,
+   "unit": "",
+   "promo": "3% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-85ua85u8000fuxzn/p/2253065",
+   "auto": true,
+   "createdAt": 1796252727417
+  },
+  "a10vhut6": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Ballpoint Pen 1423 Blue 0.7mm 5 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 5.99,
+   "now": 4.75,
+   "unit": "",
+   "promo": "21% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/ball-pen/fc-ball-pen-0-7mm-bl-5pcs-bc/p/1104691",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "ac2or67": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Shark Mechanical Pencil Set with Lead Tube, 0.7mm, 23 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 15.29,
+   "now": 9,
+   "unit": "",
+   "promo": "41% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pencils/fc-mechnical-pencil-shark-0-7mm-3-s/p/1728398",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a134c4o7": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Gigis G-Halo 0.7mm Blue Ink Pen, 5 PCS",
+   "brand": "Gigis",
+   "cat": "stat",
+   "was": 4.99,
+   "now": 1.5,
+   "unit": "",
+   "promo": "70% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/ball-pen/gigis-g-halo-blue-pen-0-7mm-bls-5/p/2251875",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a11dqo8x": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Tri-Flow Fine Ballpoint Pen Multicolour 0.7mm 10 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 8.49,
+   "now": 7,
+   "unit": "",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/ball-pen/fc-triflow-ball-pen-0-7mm-10-s/p/1675153",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "ahg9rgb": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Goldfaber Degree Pencil Set with Eraser and Sharpener, 8 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 17.79,
+   "now": 10.9,
+   "unit": "",
+   "promo": "39% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pencils/fc-goldfaber-graphite-pencil-set/p/1035473",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "ararbxs": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Ballpoint Pen 1423 Multicolour 0.7mm 10 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 9.99,
+   "now": 8.25,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/ball-pen/fc-1423-pen-10pcs-asst/p/1120520",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a133fc5n": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Bonanza Graphite Pencil HB with Eraser Tip, 12 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 8.49,
+   "now": 6.5,
+   "unit": "",
+   "promo": "23% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pencils/fc-bonanza-lead-pencil-hb/p/1035483",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "ajytflh": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Mini Box Sharpener Multicolour 2 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 5.29,
+   "now": 3.5,
+   "unit": "",
+   "promo": "34% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/erasers-sharpeners/fc-minibox-sharpener-2pc-blister/p/1817929",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a1ihz162": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Autoclick Mechanical Pencil Set with Lead, 0.7mm",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 7.49,
+   "now": 5.9,
+   "unit": "",
+   "promo": "21% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pencils/fcpencil07/p/2249576",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a197pfx6": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Mini Grip Sharpener Classic Single Hole Set, 4 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 15.79,
+   "now": 12.5,
+   "unit": "",
+   "promo": "21% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/erasers-sharpeners/fc-mini-grip-sharpener-4-s-clsc-col/p/1728402",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a2m79bh": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Super Fine Leads, HB, 0.7mm",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 5.99,
+   "now": 4,
+   "unit": "",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pencils/fc-lead-0-7mm-2pc-blister/p/1035454",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "aqvvkx8": {
+   "flyerId": "crf-stat",
+   "storeId": "carrefour",
+   "title": "Faber-Castell Dust-Free Eraser Set 6 PCS",
+   "brand": "Faber-Castell",
+   "cat": "stat",
+   "was": 14.79,
+   "now": 10,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/erasers-sharpeners/fc-dust-free-eraser-big6-s-pet-pack/p/1728400",
+   "auto": true,
+   "createdAt": 1796252732591
+  },
+  "a1qgk51n": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Intex Sunset Glow Pool Multicolour 168x46cm",
+   "brand": "Intex",
+   "cat": "kids",
+   "was": 70.99,
+   "now": 65.98,
+   "unit": "",
+   "promo": "7% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/inflatable-pools/intex-sunset-glow-pool-168x46cm/p/178449",
+   "auto": true,
+   "createdAt": 1796252747501
+  },
+  "a1hzf230": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Intex Tropical Reef Family Pool Multicolour 305x183x56cm",
+   "brand": "Intex",
+   "cat": "kids",
+   "was": 255,
+   "now": 168,
+   "unit": "",
+   "promo": "34% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/inflatable-pools/intex-tropical-fam-pool305x183x56cm/p/27362",
+   "auto": true,
+   "createdAt": 1796252747501
+  },
+  "a1qdec0r": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Intex Swim Center Family Pool Blue 305x183x56cm",
+   "brand": "Intex",
+   "cat": "kids",
+   "was": 189,
+   "now": 160,
+   "unit": "",
+   "promo": "15% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/inflatable-pools/intex-family-pool-305x183x56/p/27288",
+   "auto": true,
+   "createdAt": 1796252747502
+  },
+  "adlcf7h": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Apple Slimming Healthy Weight Loss Capsule (Malaysia)",
+   "brand": "Apple",
+   "cat": "fresh",
+   "was": 199,
+   "now": 119,
+   "unit": "",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/outdoor-toys/apple-slimming-healthy-weight-loss-capsule-malaysia-/p/8722618187189",
+   "auto": true,
+   "createdAt": 1796252747502
+  },
+  "aybu1a0": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink ‎137x142x97cm",
+   "brand": "Intex",
+   "cat": "kids",
+   "was": 97.99,
+   "now": 67,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pool-floats/intex-flamingo-rideon/p/1350496",
+   "auto": true,
+   "createdAt": 1796252747502
+  },
+  "a10vtq6k": {
+   "flyerId": "crf-outdoor",
+   "storeId": "carrefour",
+   "title": "Intex Duck Ride-On Inflatable Pool Floats 57556 Yellow",
+   "brand": "Intex",
+   "cat": "kids",
+   "was": 98.99,
+   "now": 75,
+   "unit": "",
+   "promo": "24% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/pool-floats/intex-yellow-duck-rideon-147x81cm/p/1394008",
+   "auto": true,
+   "createdAt": 1796252747502
+  },
+  "a1d0w1k1": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Dyson Airwrap Hot Air Styler Nickel/Copper - HS02",
+   "brand": "Dyson",
+   "cat": "elec",
+   "was": 1999,
+   "now": 1099,
+   "unit": "",
+   "promo": "45% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "a5tcz9i": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Asus Vivobook 15 (2026) Laptop - 1st Series / Intel Core 7-150U / 15.6inch FHD / 512GB SSD / 16GB RAM / Shared Intel Graphics / Windows 11 Home / English & Arab",
+   "brand": "Asus",
+   "cat": "elec",
+   "was": 3099,
+   "now": 2648,
+   "unit": "",
+   "promo": "15% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "a1ypuuf1": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Samsung 55\" U8000F 4K UHD Tizen Television (2025 Model) - UA55U8000FUXZN",
+   "brand": "Samsung",
+   "cat": "elec",
+   "was": 1611,
+   "now": 1340,
+   "unit": "",
+   "promo": "17% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "a10dy93u": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Huawei GT 7 Smartwatch 46mm Black",
+   "brand": "Huawei",
+   "cat": "elec",
+   "was": 949,
+   "now": 688,
+   "unit": "",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "afonl1i": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Asus Vivobook Go 15 (2026) - Intel Processor - N150 / 15.6inch FHD / 128GB / 8GB RAM / Shared Intel UHD Graphics / Windows 11 Home / English & Arabic Keyboard /",
+   "brand": "Asus",
+   "cat": "elec",
+   "was": 2099,
+   "now": 1599,
+   "unit": "",
+   "promo": "24% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "a12t447s": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "LG 65inch OLED evo AI C6 4K Smart OLED TV Magic Remote Dolby WebOS26, 2026 - OLED65C66LA",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 7999,
+   "now": 6999,
+   "unit": "",
+   "promo": "13% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
+  },
+  "agc88r7": {
+   "flyerId": "sdg-nd",
+   "storeId": "sharaf-dg",
+   "title": "Dyson Cyclone V10 Submarine Wet and Dry Vacuum Cleaner Yellow /Nickel",
+   "brand": "Dyson",
+   "cat": "appl",
+   "was": 2298.99,
+   "now": 2002.32,
+   "unit": "",
+   "promo": "13% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "",
+   "auto": true,
+   "createdAt": 1796252856164
   }
  },
  "coupons": {
@@ -5699,6 +8549,106 @@
  },
  "meta": {
   "updated": "2026-12-03",
-  "runs": []
+  "ranAt": "2026-12-02T23:07:36.164Z",
+  "runs": [
+   {
+    "id": "lulu-tv",
+    "title": "TV deals – sorted by discount",
+    "ok": true,
+    "found": 50,
+    "added": 13,
+    "changed": 0,
+    "drops": 0,
+    "gone": 2
+   },
+   {
+    "id": "lulu-elec",
+    "title": "Electronics & appliances deals",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
+    "id": "lulu-groc",
+    "title": "Grocery, fresh & household savers",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
+    "id": "lulu-home",
+    "title": "Home & living deals",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
+    "id": "crf-fresh",
+    "title": "Fresh Savers – fruit & vegetables",
+    "ok": true,
+    "found": 26,
+    "added": 26,
+    "changed": 0,
+    "drops": 0,
+    "gone": 27
+   },
+   {
+    "id": "crf-produce",
+    "title": "Fruits & Vegetables – today's deals",
+    "ok": true,
+    "found": 10,
+    "added": 3,
+    "changed": 0,
+    "drops": 0,
+    "gone": 3
+   },
+   {
+    "id": "crf-bakery",
+    "title": "Bakery, meat & fresh food deals",
+    "ok": true,
+    "found": 13,
+    "added": 10,
+    "changed": 0,
+    "drops": 0,
+    "gone": 16
+   },
+   {
+    "id": "crf-tv",
+    "title": "UHD TV deals",
+    "ok": true,
+    "found": 27,
+    "added": 27,
+    "changed": 0,
+    "drops": 0,
+    "gone": 18
+   },
+   {
+    "id": "crf-stat",
+    "title": "Writing supplies deals",
+    "ok": true,
+    "found": 12,
+    "added": 12,
+    "changed": 0,
+    "drops": 0,
+    "gone": 12
+   },
+   {
+    "id": "crf-outdoor",
+    "title": "Outdoor & pool toys deals",
+    "ok": true,
+    "found": 6,
+    "added": 6,
+    "changed": 0,
+    "drops": 0,
+    "gone": 6
+   },
+   {
+    "id": "sdg-nd",
+    "title": "National Day top picks",
+    "ok": true,
+    "found": 19,
+    "added": 17,
+    "changed": 0,
+    "drops": 0,
+    "gone": 8
+   }
+  ]
  }
 }
