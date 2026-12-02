@@ -1,0 +1,25 @@
+name: Probe store pages
+# Manual helper for adding stores: fetches robots.txt and the given pages through Apify and saves them as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      urls: { description: 'Space-separated URLs', required: true }
+      wait: { description: 'Browser wait ms (0 = none)', required: false, default: '0' }
+      fmt: { description: 'markdown | text | links', required: false, default: 'markdown' }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch
+        env: { APIFY_TOKEN: '${{ secrets.APIFY_TOKEN }}', URLS: '${{ inputs.urls }}', WAIT: '${{ inputs.wait }}', FMT: '${{ inputs.fmt }}' }
+        run: |
+          mkdir out; i=0
+          for u in $URLS; do
+            i=$((i+1)); host=$(echo "$u" | awk -F/ '{print $3}')
+            [ -f "out/robots-$host.txt" ] || curl -s -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=https://$host/robots.txt" -d formats=text -d unwrap=true -o "out/robots-$host.txt"
+            args=(-d "formats=$FMT" -d unwrap=true); [ "$WAIT" != "0" ] && args+=(-d "wait=$WAIT")
+            curl -s -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=$u" "${args[@]}" -o "out/$i-$host.txt"
+            echo "$i $u $(wc -c < out/$i-$host.txt) bytes" | tee -a out/index.txt
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: probe, path: out }
