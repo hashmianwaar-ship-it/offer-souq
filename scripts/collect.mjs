@@ -54,10 +54,11 @@ for (const [id, src] of Object.entries(D.sources || {})) {
         const o = D.offers[k]; seen.add(k);
         if (o.now !== it.now || (o.was || null) !== it.was) { changed++; if (o.now && it.now < o.now) { o.prev = o.now; o.dropAt = T; drops++; } o.now = it.now; o.was = it.was; }
         if (o.gone) { o.gone = false; o.start = T; }
+        if (it.img) o.img = it.img;
         o.flyerId = id; o.auto = true; o.end = end; o.promo = `${Math.round((1 - it.now / it.was) * 100)}% OFF`;
       } else {
         k = hashId(id + '|' + (it.url || it.title)); seen.add(k); added++;
-        D.offers[k] = { flyerId: id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: `${Math.round((1 - it.now / it.was) * 100)}% OFF`, start: T, end, emirates: st.emirates, campaign: src.campaign || '', url: it.url || '', auto: true, createdAt: Date.now() };
+        D.offers[k] = { flyerId: id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: `${Math.round((1 - it.now / it.was) * 100)}% OFF`, start: T, end, emirates: st.emirates, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() };
       }
     }
     for (const [k, o] of mine) if (!seen.has(k) && !o.gone && o.end >= T) { o.gone = true; o.end = addDays(T, -1); gone++; }

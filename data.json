@@ -79,7 +79,8 @@
     }
    ],
    "branches": [],
-   "createdAt": 1796239900002
+   "createdAt": 1796239900002,
+   "flyerUrl": "https://uae.sharafdg.com/catalogue-uae/"
   },
   "lulu": {
    "cat": "groc",
@@ -98,7 +99,8 @@
    "notes": "Prices from gcc.luluhypermarket.com category pages on 3 Dec 2026.",
    "online": "https://gcc.luluhypermarket.com/en-ae/",
    "perm": "not-asked",
-   "type": "hyper"
+   "type": "hyper",
+   "flyerUrl": "https://www.calameo.com/lulu"
   }
  },
  "flyers": {

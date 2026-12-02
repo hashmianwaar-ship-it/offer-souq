@@ -32,7 +32,9 @@ function parseListing(md) {
     const nums = []; for (const line of seg.split('\n')) { const x = /^\s*(?:AED\s*)?([\d,]+(?:\.\d{1,2})?)\s*$/.exec(line); if (x) nums.push(n2(x[1])); if (nums.length >= 2) break; }
     const now = nums[0]; if (!now) return;
     const was = nums[1] && nums[1] > now ? nums[1] : null;
-    out.set(h.url, { title: h.title, url: h.url, now, was });
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i);
+    const imgs = [...before.matchAll(/\((https:\/\/[^)\s]+\.(?:jpe?g|png|webp))\)/gi)].map((m) => m[1]).filter((u) => !/\/(assets|static|_next)\//.test(u));
+    out.set(h.url, { title: h.title, url: h.url, now, was, img: imgs.length ? imgs[imgs.length - 1] : '' });
   });
   return [...out.values()];
 }

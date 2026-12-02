@@ -132,6 +132,7 @@ label{display:grid;gap:5px;font-size:14px;font-weight:600}
 fieldset{border:0;padding:0;margin:0}
 label.chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:600}label.chip input{width:16px;height:16px;min-height:0;flex:none;margin:0}
 .colhead{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.colhead>div{flex:1;min-width:240px}legend{font-weight:700;margin-bottom:6px}
+.tile .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:8px}
 .dropb{position:absolute;bottom:8px;inset-inline-start:8px;background:#0f8a4a;color:#fff;font-weight:800;font-size:12px;padding:3px 7px;border-radius:6px}
 .foot a{color:inherit;font-weight:700}
 .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
@@ -472,6 +473,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    orig_flyer: 'View original flyer', view_on_store: 'See these deals on {s}',
     p_footer: "Are you a store? Upload your flyers", p_title: "Store portal", p_sub: "Upload your flyers and offers. Our team checks them and publishes them for shoppers across the UAE, free during the pilot.", p_signin: "Open this page in Claude and sign in to use the store portal.", p_access: "Your account can view but not upload. Ask Offer Souq to give you store (Contributor) access.", p_store: "Your store", p_linked: "Linked to {s} in the app.", p_name: "Store name", p_type: "Store type", p_web: "Website", p_phone: "Contact phone", p_emirates: "Emirates you have branches in", p_consent: "By uploading, you confirm you may share these flyers and allow Offer Souq to show them and their offers in the app.", p_save: "Save store details", p_create: "Create store profile", p_page: "Page {n}", p_found: "{n} offers found. Remove any that are wrong.", p_none_found: "No offers were found. You can still send the flyer; our team will add them.", p_upload: "Upload a flyer", p_ftitle: "Flyer title", p_ftitle_ph: "e.g. Weekend Savers", p_from: "Valid from", p_until: "Valid until", p_files: "Choose a PDF or page images (up to 12 pages), or drop them here", p_read: "Read offers with AI", p_send: "Send for review", p_no_ai: "AI reading is not available for your account. Send the flyer and our team will read it.", p_yours: "Your flyers", p_untitled: "Untitled flyer", p_pages: "{n} pages", p_none_yet: "Nothing sent yet.", p_st_changes: "Needs changes", p_st_live: "Live", p_st_ended: "Ended", p_st_review: "In review", p_st_waiting: "Waiting for review", p_rendering: "Preparing page {i} of {n}", p_bad_file: "That file could not be read. Try page images (JPG or PNG).", p_saved: "Store details saved", p_dates: "The end date is before the start date.", p_uploading: "Uploading page {i} of {n}", p_sent: "Sent. We will review it shortly.", p_ai_busy: "The AI is busy or your usage limit is reached. Send the flyer anyway; our team will read it.", p_ai_fail: "The AI could not read these pages. Send the flyer anyway; our team will read it.", p_preparing: "Preparing pages", p_reading: "AI is reading the pages", price_drop: "Price drop", n_drop: "Price drop: {item} is now AED {now} (was AED {prev})", n_drop_watch: "“{w}”: {item} dropped to AED {now}",
     deals: 'Product deals', top_picks: 'Top picks', latest: 'Latest', all_uae: 'All UAE', n_offers: '{n} offers', categories: 'Categories', retailers: 'Retailers', home: 'Home', view_offers: 'View offers', shop_now: 'Shop online', off: 'off',
     offers: 'Offers', flyers: 'Flyers', stores: 'Stores', coupons: 'Coupons', mylist: 'My list', wallet: 'Wallet', inbox: 'Notifications', team: 'Team console',
@@ -495,6 +497,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    orig_flyer: 'عرض النشرة الأصلية', view_on_store: 'شاهد هذه العروض على موقع {s}',
     p_footer: "هل أنت متجر؟ ارفع نشراتك", p_title: "بوابة المتاجر", p_sub: "ارفع نشراتك وعروضك. يراجعها فريقنا وينشرها للمتسوقين في جميع أنحاء الإمارات، مجانًا خلال المرحلة التجريبية.", p_signin: "افتح هذه الصفحة في Claude وسجّل الدخول لاستخدام بوابة المتاجر.", p_access: "يمكن لحسابك المشاهدة فقط. اطلب من Offer Souq منحك صلاحية المتجر (مساهم).", p_store: "متجرك", p_linked: "مرتبط بـ {s} في التطبيق.", p_name: "اسم المتجر", p_type: "نوع المتجر", p_web: "الموقع الإلكتروني", p_phone: "هاتف التواصل", p_emirates: "الإمارات التي لديك فروع فيها", p_consent: "برفعك النشرات تؤكد أنه يحق لك مشاركتها وتسمح لـ Offer Souq بعرضها وعروضها في التطبيق.", p_save: "حفظ بيانات المتجر", p_create: "إنشاء ملف المتجر", p_page: "الصفحة {n}", p_found: "تم العثور على {n} عرضًا. احذف أي عرض غير صحيح.", p_none_found: "لم يتم العثور على عروض. يمكنك إرسال النشرة وسيضيفها فريقنا.", p_upload: "رفع نشرة", p_ftitle: "عنوان النشرة", p_ftitle_ph: "مثال: عروض نهاية الأسبوع", p_from: "صالحة من", p_until: "صالحة حتى", p_files: "اختر ملف PDF أو صور الصفحات (حتى 12 صفحة)، أو اسحبها إلى هنا", p_read: "قراءة العروض بالذكاء الاصطناعي", p_send: "إرسال للمراجعة", p_no_ai: "القراءة بالذكاء الاصطناعي غير متاحة لحسابك. أرسل النشرة وسيقرؤها فريقنا.", p_yours: "نشراتك", p_untitled: "نشرة بدون عنوان", p_pages: "{n} صفحات", p_none_yet: "لم يتم إرسال شيء بعد.", p_st_changes: "تحتاج تعديلات", p_st_live: "منشورة", p_st_ended: "انتهت", p_st_review: "قيد المراجعة", p_st_waiting: "بانتظار المراجعة", p_rendering: "تجهيز الصفحة {i} من {n}", p_bad_file: "تعذّرت قراءة الملف. جرّب صور الصفحات (JPG أو PNG).", p_saved: "تم حفظ بيانات المتجر", p_dates: "تاريخ الانتهاء قبل تاريخ البدء.", p_uploading: "رفع الصفحة {i} من {n}", p_sent: "تم الإرسال. سنراجعها قريبًا.", p_ai_busy: "الذكاء الاصطناعي مشغول أو تم بلوغ حد الاستخدام. أرسل النشرة وسيقرؤها فريقنا.", p_ai_fail: "تعذّر على الذكاء الاصطناعي قراءة الصفحات. أرسل النشرة وسيقرؤها فريقنا.", p_preparing: "تجهيز الصفحات", p_reading: "الذكاء الاصطناعي يقرأ الصفحات", price_drop: "انخفض السعر", n_drop: "انخفاض السعر: {item} أصبح {now} درهم (كان {prev} درهم)", n_drop_watch: "«{w}»: انخفض سعر {item} إلى {now} درهم",
     deals: 'عروض المنتجات', top_picks: 'الأكثر اختياراً', latest: 'الأحدث', all_uae: 'كل الإمارات', n_offers: '{n} عرض', categories: 'الفئات', retailers: 'المتاجر', home: 'الرئيسية', view_offers: 'عرض العروض', shop_now: 'تسوق أونلاين', off: 'خصم',
     offers: 'العروض', flyers: 'النشرات', stores: 'المتاجر', coupons: 'القسائم', mylist: 'قائمتي', wallet: 'المحفظة', inbox: 'الإشعارات', team: 'لوحة الفريق',
@@ -894,11 +897,15 @@ function render(force) {
 $('#view').addEventListener('focusout', () => { setTimeout(() => { if (S.pending) render(); }, 200); });
 
 // ---------- building blocks ----------
+// Product photos and flyer pages belong to the stores: show them only for stores that granted permission.
+const canShow = (st) => !!st && st.perm === 'granted';
+const photo = (o, st) => { const u = canShow(st) && safeUrl(o.img); return u ? `<img class="pimg" alt="" src="${esc(u)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''; };
+const flyerLink = (st, f) => safeUrl(st?.flyerUrl) || safeUrl(f?.sourceUrl);
 const promoPct = (o) => pct(o) || (Number(/(\d+)\s*%/.exec(o.promo || '')?.[1]) || 0);
 function card(o) {
   const p = promoPct(o), d = left(o.end), st = storeOf(o.storeId), sv = isSaved(o.id);
   const promo = o.promo && !/^\d+\s*%\s*off$/i.test(o.promo) ? o.promo : '';
-  return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
+  return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}
   <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div></div></a>
@@ -1025,7 +1032,7 @@ function vFly() {
   if ((f.pages || []).length) return vFlyers();
   const st = storeOf(f.storeId), src = safeUrl(f.sourceUrl);
   return `<div class="pagehead"><div class="crumbs"><a href="#flyers">${esc(t('flyers'))}</a> / <a href="#store-${esc(f.storeId)}">${esc(st?.name || '')}</a></div><h1>${esc(f.title || st?.name || '')}</h1>
-    <p class="sub">${esc(st?.name || '')} · ${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}</p>${src ? `<p><a class="btn" href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('source'))}: ${esc(new URL(src).hostname)} ↗</a></p>` : ''}</div>
+    <p class="sub">${esc(st?.name || '')} · ${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}</p><p class="actions">${safeUrl(st?.flyerUrl) ? `<a class="btn pri" href="${esc(safeUrl(st.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${src ? `<a class="btn${safeUrl(st?.flyerUrl) ? '' : ' pri'}" href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('view_on_store', { s: st?.name || new URL(src).hostname }))} ↗</a>` : ''}</p></div>
     ${grid(filterOffers(liveOffers(), {}).filter((o) => o.flyerId === f.id))}`;
 }
 
@@ -1040,7 +1047,7 @@ function vStore() {
   if (!s || s.hidden) return S.ready ? notFound() : '';
   const fl = liveFlyers().filter((f) => f.storeId === s.id), on = safeUrl(s.online);
   return `${storeStrip(s.id)}<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a></div>
-    <div class="actions" style="justify-content:space-between"><h1>${esc(s.name)}</h1><div class="actions">${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
+    <div class="actions" style="justify-content:space-between"><h1>${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
     <p class="sub">${esc(STYPES[s.type] || '')}${s.type ? ' · ' : ''}${(s.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((s.emirates || []).join(', '))}</p></div>
     ${(s.branches || []).length ? `<details class="panel" style="margin:10px 0"><summary><b>${esc(t('branches'))} (${s.branches.length})</b></summary><ul class="list" style="margin-top:8px">${s.branches.map((b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b><div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`).join('')}</ul></details>` : ''}
     ${fl.length ? `<section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2></div><div class="hrow">${fl.map(flyerCard).join('')}</div></section>` : ''}
@@ -1058,7 +1065,7 @@ function vOffer() {
   const rep = S.report === o.id ? `<form class="panel" id="reportForm" style="display:grid;gap:12px;margin-top:12px"><label>${esc(t('report'))}<select id="rreason">${Object.entries(REASON).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label><textarea id="rnote" maxlength="500" placeholder="…"></textarea><div class="actions"><button class="pri" type="submit">${esc(t('report'))}</button><button type="button" data-act="norep">${esc(t('close'))}</button></div></form>`
     : S.report === 'sent' ? `<p class="panel" style="margin-top:12px">✓</p>` : `<button class="ghost" data-act="report" data-o="${esc(o.id)}" style="margin-top:8px">${esc(t('report'))}</button>`;
   return `<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a> / <a href="#store-${esc(st.id)}">${esc(st.name)}</a></div></div>
-  <div class="detail"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${p ? `<span class="tag">-${p}%</span>` : ''}${o.promo ? `<span class="promo">${esc(o.promo)}</span>` : ''}${d < 0 ? `<span class="wm">${esc(t('ended'))}</span>` : ''}</div>
+  <div class="detail"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${icon(o.cat)}${photo(o, st)}${p ? `<span class="tag">-${p}%</span>` : ''}${o.promo ? `<span class="promo">${esc(o.promo)}</span>` : ''}${d < 0 ? `<span class="wm">${esc(t('ended'))}</span>` : ''}</div>
   <div><h1>${esc(o.title)}</h1>
   <div class="price" style="padding-top:12px">${o.now != null ? `<b style="font-size:34px"><small>AED </small>${esc(money(o.now))}</b>` : ''}${p ? `<s style="font-size:18px">AED ${esc(money(o.was))}</s>` : ''}${o.unit ? `<span class="note">${esc(o.unit)}</span>` : ''}</div>
   <div class="actions" style="margin:8px 0">${lw ? `<span class="badge ok">★ ${esc(t('lowest', { w: lw }))}</span>` : ''}${gd ? `<span class="badge">👍 ${gd}</span>` : ''}</div>
@@ -1671,7 +1678,9 @@ function parseListing(md) {
     const nums = []; for (const line of seg.split('\n')) { const x = /^\s*(?:AED\s*)?([\d,]+(?:\.\d{1,2})?)\s*$/.exec(line); if (x) nums.push(n2(x[1])); if (nums.length >= 2) break; }
     const now = nums[0]; if (!now) return;
     const was = nums[1] && nums[1] > now ? nums[1] : null;
-    out.set(h.url, { title: h.title, url: h.url, now, was });
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i);
+    const imgs = [...before.matchAll(/\((https:\/\/[^)\s]+\.(?:jpe?g|png|webp))\)/gi)].map((m) => m[1]).filter((u) => !/\/(assets|static|_next)\//.test(u));
+    out.set(h.url, { title: h.title, url: h.url, now, was, img: imgs.length ? imgs[imgs.length - 1] : '' });
   });
   return [...out.values()];
 }
@@ -1737,6 +1746,7 @@ async function runSource(src) {
       seen.add(ex.id);
       const p = {};
       if (ex.now !== it.now || (ex.was || null) !== it.was) { p.now = it.now; p.was = it.was; changed++; if (ex.now && it.now < ex.now) { p.prev = ex.now; p.dropAt = T; drops++; } }
+      if (it.img && ex.img !== it.img) p.img = it.img;
       if (!ex.auto) p.auto = true;
       if (ex.flyerId !== src.id) p.flyerId = src.id;
       if (ex.gone) { p.gone = false; p.start = T; }
@@ -1744,7 +1754,7 @@ async function runSource(src) {
       if (Object.keys(p).length) await w(() => S.db.doc('offers/' + ex.id).update(p));
     } else {
       const id = hashId(src.id + '|' + (it.url || it.title)); seen.add(id); added++;
-      await w(() => S.db.doc('offers/' + id).set({ flyerId: src.id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: '', start: T, end, emirates: em, campaign: src.campaign || '', url: it.url || '', auto: true, createdAt: Date.now() }));
+      await w(() => S.db.doc('offers/' + id).set({ flyerId: src.id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: '', start: T, end, emirates: em, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() }));
     }
   }
   for (const o of mine) if (!seen.has(o.id) && !o.gone && (left(o.end) ?? -1) >= 0) { gone++; await w(() => S.db.doc('offers/' + o.id).update({ gone: true, end: addDays(T, -1) })); }
