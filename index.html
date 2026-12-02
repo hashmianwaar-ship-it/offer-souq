@@ -1158,7 +1158,7 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + L('wallet', t('wallet'), cur === 'wallet') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select></label>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
@@ -1168,9 +1168,8 @@ function render(force) {
     $('#bnav').innerHTML = B('home', '<path d="M4 11l8-7 8 7v9H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>', t('home'), cur === 'home')
       + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
       + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('deals'), ['deals', 'category', 'offer'].includes(cur))
-      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('wallet', '<rect x="3" y="6" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('wallet'), cur === 'wallet');
-    $('#tools').innerHTML = `<a class="tlist" href="#list" aria-label="${esc(t('mylist'))}"${cur === 'list' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-2 9H8L6 3H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>${ln ? `<b>${ln}</b>` : ''}</a><a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
+      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list');
+    $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
   $('.foot').style.display = con ? 'none' : '';
@@ -1179,7 +1178,7 @@ function render(force) {
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
     home: vHome, deals: vDeals, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
-    coupons: vCoupons, events: vEvents, list: vList, wallet: vWallet, inbox: vInbox, partner: vPartner,
+    coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
   $('#view').innerHTML = V();
