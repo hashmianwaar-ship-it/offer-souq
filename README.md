@@ -15,4 +15,4 @@ UAE offers from stores' own websites (LuLu, Carrefour, Sharaf DG), refreshed eve
 
 ## Adding a store page
 
-Add an entry under `sources` in `data.json` with the store's own category or offers page. LuLu and Carrefour listing pages and Sharaf DG offer pages are supported. Never add aggregator sites.
+Add an entry under `sources` in `data.json` with the store's own category or offers page. LuLu and Carrefour listing pages and Sharaf DG offer pages are supported. Never add aggregator sites. If a page loads its products with scripts, add `"wait": 8000` to render it in a browser first.

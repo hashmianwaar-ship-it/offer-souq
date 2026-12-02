@@ -8463,7 +8463,8 @@
    "cat": "elec",
    "campaign": "",
    "parser": "listing",
-   "on": true
+   "on": true,
+   "wait": 8000
   },
   "lulu-groc": {
    "storeId": "lulu",
@@ -8472,7 +8473,8 @@
    "cat": "groc",
    "campaign": "",
    "parser": "listing",
-   "on": true
+   "on": true,
+   "wait": 8000
   },
   "lulu-home": {
    "storeId": "lulu",
@@ -8481,7 +8483,8 @@
    "cat": "home",
    "campaign": "",
    "parser": "listing",
-   "on": true
+   "on": true,
+   "wait": 8000
   },
   "crf-fresh": {
    "storeId": "carrefour",

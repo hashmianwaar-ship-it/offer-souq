@@ -16,8 +16,9 @@ const T = dstr(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.ge
 const addDays = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ENDPOINT = process.env.APIFY_FETCH_URL || 'https://apify--web-fetch.apify.actor/';
 
-async function fetchPage(url, format) {
+async function fetchPage(url, format, wait) {
   const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
+  if (wait) q.set('wait', String(wait)); // render in a browser for pages that load products with scripts
   for (let attempt = 1; attempt <= 2; attempt++) {
     const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN } });
     if (r.ok) return await r.text();
@@ -40,7 +41,7 @@ for (const [id, src] of Object.entries(D.sources || {})) {
     const st = D.stores[src.storeId]; if (!st) throw new Error('store missing');
     if (!(await allowed(src.url))) throw new Error("robots.txt does not allow this page");
     const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
-    const all = P.fn(await fetchPage(src.url, P.fmt));
+    const all = P.fn(await fetchPage(src.url, P.fmt, src.wait));
     if (!all.length) throw new Error('no products found (layout may have changed)');
     const items = all.filter((x) => x.was && x.was > x.now).slice(0, 120);
     if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
