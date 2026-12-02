@@ -320,9 +320,9 @@
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
    "title": "Electronics & appliances deals",
-   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics/?sorter=-discount_ratio",
+   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -335,19 +335,21 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 13,
+   "count": 16,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
-   "publishedAt": 1796260000000
+   "publishedAt": 1796260000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "lulu-groc": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
    "title": "Grocery, fresh & household savers",
-   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/grocery/?sorter=-discount_ratio",
+   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/grocery/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -360,19 +362,21 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 41,
+   "count": 38,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
-   "publishedAt": 1796260000000
+   "publishedAt": 1796260000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "lulu-home": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
    "title": "Home & living deals",
-   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/home-living/?sorter=-discount_ratio",
+   "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/home-living/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -389,7 +393,9 @@
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
-   "publishedAt": 1796260000000
+   "publishedAt": 1796260000000,
+   "auto": true,
+   "seen": "2026-12-03"
   },
   "sdg-nd": {
    "storeId": "sharaf-dg",
@@ -410,7 +416,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 19,
+   "count": 8,
    "campaign": "national-day",
    "featured": true,
    "createdAt": 1796261000000,
@@ -2671,7 +2677,7 @@
    "unit": "1 Litre",
    "promo": "21% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2683,7 +2689,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-ain-farms-full-fat-fresh-milk-glass-bottle-1-litre/p/1764159/",
-   "createdAt": 1796260000000
+   "createdAt": 1796260000000,
+   "gone": true
   },
   "l001": {
    "flyerId": "lulu-groc",
@@ -2696,7 +2703,7 @@
    "unit": "1 kg",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2708,7 +2715,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/alyoum-fresh-whole-chicken-1-kg/p/869794/",
-   "createdAt": 1796260000001
+   "createdAt": 1796260000001,
+   "gone": true
   },
   "l002": {
    "flyerId": "lulu-groc",
@@ -2721,7 +2729,7 @@
    "unit": "2 x 1.8 Litres",
    "promo": "60% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2733,7 +2741,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-lemon-scent-value-pack-2-x-1-8-litres/p/605548/",
-   "createdAt": 1796260000002
+   "createdAt": 1796260000002,
+   "auto": true
   },
   "l003": {
    "flyerId": "lulu-groc",
@@ -2746,7 +2755,7 @@
    "unit": "2 x 1.8 Litres",
    "promo": "45% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2758,7 +2767,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-lavender-scent-value-pack-2-x-1-8-litres/p/931541/",
-   "createdAt": 1796260000003
+   "createdAt": 1796260000003,
+   "auto": true
   },
   "l004": {
    "flyerId": "lulu-groc",
@@ -2771,7 +2781,7 @@
    "unit": "2 kg",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2783,7 +2793,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sadia-frozen-tender-chicken-breast-2-kg-1-kg/p/1171632/",
-   "createdAt": 1796260000004
+   "createdAt": 1796260000004,
+   "auto": true
   },
   "l005": {
    "flyerId": "lulu-groc",
@@ -2796,7 +2807,7 @@
    "unit": "2 x 1 Litre",
    "promo": "26% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2808,7 +2819,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/almarai-cooking-cream-2-1-litre/p/1290583/",
-   "createdAt": 1796260000005
+   "createdAt": 1796260000005,
+   "auto": true
   },
   "l006": {
    "flyerId": "lulu-groc",
@@ -2821,7 +2833,7 @@
    "unit": "2 x 250 g",
    "promo": "41% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2833,7 +2845,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-mozzarella-cheese-sticks-value-pack-2-250-g/p/1814427/",
-   "createdAt": 1796260000006
+   "createdAt": 1796260000006,
+   "auto": true
   },
   "l007": {
    "flyerId": "lulu-groc",
@@ -2846,7 +2859,7 @@
    "unit": "2 x 500 g",
    "promo": "41% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2858,7 +2871,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/almarai-spreadable-cream-cheese-analogue-2-x-500-g/p/513089/",
-   "createdAt": 1796260000007
+   "createdAt": 1796260000007,
+   "auto": true
   },
   "l008": {
    "flyerId": "lulu-groc",
@@ -2871,7 +2885,7 @@
    "unit": "2 x 400 g",
    "promo": "36% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2883,7 +2897,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lurpak-butter-block-unsalted-2-400-g/p/375197/",
-   "createdAt": 1796260000008
+   "createdAt": 1796260000008,
+   "auto": true
   },
   "l009": {
    "flyerId": "lulu-groc",
@@ -2896,7 +2911,7 @@
    "unit": "8 x 90 g",
    "promo": "56% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2908,7 +2923,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/danette-dessert-chocolate-flavour-value-pack-8-x-90-g/p/573727/",
-   "createdAt": 1796260000009
+   "createdAt": 1796260000009,
+   "auto": true
   },
   "l010": {
    "flyerId": "lulu-groc",
@@ -2921,7 +2937,7 @@
    "unit": "2 x 1 Litre",
    "promo": "37% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2933,7 +2949,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/puck-cooking-cream-2-1-litre/p/1058741/",
-   "createdAt": 1796260000010
+   "createdAt": 1796260000010,
+   "auto": true
   },
   "l011": {
    "flyerId": "lulu-groc",
@@ -2946,7 +2963,7 @@
    "unit": "2 x 1.8 Litres",
    "promo": "45% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2958,7 +2975,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-pine-scent-value-pack-2-x-1-8-litres/p/605547/",
-   "createdAt": 1796260000011
+   "createdAt": 1796260000011,
+   "auto": true
   },
   "l012": {
    "flyerId": "lulu-groc",
@@ -2971,7 +2989,7 @@
    "unit": "2 x 360 g",
    "promo": "56% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -2983,7 +3001,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hero-natural-honey-value-pack-2-360-g/p/682772/",
-   "createdAt": 1796260000012
+   "createdAt": 1796260000012,
+   "auto": true
   },
   "l013": {
    "flyerId": "lulu-groc",
@@ -2996,7 +3015,7 @@
    "unit": "2 x 200 g",
    "promo": "51% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3008,7 +3027,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/president-shredded-mozzarella-cheese-value-pack-2-200-g/p/410381/",
-   "createdAt": 1796260000013
+   "createdAt": 1796260000013,
+   "auto": true
   },
   "l014": {
    "flyerId": "lulu-groc",
@@ -3021,7 +3041,7 @@
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3033,7 +3053,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/twinings-green-tea-assorted-100-teabags/p/1016972/",
-   "createdAt": 1796260000014
+   "createdAt": 1796260000014,
+   "auto": true
   },
   "l015": {
    "flyerId": "lulu-groc",
@@ -3046,7 +3067,7 @@
    "unit": "4 Litre",
    "promo": "33% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3058,7 +3079,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-fabric-softener-lavender-4-litre-rose-1-litre/p/809312/",
-   "createdAt": 1796260000015
+   "createdAt": 1796260000015,
+   "auto": true
   },
   "l016": {
    "flyerId": "lulu-groc",
@@ -3071,7 +3093,7 @@
    "unit": "2 x 400 g",
    "promo": "55% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3083,7 +3105,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/barilla-arrabbiata-tomato-sauce-with-chilli-peppers-value-pack-2-x-400-g/p/1561135/",
-   "createdAt": 1796260000016
+   "createdAt": 1796260000016,
+   "auto": true
   },
   "l017": {
    "flyerId": "lulu-groc",
@@ -3096,7 +3119,7 @@
    "unit": "2 x 95 g",
    "promo": "49% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3108,7 +3131,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/maxwell-house-soluble-coffee-smooth-blend-2-x-95-g/p/1610167/",
-   "createdAt": 1796260000017
+   "createdAt": 1796260000017,
+   "auto": true
   },
   "l018": {
    "flyerId": "lulu-groc",
@@ -3121,7 +3145,7 @@
    "unit": "2 x 280 g",
    "promo": "29% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3133,7 +3157,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/philadelphia-original-cheese-spread-value-pack-2-280-g/p/1608274/",
-   "createdAt": 1796260000018
+   "createdAt": 1796260000018,
+   "auto": true
   },
   "l019": {
    "flyerId": "lulu-groc",
@@ -3146,7 +3171,7 @@
    "unit": "2 x 280 g",
    "promo": "29% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3158,7 +3183,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/philadelphia-cheese-spread-light-value-pack-2-280-g/p/1614987/",
-   "createdAt": 1796260000019
+   "createdAt": 1796260000019,
+   "auto": true
   },
   "l020": {
    "flyerId": "lulu-groc",
@@ -3171,7 +3197,7 @@
    "unit": "3 x 200 g",
    "promo": "26% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3183,7 +3209,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/kiri-spreadable-cream-cheese-squares-36-portions-value-pack-3-x-200-g/p/2069125/",
-   "createdAt": 1796260000020
+   "createdAt": 1796260000020,
+   "auto": true
   },
   "l021": {
    "flyerId": "lulu-groc",
@@ -3196,7 +3223,7 @@
    "unit": "95 g",
    "promo": "49% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3208,7 +3235,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/maxwell-house-smooth-blend-coffee-95-g-intense-blend-95-g/p/2076599/",
-   "createdAt": 1796260000021
+   "createdAt": 1796260000021,
+   "auto": true
   },
   "l022": {
    "flyerId": "lulu-groc",
@@ -3221,7 +3249,7 @@
    "unit": "2 x 1 kg",
    "promo": "46% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3233,7 +3261,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-islami-frozen-white-fish-fillet-value-pack-2-x-1-kg/p/912668/",
-   "createdAt": 1796260000022
+   "createdAt": 1796260000022,
+   "auto": true
   },
   "l023": {
    "flyerId": "lulu-groc",
@@ -3246,7 +3275,7 @@
    "unit": "800 g",
    "promo": "31% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3258,7 +3287,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/cucina-chicken-tikka-strips-800-g/p/1911996/",
-   "createdAt": 1796260000023
+   "createdAt": 1796260000023,
+   "auto": true
   },
   "l024": {
    "flyerId": "lulu-groc",
@@ -3271,7 +3301,7 @@
    "unit": "2 x 1 Litre",
    "promo": "32% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3283,7 +3313,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/igloo-ice-cream-assorted-value-pack-2-x-1-litre/p/479793/",
-   "createdAt": 1796260000024
+   "createdAt": 1796260000024,
+   "auto": true
   },
   "l025": {
    "flyerId": "lulu-groc",
@@ -3296,7 +3327,7 @@
    "unit": "3 x 400 g",
    "promo": "43% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3308,7 +3339,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-islami-ground-beef-value-pack-3-400-g/p/848611/",
-   "createdAt": 1796260000025
+   "createdAt": 1796260000025,
+   "auto": true
   },
   "l026": {
    "flyerId": "lulu-groc",
@@ -3321,7 +3353,7 @@
    "unit": "3 x 35 g",
    "promo": "38% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3333,7 +3365,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/harpic-active-fresh-toilet-rim-block-sparkling-citrus-scent-3-x-35-g/p/1754948/",
-   "createdAt": 1796260000026
+   "createdAt": 1796260000026,
+   "auto": true
   },
   "l027": {
    "flyerId": "lulu-groc",
@@ -3346,7 +3379,7 @@
    "unit": "750 g",
    "promo": "37% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3358,7 +3391,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-spicy-chicken-strips-750-g/p/1194254/",
-   "createdAt": 1796260000027
+   "createdAt": 1796260000027,
+   "auto": true
   },
   "l028": {
    "flyerId": "lulu-groc",
@@ -3371,7 +3405,7 @@
    "unit": "5 kg",
    "promo": "52% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3383,7 +3417,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sunwhite-1121-extra-long-grain-classic-basmati-rice-5-kg/p/2458306/",
-   "createdAt": 1796260000028
+   "createdAt": 1796260000028,
+   "auto": true
   },
   "l029": {
    "flyerId": "lulu-groc",
@@ -3396,7 +3431,7 @@
    "unit": "750 g",
    "promo": "37% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3408,7 +3443,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-spicy-chicken-fillets-750-g/p/870999/",
-   "createdAt": 1796260000029
+   "createdAt": 1796260000029,
+   "auto": true
   },
   "l030": {
    "flyerId": "lulu-groc",
@@ -3421,7 +3457,7 @@
    "unit": "750 g",
    "promo": "37% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3433,7 +3469,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-chicken-strips-non-spicy-750-g/p/2074199/",
-   "createdAt": 1796260000030
+   "createdAt": 1796260000030,
+   "auto": true
   },
   "l031": {
    "flyerId": "lulu-groc",
@@ -3446,7 +3483,7 @@
    "unit": "750 g",
    "promo": "33% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3458,7 +3495,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-tempura-chicken-nuggets-non-spicy-750-g/p/2351860/",
-   "createdAt": 1796260000031
+   "createdAt": 1796260000031,
+   "auto": true
   },
   "l032": {
    "flyerId": "lulu-groc",
@@ -3471,7 +3509,7 @@
    "unit": "1.5 kg",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3483,7 +3521,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/americana-zingz-hot-crunchy-chicken-strips-1-5-kg/p/2019078/",
-   "createdAt": 1796260000032
+   "createdAt": 1796260000032,
+   "auto": true
   },
   "l033": {
    "flyerId": "lulu-groc",
@@ -3496,7 +3535,7 @@
    "unit": "1.5 kg",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3508,7 +3547,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/americana-original-chicken-strips-1-5-kg/p/2019077/",
-   "createdAt": 1796260000033
+   "createdAt": 1796260000033,
+   "auto": true
   },
   "l034": {
    "flyerId": "lulu-groc",
@@ -3521,7 +3561,7 @@
    "unit": "2 x 2.9 Litres",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3533,7 +3573,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/persil-power-gel-liquid-laundry-detergent-value-pack-2-x-2-9-litres/p/2572268/",
-   "createdAt": 1796260000034
+   "createdAt": 1796260000034,
+   "auto": true
   },
   "l035": {
    "flyerId": "lulu-groc",
@@ -3546,7 +3587,7 @@
    "unit": "700 g",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3558,7 +3599,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-areesh-chicken-tempura-nuggets-value-pack-700-g/p/2075750/",
-   "createdAt": 1796260000035
+   "createdAt": 1796260000035,
+   "auto": true
   },
   "l036": {
    "flyerId": "lulu-groc",
@@ -3571,7 +3613,7 @@
    "unit": "750 g",
    "promo": "33% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3583,7 +3625,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-krazee-chicken-nuggets-750-g/p/1523494/",
-   "createdAt": 1796260000036
+   "createdAt": 1796260000036,
+   "auto": true
   },
   "l037": {
    "flyerId": "lulu-groc",
@@ -3596,7 +3639,7 @@
    "unit": "2 x 2.9 Litres",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3608,7 +3651,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/persil-power-gel-white-flower-liquid-detergent-value-pack-2-x-2-9-litres/p/2572269/",
-   "createdAt": 1796260000037
+   "createdAt": 1796260000037,
+   "auto": true
   },
   "l038": {
    "flyerId": "lulu-groc",
@@ -3621,7 +3665,7 @@
    "unit": "2 x 250 g",
    "promo": "47% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3633,7 +3677,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-breaded-mozzarella-cheese-stick-2-x-250-g/p/2359735/",
-   "createdAt": 1796260000038
+   "createdAt": 1796260000038,
+   "auto": true
   },
   "l039": {
    "flyerId": "lulu-groc",
@@ -3646,7 +3691,7 @@
    "unit": "1 kg",
    "promo": "31% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3658,7 +3703,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-french-fries-1-kg/p/481769/",
-   "createdAt": 1796260000039
+   "createdAt": 1796260000039,
+   "auto": true
   },
   "l040": {
    "flyerId": "lulu-elec",
@@ -3671,7 +3717,7 @@
    "unit": "",
    "promo": "16% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3683,7 +3729,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/motorola-edge-70-5g-smartphone-12-gb-ram-512-gb-storage-bronze-green/p/2584699/",
-   "createdAt": 1796260000040
+   "createdAt": 1796260000040,
+   "auto": true
   },
   "l041": {
    "flyerId": "lulu-elec",
@@ -3696,7 +3743,7 @@
    "unit": "",
    "promo": "14% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3708,10 +3755,11 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-a11-4g-tablet-4-gb-ram-64-gb-storage-silver-sm-x135gzsamea/p/2565246/",
-   "createdAt": 1796260000041
+   "createdAt": 1796260000041,
+   "auto": true
   },
   "l042": {
-   "flyerId": "lulu-tv",
+   "flyerId": "lulu-elec",
    "storeId": "lulu",
    "title": "Ikon 65 inches 4K Smart QLED TV (2024), IK-VWQ65",
    "brand": "Ikon",
@@ -3737,7 +3785,7 @@
    "auto": true
   },
   "l043": {
-   "flyerId": "lulu-tv",
+   "flyerId": "lulu-elec",
    "storeId": "lulu",
    "title": "Sony BRAVIA 5 75 inches 4K Smart Mini LED TV (2025), K-75XR50",
    "brand": "Sony",
@@ -3763,7 +3811,7 @@
    "auto": true
   },
   "l044": {
-   "flyerId": "lulu-tv",
+   "flyerId": "lulu-elec",
    "storeId": "lulu",
    "title": "Philips 8500 Series 75 inches 4K Smart QLED TV, Black, 75PQT8530/56",
    "brand": "Philips",
@@ -3799,7 +3847,7 @@
    "unit": "",
    "promo": "41% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3811,7 +3859,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-31-channel-soundbar-with-wireless-subwoofer-cinema-sb550/p/2325078/",
-   "createdAt": 1796260000045
+   "createdAt": 1796260000045,
+   "auto": true
   },
   "l046": {
    "flyerId": "lulu-elec",
@@ -3824,7 +3873,7 @@
    "unit": "",
    "promo": "39% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3836,7 +3885,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/altec-lansing-in-ear-type-c-wired-earphone-black-wep-2022/p/2566339/",
-   "createdAt": 1796260000046
+   "createdAt": 1796260000046,
+   "auto": true
   },
   "l047": {
    "flyerId": "lulu-elec",
@@ -3849,7 +3899,7 @@
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3861,7 +3911,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-party-rocket-bluetooth-speaker-160w-black-pr-160/p/2566692/",
-   "createdAt": 1796260000047
+   "createdAt": 1796260000047,
+   "auto": true
   },
   "l048": {
    "flyerId": "lulu-elec",
@@ -3874,7 +3925,7 @@
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3886,7 +3937,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/huawei-freebuds-7i-in-ear-true-wireless-earbuds-pink-huw-freebuds7i-pnk/p/2566560/",
-   "createdAt": 1796260000048
+   "createdAt": 1796260000048,
+   "auto": true
   },
   "l049": {
    "flyerId": "lulu-elec",
@@ -3899,7 +3951,7 @@
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3911,7 +3963,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/huawei-freebuds-7i-in-ear-true-wireless-earbuds-white-huw-freebuds7i-wht/p/2566558/",
-   "createdAt": 1796260000049
+   "createdAt": 1796260000049,
+   "auto": true
   },
   "l050": {
    "flyerId": "lulu-elec",
@@ -3924,7 +3977,7 @@
    "unit": "",
    "promo": "9% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3936,7 +3989,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-bluetooth-home-theatre-system-350w-black-ht-b600/p/2557012/",
-   "createdAt": 1796260000050
+   "createdAt": 1796260000050,
+   "auto": true
   },
   "l051": {
    "flyerId": "lulu-elec",
@@ -3949,7 +4003,7 @@
    "unit": "",
    "promo": "5% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3961,7 +4015,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-5-1-ch-soundbar-with-wireless-subwoofer-750w-black-bar500mk2/p/2527153/",
-   "createdAt": 1796260000051
+   "createdAt": 1796260000051,
+   "auto": true
   },
   "l052": {
    "flyerId": "lulu-elec",
@@ -3974,7 +4029,7 @@
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -3986,7 +4041,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/voz-inear-true-wireless-earbuds-assorted-per-pc-vtb105/p/2451422/",
-   "createdAt": 1796260000052
+   "createdAt": 1796260000052,
+   "auto": true
   },
   "l053": {
    "flyerId": "lulu-elec",
@@ -3999,7 +4055,7 @@
    "unit": "",
    "promo": "24% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4011,7 +4067,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hifuture-gravity-two-way-portable-wireless-speaker-blue/p/2137566/",
-   "createdAt": 1796260000053
+   "createdAt": 1796260000053,
+   "auto": true
   },
   "l054": {
    "flyerId": "lulu-elec",
@@ -4024,7 +4081,7 @@
    "unit": "",
    "promo": "24% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4036,7 +4093,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hifuture-gravity-two-way-portable-wireless-speaker-black/p/2137567/",
-   "createdAt": 1796260000054
+   "createdAt": 1796260000054,
+   "auto": true
   },
   "l055": {
    "flyerId": "lulu-elec",
@@ -4049,7 +4107,7 @@
    "unit": "",
    "promo": "27% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4061,7 +4119,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-authentics-200-smart-home-speaker-with-wifi-bluetooth-black/p/2161603/",
-   "createdAt": 1796260000055
+   "createdAt": 1796260000055,
+   "auto": true
   },
   "l056": {
    "flyerId": "lulu-home",
@@ -4074,7 +4133,7 @@
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4086,7 +4145,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/police-polarized-men-s-sunglass-aviator-spn83k58568p-gun-metal/p/2223456/",
-   "createdAt": 1796260000056
+   "createdAt": 1796260000056,
+   "auto": true
   },
   "l057": {
    "flyerId": "lulu-home",
@@ -4099,7 +4159,7 @@
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4111,7 +4171,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/tramontina-aluminium-non-stick-cookware-set-9-pcs-assorted/p/2217138/",
-   "createdAt": 1796260000057
+   "createdAt": 1796260000057,
+   "auto": true
   },
   "l058": {
    "flyerId": "lulu-home",
@@ -4124,7 +4185,7 @@
    "unit": "",
    "promo": "8% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4136,7 +4197,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/korkmaz-astra2-stainless-steel-cookware-set-9-pcs-ka2050/p/2251980/",
-   "createdAt": 1796260000058
+   "createdAt": 1796260000058,
+   "auto": true
   },
   "l059": {
    "flyerId": "lulu-home",
@@ -4149,7 +4211,7 @@
    "unit": "",
    "promo": "20% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4161,7 +4223,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/gigilli-aluminium-cookware-set-7-pcs/p/2337547/",
-   "createdAt": 1796260000059
+   "createdAt": 1796260000059,
+   "auto": true
   },
   "l060": {
    "flyerId": "lulu-home",
@@ -4174,7 +4237,7 @@
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4186,7 +4249,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/gigilli-non-stick-aluminium-cookware-set-7pcs-black-granite/p/2329538/",
-   "createdAt": 1796260000060
+   "createdAt": 1796260000060,
+   "auto": true
   },
   "l061": {
    "flyerId": "lulu-home",
@@ -4199,7 +4263,7 @@
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4211,7 +4275,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/luminarc-25-pcs-diwali-opulensa-dinner-set-x2586/p/2616344/",
-   "createdAt": 1796260000061
+   "createdAt": 1796260000061,
+   "auto": true
   },
   "l062": {
    "flyerId": "lulu-home",
@@ -4224,7 +4289,7 @@
    "unit": "",
    "promo": "55% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4236,7 +4301,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/luminarc-25-pcs-diwali-oakena-peach-dinner-set-x2584/p/2616307/",
-   "createdAt": 1796260000062
+   "createdAt": 1796260000062,
+   "auto": true
   },
   "l063": {
    "flyerId": "lulu-home",
@@ -4249,7 +4315,7 @@
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4261,7 +4327,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-8-pcs-marble-coated-non-stick-cookware-set/p/2631356/",
-   "createdAt": 1796260000063
+   "createdAt": 1796260000063,
+   "auto": true
   },
   "l064": {
    "flyerId": "lulu-home",
@@ -4274,7 +4341,7 @@
    "unit": "",
    "promo": "43% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4286,7 +4353,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-30-cm-granite-wok-pan-w30/p/2529027/",
-   "createdAt": 1796260000064
+   "createdAt": 1796260000064,
+   "auto": true
   },
   "l065": {
    "flyerId": "lulu-home",
@@ -4299,7 +4367,7 @@
    "unit": "",
    "promo": "43% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4311,7 +4379,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-28-cm-die-cast-marble-coated-crepe-pan/p/2529010/",
-   "createdAt": 1796260000065
+   "createdAt": 1796260000065,
+   "auto": true
   },
   "l066": {
    "flyerId": "lulu-home",
@@ -4324,7 +4393,7 @@
    "unit": "",
    "promo": "45% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4336,7 +4405,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/tramontina-sicilia-non-stick-aluminum-frypan-set-2-pcs-black-27899502/p/2612848/",
-   "createdAt": 1796260000066
+   "createdAt": 1796260000066,
+   "auto": true
   },
   "l067": {
    "flyerId": "lulu-home",
@@ -4349,7 +4419,7 @@
    "unit": "",
    "promo": "50% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4361,7 +4431,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-12-pcs-stainless-steel-cookware-set-as01/p/2550541/",
-   "createdAt": 1796260000067
+   "createdAt": 1796260000067,
+   "auto": true
   },
   "l068": {
    "flyerId": "lulu-home",
@@ -4374,7 +4445,7 @@
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4386,7 +4457,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-aluminium-3l-pressure-cooker-with-tawa-bottle/p/2530792/",
-   "createdAt": 1796260000068
+   "createdAt": 1796260000068,
+   "auto": true
   },
   "l069": {
    "flyerId": "lulu-home",
@@ -4399,7 +4471,7 @@
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4411,7 +4483,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/att-granite-coated-cookware-set-9-pcs-at9/p/2573616/",
-   "createdAt": 1796260000069
+   "createdAt": 1796260000069,
+   "auto": true
   },
   "l070": {
    "flyerId": "lulu-home",
@@ -4424,7 +4497,7 @@
    "unit": "",
    "promo": "45% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4436,7 +4509,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-9-pcs-alumnium-granito-cookware-set/p/2530767/",
-   "createdAt": 1796260000070
+   "createdAt": 1796260000070,
+   "auto": true
   },
   "l071": {
    "flyerId": "lulu-home",
@@ -4449,7 +4523,7 @@
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4461,7 +4535,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/vivaldi-stainless-steel-cookware-set-9-pcs-g235/p/2565598/",
-   "createdAt": 1796260000071
+   "createdAt": 1796260000071,
+   "auto": true
   },
   "l072": {
    "flyerId": "lulu-home",
@@ -4474,7 +4549,7 @@
    "unit": "",
    "promo": "10% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4486,7 +4561,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/korkmaz-tombik-stainless-steel-cookware-set-9-pcs-a1800/p/130236/",
-   "createdAt": 1796260000072
+   "createdAt": 1796260000072,
+   "auto": true
   },
   "l073": {
    "flyerId": "lulu-tv",
@@ -5383,7 +5459,7 @@
    "unit": "3 kg",
    "promo": "55% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-07",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -5395,7 +5471,8 @@
    ],
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/orange-valencia-bag-3-kg/p/798397/",
-   "createdAt": 1796260000120
+   "createdAt": 1796260000120,
+   "gone": true
   },
   "l122": {
    "flyerId": "lulu-tv",
@@ -8552,105 +8629,113 @@
  },
  "meta": {
   "updated": "2026-12-03",
-  "ranAt": "2026-12-02T23:07:36.164Z",
+  "ranAt": "2026-12-02T23:14:51.448Z",
   "runs": [
    {
     "id": "lulu-tv",
     "title": "TV deals – sorted by discount",
     "ok": true,
     "found": 50,
-    "added": 13,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 2
+    "gone": 0
    },
    {
     "id": "lulu-elec",
     "title": "Electronics & appliances deals",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
+    "ok": true,
+    "found": 16,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
    },
    {
     "id": "lulu-groc",
     "title": "Grocery, fresh & household savers",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
+    "ok": true,
+    "found": 38,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 3
    },
    {
     "id": "lulu-home",
     "title": "Home & living deals",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
+    "ok": true,
+    "found": 17,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
    },
    {
     "id": "crf-fresh",
     "title": "Fresh Savers – fruit & vegetables",
     "ok": true,
     "found": 26,
-    "added": 26,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 27
+    "gone": 0
    },
    {
     "id": "crf-produce",
     "title": "Fruits & Vegetables – today's deals",
     "ok": true,
     "found": 10,
-    "added": 3,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 3
+    "gone": 0
    },
    {
     "id": "crf-bakery",
     "title": "Bakery, meat & fresh food deals",
     "ok": true,
     "found": 13,
-    "added": 10,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 16
+    "gone": 0
    },
    {
     "id": "crf-tv",
     "title": "UHD TV deals",
     "ok": true,
     "found": 27,
-    "added": 27,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 18
+    "gone": 0
    },
    {
     "id": "crf-stat",
     "title": "Writing supplies deals",
     "ok": true,
     "found": 12,
-    "added": 12,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 12
+    "gone": 0
    },
    {
     "id": "crf-outdoor",
     "title": "Outdoor & pool toys deals",
-    "ok": true,
-    "found": 6,
-    "added": 6,
-    "changed": 0,
-    "drops": 0,
-    "gone": 6
+    "ok": false,
+    "err": "no products found (layout may have changed)"
    },
    {
     "id": "sdg-nd",
     "title": "National Day top picks",
     "ok": true,
-    "found": 19,
-    "added": 17,
+    "found": 8,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 8
+    "gone": 0
    }
   ]
  }
