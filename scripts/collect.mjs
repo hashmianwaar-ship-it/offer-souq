@@ -1,0 +1,76 @@
+// Daily offer refresh for the public site. Runs in GitHub Actions (see .github/workflows/refresh.yml).
+// Reads each store page listed in data.json "sources" through Apify Web Fetch, keeps only products the
+// store shows at a reduced price, records price drops, ends offers the store no longer lists, and writes
+// data.json back. Needs the APIFY_TOKEN secret. Respects each site's robots.txt.
+import fs from 'node:fs';
+import { robotsRules, robotsAllows, PARSERS, parserFor, catFor, unitOf, brandOf, hashId } from './parsers.mjs';
+
+const TOKEN = process.env.APIFY_TOKEN;
+if (!TOKEN) { console.error('APIFY_TOKEN is not set. Add it under Settings → Secrets and variables → Actions.'); process.exit(1); }
+const FILE = new URL('../data.json', import.meta.url);
+const D = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+const pad = (n) => String(n).padStart(2, '0');
+const dstr = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const now = new Date(Date.now() + 4 * 3600e3); // UAE time (UTC+4)
+const T = dstr(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())));
+const addDays = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const ENDPOINT = process.env.APIFY_FETCH_URL || 'https://apify--web-fetch.apify.actor/';
+
+async function fetchPage(url, format) {
+  const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN } });
+    if (r.ok) return await r.text();
+    if (attempt === 2 || r.status < 500) throw new Error(`Apify answered HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    await new Promise((res) => setTimeout(res, 3000));
+  }
+}
+const robots = {};
+async function allowed(url) {
+  const u = new URL(url);
+  if (!(u.host in robots)) { try { robots[u.host] = robotsRules(await fetchPage(u.origin + '/robots.txt', 'text')); } catch { robots[u.host] = []; } }
+  return robotsAllows(robots[u.host], u.pathname + u.search);
+}
+
+const results = [];
+for (const [id, src] of Object.entries(D.sources || {})) {
+  if (src.on === false) continue;
+  const row = { id, title: src.title };
+  try {
+    const st = D.stores[src.storeId]; if (!st) throw new Error('store missing');
+    if (!(await allowed(src.url))) throw new Error("robots.txt does not allow this page");
+    const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
+    const all = P.fn(await fetchPage(src.url, P.fmt));
+    if (!all.length) throw new Error('no products found (layout may have changed)');
+    const items = all.filter((x) => x.was && x.was > x.now).slice(0, 120);
+    if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
+    const mine = Object.entries(D.offers).filter(([, o]) => o.flyerId === id);
+    const byUrl = new Map(Object.entries(D.offers).filter(([, o]) => o.url && o.storeId === src.storeId).map(([k, o]) => [o.url, k]));
+    const end = addDays(T, 3), seen = new Set(); let added = 0, changed = 0, drops = 0, gone = 0;
+    for (const it of items) {
+      let k = it.url ? byUrl.get(it.url) : (mine.find(([, o]) => o.title.toLowerCase() === it.title.toLowerCase()) || [])[0];
+      if (k) {
+        const o = D.offers[k]; seen.add(k);
+        if (o.now !== it.now || (o.was || null) !== it.was) { changed++; if (o.now && it.now < o.now) { o.prev = o.now; o.dropAt = T; drops++; } o.now = it.now; o.was = it.was; }
+        if (o.gone) { o.gone = false; o.start = T; }
+        o.flyerId = id; o.auto = true; o.end = end; o.promo = `${Math.round((1 - it.now / it.was) * 100)}% OFF`;
+      } else {
+        k = hashId(id + '|' + (it.url || it.title)); seen.add(k); added++;
+        D.offers[k] = { flyerId: id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: `${Math.round((1 - it.now / it.was) * 100)}% OFF`, start: T, end, emirates: st.emirates, campaign: src.campaign || '', url: it.url || '', auto: true, createdAt: Date.now() };
+      }
+    }
+    for (const [k, o] of mine) if (!seen.has(k) && !o.gone && o.end >= T) { o.gone = true; o.end = addDays(T, -1); gone++; }
+    const f = D.flyers[id] || {};
+    D.flyers[id] = Object.assign(f, { storeId: src.storeId, storeName: st.name, title: src.title, sourceUrl: src.url, status: 'published', auto: true, seen: T, start: f.auto ? f.start : T, end, count: items.length, campaign: src.campaign || '', emirates: st.emirates, pages: [], draft: [], publishedAt: f.publishedAt || Date.now(), createdAt: f.createdAt || Date.now(), featured: !!f.featured });
+    Object.assign(row, { ok: true, found: items.length, added, changed, drops, gone });
+  } catch (e) { Object.assign(row, { ok: false, err: String(e.message || e).slice(0, 200) }); }
+  console.log(row.ok ? `✓ ${row.title}: ${row.found} offers, ${row.added} new, ${row.changed} changed, ${row.drops} drops, ${row.gone} ended` : `✗ ${row.title}: ${row.err}`);
+  results.push(row);
+}
+// Drop offers that ended more than 30 days ago to keep the file small.
+for (const [k, o] of Object.entries(D.offers)) if (o.end && o.end < addDays(T, -30)) delete D.offers[k];
+const ok = results.filter((r) => r.ok).length;
+D.meta = { updated: ok ? T : (D.meta?.updated || T), ranAt: new Date().toISOString(), runs: results };
+fs.writeFileSync(FILE, JSON.stringify(D, null, 1));
+console.log(`${ok} of ${results.length} sources refreshed.`);
+if (!ok) process.exit(1);
