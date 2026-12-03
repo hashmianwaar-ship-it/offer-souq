@@ -134,8 +134,39 @@ function parseCrfBulk(md) {
   });
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
+// Tradeling (B2B wholesale marketplace): "[Name](…/product-details/…)", then "[AED 55.07/carton](…)[7628% off](…)" where the
+// old price and the percentage run together ("76" + "28"); split them where the numbers agree.
+function parseTradeling(md) {
+  const re = /^\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/www\.tradeling\.com\/ae-en\/product-details\/[^)?\s]+)[^)]*\)\s*\n\s*\n\[AED\s*([\d,]+(?:\.\d+)?)\/([a-z]+)\]\([^)]*\)(?:\[([\d.]+)% off\])?/gim;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    if (out.has(m[2])) continue;
+    const now = n2(m[3]); let was = null, pctv = 0;
+    if (m[5]) {
+      const s = m[5].replace(/\.$/, '');
+      for (const k of [2, 1]) {
+        const w = n2(s.slice(0, -k)), p = Number(s.slice(-k));
+        if (w && p > 0 && w > now && Math.abs(w * (1 - p / 100) - now) <= Math.max(0.6, now * 0.02)) { was = w; pctv = p; break; }
+      }
+    }
+    const before = md.slice(Math.max(0, m.index - 600), m.index), img = (before.match(/\((https:\/\/c8n\.tradeling\.com\/img\/[^)\s]+)\)/g) || []).pop();
+    out.set(m[2], { title: m[1].trim(), url: m[2], now, was, per: `per ${m[4]}`, img: img ? img.slice(1, -1) : '' });
+  }
+  return [...out.values()];
+}
+// Virgin Megastore sale pages: "[![Name](img "Name") BRAND Name AED 2,299 AED 2,999](…/p/1151111)".
+function parseVirgin(md) {
+  const re = /\[!\[([^\]\n]{2,200})\]\((https:\/\/www\.virginmegastore\.ae\/medias\/[^)\s]+)[^)]*\)[^\]\n]*?AED\s*([\d,]+(?:\.\d{1,2})?)(?:\s*AED\s*([\d,]+(?:\.\d{1,2})?))?\]\((https:\/\/www\.virginmegastore\.ae\/[^)\s]+\/p\/\d+)\)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    if (out.has(m[5])) continue;
+    const a = n2(m[3]), b = m[4] ? n2(m[4]) : null;
+    out.set(m[5], { title: m[1].trim(), url: m[5], now: b && b < a ? b : a, was: b && b > a ? b : b && b < a ? a : null, img: m[2] });
+  }
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -152,6 +183,10 @@ function catFor(title, def) {
     ['home', /\b(cookware|frypan|pan|wok|dinner set|plate|bedsheet|pillow|towel|curtain|sofa|chair|table|lamp|pressure cooker|storage box)\b/],
     ['fash', /\b(sunglass|shirt|dress|abaya|shoe|sneaker|handbag|jeans)\b/],
   ];
+  if (def === 'mixed') { // a store-wide sale page: classify by title, electronics if nothing matches
+    const X = [['kids', /\b(toys?|lego|ride-on|doll|puzzle|plush|kids)\b/], ['stat', /\b(book|novel|paperback|hardcover|stationery)\b/]];
+    for (const [k, re] of [...R, ...X]) if (re.test(t0)) return k; return 'elec';
+  }
   if (def === 'health' || def === 'beau') { for (const [k, re] of R) if ((k === 'beau' || k === 'baby') && re.test(t0)) return k; return def; }
   if (def === 'elec' || def === 'home') { for (const [k, re] of R) if ((k === 'elec' || k === 'mobile' || k === 'appl' || k === 'home' || k === 'fash') && re.test(t0)) return k; return def; }
   for (const [k, re] of R) if (re.test(t0)) return k;
@@ -162,4 +197,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };

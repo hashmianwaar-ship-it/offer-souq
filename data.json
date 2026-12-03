@@ -116,7 +116,7 @@
      "id": "b5",
      "name": "Al Wahda Mall",
      "emirate": "Abu Dhabi",
-     "address": "Al Wahda Mall Extension level - شارع - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
+     "address": "Al Wahda Mall Extension level - \u0634\u0627\u0631\u0639 - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
      "hours": "",
      "phone": ""
     },
@@ -148,7 +148,7 @@
      "id": "b9",
      "name": "City Center Deira",
      "emirate": "Dubai",
-     "address": "West Court، City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
+     "address": "West Court\u060c City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
      "hours": "",
      "phone": ""
     },
@@ -582,13 +582,69 @@
    ],
    "branches": [],
    "createdAt": 1796260443296
+  },
+  "tradeling": {
+   "name": "Tradeling",
+   "cat": "groc",
+   "type": "wholesale",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.tradeling.com/ae-en",
+   "notes": "B2B wholesale marketplace. Prices are per carton, pack or piece for business buyers and may need a business account; they may not include VAT. Read from tradeling.com category pages.",
+   "channels": [
+    {
+     "id": "tr-web",
+     "type": "website",
+     "url": "https://www.tradeling.com/ae-en",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [],
+   "createdAt": 1796293669269
+  },
+  "virgin": {
+   "name": "Virgin Megastore",
+   "cat": "elec",
+   "type": "elec",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.virginmegastore.ae/en",
+   "notes": "Prices read from the virginmegastore.ae sale page.",
+   "channels": [
+    {
+     "id": "vm-web",
+     "type": "website",
+     "url": "https://www.virginmegastore.ae/en/sale",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [],
+   "createdAt": 1796293669270
   }
  },
  "flyers": {
   "crf-fresh": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fresh Savers – fruit & vegetables",
+   "title": "Fresh Savers \u2013 fruit & vegetables",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -615,7 +671,7 @@
   "crf-produce": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fruits & Vegetables – today's deals",
+   "title": "Fruits & Vegetables \u2013 today's deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -775,7 +831,7 @@
   "lulu-tv": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
-   "title": "TV deals – sorted by discount",
+   "title": "TV deals \u2013 sorted by discount",
    "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -1234,7 +1290,7 @@
   "crf-bulk-household-essentials": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys – household essentials",
+   "title": "Bulk buys \u2013 household essentials",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-household-essentials",
    "status": "published",
    "auto": true,
@@ -1261,7 +1317,7 @@
   "crf-bulk-personal-care": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys – personal care",
+   "title": "Bulk buys \u2013 personal care",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-personal-care",
    "status": "published",
    "auto": true,
@@ -1288,7 +1344,7 @@
   "crf-bulk-baby-care": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys – baby care",
+   "title": "Bulk buys \u2013 baby care",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-baby-care",
    "status": "published",
    "auto": true,
@@ -1315,7 +1371,7 @@
   "crf-bulk-bio-organic": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys – bio & organic",
+   "title": "Bulk buys \u2013 bio & organic",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-bio-organic",
    "status": "published",
    "auto": true,
@@ -2208,7 +2264,7 @@
   "o032": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Swiss Roll Pastry (5–6 persons)",
+   "title": "Swiss Roll Pastry (5\u20136 persons)",
    "brand": "",
    "cat": "fresh",
    "was": 10.99,
@@ -2235,7 +2291,7 @@
   "o033": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Carrefour Black Forest Cake (6–8 persons)",
+   "title": "Carrefour Black Forest Cake (6\u20138 persons)",
    "brand": "Carrefour",
    "cat": "fresh",
    "was": 38.59,
@@ -5830,7 +5886,7 @@
   "l075": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Ikon 70 inches 4K Google Smart LED TV, IK-GTV70",
+   "title": "Ikon 70 inches 4K Google Smart LED TV,\u00a0IK-GTV70",
    "brand": "Ikon",
    "cat": "elec",
    "was": 2499,
@@ -5950,7 +6006,7 @@
   "l079": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Sony Bravia 2 Ⅱ 75 inches 4K Smart LED TV (2025), K-75S20",
+   "title": "Sony Bravia 2 \u2161 75 inches 4K Smart LED TV (2025), K-75S20",
    "brand": "Sony",
    "cat": "elec",
    "was": 4099,
@@ -9114,7 +9170,7 @@
   "a189bsrm": {
    "flyerId": "crf-tv",
    "storeId": "carrefour",
-   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 – QA85LS03FWUXZN",
+   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 \u2013 QA85LS03FWUXZN",
    "brand": "SAMSUNG",
    "cat": "elec",
    "was": 12999,
@@ -9869,7 +9925,7 @@
   "aybu1a0": {
    "flyerId": "crf-outdoor",
    "storeId": "carrefour",
-   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink ‎137x142x97cm",
+   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink \u200e137x142x97cm",
    "brand": "Intex",
    "cat": "kids",
    "was": 97.99,
@@ -10522,7 +10578,7 @@
   "amqwqu5": {
    "flyerId": "dh-sale",
    "storeId": "danube-home",
-   "title": "Zirco Chest of 4 Drawers - Brown Oak",
+   "title": "Zirco Chest of\u00a04 Drawers -\u00a0Brown Oak",
    "brand": "Zirco",
    "cat": "home",
    "was": 535,
@@ -10672,7 +10728,7 @@
   "af8gvew": {
    "flyerId": "dh-sale",
    "storeId": "danube-home",
-   "title": "Dalton Console Table With   Mirror- Silver / Glass",
+   "title": "Dalton\u00a0Console Table With \u00a0 Mirror- Silver / Glass",
    "brand": "Dalton",
    "cat": "home",
    "was": 1285,
@@ -10973,7 +11029,7 @@
   "alih89p": {
    "flyerId": "lp-dotd",
    "storeId": "life-pharmacy",
-   "title": "Bioderma Atoderm Cream Ultra – Intensive Moisturizer for Very Dry, Sensitive & Irritated Skin, 500ml",
+   "title": "Bioderma Atoderm Cream Ultra \u2013 Intensive Moisturizer for Very Dry, Sensitive & Irritated Skin, 500ml",
    "brand": "Bioderma",
    "cat": "beau",
    "was": 156.45,
@@ -11093,7 +11149,7 @@
   "agclx6l": {
    "flyerId": "lp-dotd",
    "storeId": "life-pharmacy",
-   "title": "Sunshine Nutrition Derma Glow – 1000mg L-Glutathione Skin Brightening & Antioxidant Support, 60 Veg Capsules",
+   "title": "Sunshine Nutrition Derma Glow \u2013 1000mg L-Glutathione Skin Brightening & Antioxidant Support, 60 Veg Capsules",
    "brand": "Sunshine",
    "cat": "beau",
    "was": 366.45,
@@ -11243,7 +11299,7 @@
   "a3mx9ed": {
    "flyerId": "lp-nd",
    "storeId": "life-pharmacy",
-   "title": "Axis-Y Dark Spot Correcting Glow Serum – Fade Hyperpigmentation, Brighten Skin & Boost Radiance 50ml",
+   "title": "Axis-Y Dark Spot Correcting Glow Serum \u2013 Fade Hyperpigmentation, Brighten Skin & Boost Radiance 50ml",
    "brand": "Axis-Y",
    "cat": "beau",
    "was": 99.75,
@@ -15131,7 +15187,7 @@
   "a1rynlc0": {
    "flyerId": "tmn-beauty",
    "storeId": "throwmenot",
-   "title": "The Merchant of Venice Flamant Rose Eau de Parfum Concentrée 100 ml (no box)",
+   "title": "The Merchant of Venice Flamant Rose Eau de Parfum Concentr\u00e9e 100 ml (no box)",
    "brand": "The",
    "cat": "beau",
    "was": 1323,
@@ -15191,7 +15247,7 @@
   "aa6phh8": {
    "flyerId": "tmn-beauty",
    "storeId": "throwmenot",
-   "title": "Givenchy Ange ou Démon Eau de Parfum 100 ml",
+   "title": "Givenchy Ange ou D\u00e9mon Eau de Parfum 100 ml",
    "brand": "Givenchy",
    "cat": "beau",
    "was": 721,
@@ -19190,7 +19246,7 @@
  "sources": {
   "lulu-tv": {
    "storeId": "lulu",
-   "title": "TV deals – sorted by discount",
+   "title": "TV deals \u2013 sorted by discount",
    "url": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "cat": "elec",
    "campaign": "national-day",
@@ -19229,7 +19285,7 @@
   },
   "crf-fresh": {
    "storeId": "carrefour",
-   "title": "Fresh Savers – fruit & vegetables",
+   "title": "Fresh Savers \u2013 fruit & vegetables",
    "url": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "cat": "fresh",
    "campaign": "",
@@ -19238,7 +19294,7 @@
   },
   "crf-produce": {
    "storeId": "carrefour",
-   "title": "Fruits & Vegetables – today's deals",
+   "title": "Fruits & Vegetables \u2013 today's deals",
    "url": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "cat": "fresh",
    "campaign": "",
@@ -19419,7 +19475,7 @@
   },
   "crf-bulk-household-essentials": {
    "storeId": "carrefour",
-   "title": "Bulk buys – household essentials",
+   "title": "Bulk buys \u2013 household essentials",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-household-essentials",
    "cat": "house",
    "campaign": "",
@@ -19429,7 +19485,7 @@
   },
   "crf-bulk-personal-care": {
    "storeId": "carrefour",
-   "title": "Bulk buys – personal care",
+   "title": "Bulk buys \u2013 personal care",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-personal-care",
    "cat": "beau",
    "campaign": "",
@@ -19439,7 +19495,7 @@
   },
   "crf-bulk-baby-care": {
    "storeId": "carrefour",
-   "title": "Bulk buys – baby care",
+   "title": "Bulk buys \u2013 baby care",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-baby-care",
    "cat": "baby",
    "campaign": "",
@@ -19449,13 +19505,89 @@
   },
   "crf-bulk-bio-organic": {
    "storeId": "carrefour",
-   "title": "Bulk buys – bio & organic",
+   "title": "Bulk buys \u2013 bio & organic",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-bio-organic",
    "cat": "groc",
    "campaign": "",
    "parser": "crfbulk",
    "deal": "bulk",
    "on": true
+  },
+  "tr-food-beverage": {
+   "storeId": "tradeling",
+   "title": "Wholesale food & beverage",
+   "url": "https://www.tradeling.com/ae-en/category/food-beverage?store=food-beverage&storeType=true",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "tr-beauty-personal-care": {
+   "storeId": "tradeling",
+   "title": "Wholesale beauty & personal care",
+   "url": "https://www.tradeling.com/ae-en/category/beauty-personal-care?store=beauty-personal-care&storeType=true",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "tr-baby-center": {
+   "storeId": "tradeling",
+   "title": "Wholesale baby products",
+   "url": "https://www.tradeling.com/ae-en/category/baby-center?store=baby-center&storeType=true",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "tr-home-garden-furniture": {
+   "storeId": "tradeling",
+   "title": "Wholesale home & garden",
+   "url": "https://www.tradeling.com/ae-en/category/home-garden-furniture?store=home-garden-furniture&storeType=true",
+   "cat": "home",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "tr-office-stationery": {
+   "storeId": "tradeling",
+   "title": "Wholesale office & stationery",
+   "url": "https://www.tradeling.com/ae-en/category/office-stationery?store=office-stationery&storeType=true",
+   "cat": "stat",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "tr-electronics-2": {
+   "storeId": "tradeling",
+   "title": "Wholesale electronics",
+   "url": "https://www.tradeling.com/ae-en/category/electronics-2",
+   "cat": "elec",
+   "campaign": "",
+   "parser": "tradeling",
+   "deal": "bulk",
+   "on": true,
+   "wait": 8000
+  },
+  "vm-sale": {
+   "storeId": "virgin",
+   "title": "Virgin Megastore sale",
+   "url": "https://www.virginmegastore.ae/en/sale",
+   "cat": "mixed",
+   "campaign": "",
+   "parser": "virgin",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
@@ -19464,7 +19596,7 @@
   "runs": [
    {
     "id": "lulu-tv",
-    "title": "TV deals – sorted by discount",
+    "title": "TV deals \u2013 sorted by discount",
     "ok": true,
     "found": 50,
     "added": 0,
@@ -19504,7 +19636,7 @@
    },
    {
     "id": "crf-fresh",
-    "title": "Fresh Savers – fruit & vegetables",
+    "title": "Fresh Savers \u2013 fruit & vegetables",
     "ok": true,
     "found": 26,
     "added": 1,
@@ -19514,7 +19646,7 @@
    },
    {
     "id": "crf-produce",
-    "title": "Fruits & Vegetables – today's deals",
+    "title": "Fruits & Vegetables \u2013 today's deals",
     "ok": true,
     "found": 10,
     "added": 0,
@@ -19694,7 +19826,7 @@
    },
    {
     "id": "crf-bulk-household-essentials",
-    "title": "Bulk buys – household essentials",
+    "title": "Bulk buys \u2013 household essentials",
     "ok": true,
     "found": 6,
     "added": 0,
@@ -19704,7 +19836,7 @@
    },
    {
     "id": "crf-bulk-personal-care",
-    "title": "Bulk buys – personal care",
+    "title": "Bulk buys \u2013 personal care",
     "ok": true,
     "found": 4,
     "added": 0,
@@ -19714,7 +19846,7 @@
    },
    {
     "id": "crf-bulk-baby-care",
-    "title": "Bulk buys – baby care",
+    "title": "Bulk buys \u2013 baby care",
     "ok": true,
     "found": 9,
     "added": 0,
@@ -19724,7 +19856,7 @@
    },
    {
     "id": "crf-bulk-bio-organic",
-    "title": "Bulk buys – bio & organic",
+    "title": "Bulk buys \u2013 bio & organic",
     "ok": true,
     "found": 4,
     "added": 0,
