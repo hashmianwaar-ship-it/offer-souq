@@ -1,0 +1,33 @@
+// Manual helper: collects service businesses in the UAE from OpenStreetMap (Overpass API), one compact file per emirate.
+// Data © OpenStreetMap contributors, ODbL 1.0. Output: out/services-<ISO>.json = { at, cats, rows: [[name, cat, lat, lng, area, osm]] }.
+import fs from 'node:fs';
+const EMS = [['AE-AZ', 'Abu Dhabi'], ['AE-DU', 'Dubai'], ['AE-SH', 'Sharjah'], ['AE-AJ', 'Ajman'], ['AE-UQ', 'Umm Al Quwain'], ['AE-RK', 'Ras Al Khaimah'], ['AE-FU', 'Fujairah']];
+const CATS = { salon: ['shop=hairdresser', 'shop=beauty', 'shop=cosmetics_salon', 'leisure=spa', 'amenity=spa', 'shop=massage'], laundry: ['shop=laundry', 'shop=dry_cleaning'], carwash: ['amenity=car_wash'],
+  gym: ['leisure=fitness_centre', 'leisure=sports_centre'], clinic: ['amenity=clinic', 'amenity=dentist', 'healthcare=clinic', 'healthcare=dentist'], tailor: ['shop=tailor', 'craft=tailor'], repair: ['shop=mobile_phone', 'craft=electronics_repair', 'shop=electronics_repair', 'shop=computer'] };
+const UA = 'OfferSouqServices/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
+const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const pick = (t) => { for (const [c, list] of Object.entries(CATS)) for (const kv of list) { const [k, v] = kv.split('='); if (t[k] === v) return c; } return null; };
+fs.mkdirSync('out', { recursive: true });
+for (const [iso, em] of EMS) {
+  const parts = Object.values(CATS).flat().map((kv) => { const [k, v] = kv.split('='); return `nwr(area.a)["${k}"="${v}"]["name"];`; }).join('');
+  const q = `[out:json][timeout:240];area["ISO3166-2"="${iso}"]->.a;(${parts});out center tags;`;
+  let j = null;
+  for (let round = 0; round < 4 && !j; round++) {
+    for (const host of HOSTS) {
+      try { const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(280000) }); const txt = await r.text(); if (r.ok && txt.trim().startsWith('{')) { j = JSON.parse(txt); break; } console.log(em, host, r.status); } catch (e) { console.log(em, host, e.message); }
+    }
+    if (!j) await sleep(45000);
+  }
+  if (!j) { console.log(em, 'failed'); continue; }
+  const rows = [], seen = new Set();
+  for (const el of j.elements || []) {
+    const t = el.tags || {}, c = pick(t), lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon; if (!c || lat == null) continue;
+    const name = (t['name:en'] || t.name || '').trim().slice(0, 70); if (!name) continue;
+    const key = name.toLowerCase() + '|' + lat.toFixed(4) + lng.toFixed(4); if (seen.has(key)) continue; seen.add(key);
+    rows.push([name, c, Math.round(lat * 1e5) / 1e5, Math.round(lng * 1e5) / 1e5, (t['addr:suburb'] || t['addr:district'] || t['addr:neighbourhood'] || t['addr:street'] || '').slice(0, 50), el.type[0] + el.id]);
+  }
+  fs.writeFileSync(`out/services-${iso}.json`, JSON.stringify({ at: new Date().toISOString(), emirate: em, rows }));
+  const by = {}; for (const r of rows) by[r[1]] = (by[r[1]] || 0) + 1; console.log(em, rows.length, JSON.stringify(by));
+  await sleep(5000);
+}
