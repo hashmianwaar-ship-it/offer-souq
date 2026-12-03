@@ -19708,6 +19708,11 @@
     "gone": 0
    }
   ],
-  "offCache": {}
+  "offCache": {
+   "lurpak butter block unsalted": {
+    "miss": true,
+    "at": "2026-12-03"
+   }
+  }
  }
 }
