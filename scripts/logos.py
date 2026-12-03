@@ -32,7 +32,7 @@ def main():
     for k, u in pins.get('sites', {}).items(): sites[k] = u
     os.makedirs('logos', exist_ok=True); res = {}; report = []
     for sid, site in sorted(sites.items()):
-        if sid in pins.get('skip', []): continue
+        if sid in pins.get('skip', []) or sid in pins.get('keep', []): continue  # 'keep': logo files supplied by hand
         try:
             url = pins.get('logos', {}).get(sid)
             if not url:

@@ -78,5 +78,13 @@
  "westzone": {
   "file": "logos/westzone.png",
   "from": "https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png"
+ },
+ "abudhabicoop": {
+  "file": "logos/abudhabicoop.png",
+  "from": "supplied by Offer Souq"
+ },
+ "tradeling": {
+  "file": "logos/tradeling.png",
+  "from": "supplied by Offer Souq"
  }
 }

@@ -1,19 +1,32 @@
-{ "note": "Pin a store's website or exact logo URL (taken from the store's own site) when the automatic pick is wrong. 'skip' removes a store's logo.",
-  "sites": { "kmtrading": "https://www.kmtrading.ae/", "abudhabicoop": "https://www.adcoops.com/", "ajmancoop": "https://ajmancoop.ae/", "aswaaq": "https://aswaaq.ae/", "grand": "https://ae.grandhyper.com/ae/en", "nesto": "https://nestooffers.com/" },
-  "logos": {
-    "nesto": "https://nestooffers.com/images/nesto-logo.png",
-    "carrefour": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg",
-    "sharaf-dg": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg",
-    "unioncoop": "https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg",
-    "sharjahcoop": "https://www.sharjahcoop.ae/_ui/responsive/theme-sharjah-new/svg/SHJ_Brandmark.svg",
-    "danube-home": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg",
-    "choithrams": "https://www.choithrams.com/assets/brand/curated/logo_primary.png",
-    "jumbo": "https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png",
-    "daytoday": "https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png",
-    "grand": "https://ae.grandhyper.com/images/grand-logo.png",
-    "aswaaq": "https://aswaaq.ae/wp-content/uploads/logo-1.png",
-    "viva": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg",
-    "almadina": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png",
-    "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
-  },
-  "skip": ["tradeling"] }
+{
+ "note": "Pin a store's website or exact logo URL (taken from the store's own site) when the automatic pick is wrong. 'skip' removes a store's logo.",
+ "sites": {
+  "kmtrading": "https://www.kmtrading.ae/",
+  "abudhabicoop": "https://www.adcoops.com/",
+  "ajmancoop": "https://ajmancoop.ae/",
+  "aswaaq": "https://aswaaq.ae/",
+  "grand": "https://ae.grandhyper.com/ae/en",
+  "nesto": "https://nestooffers.com/"
+ },
+ "logos": {
+  "nesto": "https://nestooffers.com/images/nesto-logo.png",
+  "carrefour": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg",
+  "sharaf-dg": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg",
+  "unioncoop": "https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg",
+  "sharjahcoop": "https://www.sharjahcoop.ae/_ui/responsive/theme-sharjah-new/svg/SHJ_Brandmark.svg",
+  "danube-home": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg",
+  "choithrams": "https://www.choithrams.com/assets/brand/curated/logo_primary.png",
+  "jumbo": "https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png",
+  "daytoday": "https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png",
+  "grand": "https://ae.grandhyper.com/images/grand-logo.png",
+  "aswaaq": "https://aswaaq.ae/wp-content/uploads/logo-1.png",
+  "viva": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg",
+  "almadina": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png",
+  "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
+ },
+ "skip": [],
+ "keep": [
+  "abudhabicoop",
+  "tradeling"
+ ]
+}
