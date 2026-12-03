@@ -1,19 +1,28 @@
 name: Service businesses (OpenStreetMap)
-# Manual helper: collects salons, laundries, car washes, gyms, clinics, tailors and repair shops from OpenStreetMap
-# and saves one file per emirate into services/ on main (used by the Services section).
+# Manual helper: collects salons, laundries, car washes, gyms, clinics, tailors and repair shops from OpenStreetMap,
+# one parallel job per emirate, and saves services/services-<ISO>.json on main (used by the Services section).
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: { iso: [AE-DU, AE-AZ, AE-SH, AE-AJ, AE-UQ, AE-RK, AE-FU] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node scripts/services.mjs
-      - run: |
-          mkdir -p services && cp out/services-*.json services/ 2>/dev/null || true
+        env: { ONLY_ISO: '${{ matrix.iso }}' }
+      - name: Save
+        run: |
+          f=out/services-${{ matrix.iso }}.json
+          [ -f "$f" ] || { echo "no file"; exit 0; }
+          mkdir -p services && cp "$f" services/
           git config user.name "offer-souq-bot"; git config user.email "actions@users.noreply.github.com"
-          git add services; git diff --cached --quiet || git commit -m "Service businesses from OpenStreetMap $(date -u +%F)"
-          git pull -q --rebase && git push
+          git add services; git diff --cached --quiet && exit 0
+          git commit -m "Service businesses ${{ matrix.iso }} $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 20 + 5)); done

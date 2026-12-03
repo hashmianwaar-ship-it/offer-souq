@@ -23,7 +23,9 @@ async function overpass(q, label) {
   }
   return null;
 }
+const ONLY = process.env.ONLY_ISO;
 for (const [iso, em] of EMS) {
+  if (ONLY && iso !== ONLY) continue;
   const elements = []; let fails = 0;
   for (const [cat, list] of Object.entries(CATS)) { // one small query per category: big unions time out on the public servers
     const parts = list.map((kv) => { const [k, v] = kv.split('='); return `nwr(area.a)["${k}"="${v}"]["name"];`; }).join('');
