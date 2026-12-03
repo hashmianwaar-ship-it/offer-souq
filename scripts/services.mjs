@@ -9,17 +9,30 @@ const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.priv
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const pick = (t) => { for (const [c, list] of Object.entries(CATS)) for (const kv of list) { const [k, v] = kv.split('='); if (t[k] === v) return c; } return null; };
 fs.mkdirSync('out', { recursive: true });
-for (const [iso, em] of EMS) {
-  const parts = Object.values(CATS).flat().map((kv) => { const [k, v] = kv.split('='); return `nwr(area.a)["${k}"="${v}"]["name"];`; }).join('');
-  const q = `[out:json][timeout:240];area["ISO3166-2"="${iso}"]->.a;(${parts});out center tags;`;
-  let j = null;
-  for (let round = 0; round < 4 && !j; round++) {
+async function overpass(q, label) {
+  for (let round = 0; round < 4; round++) {
     for (const host of HOSTS) {
-      try { const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(280000) }); const txt = await r.text(); if (r.ok && txt.trim().startsWith('{')) { j = JSON.parse(txt); break; } console.log(em, host, r.status); } catch (e) { console.log(em, host, e.message); }
+      try {
+        const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(200000) });
+        const txt = await r.text();
+        if (r.ok && txt.trim().startsWith('{')) { const j = JSON.parse(txt); if (!j.remark || (j.elements || []).length) return j; console.log(label, host, 'remark:', String(j.remark).slice(0, 80)); }
+        else console.log(label, host, r.status);
+      } catch (e) { console.log(label, host, e.message); }
     }
-    if (!j) await sleep(45000);
+    await sleep(30000);
   }
-  if (!j) { console.log(em, 'failed'); continue; }
+  return null;
+}
+for (const [iso, em] of EMS) {
+  const elements = []; let fails = 0;
+  for (const [cat, list] of Object.entries(CATS)) { // one small query per category: big unions time out on the public servers
+    const parts = list.map((kv) => { const [k, v] = kv.split('='); return `nwr(area.a)["${k}"="${v}"]["name"];`; }).join('');
+    const j = await overpass(`[out:json][timeout:120];area["ISO3166-2"="${iso}"]->.a;(${parts});out center tags;`, em + ' ' + cat);
+    if (j) elements.push(...(j.elements || [])); else fails++;
+    await sleep(3000);
+  }
+  if (fails === Object.keys(CATS).length) { console.log(em, 'failed'); continue; }
+  const j = { elements };
   const rows = [], seen = new Set();
   for (const el of j.elements || []) {
     const t = el.tags || {}, c = pick(t), lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon; if (!c || lat == null) continue;
