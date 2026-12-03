@@ -1,0 +1,17 @@
+name: Store branches (OpenStreetMap)
+# Manual helper: collects store branch locations from OpenStreetMap and saves them to the branches-data branch for review.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/branches.mjs
+      - run: |
+          cd out && git init -q -b branches-data && git add -A
+          git -c user.name=branches -c user.email=branches@users.noreply.github.com commit -qm "branches ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" branches-data

@@ -1,0 +1,39 @@
+// Manual helper: collects store branch locations in the UAE from OpenStreetMap (Overpass API).
+// Data © OpenStreetMap contributors, ODbL 1.0. Output: out/branches.json { storeId: [{ name, emirate, lat, lng, address, osm }] }.
+import fs from 'node:fs';
+const EMS = [['AE-AZ', 'Abu Dhabi'], ['AE-DU', 'Dubai'], ['AE-SH', 'Sharjah'], ['AE-AJ', 'Ajman'], ['AE-UQ', 'Umm Al Quwain'], ['AE-RK', 'Ras Al Khaimah'], ['AE-FU', 'Fujairah']];
+const BR = [
+  ['nesto', /\bnesto\b/i], ['grand', /\bgrand (hyper|super|fresh|mart)/i], ['safari', /\bsafari (hyper|mall|super)/i], ['westzone', /\bwest ?zone\b/i],
+  ['almadina', /\bal[ -]?madina (hyper|super|shopping)/i], ['kmtrading', /\bk\.? ?m\.? trading\b/i], ['daytoday', /\bday to day\b/i], ['viva', /^viva\b|\bviva (super|discount)/i],
+  ['unioncoop', /\bunion co-?op/i], ['sharjahcoop', /\bsharjah co-?op|sharjah cooperative/i], ['abudhabicoop', /\babu dhabi co-?op/i], ['ajmancoop', /\bajman co-?op/i],
+  ['spinneys', /\bspinneys\b/i], ['waitrose', /\bwaitrose\b/i], ['choithrams', /\bchoithram/i], ['almaya', /\bal[ -]?maya\b/i], ['aswaaq', /\baswaaq\b/i],
+  ['lulu', /\blulu\b/i], ['carrefour', /\bcarrefour\b/i], ['sharaf-dg', /\bsharaf ?dg\b/i], ['jumbo', /\bjumbo electronics\b|^jumbo$/i], ['danube-home', /\bdanube home\b/i],
+  ['life-pharmacy', /\blife pharmacy\b/i], ['virgin', /\bvirgin megastore\b/i],
+];
+const NAME_RE = 'nesto|grand|safari|west ?zone|madina|trading|day to day|viva|union|co-?op|cooperative|spinneys|waitrose|choithram|maya|aswaaq|lulu|carrefour|sharaf|jumbo|danube|life pharmacy|virgin';
+const UA = 'OfferSouqBranches/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
+const out = {}, sites = {};
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+for (const [iso, em] of EMS) {
+  const q = `[out:json][timeout:180];area["ISO3166-2"="${iso}"]->.a;(nwr(area.a)["shop"]["name"~"${NAME_RE}",i];nwr(area.a)["shop"]["brand"~"${NAME_RE}",i];nwr(area.a)["amenity"="pharmacy"]["name"~"life pharmacy",i];);out center tags;`;
+  let j = null;
+  for (const host of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']) {
+    try { const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q) }); if (r.ok) { j = await r.json(); break; } console.log(em, host, r.status); } catch (e) { console.log(em, host, e.message); }
+  }
+  if (!j) continue;
+  let n = 0;
+  for (const el of j.elements || []) {
+    const t = el.tags || {}, label = `${t.brand || ''} ${t.name || ''} ${t['name:en'] || ''}`;
+    const hit = BR.find(([, re]) => re.test(label)); if (!hit) continue;
+    const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon; if (lat == null) continue;
+    const id = hit[0], addr = [t['addr:street'], t['addr:suburb'] || t['addr:district'] || t['addr:neighbourhood'], t['addr:city']].filter(Boolean).join(', ');
+    (out[id] = out[id] || []).push({ name: (t['name:en'] || t.name || t.brand || '').slice(0, 80), emirate: em, lat: Math.round(lat * 1e5) / 1e5, lng: Math.round(lng * 1e5) / 1e5, address: addr.slice(0, 120), shop: t.shop || t.amenity || '', osm: `${el.type}/${el.id}` });
+    const w = t.website || t['contact:website']; if (w) { (sites[id] = sites[id] || {}); sites[id][w] = (sites[id][w] || 0) + 1; }
+    n++;
+  }
+  console.log(em, n);
+  await sleep(4000);
+}
+fs.mkdirSync('out', { recursive: true });
+fs.writeFileSync('out/branches.json', JSON.stringify({ at: new Date().toISOString(), branches: out, sites }, null, 1));
+console.log(Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.length])));
