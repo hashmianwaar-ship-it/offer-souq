@@ -12196,7 +12196,12 @@
    "url": "https://throwmenot.ae/products/del-monte-hommos-tahina-400-gm",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2Fproducts%2F20616.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261296112
+   "createdAt": 1796261296112,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/002/400/015/6123/front_en.7.400.jpg",
+    "code": "0024000156123",
+    "name": "Del monte Hommos Tahina 2yrs prod"
+   }
   },
   "autk6nc": {
    "flyerId": "tmn-health-and-wellness",
@@ -12556,7 +12561,12 @@
    "url": "https://throwmenot.ae/products/milk-lindor-20-x-3-pcs-pack",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F11749%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261296113
+   "createdAt": 1796261296113,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/932/396/611/8796/front_en.3.400.jpg",
+    "code": "9323966118796",
+    "name": "Lindor milk"
+   }
   },
   "a1j54ond": {
    "flyerId": "tmn-food-and-snacks",
@@ -12586,7 +12596,12 @@
    "url": "https://throwmenot.ae/products/excellence-sea-salt-20-x-100g-pack",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F11722%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261296113
+   "createdAt": 1796261296113,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/000/000/025/9314/front_en.3.400.jpg",
+    "code": "00259314",
+    "name": "LINDT EXCELLENCE Sea Salt Caramel"
+   }
   },
   "a1pdu89m": {
    "flyerId": "tmn-food-and-snacks",
@@ -12706,7 +12721,12 @@
    "url": "https://throwmenot.ae/products/chewing-gum-wrigleys-spearmint-13-g",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F9467%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261296113
+   "createdAt": 1796261296113,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/002/200/029/3305/front_en.3.400.jpg",
+    "code": "0022000293305",
+    "name": "Wrigley's\tSpearmint Chewing Gum"
+   }
   },
   "afosao5": {
    "flyerId": "tmn-food-and-snacks",
@@ -12976,7 +12996,12 @@
    "url": "https://throwmenot.ae/products/lindt-lindor-salted-caramel-8-x-200g",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F11786%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261296114
+   "createdAt": 1796261296114,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/761/040/009/6966/front_en.3.400.jpg",
+    "code": "7610400096966",
+    "name": "Lindor Milk Salted Caramel"
+   }
   },
   "a1hy4jnv": {
    "flyerId": "tmn-food-and-snacks",
@@ -13216,7 +13241,12 @@
    "url": "https://throwmenot.ae/products/roasted-almonds-in-shell-250-g",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2Fproducts%2F24610.webp%3Fv%3D1795186114&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261340681
+   "createdAt": 1796261340681,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/071/500/100/3935/front_en.20.400.jpg",
+    "code": "0715001003935",
+    "name": "Whole Shelled Roasted Almonds"
+   }
   },
   "a1clmcm9": {
    "flyerId": "tmn-pantry",
@@ -13426,7 +13456,12 @@
    "url": "https://throwmenot.ae/products/del-monte-gold-corn-sp-offer-3-x-410g",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F11626%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261340681
+   "createdAt": 1796261340681,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/002/400/001/5444/front_en.7.400.jpg",
+    "code": "0024000015444",
+    "name": "Whole kernel golden sweet corn - Del Monte"
+   }
   },
   "a15z960g": {
    "flyerId": "tmn-pantry",
@@ -14266,7 +14301,12 @@
    "url": "https://throwmenot.ae/products/sprite-soft-drink-1-49l",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F8389%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261393013
+   "createdAt": 1796261393013,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/955/102/369/2631/front_en.3.400.jpg",
+    "code": "9551023692631",
+    "name": "Soft Drink Sprite Flavor Soft Candy"
+   }
   },
   "a1ovctfy": {
    "flyerId": "tmn-drinks",
@@ -14656,7 +14696,12 @@
    "url": "https://throwmenot.ae/products/iced-peach-100g",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F10161%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261393013
+   "createdAt": 1796261393013,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/000/009/047/4569/front_en.4.400.jpg",
+    "code": "90474569",
+    "name": "iced peach"
+   }
   },
   "ax4retv": {
    "flyerId": "tmn-drinks",
@@ -14716,7 +14761,12 @@
    "url": "https://throwmenot.ae/products/kingsley-cola-2-5-l-1",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2Fproducts%2F13741.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261393013
+   "createdAt": 1796261393013,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/629/700/076/3484/front_en.3.400.jpg",
+    "code": "6297000763484",
+    "name": "Kingsley Cola"
+   }
   },
   "a9h63og": {
    "flyerId": "tmn-drinks",
@@ -14806,7 +14856,12 @@
    "url": "https://throwmenot.ae/products/perrier-water-750-ml",
    "img": "https://throwmenot.ae/_next/image?url=https%3A%2F%2Fhieiaslfiooktmdffhxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproduct-image%2F7914%2Fimage.webp&w=3840&q=75",
    "auto": true,
-   "createdAt": 1796261393013
+   "createdAt": 1796261393013,
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/007/478/036/8971/front_en.3.400.jpg",
+    "code": "0074780368971",
+    "name": "Water"
+   }
   },
   "az4iy2u": {
    "flyerId": "tmn-beauty",
@@ -19723,6 +19778,519 @@
     "code": "6221024992629",
     "name": "hero natural honey",
     "score": 1,
+    "at": "2026-12-03"
+   },
+   "twining s green tea teabags": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "barilla arrabbiata tomato sauce chilli peppers": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "maxwell house soluble coffee smooth blend": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "maxwell house smooth blend coffee intense blend": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sunwhite extra long grain classic basmati rice": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lulu french fries": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt milk piccoli": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "del monte hommos tahina": {
+    "img": "https://images.openfoodfacts.org/images/products/002/400/015/6123/front_en.7.400.jpg",
+    "code": "0024000156123",
+    "name": "Del monte Hommos Tahina 2yrs prod",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "be natural nut dark choc sea salt": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "oreo dutch cocoa wafer choco vanilla": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "poparade salt vinegar popcorn": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "poparade salted caramel popcorn": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "gramas natural dried apricots": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt excellence dark": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt lindor silver cornet": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "be natural nut delight": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt lindor milk": {
+    "img": "https://images.openfoodfacts.org/images/products/932/396/611/8796/front_en.3.400.jpg",
+    "code": "9323966118796",
+    "name": "Lindor milk",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "lindt excellence sea salt": {
+    "img": "https://images.openfoodfacts.org/images/products/000/000/025/9314/front_en.3.400.jpg",
+    "code": "00259314",
+    "name": "LINDT EXCELLENCE Sea Salt Caramel",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "doowee donut choco": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "kellogg s chocos portion": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "arabian tales nuts dates coated milk chocolate": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "chewing gum wrigleys spearmint": {
+    "img": "https://images.openfoodfacts.org/images/products/002/200/029/3305/front_en.3.400.jpg",
+    "code": "0022000293305",
+    "name": "Wrigley's\tSpearmint Chewing Gum",
+    "score": 0.75,
+    "at": "2026-12-03"
+   },
+   "kellogg s special k portion": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt excellence dark mild": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt extra creamy milk caramel": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt wafer hazelnut trial": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "bontime jaffa cakes cherry jelly": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "gramas premium fig chips": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "hero baby cereals wheat milk": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt lindor milk stick": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lindt lindor salted caramel": {
+    "img": "https://images.openfoodfacts.org/images/products/761/040/009/6966/front_en.3.400.jpg",
+    "code": "7610400096966",
+    "name": "Lindor Milk Salted Caramel",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "lindt lindor tablet dark": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "resona organic extra virgin coconut oil": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "resona virgin coconut oil": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "resona organic virgin coconut oil": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "hero spring blossom honey": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "roasted almonds shell": {
+    "img": "https://images.openfoodfacts.org/images/products/071/500/100/3935/front_en.20.400.jpg",
+    "code": "0715001003935",
+    "name": "Whole Shelled Roasted Almonds",
+    "score": 0.67,
+    "at": "2026-12-03"
+   },
+   "ksf pure jasmine tea": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "gaudo yam noodles shrimp": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "del monte baked beans": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "national mango pickle": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "national mix pickle special": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "del monte golden sweet corn": {
+    "img": "https://images.openfoodfacts.org/images/products/002/400/001/5444/front_en.7.400.jpg",
+    "code": "0024000015444",
+    "name": "Whole kernel golden sweet corn - Del Monte",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "del monte pineapple chunks syrup": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "del monte chopped tomatoes": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "delora red kidney beans": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "national biryani masala trio": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "riga gold herring fillet oil": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "hero ngx black cherry jam": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "meiji hello panda choco packet": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "yan apricot jam": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "american kitchen soy sauce oz": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "bombbar protein corn sticks dried tomatoes gluten": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "zoi ice tea berry": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "zoi ice tea lime mint": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "zoi ice tea tropical": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "royal armenia ground coffee aroma": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "royal armenia ground coffee ultra": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "royal armenia ground coffee elegant": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "royal armenia ground coffee classic": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "royal armenia boo instant ice tea lemon": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "del monte pineapple juice unsweetened": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "lacnor orange juice": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "itoen matcha green tea traditional": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "soft drink sprite": {
+    "img": "https://images.openfoodfacts.org/images/products/955/102/369/2631/front_en.3.400.jpg",
+    "code": "9551023692631",
+    "name": "Soft Drink Sprite Flavor Soft Candy",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "dried marshmallow root": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "organic cassia tora": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "uji hikari": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "al bayan drinking water": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "aquafina water": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "borjomi sparkling mineral water glass": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "buckwheat tea": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "hemani green tea mint lemon tea bags": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "hibiscus mint cut": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "holsten non alcoholic pmegrnt": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "iced peach": {
+    "img": "https://images.openfoodfacts.org/images/products/000/009/047/4569/front_en.4.400.jpg",
+    "code": "90474569",
+    "name": "iced peach",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "ivan chai": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "kingsley cola": {
+    "img": "https://images.openfoodfacts.org/images/products/629/700/076/3484/front_en.3.400.jpg",
+    "code": "6297000763484",
+    "name": "Kingsley Cola",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "koshary tea": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "masafi water": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "perrier water": {
+    "img": "https://images.openfoodfacts.org/images/products/007/478/036/8971/front_en.3.400.jpg",
+    "code": "0074780368971",
+    "name": "Water",
+    "score": 1,
+    "at": "2026-12-03"
+   },
+   "francescabianchi francesca bianchi sex sea neroli extrait": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "francescabianchi francesca bianchi under my skin extrait": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "yves saint laurent trench sensual iris perfume": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff perfume coman dante": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff eau de parfum without tag": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff oud stars luxor eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff oud stars al khatt eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff newcleus eau de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "min york coda eau de parfum without": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "merchant venice maria callas eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "merchant venice flamant rose eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sospiro collection deep ocean amber eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "givenchy ange ou de mon eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "m micallef redcolorado eau de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "min york dahab eau de parfum without": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "prada luna rossa ocean le parfum without": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "chopard patchouli de sumatra eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "memo paris irish leather eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "armaf club de nuit bling eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "narciso rodriguez patchouli musc eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sospiro collection maraschino eau de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sospiro collection liberto eau de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "acqua di parma magnolia infinita eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "xerjoff casamorati levar del sole eau de": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "m micallef redcolorado eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "memo paris cappadocia eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "min york stardust eau de parfum without": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sospiro collection dolce sonata eau de parfum": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "sospiro collection traviata eau de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "dior poison girl eau de toilette": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "pantheon roma anniversario extrait de parfum no": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri ultra automatic washing powder family size": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri ultra automatic washing powder concentrated formula": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri super gel heavy duty laundry cleaning": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri quattro automatic colored clothes washing liquid": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri fabric softener conditioner cashmere lavender": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri fabric softener conditioner tripoly lily": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "touri fabric softener conditioner rose garden": {
+    "miss": true,
+    "at": "2026-12-03"
+   },
+   "bg sufra 100x120 cm rolls": {
+    "miss": true,
     "at": "2026-12-03"
    }
   }
