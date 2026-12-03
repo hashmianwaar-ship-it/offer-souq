@@ -442,6 +442,7 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .tile .pimg.gen{object-fit:cover;padding:0;background:#fff}
 .tile .pimg.off{object-fit:contain;padding:10px;background:#fff}
 .pcred{margin-top:8px;font-size:12px}
+.card .onl.loc{color:#0f7a3a;font-weight:600}
 </style>
 </head>
 <body>
@@ -499,6 +500,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    br_near: '{n} branches in {e}', br_near1: '1 branch in {e}',
     photo_off: 'Product photo:', photo_gen: 'Illustrative photo, not the exact product:', credits: 'Photo credits', credits_sub: 'Freely licensed photos from Wikimedia Commons used to illustrate item types. Product photos come from Open Food Facts (CC BY-SA 3.0).',
     bulk_deals: 'Bulk deals', near_expiry: 'Near expiry', bulk_sub: '{n} multi-packs and bulk buys on offer', expiry_sub: '{n} short-dated items at a discount', expiry_note: 'Sold before their best-before date at a lower price. Check the date fits how soon you will use it.', best_before: 'Best before {d}', bb_label: 'Best before', unit_price: 'Unit price', bulk_tag: 'Bulk / multi-pack',
     online_uae: 'Online price · UAE-wide', online_note: "Online price from the store's website, valid across the UAE. In-store prices can differ.", br_in: 'Branches in {e}', br_all: 'Branches', br_none: 'No {s} branches listed in {e} yet.', br_find: 'Find all {s} branches', br_count: '{n} listed',
@@ -526,6 +528,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    br_near: '{n} فروع في {e}', br_near1: 'فرع واحد في {e}',
     photo_off: 'صورة المنتج:', photo_gen: 'صورة توضيحية وليست المنتج نفسه:', credits: 'حقوق الصور', credits_sub: 'صور بترخيص حر من ويكيميديا كومنز لتوضيح أنواع المنتجات. صور المنتجات من Open Food Facts (CC BY-SA 3.0).',
     bulk_deals: 'عروض الجملة', near_expiry: 'قريبة الانتهاء', bulk_sub: '{n} عبوات متعددة وعروض شراء بالجملة', expiry_sub: '{n} منتجات قريبة الانتهاء بسعر مخفض', expiry_note: 'تُباع قبل تاريخ "يفضل استخدامه قبل" بسعر أقل. تأكد أن التاريخ يناسب موعد استخدامك.', best_before: 'يفضل قبل {d}', bb_label: 'يفضل استخدامه قبل', unit_price: 'سعر الوحدة', bulk_tag: 'جملة / عبوة متعددة',
     online_uae: 'سعر أونلاين · كل الإمارات', online_note: 'سعر أونلاين من موقع المتجر، صالح في جميع أنحاء الإمارات. قد تختلف الأسعار في الفروع.', br_in: 'الفروع في {e}', br_all: 'الفروع', br_none: 'لا توجد فروع مدرجة لـ {s} في {e} بعد.', br_find: 'جميع فروع {s}', br_count: '{n} مدرجة',
@@ -734,7 +737,15 @@ function filterOffers(list, f = {}) {
   const words = wordRes(f.q || '');
   const r = list.filter((o) => (!f.cat || o.cat === f.cat) && (!f.em || (o.emirates || []).includes(f.em)) && (!f.store || o.storeId === f.store) && (!f.type || storeOf(o.storeId)?.type === f.type) && (!f.min || pct(o) >= f.min) && (!f.campaign || o.campaign === f.campaign) && words.every((w) => w.test(hay(o))));
   const by = { discount: (a, b) => pct(b) - pct(a), ending: (a, b) => String(a.end).localeCompare(String(b.end)) || pct(b) - pct(a), price: (a, b) => (a.now ?? 1e9) - (b.now ?? 1e9), new: (a, b) => (b.createdAt || 0) - (a.createdAt || 0) };
-  return r.sort(by[f.sort] || by.discount);
+  r.sort(by[f.sort] || by.discount);
+  return localFirst(r);
+}
+// With an emirate selected, deals from stores that have a branch there come first (stable, keeps the chosen sort within each group).
+const branchesIn = (st, em) => (st && em ? (st.branches || []).filter((b) => b.emirate === em).length : 0);
+function localFirst(list) {
+  const em = S.pf && S.pf.em; if (!em) return list;
+  const has = new Map(); for (const o of list) if (!has.has(o.storeId)) has.set(o.storeId, branchesIn(storeOf(o.storeId), em) > 0);
+  return list.map((o, i) => [o, i]).sort((a, b) => (has.get(b[0].storeId) - has.get(a[0].storeId)) || a[1] - b[1]).map((x) => x[0]);
 }
 
 // ---------- product matching (compare, history, list deals) ----------
@@ -1276,15 +1287,17 @@ function card(o) {
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
-  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''}</div></a>
+  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${(() => { const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
 function grid(list, empty) {
   if (!S.ready) return `<div class="grid"><div class="empty"><b>…</b></div></div>`;
+  list = localFirst(list);
   return `<div class="grid">${list.length ? list.map(card).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(empty || t('try_other'))}</div>`}</div>`;
 }
 function rowSection(title, list, href) {
   if (!list.length) return '';
+  list = localFirst(list);
   return `<section class="sec"><div class="sech"><h2>${esc(title)}</h2>${href ? `<a href="#${href}">${esc(t('see_all'))} ›</a>` : ''}</div><div class="hrow">${list.slice(0, 12).map(card).join('')}</div></section>`;
 }
 function flyerCard(f) {
@@ -1316,7 +1329,7 @@ function results(extra = {}) {
 // ---------- home ----------
 function storeStrip(active) {
   const lo = liveOffers(), n = new Map(); for (const o of lo) n.set(o.storeId, (n.get(o.storeId) || 0) + 1);
-  const list = S.stores.filter((x) => !x.hidden).sort((a, b) => (n.get(b.id) || 0) - (n.get(a.id) || 0) || String(a.name).localeCompare(String(b.name)));
+  const list = S.stores.filter((x) => !x.hidden).sort((a, b) => ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || String(a.name).localeCompare(String(b.name)));
   if (!list.length) return '';
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(t('n_offers', { n: n.get(x.id) || 0 }))}</span></a>`).join('')}</section>`;
 }
@@ -1417,8 +1430,8 @@ function vFly() {
 // ---------- stores ----------
 function vStores() {
   const lo = liveOffers();
-  const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || String(a.name).localeCompare(String(b.name)));
-  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b><span>${esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
+  const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
+  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b><span>${esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
 }
 function branchesBox(s) {
   const em = S.pf.em, all = s.branches || [], list = em ? all.filter((b) => b.emirate === em) : all, loc = safeUrl(s.locator);
