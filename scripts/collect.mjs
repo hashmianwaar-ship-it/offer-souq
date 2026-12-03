@@ -35,7 +35,9 @@ async function allowed(url) {
 
 const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`);
 const results = [];
+const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean); // manual runs: only these source ids (prefixes)
 for (const [id, src] of Object.entries(D.sources || {})) {
+  if (ONLY.length && !ONLY.some((p) => id.startsWith(p))) continue;
   if (src.on === false) continue;
   const row = { id, title: src.title };
   try {
