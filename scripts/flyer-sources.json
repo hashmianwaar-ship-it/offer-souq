@@ -19,10 +19,11 @@
    "https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf"
   ],
   "maxPages": 12,
-  "start": "2026-12-01",
+  "start": "2026-12-02",
   "emirates": [
    "Dubai"
-  ]
+  ],
+  "end": "2026-12-08"
  },
  {
   "id": "aswaaq-national-day",
