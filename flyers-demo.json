@@ -1,0 +1,110 @@
+{
+ "note": "Demo flyers taken from each store's own website. Remove a store here if it asks.",
+ "flyers": [
+  {
+   "id": "demo-viva-weekly",
+   "storeId": "viva",
+   "title": "Weekly leaflet",
+   "start": "2026-11-26",
+   "end": "2026-12-02",
+   "pages": [
+    "flyers/viva-weekly/p1.jpg",
+    "flyers/viva-weekly/p2.jpg",
+    "flyers/viva-weekly/p3.jpg",
+    "flyers/viva-weekly/p4.jpg",
+    "flyers/viva-weekly/p5.jpg",
+    "flyers/viva-weekly/p6.jpg",
+    "flyers/viva-weekly/p7.jpg",
+    "flyers/viva-weekly/p8.jpg",
+    "flyers/viva-weekly/p9.jpg",
+    "flyers/viva-weekly/p10.jpg",
+    "flyers/viva-weekly/p11.jpg",
+    "flyers/viva-weekly/p12.jpg",
+    "flyers/viva-weekly/p13.jpg",
+    "flyers/viva-weekly/p14.jpg",
+    "flyers/viva-weekly/p15.jpg",
+    "flyers/viva-weekly/p16.jpg"
+   ],
+   "sourceUrl": "https://myviva.com/promotions/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": "demo-almaya-bbq",
+   "storeId": "almaya",
+   "title": "BBQ specials",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "pages": [
+    "flyers/almaya-bbq/p1.jpg",
+    "flyers/almaya-bbq/p2.jpg",
+    "flyers/almaya-bbq/p3.jpg",
+    "flyers/almaya-bbq/p4.jpg",
+    "flyers/almaya-bbq/p5.jpg",
+    "flyers/almaya-bbq/p6.jpg",
+    "flyers/almaya-bbq/p7.jpg",
+    "flyers/almaya-bbq/p8.jpg",
+    "flyers/almaya-bbq/p9.jpg",
+    "flyers/almaya-bbq/p10.jpg",
+    "flyers/almaya-bbq/p11.jpg",
+    "flyers/almaya-bbq/p12.jpg"
+   ],
+   "sourceUrl": "https://www.almaya.ae/offerdetails.php?id=345",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": "demo-aswaaq-national-day",
+   "storeId": "aswaaq",
+   "title": "National Day offers",
+   "start": "2026-11-27",
+   "end": "2026-12-10",
+   "pages": [
+    "flyers/aswaaq-national-day/p1.jpg",
+    "flyers/aswaaq-national-day/p2.jpg",
+    "flyers/aswaaq-national-day/p3.jpg",
+    "flyers/aswaaq-national-day/p4.jpg",
+    "flyers/aswaaq-national-day/p5.jpg",
+    "flyers/aswaaq-national-day/p6.jpg",
+    "flyers/aswaaq-national-day/p7.jpg",
+    "flyers/aswaaq-national-day/p8.jpg",
+    "flyers/aswaaq-national-day/p9.jpg",
+    "flyers/aswaaq-national-day/p10.jpg",
+    "flyers/aswaaq-national-day/p11.jpg",
+    "flyers/aswaaq-national-day/p12.jpg"
+   ],
+   "sourceUrl": "https://aswaaq.ae/offers/",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": "demo-aswaaq-outdoor",
+   "storeId": "aswaaq",
+   "title": "Outdoor living deals",
+   "start": "2026-11-18",
+   "end": "2027-01-31",
+   "pages": [
+    "flyers/aswaaq-outdoor/p1.jpg",
+    "flyers/aswaaq-outdoor/p2.jpg",
+    "flyers/aswaaq-outdoor/p3.jpg",
+    "flyers/aswaaq-outdoor/p4.jpg",
+    "flyers/aswaaq-outdoor/p5.jpg",
+    "flyers/aswaaq-outdoor/p6.jpg",
+    "flyers/aswaaq-outdoor/p7.jpg",
+    "flyers/aswaaq-outdoor/p8.jpg",
+    "flyers/aswaaq-outdoor/p9.jpg",
+    "flyers/aswaaq-outdoor/p10.jpg",
+    "flyers/aswaaq-outdoor/p11.jpg",
+    "flyers/aswaaq-outdoor/p12.jpg"
+   ],
+   "sourceUrl": "https://aswaaq.ae/offers/",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-03"
+  }
+ ]
+}
