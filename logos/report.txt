@@ -1,0 +1,25 @@
+FAIL abudhabicoop: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+OK   ajmancoop: https://ajmancoop.ae/wp-content/uploads/2021/06/ajman_logo.png
+OK   almadina: https://almadinahypermarket.com/wp-content/uploads/2025/08/logo.png
+OK   almaya: https://www.almaya.ae/images/logo.png?v1
+OK   aswaaq: https://aswaaq.ae/wp-content/uploads/topBar-3logos-geant-min.png
+FAIL carrefour: The read operation timed out
+FAIL choithrams: HTTP Error 403: Forbidden
+FAIL danube-home: no logo found
+FAIL daytoday: no logo found
+FAIL grand: HTTP Error 400: Bad Request
+FAIL jumbo: no logo found
+FAIL kmtrading: <urlopen error timed out>
+OK   life-pharmacy: https://www.lifepharmacy.com/_assets/icons/mobile-logo.svg
+OK   lulu: https://gcc.luluhypermarket.com/akn-logo-mark.svg
+OK   nesto: https://nestooffers.com/images/nesto-logo.png
+FAIL sharaf-dg: HTTP Error 403: Forbidden
+FAIL sharjahcoop: no logo found
+FAIL spinneys: no logo found
+OK   throwmenot: https://throwmenot.ae/logo-throwmenot.svg
+OK   tradeling: https://c8n.tradeling.com/img/plain/cms/rs:auto:1600::0/f:webp/q:90/Lauritz_web_9a3eb8b38a.png
+FAIL unioncoop: HTTP Error 405: Not allowed
+OK   virgin: https://www.virginmegastore.ae/medias/Virgin-Red-Logo.svg?context=bWFzdGVyfHJvb3R8MTA2MjU1fGltYWdlL3N2Zyt4bWx8YUdVMkwyaGtOaTg1TmpNNU5EazJPVGMwTXpZMkwxWnBjbWRwYmkxU1pXUXRURzluYnk1emRtY3xkZTJjYTRjOWI3Y2IxZWM0NWRmMjM1MzllZWI0N2ZjZjA5NWM2Mjc2YjBlNThjNDZhN2U4OTM4ZGRlNWFjMDM1
+OK   viva: https://myviva.com/wp-content/uploads/2026/02/KSA-Logo.png
+OK   waitrose: https://prod-waitrose.azureedge.net/static/spinneys/svg/logo-color.d2e8f78caadf.svg
+OK   westzone: https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png
