@@ -116,7 +116,7 @@
      "id": "b5",
      "name": "Al Wahda Mall",
      "emirate": "Abu Dhabi",
-     "address": "Al Wahda Mall Extension level - \u0634\u0627\u0631\u0639 - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
+     "address": "Al Wahda Mall Extension level - شارع - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
      "hours": "",
      "phone": ""
     },
@@ -148,7 +148,7 @@
      "id": "b9",
      "name": "City Center Deira",
      "emirate": "Dubai",
-     "address": "West Court\u060c City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
+     "address": "West Court، City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
      "hours": "",
      "phone": ""
     },
@@ -588,7 +588,7 @@
   "crf-fresh": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fresh Savers \u2013 fruit & vegetables",
+   "title": "Fresh Savers – fruit & vegetables",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -615,7 +615,7 @@
   "crf-produce": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fruits & Vegetables \u2013 today's deals",
+   "title": "Fruits & Vegetables – today's deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -658,7 +658,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 13,
+   "count": 12,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -775,7 +775,7 @@
   "lulu-tv": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
-   "title": "TV deals \u2013 sorted by discount",
+   "title": "TV deals – sorted by discount",
    "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -845,7 +845,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 38,
+   "count": 39,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
@@ -917,7 +917,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 24,
+   "count": 23,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1052,7 +1052,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 32,
+   "count": 29,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1079,7 +1079,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 32,
+   "count": 29,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1106,7 +1106,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 32,
+   "count": 31,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1187,7 +1187,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 32,
+   "count": 20,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1234,7 +1234,7 @@
   "crf-bulk-household-essentials": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys \u2013 household essentials",
+   "title": "Bulk buys – household essentials",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-household-essentials",
    "status": "published",
    "auto": true,
@@ -1261,7 +1261,7 @@
   "crf-bulk-personal-care": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys \u2013 personal care",
+   "title": "Bulk buys – personal care",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-personal-care",
    "status": "published",
    "auto": true,
@@ -1288,7 +1288,7 @@
   "crf-bulk-baby-care": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys \u2013 baby care",
+   "title": "Bulk buys – baby care",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-baby-care",
    "status": "published",
    "auto": true,
@@ -1315,7 +1315,7 @@
   "crf-bulk-bio-organic": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Bulk buys \u2013 bio & organic",
+   "title": "Bulk buys – bio & organic",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-bio-organic",
    "status": "published",
    "auto": true,
@@ -2208,7 +2208,7 @@
   "o032": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Swiss Roll Pastry (5\u20136 persons)",
+   "title": "Swiss Roll Pastry (5–6 persons)",
    "brand": "",
    "cat": "fresh",
    "was": 10.99,
@@ -2235,7 +2235,7 @@
   "o033": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Carrefour Black Forest Cake (6\u20138 persons)",
+   "title": "Carrefour Black Forest Cake (6–8 persons)",
    "brand": "Carrefour",
    "cat": "fresh",
    "was": 38.59,
@@ -5824,7 +5824,7 @@
   "l075": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Ikon 70 inches 4K Google Smart LED TV,\u00a0IK-GTV70",
+   "title": "Ikon 70 inches 4K Google Smart LED TV, IK-GTV70",
    "brand": "Ikon",
    "cat": "elec",
    "was": 2499,
@@ -5944,7 +5944,7 @@
   "l079": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Sony Bravia 2 \u2161 75 inches 4K Smart LED TV (2025), K-75S20",
+   "title": "Sony Bravia 2 Ⅱ 75 inches 4K Smart LED TV (2025), K-75S20",
    "brand": "Sony",
    "cat": "elec",
    "was": 4099,
@@ -8528,10 +8528,10 @@
    "title": "Chicken Cubes Marinated Greek",
    "brand": "Chicken",
    "cat": "fresh",
-   "was": 15,
+   "was": 12.5,
    "now": 10,
    "unit": "",
-   "promo": "33% OFF",
+   "promo": "20% OFF",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "emirates": [
@@ -8591,7 +8591,7 @@
    "unit": "",
    "promo": "8% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -8607,7 +8607,8 @@
    "createdAt": 1796252713718,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a1c97rl": {
    "flyerId": "crf-tv",
@@ -9103,7 +9104,7 @@
   "a189bsrm": {
    "flyerId": "crf-tv",
    "storeId": "carrefour",
-   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 \u2013 QA85LS03FWUXZN",
+   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 – QA85LS03FWUXZN",
    "brand": "SAMSUNG",
    "cat": "elec",
    "was": 12999,
@@ -9856,7 +9857,7 @@
   "aybu1a0": {
    "flyerId": "crf-outdoor",
    "storeId": "carrefour",
-   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink \u200e137x142x97cm",
+   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink ‎137x142x97cm",
    "brand": "Intex",
    "cat": "kids",
    "was": 97.99,
@@ -10125,7 +10126,7 @@
    "unit": "460 ml",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-02",
+   "end": "2026-12-06",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -10140,7 +10141,10 @@
    "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/25/64444/33a1df78-f6d4-4b7d-ab09-fc71291381a5_size1920x1799_cropCenter.jpg",
    "auto": true,
    "createdAt": 1796258677532,
-   "gone": true
+   "gone": false,
+   "bb": "",
+   "per": "",
+   "deal": ""
   },
   "am4kr5e": {
    "flyerId": "dh-sale",
@@ -10483,7 +10487,7 @@
    "unit": "",
    "promo": "30% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -10500,12 +10504,13 @@
    "createdAt": 1796259047005,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "amqwqu5": {
    "flyerId": "dh-sale",
    "storeId": "danube-home",
-   "title": "Zirco Chest of\u00a04 Drawers -\u00a0Brown Oak",
+   "title": "Zirco Chest of 4 Drawers - Brown Oak",
    "brand": "Zirco",
    "cat": "home",
    "was": 535,
@@ -10655,7 +10660,7 @@
   "af8gvew": {
    "flyerId": "dh-sale",
    "storeId": "danube-home",
-   "title": "Dalton\u00a0Console Table With \u00a0 Mirror- Silver / Glass",
+   "title": "Dalton Console Table With   Mirror- Silver / Glass",
    "brand": "Dalton",
    "cat": "home",
    "was": 1285,
@@ -10693,7 +10698,7 @@
    "unit": "",
    "promo": "20% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -10710,7 +10715,8 @@
    "createdAt": 1796259047005,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a14e2lx3": {
    "flyerId": "dh-sale",
@@ -10955,7 +10961,7 @@
   "alih89p": {
    "flyerId": "lp-dotd",
    "storeId": "life-pharmacy",
-   "title": "Bioderma Atoderm Cream Ultra \u2013 Intensive Moisturizer for Very Dry, Sensitive & Irritated Skin, 500ml",
+   "title": "Bioderma Atoderm Cream Ultra – Intensive Moisturizer for Very Dry, Sensitive & Irritated Skin, 500ml",
    "brand": "Bioderma",
    "cat": "beau",
    "was": 156.45,
@@ -11075,7 +11081,7 @@
   "agclx6l": {
    "flyerId": "lp-dotd",
    "storeId": "life-pharmacy",
-   "title": "Sunshine Nutrition Derma Glow \u2013 1000mg L-Glutathione Skin Brightening & Antioxidant Support, 60 Veg Capsules",
+   "title": "Sunshine Nutrition Derma Glow – 1000mg L-Glutathione Skin Brightening & Antioxidant Support, 60 Veg Capsules",
    "brand": "Sunshine",
    "cat": "beau",
    "was": 366.45,
@@ -11225,7 +11231,7 @@
   "a3mx9ed": {
    "flyerId": "lp-nd",
    "storeId": "life-pharmacy",
-   "title": "Axis-Y Dark Spot Correcting Glow Serum \u2013 Fade Hyperpigmentation, Brighten Skin & Boost Radiance 50ml",
+   "title": "Axis-Y Dark Spot Correcting Glow Serum – Fade Hyperpigmentation, Brighten Skin & Boost Radiance 50ml",
    "brand": "Axis-Y",
    "cat": "beau",
    "was": 99.75,
@@ -15093,7 +15099,7 @@
   "a1rynlc0": {
    "flyerId": "tmn-beauty",
    "storeId": "throwmenot",
-   "title": "The Merchant of Venice Flamant Rose Eau de Parfum Concentr\u00e9e 100 ml (no box)",
+   "title": "The Merchant of Venice Flamant Rose Eau de Parfum Concentrée 100 ml (no box)",
    "brand": "The",
    "cat": "beau",
    "was": 1323,
@@ -15153,7 +15159,7 @@
   "aa6phh8": {
    "flyerId": "tmn-beauty",
    "storeId": "throwmenot",
-   "title": "Givenchy Ange ou D\u00e9mon Eau de Parfum 100 ml",
+   "title": "Givenchy Ange ou Démon Eau de Parfum 100 ml",
    "brand": "Givenchy",
    "cat": "beau",
    "was": 721,
@@ -18929,6 +18935,36 @@
    "img": "",
    "auto": true,
    "createdAt": 1796261653309
+  },
+  "abc9nw8": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Dario Office Table-Natural Oak/White",
+   "brand": "Dario",
+   "cat": "home",
+   "was": 449,
+   "now": 225,
+   "unit": "",
+   "promo": "50% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/dario-office-table-natural-oak-white-812800600101",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796272924577
   }
  },
  "coupons": {
@@ -19001,7 +19037,7 @@
  "sources": {
   "lulu-tv": {
    "storeId": "lulu",
-   "title": "TV deals \u2013 sorted by discount",
+   "title": "TV deals – sorted by discount",
    "url": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "cat": "elec",
    "campaign": "national-day",
@@ -19040,7 +19076,7 @@
   },
   "crf-fresh": {
    "storeId": "carrefour",
-   "title": "Fresh Savers \u2013 fruit & vegetables",
+   "title": "Fresh Savers – fruit & vegetables",
    "url": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "cat": "fresh",
    "campaign": "",
@@ -19049,7 +19085,7 @@
   },
   "crf-produce": {
    "storeId": "carrefour",
-   "title": "Fruits & Vegetables \u2013 today's deals",
+   "title": "Fruits & Vegetables – today's deals",
    "url": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "cat": "fresh",
    "campaign": "",
@@ -19230,7 +19266,7 @@
   },
   "crf-bulk-household-essentials": {
    "storeId": "carrefour",
-   "title": "Bulk buys \u2013 household essentials",
+   "title": "Bulk buys – household essentials",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-household-essentials",
    "cat": "house",
    "campaign": "",
@@ -19240,7 +19276,7 @@
   },
   "crf-bulk-personal-care": {
    "storeId": "carrefour",
-   "title": "Bulk buys \u2013 personal care",
+   "title": "Bulk buys – personal care",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-personal-care",
    "cat": "beau",
    "campaign": "",
@@ -19250,7 +19286,7 @@
   },
   "crf-bulk-baby-care": {
    "storeId": "carrefour",
-   "title": "Bulk buys \u2013 baby care",
+   "title": "Bulk buys – baby care",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-baby-care",
    "cat": "baby",
    "campaign": "",
@@ -19260,7 +19296,7 @@
   },
   "crf-bulk-bio-organic": {
    "storeId": "carrefour",
-   "title": "Bulk buys \u2013 bio & organic",
+   "title": "Bulk buys – bio & organic",
    "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-bio-organic",
    "cat": "groc",
    "campaign": "",
@@ -19271,11 +19307,11 @@
  },
  "meta": {
   "updated": "2026-12-03",
-  "ranAt": "2026-12-03T01:34:13.310Z",
+  "ranAt": "2026-12-03T04:51:25.295Z",
   "runs": [
    {
     "id": "lulu-tv",
-    "title": "TV deals \u2013 sorted by discount",
+    "title": "TV deals – sorted by discount",
     "ok": true,
     "found": 50,
     "added": 0,
@@ -19297,11 +19333,11 @@
     "id": "lulu-groc",
     "title": "Grocery, fresh & household savers",
     "ok": true,
-    "found": 38,
+    "found": 39,
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 1
+    "gone": 0
    },
    {
     "id": "lulu-home",
@@ -19315,7 +19351,7 @@
    },
    {
     "id": "crf-fresh",
-    "title": "Fresh Savers \u2013 fruit & vegetables",
+    "title": "Fresh Savers – fruit & vegetables",
     "ok": true,
     "found": 26,
     "added": 0,
@@ -19325,7 +19361,7 @@
    },
    {
     "id": "crf-produce",
-    "title": "Fruits & Vegetables \u2013 today's deals",
+    "title": "Fruits & Vegetables – today's deals",
     "ok": true,
     "found": 12,
     "added": 0,
@@ -19337,11 +19373,11 @@
     "id": "crf-bakery",
     "title": "Bakery, meat & fresh food deals",
     "ok": true,
-    "found": 13,
+    "found": 12,
     "added": 0,
-    "changed": 0,
+    "changed": 1,
     "drops": 0,
-    "gone": 0
+    "gone": 1
    },
    {
     "id": "crf-tv",
@@ -19351,7 +19387,7 @@
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 1
+    "gone": 0
    },
    {
     "id": "crf-stat",
@@ -19368,7 +19404,7 @@
     "title": "Outdoor & pool toys deals",
     "ok": true,
     "found": 7,
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19387,11 +19423,11 @@
     "id": "dh-sale",
     "title": "Danube Home sale",
     "ok": true,
-    "found": 24,
-    "added": 0,
+    "found": 23,
+    "added": 1,
     "changed": 0,
     "drops": 0,
-    "gone": 0
+    "gone": 2
    },
    {
     "id": "lp-dotd",
@@ -19408,10 +19444,10 @@
     "title": "Eid Al Etihad deals",
     "ok": true,
     "found": 6,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 1
+    "gone": 0
    },
    {
     "id": "jb-friday",
@@ -19437,8 +19473,8 @@
     "id": "tmn-food-and-snacks",
     "title": "Near-expiry food & snacks",
     "ok": true,
-    "found": 32,
-    "added": 32,
+    "found": 29,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19447,8 +19483,8 @@
     "id": "tmn-pantry",
     "title": "Near-expiry pantry",
     "ok": true,
-    "found": 32,
-    "added": 30,
+    "found": 29,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19457,8 +19493,8 @@
     "id": "tmn-drinks",
     "title": "Near-expiry drinks",
     "ok": true,
-    "found": 32,
-    "added": 32,
+    "found": 31,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19468,7 +19504,7 @@
     "title": "Near-expiry beauty",
     "ok": true,
     "found": 32,
-    "added": 32,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19478,7 +19514,7 @@
     "title": "Near-expiry cleaning & home",
     "ok": true,
     "found": 32,
-    "added": 32,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19487,8 +19523,8 @@
     "id": "tmn-health-and-wellness",
     "title": "Near-expiry health & wellness",
     "ok": true,
-    "found": 32,
-    "added": 26,
+    "found": 20,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -19498,47 +19534,47 @@
     "title": "Near-expiry baby products",
     "ok": true,
     "found": 32,
-    "added": 32,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
     "id": "crf-bulk-household-essentials",
-    "title": "Bulk buys \u2013 household essentials",
+    "title": "Bulk buys – household essentials",
     "ok": true,
     "found": 6,
-    "added": 6,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
     "id": "crf-bulk-personal-care",
-    "title": "Bulk buys \u2013 personal care",
+    "title": "Bulk buys – personal care",
     "ok": true,
     "found": 4,
-    "added": 4,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
     "id": "crf-bulk-baby-care",
-    "title": "Bulk buys \u2013 baby care",
+    "title": "Bulk buys – baby care",
     "ok": true,
     "found": 10,
-    "added": 10,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
     "id": "crf-bulk-bio-organic",
-    "title": "Bulk buys \u2013 bio & organic",
+    "title": "Bulk buys – bio & organic",
     "ok": true,
     "found": 4,
-    "added": 4,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
