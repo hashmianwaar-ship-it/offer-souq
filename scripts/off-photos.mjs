@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 const FILE = new URL('../data.json', import.meta.url);
 const D = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-const MAX = Number(process.env.OFF_MAX || 55);
+const MAX = Number(process.env.OFF_MAX || 45);
 const UA = 'OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
 const T = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
 const FOOD = new Set(['groc', 'bev', 'baby']);
@@ -25,7 +25,12 @@ function score(title, brand, p) {
 async function lookup(title, brand) {
   const q = query(title); if (q.split(' ').length < 2) return { miss: true, at: T };
   const u = 'https://world.openfoodfacts.org/cgi/search.pl?' + new URLSearchParams({ search_terms: q, search_simple: '1', action: 'process', json: '1', page_size: '8', fields: 'code,product_name,brands,image_front_url,image_front_small_url' });
-  const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+  let r;
+  for (let a = 0; a < 3; a++) { // back off and retry when the shared search service is busy
+    r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+    if (r.status !== 503 && r.status !== 429) break;
+    await new Promise((ok) => setTimeout(ok, 30000 * (a + 1)));
+  }
   if (r.status === 503 || r.status === 429) throw new Error('rate limited');
   const j = await r.json();
   let best = null, bs = 0;
@@ -45,7 +50,7 @@ for (const [key, o] of todo) {
   if (n >= MAX) break;
   try { const res = await lookup(o.title, o.brand || ''); cache[key] = res; n++; if (!res.miss) hit++; }
   catch (e) { console.log('stop:', e.message); break; }
-  await new Promise((r) => setTimeout(r, 6500));
+  await new Promise((r) => setTimeout(r, 8000));
 }
 // apply cache to offers
 let applied = 0;
