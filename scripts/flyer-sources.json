@@ -76,5 +76,32 @@
   "emirates": [
    "Dubai"
   ]
+ },
+ {
+  "id": "nesto-national-day",
+  "store": "nesto",
+  "title": "55th UAE National Day",
+  "page": "https://nestooffers.com/offer-details?store_id=16&offer=46468&pdf=46457&page=1",
+  "pdfs": [
+   "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-01",
+  "end": "2026-12-06",
+  "emirates": [
+   "Sharjah"
+  ]
+ },
+ {
+  "id": "nesto-camp-vibe",
+  "store": "nesto",
+  "title": "Camp Vibe offers",
+  "page": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
+  "pdfs": [
+   "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-11-20",
+  "end": "2026-12-06"
  }
 ]

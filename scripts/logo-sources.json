@@ -1,0 +1,3 @@
+{ "note": "Pin a store's website or exact logo URL when the automatic pick is wrong.",
+  "sites": { "kmtrading": "https://www.kmtrading.ae/", "abudhabicoop": "https://www.adcoops.com/", "ajmancoop": "https://ajmancoop.ae/", "aswaaq": "https://aswaaq.ae/", "grand": "https://www.grandhyper.com/", "nesto": "https://nestooffers.com/" },
+  "logos": { "nesto": "https://nestooffers.com/images/nesto-logo.png" } }
