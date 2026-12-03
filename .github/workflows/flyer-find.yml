@@ -1,0 +1,28 @@
+name: Find store flyers
+# Manual helper: fetches the given store pages directly (plain HTTP) and lists flyer PDFs / images they link to. Saves to the probe branch.
+on:
+  workflow_dispatch:
+    inputs:
+      urls: { description: 'Space-separated URLs', required: true }
+permissions: { contents: write }
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Fetch
+        env: { URLS: '${{ inputs.urls }}' }
+        run: |
+          mkdir out; i=0; UA='Mozilla/5.0 (compatible; OfferSouqBot/0.1; +https://hashmianwaar-ship-it.github.io/offer-souq/)'
+          for u in $URLS; do
+            i=$((i+1)); host=$(echo "$u" | awk -F/ '{print $3}')
+            [ -f "out/robots-$host.txt" ] || curl -sL --max-time 30 -A "$UA" "https://$host/robots.txt" -o "out/robots-$host.txt" || true
+            code=$(curl -sL --max-time 45 -A "$UA" -w '%{http_code}' "$u" -o "out/$i-$host.html" || echo ERR)
+            n=$(grep -oiE '(https?:)?//[^"'"'"' )>]+\.(pdf|jpe?g|png|webp)(\?[^"'"'"' )>]*)?|href="[^"]*(flyer|leaflet|catalog|promotion|offer)[^"]*"' "out/$i-$host.html" 2>/dev/null | sort -u | tee "out/$i-links.txt" | wc -l)
+            echo "$i $code $u $(wc -c < out/$i-$host.html 2>/dev/null) bytes $n links" | tee -a out/index.txt
+          done
+      - name: Save to the probe branch
+        run: |
+          cd out && git init -q -b probe && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "find ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe
