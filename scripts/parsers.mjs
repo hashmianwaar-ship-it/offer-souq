@@ -101,8 +101,40 @@ function parseJumbo(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : 'listing');
+// ThrowMeNot (near-expiry marketplace): "[Name](…/products/…)Best before**29 Jan 2027…**", then "AED now" and "~Was AED was~".
+const MON = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
+function parseTmn(md) {
+  const re = /\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/throwmenot\.ae\/products\/[^)\s]+)\)(?:Best before\*\*(\d{2} [A-Za-z]{3} \d{4}|6\+ months))?/g;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2], bb: m[3] || '' });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /AED\s*([\d,]+\.\d{2})/.exec(seg), b = /~Was AED\s*([\d,]+\.\d{2})~/.exec(seg); if (!a) return;
+    let bb = h.bb; const d = /^(\d{2}) ([A-Za-z]{3}) (\d{4})$/.exec(bb); if (d && MON[d[2].toLowerCase()]) bb = `${d[3]}-${MON[d[2].toLowerCase()]}-${d[1]}`;
+    const prev = out.get(h.url), now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
+    const before = md.slice(Math.max(0, h.i - 700), h.i), img = (/\]\((https:\/\/throwmenot\.ae\/_next\/image\?url=[^)\s]+)\)/.exec(before.split('[![').pop() ? '[![' + before.split('[![').pop() : '') || [])[1] || '';
+    if (!prev || (!prev.bb && bb)) out.set(h.url, { title: h.title, url: h.url, now, was, bb: bb || (prev && prev.bb) || '', img });
+  });
+  return [...out.values()];
+}
+// Carrefour "Bulk buys" pages (unrendered): "% OFF" label, then "[Name](…/p/…)", "AED23.79", "AED 37.98 per Liter…".
+function parseCrfBulk(md) {
+  const re = /^\[([^\]\n!][^\]\n]{1,200})\]\((https:\/\/www\.carrefouruae\.com\/[^)\s]+?\/p\/\d+)[^)\s]*\)\s*$/gm;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /^\s*AED\s?([\d,]+\.\d{2})\s*$/m.exec(seg); if (!a) return;
+    const per = /^\s*(AED [\d,.]+ per (?:Liter|Kilo|Piece|Meter|Unit))/m.exec(seg);
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i), cut = before.lastIndexOf('SLA_clock'), region = cut >= 0 ? before.slice(cut) : before;
+    const p = [...region.matchAll(/^\s*(\d{1,2})% OFF\s*$/gm)].pop();
+    out.set(h.url, { title: h.title, url: h.url, now: n2(a[1]), was: null, pct: p ? Number(p[1]) : 0, per: per ? per[1] : '' });
+  });
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -129,4 +161,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };

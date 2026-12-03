@@ -554,6 +554,34 @@
     }
    ],
    "createdAt": 1796257204891
+  },
+  "throwmenot": {
+   "name": "ThrowMeNot",
+   "cat": "groc",
+   "type": "other",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://throwmenot.ae",
+   "notes": "Near-expiry marketplace in Dubai, partner of the Ne'ma national food loss and waste initiative. Prices and best-before dates read from throwmenot.ae collection pages.",
+   "channels": [
+    {
+     "id": "tmn-web",
+     "type": "website",
+     "url": "https://throwmenot.ae",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [],
+   "createdAt": 1796260443296
   }
  },
  "flyers": {
@@ -11114,6 +11142,123 @@
    "parser": "jumbo",
    "on": true,
    "wait": 8000
+  },
+  "tmn-food-and-snacks": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry food & snacks",
+   "url": "https://throwmenot.ae/collections/food-and-snacks",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-pantry": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry pantry",
+   "url": "https://throwmenot.ae/collections/pantry",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-drinks": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry drinks",
+   "url": "https://throwmenot.ae/collections/drinks",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-beauty": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry beauty",
+   "url": "https://throwmenot.ae/collections/beauty",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-cleaning-and-home": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry cleaning & home",
+   "url": "https://throwmenot.ae/collections/cleaning-and-home",
+   "cat": "house",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-health-and-wellness": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry health & wellness",
+   "url": "https://throwmenot.ae/collections/health-and-wellness",
+   "cat": "health",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "tmn-baby-products": {
+   "storeId": "throwmenot",
+   "title": "Near-expiry baby products",
+   "url": "https://throwmenot.ae/collections/baby-products",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "tmn",
+   "deal": "expiry",
+   "on": true,
+   "wait": 8000
+  },
+  "crf-bulk-household-essentials": {
+   "storeId": "carrefour",
+   "title": "Bulk buys \u2013 household essentials",
+   "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-household-essentials",
+   "cat": "house",
+   "campaign": "",
+   "parser": "crfbulk",
+   "deal": "bulk",
+   "on": true
+  },
+  "crf-bulk-personal-care": {
+   "storeId": "carrefour",
+   "title": "Bulk buys \u2013 personal care",
+   "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-personal-care",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "crfbulk",
+   "deal": "bulk",
+   "on": true
+  },
+  "crf-bulk-baby-care": {
+   "storeId": "carrefour",
+   "title": "Bulk buys \u2013 baby care",
+   "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-baby-care",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "crfbulk",
+   "deal": "bulk",
+   "on": true
+  },
+  "crf-bulk-bio-organic": {
+   "storeId": "carrefour",
+   "title": "Bulk buys \u2013 bio & organic",
+   "url": "https://www.carrefouruae.com/mafuae/en/c/bulk-buys-bio-organic",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "crfbulk",
+   "deal": "bulk",
+   "on": true
   }
  },
  "meta": {

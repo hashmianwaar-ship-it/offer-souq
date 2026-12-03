@@ -33,6 +33,7 @@ async function allowed(url) {
   return robotsAllows(robots[u.host], u.pathname + u.search);
 }
 
+const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`);
 const results = [];
 for (const [id, src] of Object.entries(D.sources || {})) {
   if (src.on === false) continue;
@@ -43,7 +44,7 @@ for (const [id, src] of Object.entries(D.sources || {})) {
     const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
     const all = P.fn(await fetchPage(src.url, P.fmt, src.wait));
     if (!all.length) throw new Error('no products found (layout may have changed)');
-    const items = all.filter((x) => x.was && x.was > x.now).slice(0, 120);
+    const items = all.filter((x) => (x.was && x.was > x.now) || x.pct > 0).slice(0, 120);
     if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
     const mine = Object.entries(D.offers).filter(([, o]) => o.flyerId === id);
     const byUrl = new Map(Object.entries(D.offers).filter(([, o]) => o.url && o.storeId === src.storeId).map(([k, o]) => [o.url, k]));
@@ -55,10 +56,11 @@ for (const [id, src] of Object.entries(D.sources || {})) {
         if (o.now !== it.now || (o.was || null) !== it.was) { changed++; if (o.now && it.now < o.now) { o.prev = o.now; o.dropAt = T; drops++; } o.now = it.now; o.was = it.was; }
         if (o.gone) { o.gone = false; o.start = T; }
         if (it.img) o.img = it.img;
-        o.flyerId = id; o.auto = true; o.end = end; o.promo = `${Math.round((1 - it.now / it.was) * 100)}% OFF`;
+        o.bb = it.bb || ''; o.per = it.per || ''; o.deal = src.deal || '';
+        o.flyerId = id; o.auto = true; o.end = end; o.promo = promoOf(it);
       } else {
         k = hashId(id + '|' + (it.url || it.title)); seen.add(k); added++;
-        D.offers[k] = { flyerId: id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: `${Math.round((1 - it.now / it.was) * 100)}% OFF`, start: T, end, emirates: st.emirates, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() };
+        D.offers[k] = { flyerId: id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: promoOf(it), deal: src.deal || '', bb: it.bb || '', per: it.per || '', start: T, end, emirates: st.emirates, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() };
       }
     }
     for (const [k, o] of mine) if (!seen.has(k) && !o.gone && o.end >= T) { o.gone = true; o.end = addDays(T, -1); gone++; }

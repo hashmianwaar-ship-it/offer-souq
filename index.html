@@ -436,6 +436,9 @@ body.con .hbar{grid-template-columns:auto 1fr}
 }
 @media(max-width:400px){.mrow:nth-child(4){display:none}}
 .card .onl{display:block;margin-top:6px;font-size:11.5px;color:#5b6170}
+.card .bbx,.card .bulkx{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:5px}
+.card .bbx{background:#fff4e0;color:#8a4b00}
+.card .bulkx{background:#e8f1ff;color:#1d4ed8}
 </style>
 </head>
 <body>
@@ -493,6 +496,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    bulk_deals: 'Bulk deals', near_expiry: 'Near expiry', bulk_sub: '{n} multi-packs and bulk buys on offer', expiry_sub: '{n} short-dated items at a discount', expiry_note: 'Sold before their best-before date at a lower price. Check the date fits how soon you will use it.', best_before: 'Best before {d}', bb_label: 'Best before', unit_price: 'Unit price', bulk_tag: 'Bulk / multi-pack',
     online_uae: 'Online price · UAE-wide', online_note: "Online price from the store's website, valid across the UAE. In-store prices can differ.", br_in: 'Branches in {e}', br_all: 'Branches', br_none: 'No {s} branches listed in {e} yet.', br_find: 'Find all {s} branches', br_count: '{n} listed',
     orig_flyer: 'View original flyer', view_on_store: 'See these deals on {s}',
     p_footer: "Are you a store? Upload your flyers", p_title: "Store portal", p_sub: "Upload your flyers and offers. Our team checks them and publishes them for shoppers across the UAE, free during the pilot.", p_signin: "Open this page in Claude and sign in to use the store portal.", p_access: "Your account can view but not upload. Ask Offer Souq to give you store (Contributor) access.", p_store: "Your store", p_linked: "Linked to {s} in the app.", p_name: "Store name", p_type: "Store type", p_web: "Website", p_phone: "Contact phone", p_emirates: "Emirates you have branches in", p_consent: "By uploading, you confirm you may share these flyers and allow Offer Souq to show them and their offers in the app.", p_save: "Save store details", p_create: "Create store profile", p_page: "Page {n}", p_found: "{n} offers found. Remove any that are wrong.", p_none_found: "No offers were found. You can still send the flyer; our team will add them.", p_upload: "Upload a flyer", p_ftitle: "Flyer title", p_ftitle_ph: "e.g. Weekend Savers", p_from: "Valid from", p_until: "Valid until", p_files: "Choose a PDF or page images (up to 12 pages), or drop them here", p_read: "Read offers with AI", p_send: "Send for review", p_no_ai: "AI reading is not available for your account. Send the flyer and our team will read it.", p_yours: "Your flyers", p_untitled: "Untitled flyer", p_pages: "{n} pages", p_none_yet: "Nothing sent yet.", p_st_changes: "Needs changes", p_st_live: "Live", p_st_ended: "Ended", p_st_review: "In review", p_st_waiting: "Waiting for review", p_rendering: "Preparing page {i} of {n}", p_bad_file: "That file could not be read. Try page images (JPG or PNG).", p_saved: "Store details saved", p_dates: "The end date is before the start date.", p_uploading: "Uploading page {i} of {n}", p_sent: "Sent. We will review it shortly.", p_ai_busy: "The AI is busy or your usage limit is reached. Send the flyer anyway; our team will read it.", p_ai_fail: "The AI could not read these pages. Send the flyer anyway; our team will read it.", p_preparing: "Preparing pages", p_reading: "AI is reading the pages", price_drop: "Price drop", n_drop: "Price drop: {item} is now AED {now} (was AED {prev})", n_drop_watch: "“{w}”: {item} dropped to AED {now}",
@@ -518,6 +522,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    bulk_deals: 'عروض الجملة', near_expiry: 'قريبة الانتهاء', bulk_sub: '{n} عبوات متعددة وعروض شراء بالجملة', expiry_sub: '{n} منتجات قريبة الانتهاء بسعر مخفض', expiry_note: 'تُباع قبل تاريخ "يفضل استخدامه قبل" بسعر أقل. تأكد أن التاريخ يناسب موعد استخدامك.', best_before: 'يفضل قبل {d}', bb_label: 'يفضل استخدامه قبل', unit_price: 'سعر الوحدة', bulk_tag: 'جملة / عبوة متعددة',
     online_uae: 'سعر أونلاين · كل الإمارات', online_note: 'سعر أونلاين من موقع المتجر، صالح في جميع أنحاء الإمارات. قد تختلف الأسعار في الفروع.', br_in: 'الفروع في {e}', br_all: 'الفروع', br_none: 'لا توجد فروع مدرجة لـ {s} في {e} بعد.', br_find: 'جميع فروع {s}', br_count: '{n} مدرجة',
     orig_flyer: 'عرض النشرة الأصلية', view_on_store: 'شاهد هذه العروض على موقع {s}',
     p_footer: "هل أنت متجر؟ ارفع نشراتك", p_title: "بوابة المتاجر", p_sub: "ارفع نشراتك وعروضك. يراجعها فريقنا وينشرها للمتسوقين في جميع أنحاء الإمارات، مجانًا خلال المرحلة التجريبية.", p_signin: "افتح هذه الصفحة في Claude وسجّل الدخول لاستخدام بوابة المتاجر.", p_access: "يمكن لحسابك المشاهدة فقط. اطلب من Offer Souq منحك صلاحية المتجر (مساهم).", p_store: "متجرك", p_linked: "مرتبط بـ {s} في التطبيق.", p_name: "اسم المتجر", p_type: "نوع المتجر", p_web: "الموقع الإلكتروني", p_phone: "هاتف التواصل", p_emirates: "الإمارات التي لديك فروع فيها", p_consent: "برفعك النشرات تؤكد أنه يحق لك مشاركتها وتسمح لـ Offer Souq بعرضها وعروضها في التطبيق.", p_save: "حفظ بيانات المتجر", p_create: "إنشاء ملف المتجر", p_page: "الصفحة {n}", p_found: "تم العثور على {n} عرضًا. احذف أي عرض غير صحيح.", p_none_found: "لم يتم العثور على عروض. يمكنك إرسال النشرة وسيضيفها فريقنا.", p_upload: "رفع نشرة", p_ftitle: "عنوان النشرة", p_ftitle_ph: "مثال: عروض نهاية الأسبوع", p_from: "صالحة من", p_until: "صالحة حتى", p_files: "اختر ملف PDF أو صور الصفحات (حتى 12 صفحة)، أو اسحبها إلى هنا", p_read: "قراءة العروض بالذكاء الاصطناعي", p_send: "إرسال للمراجعة", p_no_ai: "القراءة بالذكاء الاصطناعي غير متاحة لحسابك. أرسل النشرة وسيقرؤها فريقنا.", p_yours: "نشراتك", p_untitled: "نشرة بدون عنوان", p_pages: "{n} صفحات", p_none_yet: "لم يتم إرسال شيء بعد.", p_st_changes: "تحتاج تعديلات", p_st_live: "منشورة", p_st_ended: "انتهت", p_st_review: "قيد المراجعة", p_st_waiting: "بانتظار المراجعة", p_rendering: "تجهيز الصفحة {i} من {n}", p_bad_file: "تعذّرت قراءة الملف. جرّب صور الصفحات (JPG أو PNG).", p_saved: "تم حفظ بيانات المتجر", p_dates: "تاريخ الانتهاء قبل تاريخ البدء.", p_uploading: "رفع الصفحة {i} من {n}", p_sent: "تم الإرسال. سنراجعها قريبًا.", p_ai_busy: "الذكاء الاصطناعي مشغول أو تم بلوغ حد الاستخدام. أرسل النشرة وسيقرؤها فريقنا.", p_ai_fail: "تعذّر على الذكاء الاصطناعي قراءة الصفحات. أرسل النشرة وسيقرؤها فريقنا.", p_preparing: "تجهيز الصفحات", p_reading: "الذكاء الاصطناعي يقرأ الصفحات", price_drop: "انخفض السعر", n_drop: "انخفاض السعر: {item} أصبح {now} درهم (كان {prev} درهم)", n_drop_watch: "«{w}»: انخفض سعر {item} إلى {now} درهم",
@@ -669,6 +674,11 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(
 const okId = (s) => /^[A-Za-z0-9_-]{1,64}$/.test(s || '');
 const pct = (o) => (o.was && o.now && o.was > o.now ? Math.round((1 - o.now / o.was) * 100) : 0);
 const initials = (n) => esc(String(n || '?').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
+// Bulk / multi-pack deals and near-expiry (short-dated) deals.
+const PACK_RE = /\bpack of \d+|\b\d+\s*x\s*\d|\bvalue pack|\bbulk\b|\b\d+\s*(?:rolls|pcs|pieces|bags)\b|\bpack of\b|\bmulti-?pack\b|\bcombo\b/i;
+const isBulk = (o) => o.deal === 'bulk' || PACK_RE.test(o.title || '') || /^\d+\s*x/i.test(o.unit || '');
+const isExpiry = (o) => o.deal === 'expiry' || !!o.bb;
+const bbTxt = (o) => (/^\d{4}-\d{2}-\d{2}$/.test(o.bb || '') ? new Date(o.bb + 'T00:00:00').toLocaleDateString(LANG === 'en' || LANG === 'fil' ? 'en-GB' : LANG, { day: 'numeric', month: 'short', year: 'numeric' }) : String(o.bb || ''));
 const catKey = (k) => (CATKEYS.includes(k) ? k : 'groc');
 const icon = (c) => `<svg aria-hidden="true"><use href="#i-${catKey(c)}"/></svg>`;
 
@@ -812,7 +822,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'deals', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
+const SHOP_ROUTES = ['home', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1108,6 +1118,7 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
     monitor(t) { return ground(50, 88, 30) + `<rect x="10" y="14" width="80" height="48" rx="3" fill="url(#a-metal)"/><rect x="12.5" y="16.5" width="75" height="43" rx="1.5" fill="${/gaming|ultragear|odyssey|rog/i.test(t) ? 'url(#a-scr2)' : 'url(#a-scr)'}"/><path d="M12.5 59.5 L44 16.5 H58 L26 59.5Z" fill="#fff" opacity=".12" class="shine"/><path d="M44 62 L40 80 H60 L56 62Z" fill="#2a2a31"/><ellipse cx="50" cy="82" rx="18" ry="3.5" fill="#2a2a31"/>`; },
     serum(t) { const c = /niacinamide|ordinary/i.test(t) ? '#f4f1ea' : /vitamin c|glow|bright/i.test(t) ? '#f6b26b' : /mask|collagen/i.test(t) ? '#f7a1c4' : '#b9d7e8'; return ground(50, 90, 24) + `<path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="${c}"/><path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="url(#a-glass)"/><path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="url(#a-side)"/><rect x="42" y="28" width="16" height="13" rx="2" fill="#2b2b33"/><rect x="46" y="12" width="8" height="17" rx="4" fill="#3a3b42"/>` + label(39, 56, 22, 18, '#fff', '#d6d9df'); },
     pills(t) { const c = /omega|fish/i.test(t) ? '#f6c945' : /ensure|powder|protein|whey/i.test(t) ? '#3b82f6' : '#e9eaee'; if (/softgel|omega|fish oil|capsule/i.test(t)) return ground(50, 90, 32) + multi(`<path d="M28 34 H64 V82 Q64 88 58 88 H34 Q28 88 28 82Z" fill="#fff"/><path d="M28 34 H64 V82 Q64 88 58 88 H34 Q28 88 28 82Z" fill="url(#a-side)"/><rect x="26" y="24" width="40" height="11" rx="3" fill="${shade(c, .85)}"/>` + label(31, 50, 30, 22, c, '#fff'), 1) + `<g>${egg(76, 70, 7, 4, '#f6c945')}${egg(82, 80, 7, 4, '#eab308')}</g>`; return ground(50, 90, 30) + `<path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="${c}"/><path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="url(#a-gl)"/><path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="url(#a-side)"/><rect x="22" y="22" width="56" height="12" rx="3" fill="#f4f4f6"/>` + label(32, 50, 36, 24, '#fff', shade(c, 1.2)); },
+    chocolate(t) { const c = /pistachio|kunafa|dubai/i.test(t) ? '#4d7c0f' : /white/i.test(t) ? '#f4efe6' : /dark/i.test(t) ? '#2b1a12' : /strawberry|pink/i.test(t) ? '#ec4899' : '#7c2d12'; const one = `<g transform="rotate(-12 50 56)"><rect x="18" y="34" width="64" height="40" rx="3" fill="#5a3320"/>` + [0, 1, 2, 3].map((i) => `<rect x="${21 + i * 15}" y="37" width="13" height="16" rx="1.5" fill="#6b3d22"/><rect x="${21 + i * 15}" y="55" width="13" height="16" rx="1.5" fill="#6b3d22"/>`).join('') + `<path d="M50 30 H86 V78 H50 L56 70 L50 62 L56 54 L50 46 L56 38Z" fill="${c}"/><path d="M50 30 H86 V78 H50 L56 70 L50 62 L56 54 L50 46 L56 38Z" fill="url(#a-gl)"/>` + label(60, 46, 22, 16, '#fff', shade(c, 1.4)) + `</g>`; return ground(50, 88, 36) + multi(one, packOf(t)); },
     basket() { return ground(50, 88, 38) + `<path d="M14 48 H86 L78 84 H22Z" fill="#c98a3f"/><path d="M14 48 H86 L78 84 H22Z" fill="url(#a-sh)"/><path d="M20 58 H80 M22 68 H78 M24 78 H76" stroke="#a66b2a" stroke-width="2"/><path d="M28 48 Q50 10 72 48" stroke="#a66b2a" stroke-width="4" fill="none"/>${ball(38, 44, 9, '#e53935')}${ball(56, 42, 10, '#f28c28')}<path d="M64 30 L74 46 L58 46Z" fill="#78bf5a"/>`; },
   };
 
@@ -1126,6 +1137,7 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
     ['icecream', /ice cream/i], ['dessert', /dessert|danette|pudding|yogh?urt/i], ['milk', /\bmilk\b|laban/i],
     ['cheese', /cheese|mozzarella/i], ['butter', /butter|cooking cream|\bcream\b/i], ['egg', /\beggs?\b/i],
     ['fish', /\bfish\b|shrimp|prawn|salmon/i], ['meat', /chicken|nugget|strips|beef|mince|meat|veal|lamb|mutton|tikka/i],
+    ['chocolate', /chocolate|wafer|candy|toffee|chewing gum|\bgum\b|lollipop|jelly|kitkat|snickers/i],
     ['bread', /bread|samoon|croissant|cake|cookie|biscuit|pastry|swiss roll|ma'?amoul/i], ['fries', /\bfries\b/i],
     ['grapes', /grape/i], ['avocado', /avocado/i], ['coconut', /coconut/i], ['guava', /guava/i], ['persimmon', /persimmon/i],
     ['lime', /\blime\b|lemon/i], ['orange', /orange|clementine|mandarin|tangerine/i], ['banana', /banana/i], ['apple', /apple/i],
@@ -1170,7 +1182,7 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('bulk', t('bulk_deals'), cur === 'bulk') + L('expiry', t('near_expiry'), cur === 'expiry') + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select></label>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
@@ -1189,7 +1201,7 @@ function render(force) {
   $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))}` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, deals: vDeals, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1209,7 +1221,7 @@ function card(o) {
   const promo = o.promo && !/^\d+\s*%\s*off$/i.test(o.promo) ? o.promo : '';
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
-  <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}
+  <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
   <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
@@ -1268,6 +1280,14 @@ function dealsPage(title, extra = {}, activeCat = '') {
     ${catRail(activeCat)}${filters(['cat'])}${grid(r, liveOffers().length ? '' : t('nothing_yet'))}</div></div>`;
 }
 function vDeals() { return dealsPage(t('deals')); }
+function vBulk() {
+  const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isBulk).sort((a, b) => promoPct(b) - promoPct(a));
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('bulk_deals'))}</h1><p class="sub">${esc(t('bulk_sub', { n: r.length }))}</p></div>${grid(r, t('no_match'))}`;
+}
+function vExpiry() {
+  const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isExpiry).sort((a, b) => String(a.bb || '9').localeCompare(String(b.bb || '9')) || promoPct(b) - promoPct(a));
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('near_expiry'))}</h1><p class="sub">${esc(t('expiry_sub', { n: r.length }))}</p><p class="note">${esc(t('expiry_note'))}</p></div>${grid(r, t('no_match'))}`;
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
@@ -1290,6 +1310,8 @@ function vHome() {
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
     ${rowSection(t('trending'), trending, 'deals')}
+    ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => promoPct(b) - promoPct(a)), 'bulk')}
+    ${rowSection(t('near_expiry'), lo.filter(isExpiry).sort((a, b) => promoPct(b) - promoPct(a)), 'expiry')}
     ${rowSection(t('ending_soon'), ending, '')}
   </div></div>`;
 }
@@ -1386,6 +1408,8 @@ function vOffer() {
   <table class="facts"><tbody>
     <tr><th>${esc(t('store'))}</th><td><a href="#store-${esc(st.id)}">${esc(st.name)}</a></td></tr>
     ${o.promo ? `<tr><th>${esc(t('promo'))}</th><td>${esc(o.promo)}</td></tr>` : ''}
+    ${o.bb ? `<tr><th>${esc(t('bb_label'))}</th><td>${esc(bbTxt(o))}<div class="note">${esc(t('expiry_note'))}</div></td></tr>` : ''}
+    ${o.per ? `<tr><th>${esc(t('unit_price'))}</th><td>${esc(o.per)}</td></tr>` : ''}
     <tr><th>${esc(t('valid'))}</th><td>${esc(fmtD(o.start))} – ${esc(fmtD(o.end))} · <span class="${d <= 1 ? 'hot' : ''}">${esc(endsTxt(o.end))}</span></td></tr>
     <tr><th>${esc(t('where'))}</th><td>${o.auto ? esc(t('online_note')) : (o.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((o.emirates || []).join(', '))}</td></tr>
     <tr><th>${esc(t('category'))}</th><td><a href="#category-${esc(catKey(o.cat))}">${esc(catName(o.cat))}</a></td></tr>
@@ -2057,8 +2081,40 @@ function parseJumbo(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : 'listing');
+// ThrowMeNot (near-expiry marketplace): "[Name](…/products/…)Best before**29 Jan 2027…**", then "AED now" and "~Was AED was~".
+const MON = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
+function parseTmn(md) {
+  const re = /\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/throwmenot\.ae\/products\/[^)\s]+)\)(?:Best before\*\*(\d{2} [A-Za-z]{3} \d{4}|6\+ months))?/g;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2], bb: m[3] || '' });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /AED\s*([\d,]+\.\d{2})/.exec(seg), b = /~Was AED\s*([\d,]+\.\d{2})~/.exec(seg); if (!a) return;
+    let bb = h.bb; const d = /^(\d{2}) ([A-Za-z]{3}) (\d{4})$/.exec(bb); if (d && MON[d[2].toLowerCase()]) bb = `${d[3]}-${MON[d[2].toLowerCase()]}-${d[1]}`;
+    const prev = out.get(h.url), now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
+    const before = md.slice(Math.max(0, h.i - 700), h.i), img = (/\]\((https:\/\/throwmenot\.ae\/_next\/image\?url=[^)\s]+)\)/.exec(before.split('[![').pop() ? '[![' + before.split('[![').pop() : '') || [])[1] || '';
+    if (!prev || (!prev.bb && bb)) out.set(h.url, { title: h.title, url: h.url, now, was, bb: bb || (prev && prev.bb) || '', img });
+  });
+  return [...out.values()];
+}
+// Carrefour "Bulk buys" pages (unrendered): "% OFF" label, then "[Name](…/p/…)", "AED23.79", "AED 37.98 per Liter…".
+function parseCrfBulk(md) {
+  const re = /^\[([^\]\n!][^\]\n]{1,200})\]\((https:\/\/www\.carrefouruae\.com\/[^)\s]+?\/p\/\d+)[^)\s]*\)\s*$/gm;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /^\s*AED\s?([\d,]+\.\d{2})\s*$/m.exec(seg); if (!a) return;
+    const per = /^\s*(AED [\d,.]+ per (?:Liter|Kilo|Piece|Meter|Unit))/m.exec(seg);
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i), cut = before.lastIndexOf('SLA_clock'), region = cut >= 0 ? before.slice(cut) : before;
+    const p = [...region.matchAll(/^\s*(\d{1,2})% OFF\s*$/gm)].pop();
+    out.set(h.url, { title: h.title, url: h.url, now: n2(a[1]), was: null, pct: p ? Number(p[1]) : 0, per: per ? per[1] : '' });
+  });
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -2093,7 +2149,7 @@ async function runSource(src) {
   const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
   const all = P.fn(await apifyGet(src.url, P.fmt, src.wait));
   if (!all.length) throw Object.assign(new Error('No products found. The page layout may have changed.'), { code: 'empty' });
-  const items = all.filter((x) => x.was && x.was > x.now).slice(0, 120); // offers only: a reduced price shown by the store
+  const items = all.filter((x) => (x.was && x.was > x.now) || x.pct > 0).slice(0, 120); // offers only: a reduced price or a % off shown by the store
   if (!items.length) throw Object.assign(new Error(`Read ${all.length} products, none on offer today.`), { code: 'empty' });
   const em = (st.emirates || EM).slice(), byUrl = new Map(), mine = S.offers.filter((o) => o.flyerId === src.id);
   for (const o of S.offers) if (o.url && o.storeId === src.storeId) byUrl.set(o.url, o);
@@ -2106,6 +2162,10 @@ async function runSource(src) {
       const p = {};
       if (ex.now !== it.now || (ex.was || null) !== it.was) { p.now = it.now; p.was = it.was; changed++; if (ex.now && it.now < ex.now) { p.prev = ex.now; p.dropAt = T; drops++; } }
       if (it.img && ex.img !== it.img) p.img = it.img;
+      if ((it.bb || '') !== (ex.bb || '')) p.bb = it.bb || '';
+      if ((it.per || '') !== (ex.per || '')) p.per = it.per || '';
+      if ((src.deal || '') !== (ex.deal || '')) p.deal = src.deal || '';
+      if (!it.was && it.pct && ex.promo !== it.pct + '% OFF') p.promo = it.pct + '% OFF';
       if (!ex.auto) p.auto = true;
       if (ex.flyerId !== src.id) p.flyerId = src.id;
       if (ex.gone) { p.gone = false; p.start = T; }
@@ -2113,7 +2173,7 @@ async function runSource(src) {
       if (Object.keys(p).length) await w(() => S.db.doc('offers/' + ex.id).update(p));
     } else {
       const id = hashId(src.id + '|' + (it.url || it.title)); seen.add(id); added++;
-      await w(() => S.db.doc('offers/' + id).set({ flyerId: src.id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: '', start: T, end, emirates: em, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() }));
+      await w(() => S.db.doc('offers/' + id).set({ flyerId: src.id, storeId: src.storeId, title: it.title, brand: brandOf(it.title), cat: catFor(it.title, src.cat), was: it.was, now: it.now, unit: unitOf(it.title), promo: it.was ? '' : it.pct ? it.pct + '% OFF' : '', deal: src.deal || '', bb: it.bb || '', per: it.per || '', start: T, end, emirates: em, campaign: src.campaign || '', url: it.url || '', img: it.img || '', auto: true, createdAt: Date.now() }));
     }
   }
   for (const o of mine) if (!seen.has(o.id) && !o.gone && (left(o.end) ?? -1) >= 0) { gone++; await w(() => S.db.doc('offers/' + o.id).update({ gone: true, end: addDays(T, -1) })); }
