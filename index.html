@@ -416,8 +416,11 @@ body.con .hbar{grid-template-columns:auto 1fr}
  .mrow:nth-child(4){display:none}
  .bnav a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
  .tools select{max-width:74px;padding:0 4px;font-size:13px;min-height:36px}
- .tabsbar{display:none}
- body.con .tabsbar{display:block}
+ .tabsbar{display:block}
+ .tabsbar .wrap{min-height:42px;padding-left:4px;padding-right:4px}
+ .nav{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+ .nav a{min-height:42px;padding:0 11px!important;font-size:14px}
+ .nav a.alt{margin-left:0}
  .head{position:sticky}
  .bnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
  .bnav a{display:grid;justify-items:center;gap:2px;padding:7px 2px 6px;font-size:11px;font-weight:700;color:var(--mut);text-decoration:none}
@@ -443,6 +446,10 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .tile .pimg.off{object-fit:contain;padding:10px;background:#fff}
 .pcred{margin-top:8px;font-size:12px}
 .card .onl.loc{color:#0f7a3a;font-weight:600}
+.mmenu{display:grid;gap:10px}
+.mmenu a{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:var(--ink);font-weight:700}
+.mmenu a span{font-weight:400;color:var(--mut);font-size:13px;display:block}
+.mmenu a i{font-style:normal;font-size:22px;width:30px;text-align:center}
 </style>
 </head>
 <body>
@@ -500,6 +507,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    more: 'More',
     br_near: '{n} branches in {e}', br_near1: '1 branch in {e}',
     photo_off: 'Product photo:', photo_gen: 'Illustrative photo, not the exact product:', credits: 'Photo credits', credits_sub: 'Freely licensed photos from Wikimedia Commons used to illustrate item types. Product photos come from Open Food Facts (CC BY-SA 3.0).',
     bulk_deals: 'Bulk deals', near_expiry: 'Near expiry', bulk_sub: '{n} multi-packs and bulk buys on offer', expiry_sub: '{n} short-dated items at a discount', expiry_note: 'Sold before their best-before date at a lower price. Check the date fits how soon you will use it.', best_before: 'Best before {d}', bb_label: 'Best before', unit_price: 'Unit price', bulk_tag: 'Bulk / multi-pack',
@@ -528,6 +536,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    more: 'المزيد',
     br_near: '{n} فروع في {e}', br_near1: 'فرع واحد في {e}',
     photo_off: 'صورة المنتج:', photo_gen: 'صورة توضيحية وليست المنتج نفسه:', credits: 'حقوق الصور', credits_sub: 'صور بترخيص حر من ويكيميديا كومنز لتوضيح أنواع المنتجات. صور المنتجات من Open Food Facts (CC BY-SA 3.0).',
     bulk_deals: 'عروض الجملة', near_expiry: 'قريبة الانتهاء', bulk_sub: '{n} عبوات متعددة وعروض شراء بالجملة', expiry_sub: '{n} منتجات قريبة الانتهاء بسعر مخفض', expiry_note: 'تُباع قبل تاريخ "يفضل استخدامه قبل" بسعر أقل. تأكد أن التاريخ يناسب موعد استخدامك.', best_before: 'يفضل قبل {d}', bb_label: 'يفضل استخدامه قبل', unit_price: 'سعر الوحدة', bulk_tag: 'جملة / عبوة متعددة',
@@ -838,7 +847,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
+const SHOP_ROUTES = ['home', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1240,7 +1249,9 @@ function render(force) {
     $('#bnav').innerHTML = B('home', '<path d="M4 11l8-7 8 7v9H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>', t('home'), cur === 'home')
       + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
       + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('deals'), ['deals', 'category', 'offer'].includes(cur))
-      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list');
+      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
+      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'bulk', 'expiry', 'stores', 'store', 'coupons', 'credits'].includes(cur));
+    const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
@@ -1249,7 +1260,7 @@ function render(force) {
   $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1274,6 +1285,13 @@ function photoCredit(o, st) {
   const p = photoOf(o, st); if (!p || p.kind === 'store') return '';
   if (p.kind === 'off') return `<p class="note pcred">${esc(t('photo_off'))} <a href="https://world.openfoodfacts.org/product/${encodeURIComponent(o.ofi.code || '')}" target="_blank" rel="noopener">Open Food Facts</a> · CC BY-SA 3.0</p>`;
   return `<p class="note pcred">${esc(t('photo_gen'))} <a href="${esc(safeUrl(p.c.p) || '#')}" target="_blank" rel="noopener">${esc(p.c.t)}</a> · ${esc(p.c.a)} · ${esc(p.c.l)} · <a href="#credits">${esc(t('credits'))}</a></p>`;
+}
+function vMore() {
+  const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
+  return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
+    ${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
+    ${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
+    ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
 function vCredits() {
   const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="img/kinds/${esc(k)}.jpg" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
