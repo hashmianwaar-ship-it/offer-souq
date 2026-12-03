@@ -1112,7 +1112,7 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
   };
 
   const RULES = [
-    ['monitor', /monitor/i], ['sofa', /sofa|couch|recliner/i], ['bed', /\bbed\b|mattress|bunk/i], ['chair', /chair/i], ['table', /\btables?\b|dining set|\bdesk\b/i],
+    ['monitor', /monitor/i], ['sofa', /sofa|couch|recliner/i], ['bed', /\bbed\b|mattress|bunk/i], ['chair', /chair/i], ['table', /\btables?\b|dining set|\bdesk\b|cabinet|trolley|shelf|tv stand|wardrobe|console unit/i],
     ['pills', /softgel|capsule|supplement|vitamin|omega|ensure|protein|whey|multivit/i], ['serum', /serum|mask|moisturi[sz]er|sunscreen|lotion|cream\b.*ml|cleanser|toner/i],
     ['soundbar', /soundbar|home theat/i], ['tv', /\b(tv|television|oled|qled|uhd|led tv)\b/i],
     ['earbuds', /earbud|freebuds|earphone|earpods|freeclip/i], ['headphones', /headphone/i], ['speaker', /speaker/i],
@@ -1939,8 +1939,8 @@ const COL = { mcp: null, ok: null, running: false, step: '', log: [], robots: {}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- fetching ----------
-async function apifyGet(url, format) {
-  const r = await COL.mcp.callTool(APIFY, APIFY_FETCH, { method: 'GET', path: '/', query: { url, formats: [format], unwrap: true } }, { cache: false });
+async function apifyGet(url, format, wait) {
+  const r = await COL.mcp.callTool(APIFY, APIFY_FETCH, { method: 'GET', path: '/', query: Object.assign({ url, formats: [format], unwrap: true }, wait ? { wait } : {}) }, { cache: false });
   let p = r && r.payload;
   if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { return p; } }
   if (p && typeof p === 'object') {
@@ -2064,7 +2064,7 @@ const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.co
 function catFor(title, def) {
   const t0 = String(title).toLowerCase();
   const R = [
-    ['elec', /\b(tv|television|oled|qled|soundbar|speaker|earbud|earphone|headphone|laptop|notebook|monitor|camera|smartwatch|watch gt|console|playstation|xbox|printer|router|power ?bank)\b/],
+    ['elec', /\b(tv|television|oled|qled|soundbar|speaker|earbud|earphone|headphone|laptop|notebook|monitor|camera|smartwatch|watch gt|game console|gaming console|playstation|xbox|printer|router|power ?bank)\b/],
     ['mobile', /\b(smartphone|iphone|galaxy [asz]\d|tablet|ipad|pad x|mobile phone)\b/],
     ['appl', /\b(washer|washing machine|fridge|refrigerator|vacuum|air fryer|microwave|kettle|blender|iron\b|oven|dishwasher|air condition|heater|purifier|coffee machine|mixer)\b/],
     ['house', /\b(clean|detergent|toilet|tissue|softener|bleach|wipes|laundry|dishwash|harpic|dettol|persil|ariel|fairy|garbage bag)\b/],
@@ -2080,7 +2080,7 @@ function catFor(title, def) {
   for (const [k, re] of R) if (re.test(t0)) return k;
   return CATKEYS.includes(def) ? def : 'groc';
 }
-const unitOf = (t0) => { const m = /(?<![\w.])(\d+\s*x\s*[\d.]+\s*(?:ml|g|kg|l|litres?|litre)|[\d.]+\s*(?:ml|g|kg|litres?|litre))(?![A-Za-z])/i.exec(t0); return m ? m[1] : ''; };
+const unitOf = (t0) => { const m = /(?<![\w.])(\d+\s*x\s*[\d.]+\s*(?:ml|g|kg|l|litres?|litre)|[\d.]+\s*(?:ml|g|kg|litres?|litre))(?![A-Za-z])/i.exec(t0); return m && !/^[\d.]+\s*G$/.test(m[1]) ? m[1] : ''; };
 const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pure', 'Maxwell', 'Altec'].includes(w[0]) && w[1] ? w[0] + ' ' + w[1] : w[0] || '').slice(0, 40); };
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
@@ -2091,7 +2091,7 @@ async function runSource(src) {
   const st = storeOf(src.storeId); if (!st) throw new Error('Its store is missing');
   if (!(await allowedByRobots(src.url))) throw Object.assign(new Error("The store's robots.txt does not allow reading this page"), { code: 'robots' });
   const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
-  const all = P.fn(await apifyGet(src.url, P.fmt));
+  const all = P.fn(await apifyGet(src.url, P.fmt, src.wait));
   if (!all.length) throw Object.assign(new Error('No products found. The page layout may have changed.'), { code: 'empty' });
   const items = all.filter((x) => x.was && x.was > x.now).slice(0, 120); // offers only: a reduced price shown by the store
   if (!items.length) throw Object.assign(new Error(`Read ${all.length} products, none on offer today.`), { code: 'empty' });

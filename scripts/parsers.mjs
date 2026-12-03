@@ -108,7 +108,7 @@ const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.co
 function catFor(title, def) {
   const t0 = String(title).toLowerCase();
   const R = [
-    ['elec', /\b(tv|television|oled|qled|soundbar|speaker|earbud|earphone|headphone|laptop|notebook|monitor|camera|smartwatch|watch gt|console|playstation|xbox|printer|router|power ?bank)\b/],
+    ['elec', /\b(tv|television|oled|qled|soundbar|speaker|earbud|earphone|headphone|laptop|notebook|monitor|camera|smartwatch|watch gt|game console|gaming console|playstation|xbox|printer|router|power ?bank)\b/],
     ['mobile', /\b(smartphone|iphone|galaxy [asz]\d|tablet|ipad|pad x|mobile phone)\b/],
     ['appl', /\b(washer|washing machine|fridge|refrigerator|vacuum|air fryer|microwave|kettle|blender|iron\b|oven|dishwasher|air condition|heater|purifier|coffee machine|mixer)\b/],
     ['house', /\b(clean|detergent|toilet|tissue|softener|bleach|wipes|laundry|dishwash|harpic|dettol|persil|ariel|fairy|garbage bag)\b/],
@@ -124,7 +124,7 @@ function catFor(title, def) {
   for (const [k, re] of R) if (re.test(t0)) return k;
   return CATKEYS.includes(def) ? def : 'groc';
 }
-const unitOf = (t0) => { const m = /(?<![\w.])(\d+\s*x\s*[\d.]+\s*(?:ml|g|kg|l|litres?|litre)|[\d.]+\s*(?:ml|g|kg|litres?|litre))(?![A-Za-z])/i.exec(t0); return m ? m[1] : ''; };
+const unitOf = (t0) => { const m = /(?<![\w.])(\d+\s*x\s*[\d.]+\s*(?:ml|g|kg|l|litres?|litre)|[\d.]+\s*(?:ml|g|kg|litres?|litre))(?![A-Za-z])/i.exec(t0); return m && !/^[\d.]+\s*G$/.test(m[1]) ? m[1] : ''; };
 const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pure', 'Maxwell', 'Altec'].includes(w[0]) && w[1] ? w[0] + ' ' + w[1] : w[0] || '').slice(0, 40); };
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
