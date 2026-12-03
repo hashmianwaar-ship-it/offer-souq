@@ -5,25 +5,13 @@ permissions: { contents: write }
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: Debug All the Places
-        run: |
-          curl -s -m 60 https://data.alltheplaces.xyz/runs/latest.json | head -c 1500; echo
-          U=$(curl -s -m 60 https://data.alltheplaces.xyz/runs/latest.json | python3 -c "import sys,json;d=json.load(sys.stdin);print(d.get('stats_url',''))")
-          echo "stats: $U"; [ -n "$U" ] && curl -s -m 120 "$U" | head -c 1200; echo
-          [ -n "$U" ] && curl -s -m 120 "$U" | python3 -c "
-          import sys,json,re
-          d=json.load(sys.stdin); items=d.get('results') or d.get('spiders') or d
-          names=[]
-          if isinstance(items,list):
-            for it in items: names.append(it.get('spider') or it.get('name'))
-          elif isinstance(items,dict): names=list(items.keys())
-          pat=re.compile(r'lulu|carrefour|nesto|grand|safari|west_?zone|madina|union|spinneys|waitrose|choithram|maya|viva|sharaf|jumbo|danube|life_?pharm|virgin|aswaaq|coop|day_to_day|km_trading|_ae$|_uae', re.I)
-          print([n for n in names if n and pat.search(n)])"
+      - name: Previous results
+        run: git fetch -q origin branches-data && mkdir -p prev && git show origin/branches-data:branches.json > prev/branches.json || true
       - run: node scripts/branches.mjs
         continue-on-error: true
       - run: |

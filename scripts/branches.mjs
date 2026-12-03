@@ -13,13 +13,25 @@ const BR = [
 const NAME_RE = 'nesto|grand|safari|west ?zone|madina|trading|day to day|viva|union|co-?op|cooperative|spinneys|waitrose|choithram|maya|aswaaq|lulu|carrefour|sharaf|jumbo|danube|life pharmacy|virgin';
 const UA = 'OfferSouqBranches/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
 const out = {}, sites = {};
+let PREV = {}; try { const old = JSON.parse(fs.readFileSync('prev/branches.json', 'utf8')); for (const [id, list] of Object.entries(old.branches || {})) for (const b of list) ((PREV[b.emirate] = PREV[b.emirate] || {})[id] = PREV[b.emirate][id] || []).push(b); } catch {}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 for (const [iso, em] of EMS) {
   const q = `[out:json][timeout:180];area["ISO3166-2"="${iso}"]->.a;(nwr(area.a)["shop"]["name"~"${NAME_RE}",i];nwr(area.a)["shop"]["brand"~"${NAME_RE}",i];nwr(area.a)["amenity"="pharmacy"]["name"~"life pharmacy",i];);out center tags;`;
   let j = null;
-  for (const host of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']) {
-    try { const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q) }); if (r.ok) { j = await r.json(); break; } console.log(em, host, r.status); } catch (e) { console.log(em, host, e.message); }
+  const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+  for (let round = 0; round < 4 && !j; round++) { // the public servers are often busy: rotate mirrors and wait between rounds
+    for (const host of HOSTS) {
+      try {
+        const r = await fetch(host, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(200000) });
+        const txt = await r.text();
+        if (r.ok && txt.trim().startsWith('{')) { j = JSON.parse(txt); break; }
+        console.log(em, host, r.status, txt.slice(0, 80).replace(/\s+/g, ' '));
+      } catch (e) { console.log(em, host, e.message); }
+    }
+    if (!j) await sleep(45000);
   }
+  // keep earlier results for an emirate that still failed
+  if (!j && PREV[em]) { for (const [id, list] of Object.entries(PREV[em])) (out[id] = out[id] || []).push(...list); console.log(em, 'kept previous'); continue; }
   if (!j) continue;
   let n = 0;
   for (const el of j.elements || []) {
