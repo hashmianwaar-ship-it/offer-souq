@@ -486,6 +486,11 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .st i .slogo{max-height:100%}
 .slogo{width:100%;height:100%;object-fit:contain;display:block}
 .sub,.unit{overflow-wrap:anywhere}
+.lname{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.ilogo{height:18px;max-width:54px;object-fit:contain;background:#fff;border-radius:4px;padding:1px 2px;border:1px solid var(--line)}
+.sth{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hlogo{height:56px;max-width:170px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 10px}
+.vlogo{height:26px;max-width:80px;object-fit:contain;background:#fff;border-radius:6px;padding:2px 4px;margin-inline-end:8px;vertical-align:middle}
 </style>
 </head>
 <body>
@@ -752,6 +757,8 @@ const pct = (o) => (o.was && o.now && o.was > o.now ? Math.round((1 - o.now / o.
 // Store logos (taken from each store's own site, see logos/logos.json): an <img> inside the badge, initials when there is none.
 window.STORE_LOGOS = window.STORE_LOGOS || {};
 const mark = (st) => { const f = st && window.STORE_LOGOS[st.id]; return f ? `<img class="slogo" src="${esc(f)}" alt="${esc(st.name || '')}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${initials(st.name).replace(/'/g, '')}'))">` : initials(st?.name); };
+// store name with its small logo in front (plain name when there is no logo)
+const lname = (st) => { if (!st) return ''; const f = window.STORE_LOGOS[st.id]; return `<span class="lname">${f ? `<img class="ilogo" src="${esc(f)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${esc(st.name || '')}</span>`; };
 const initials = (n) => esc(String(n || '?').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
 // Bulk / multi-pack deals and near-expiry (short-dated) deals.
 const PACK_RE = /\bpack of \d+|\b\d+\s*x\s*\d|\bvalue pack|\bbulk\b|\b\d+\s*(?:rolls|pcs|pieces|bags)\b|\bpack of\b|\bmulti-?pack\b|\bcombo\b/i;
@@ -985,7 +992,7 @@ function openViewer(fid, start, opts = {}) {
   const f = (S.fd && S.fd.id === fid ? S.fd : null) || flyerOf(fid);
   if (!f || !(f.pages || []).length) { toast('This flyer has no pages.', true); return; }
   VW.pages = f.pages.slice(); VW.ret = document.activeElement; VW.flyer = f;
-  $('#vwt').textContent = f.title || storeOf(f.storeId)?.name || 'Flyer';
+  { const sl = window.STORE_LOGOS[f.storeId]; $('#vwt').innerHTML = (sl ? `<img class="vlogo" src="${esc(sl)}" alt="">` : '') + esc(f.title || storeOf(f.storeId)?.name || 'Flyer'); }
   $('#vwm').textContent = [storeOf(f.storeId)?.name, f.start ? fmtD(f.start) + ' – ' + fmtD(f.end) : '', (f.emirates || []).length === EM.length ? t('all_emirates') : (f.emirates || []).join(', ')].filter(Boolean).join(' · ');
   const hot = opts.hotspots !== false ? S.offers.filter((o) => o.flyerId === f.id && Array.isArray(o.box) && o.box.length === 4 && Number.isInteger(o.page)) : [];
   $('#vwhint').textContent = hot.length ? t('tap_items') : '';
@@ -1662,8 +1669,8 @@ function vFly() {
   if (!f || flyerState(f) !== 'live') return S.ready ? notFound() : '';
   if ((f.pages || []).length) return vFlyers();
   const st = storeOf(f.storeId), src = safeUrl(f.sourceUrl);
-  return `<div class="pagehead"><div class="crumbs"><a href="#flyers">${esc(t('flyers'))}</a> / <a href="#store-${esc(f.storeId)}">${esc(st?.name || '')}</a></div><h1>${esc(f.title || st?.name || '')}</h1>
-    <p class="sub">${esc(st?.name || '')} · ${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}</p><p class="actions">${safeUrl(st?.flyerUrl) ? `<a class="btn pri" href="${esc(safeUrl(st.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${src ? `<a class="btn${safeUrl(st?.flyerUrl) ? '' : ' pri'}" href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('view_on_store', { s: st?.name || new URL(src).hostname }))} ↗</a>` : ''}</p></div>
+  return `<div class="pagehead"><div class="crumbs"><a href="#flyers">${esc(t('flyers'))}</a> / <a href="#store-${esc(f.storeId)}">${lname(st)}</a></div><h1>${esc(f.title || st?.name || '')}</h1>
+    <p class="sub">${lname(st)} · ${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}</p><p class="actions">${safeUrl(st?.flyerUrl) ? `<a class="btn pri" href="${esc(safeUrl(st.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${src ? `<a class="btn${safeUrl(st?.flyerUrl) ? '' : ' pri'}" href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('view_on_store', { s: st?.name || new URL(src).hostname }))} ↗</a>` : ''}</p></div>
     ${grid(filterOffers(liveOffers(), {}).filter((o) => o.flyerId === f.id))}`;
 }
 
@@ -1690,7 +1697,7 @@ function vStore() {
   if (!s || s.hidden) return S.ready ? notFound() : '';
   const fl = liveFlyers().filter((f) => f.storeId === s.id), on = safeUrl(s.online);
   return `${storeStrip(s.id)}<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a></div>
-    <div class="actions" style="justify-content:space-between"><h1>${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
+    <div class="actions" style="justify-content:space-between"><h1 class="sth">${window.STORE_LOGOS[s.id] ? `<img class="hlogo" src="${esc(window.STORE_LOGOS[s.id])}" alt="" onerror="this.remove()">` : ''}${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
     <p class="sub">${esc(STYPES[s.type] || '')}${s.type ? ' · ' : ''}${(s.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((s.emirates || []).join(', '))}</p></div>
     ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? `<section class="panel" style="margin:10px 0"><b>${esc(t('local_none_t'))}</b><p class="note">${esc(t('local_none'))}</p><div class="actions" style="margin-top:8px">${on ? `<a class="btn small" href="${esc(on)}" target="_blank" rel="noopener nofollow">${esc(t('local_site'))} ↗</a>` : ''}${window.__STATIC ? '' : `<a class="btn small" href="#partner">${esc(t('local_owner'))}</a>`}</div></section>` : ''}
     ${branchesBox(s)}
@@ -1708,7 +1715,7 @@ function vOffer() {
   const shareText = `${o.title} AED ${money(o.now)} at ${st.name} (${endsTxt(o.end)}) ${shareLink('offer-' + o.id)}`;
   const rep = S.report === o.id ? `<form class="panel" id="reportForm" style="display:grid;gap:12px;margin-top:12px"><label>${esc(t('report'))}<select id="rreason">${Object.entries(REASON).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label><textarea id="rnote" maxlength="500" placeholder="…"></textarea><div class="actions"><button class="pri" type="submit">${esc(t('report'))}</button><button type="button" data-act="norep">${esc(t('close'))}</button></div></form>`
     : S.report === 'sent' ? `<p class="panel" style="margin-top:12px">✓</p>` : `<button class="ghost" data-act="report" data-o="${esc(o.id)}" style="margin-top:8px">${esc(t('report'))}</button>`;
-  return `<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a> / <a href="#store-${esc(st.id)}">${esc(st.name)}</a></div></div>
+  return `<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a> / <a href="#store-${esc(st.id)}">${lname(st)}</a></div></div>
   <div class="detail"><div><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}${photo(o, st)}${p ? `<span class="tag">-${p}%</span>` : ''}${o.promo ? `<span class="promo">${esc(o.promo)}</span>` : ''}${d < 0 ? `<span class="wm">${esc(t('ended'))}</span>` : ''}</div>${photoCredit(o, st)}</div>
   <div><h1>${esc(o.title)}</h1>
   <div class="price" style="padding-top:12px">${o.now != null ? `<b style="font-size:34px"><small>AED </small>${esc(money(o.now))}</b>` : ''}${p ? `<s style="font-size:18px">AED ${esc(money(o.was))}</s>` : ''}${o.unit ? `<span class="note">${esc(o.unit)}</span>` : ''}</div>
@@ -1718,7 +1725,7 @@ function vOffer() {
     <button data-act="up" data-o="${esc(o.id)}" aria-pressed="${up}" class="${up ? 'on' : ''}">👍 ${esc(t('good_deal'))}</button>
     <button data-act="copy" data-v="${esc(shareLink('offer-' + o.id))}">${esc(t('copy_link'))}</button><a class="btn" href="${esc(waLink(shareText))}" target="_blank" rel="noopener">${esc(t('whatsapp'))}</a></div>
   <table class="facts"><tbody>
-    <tr><th>${esc(t('store'))}</th><td><a href="#store-${esc(st.id)}">${esc(st.name)}</a></td></tr>
+    <tr><th>${esc(t('store'))}</th><td><a href="#store-${esc(st.id)}">${lname(st)}</a></td></tr>
     ${o.promo ? `<tr><th>${esc(t('promo'))}</th><td>${esc(o.promo)}</td></tr>` : ''}
     ${o.bb ? `<tr><th>${esc(t('bb_label'))}</th><td>${esc(bbTxt(o))}<div class="note">${esc(t('expiry_note'))}</div></td></tr>` : ''}
     ${o.per ? `<tr><th>${esc(t('unit_price'))}</th><td>${esc(o.per)}</td></tr>` : ''}
@@ -1728,7 +1735,7 @@ function vOffer() {
     ${src ? `<tr><th>${esc(o.card ? t('card_src', { b: o.card }) : t('source'))}</th><td><a href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('open'))} ↗</a></td></tr>` : ''}
     ${on ? `<tr><th>${esc(t('shop_online'))}</th><td><a href="${esc(on)}" target="_blank" rel="noopener">${esc(st.name)} ↗</a></td></tr>` : ''}
   </tbody></table>${rep}</div></div>
-  ${elsewhere.length ? `<section class="sec"><h2>${esc(t('compare'))}</h2><div class="tbl"><table class="t"><tbody>${elsewhere.map((x) => `<tr><td><a href="#offer-${esc(x.id)}"><b>${esc(x.title)}</b></a><div class="note">${esc(storeOf(x.storeId)?.name || '')} · ${esc(endsTxt(x.end))}</div></td><td class="r"><b>AED ${esc(money(x.now))}</b>${o.now != null ? `<div class="note ${x.now < o.now ? 'okc' : ''}">${x.now < o.now ? '−' : x.now > o.now ? '+' : ''}${esc(money(Math.abs(x.now - o.now)))}</div>` : ''}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
+  ${elsewhere.length ? `<section class="sec"><h2>${esc(t('compare'))}</h2><div class="tbl"><table class="t"><tbody>${elsewhere.map((x) => `<tr><td><a href="#offer-${esc(x.id)}"><b>${esc(x.title)}</b></a><div class="note">${lname(storeOf(x.storeId))} · ${esc(endsTxt(x.end))}</div></td><td class="r"><b>AED ${esc(money(x.now))}</b>${o.now != null ? `<div class="note ${x.now < o.now ? 'okc' : ''}">${x.now < o.now ? '−' : x.now > o.now ? '+' : ''}${esc(money(Math.abs(x.now - o.now)))}</div>` : ''}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
   ${hist.length > 1 ? `<section class="sec"><h2>${esc(t('history'))}</h2><div class="hist">${hist.map((x) => { const max = Math.max(...hist.map((h) => h.now)); return `<div class="hrowb"><span>${esc(fmtD(x.start))}</span><span class="bar"><i style="width:${Math.round((x.now / max) * 100)}%;${x.id === o.id ? 'background:var(--red)' : ''}"></i></span><b>AED ${esc(money(x.now))}</b></div>`; }).join('')}</div></section>` : ''}
   ${more.length ? `<section class="sec"><h2>${esc(t('more_from', { store: st.name }))}</h2><div class="hrow">${more.map(card).join('')}</div></section>` : ''}`;
 }
@@ -1737,7 +1744,7 @@ function vOffer() {
 function vCoupons() {
   const list = S.coupons.filter((c) => !c.expires || left(c.expires) >= 0).filter((c) => !storeOf(c.storeId)?.hidden).sort((a, b) => String(a.expires || '9').localeCompare(String(b.expires || '9')));
   return `<div class="pagehead"><div class="actions" style="justify-content:space-between"><h1>${esc(t('coupons_title'))}</h1><a class="btn" href="#events">${esc(t('events'))}</a></div></div>
-  <div class="cgrid">${list.length ? list.map((c) => { const st = storeOf(c.storeId), u = safeUrl(c.url); return `<div class="coupon"><div class="cl1"><b class="disc">${esc(c.discount || '')}</b><span>${esc(st?.name || '')}</span></div><div class="grow"><h3>${esc(c.title)}</h3>${c.terms ? `<p class="note">${esc(c.terms)}</p>` : ''}<p class="note">${c.expires ? esc(t('expires', { d: fmtD(c.expires) })) : ''}</p>
+  <div class="cgrid">${list.length ? list.map((c) => { const st = storeOf(c.storeId), u = safeUrl(c.url); return `<div class="coupon"><div class="cl1"><b class="disc">${esc(c.discount || '')}</b><span>${lname(st)}</span></div><div class="grow"><h3>${esc(c.title)}</h3>${c.terms ? `<p class="note">${esc(c.terms)}</p>` : ''}<p class="note">${c.expires ? esc(t('expires', { d: fmtD(c.expires) })) : ''}</p>
     <div class="actions">${c.code ? `<button class="code" data-act="copy" data-v="${esc(c.code)}" data-m="${esc(t('copied'))}">${esc(c.code)} · ${esc(t('copy_code'))}</button>` : `<span class="note">${esc(t('no_code'))}</span>`}${u ? `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}</div></div></div>`; }).join('') : `<div class="empty"><b>${esc(t('no_coupons'))}</b></div>`}</div>`;
 }
 function vEvents() {
@@ -1770,7 +1777,7 @@ function vList() {
   <div class="cols"><section>
     <form class="actions" id="listForm" style="flex-wrap:nowrap"><input id="litem" placeholder="${esc(t('add_item'))}" maxlength="80"><button class="pri" type="submit">${esc(t('add'))}</button></form>
     ${ME.list.length ? [...groups.entries()].map(([k, items]) => `<h3 class="aisle" style="--k:${CATCOLOR[k]}"><i></i>${esc(catName(k))}</h3><ul class="list">${items.map((it) => { const o = it.offerId && offerOf(it.offerId); const live = o && isLive(o); const deals = !o ? dealsForText(it.text).slice(0, 3) : [];
-      return `<li class="row li ${it.done ? 'done' : ''}"><input class="tick" type="checkbox" data-act="ltick" data-l="${esc(it.id)}" ${it.done ? 'checked' : ''} aria-label="${esc(it.text)}"><div class="grow"><b>${esc(it.text)}</b>${o ? `<div class="note">${live ? `<a href="#offer-${esc(o.id)}">AED ${esc(money(o.now))} · ${esc(storeOf(o.storeId)?.name || '')} · ${esc(endsTxt(o.end))}</a>` : `<span class="hot">${esc(t('ended'))}</span>`}</div>` : `<div class="note">${deals.length ? esc(t('deals_for')) + ': ' + deals.map((x) => `<a href="#offer-${esc(x.id)}">${esc(storeOf(x.storeId)?.name || '')} AED ${esc(money(x.now))}</a>`).join(' · ') : esc(t('no_deals'))}</div>`}</div><button class="ghost small" data-act="ldel" data-l="${esc(it.id)}" aria-label="${esc(t('remove'))}">✕</button></li>`; }).join('')}</ul>`).join('')
+      return `<li class="row li ${it.done ? 'done' : ''}"><input class="tick" type="checkbox" data-act="ltick" data-l="${esc(it.id)}" ${it.done ? 'checked' : ''} aria-label="${esc(it.text)}"><div class="grow"><b>${esc(it.text)}</b>${o ? `<div class="note">${live ? `<a href="#offer-${esc(o.id)}">AED ${esc(money(o.now))} · ${lname(storeOf(o.storeId))} · ${esc(endsTxt(o.end))}</a>` : `<span class="hot">${esc(t('ended'))}</span>`}</div>` : `<div class="note">${deals.length ? esc(t('deals_for')) + ': ' + deals.map((x) => `<a href="#offer-${esc(x.id)}">${lname(storeOf(x.storeId))} AED ${esc(money(x.now))}</a>`).join(' · ') : esc(t('no_deals'))}</div>`}</div><button class="ghost small" data-act="ldel" data-l="${esc(it.id)}" aria-label="${esc(t('remove'))}">✕</button></li>`; }).join('')}</ul>`).join('')
       : `<div class="empty" style="margin-top:12px"><b>${esc(t('list_empty'))}</b></div>`}
     ${ME.list.length ? `<div class="actions" style="margin-top:12px"><button class="small" data-act="lclear">${esc(t('clear_done'))}</button><button class="small" data-act="copy" data-v="${esc(text)}">${esc(t('copy_link'))}</button><a class="btn small" href="${esc(waLink(t('list_title') + ':\n' + text))}" target="_blank" rel="noopener">${esc(t('share_list'))} · ${esc(t('whatsapp'))}</a></div>` : ''}
   </section><aside>
@@ -1798,7 +1805,7 @@ function vWallet() {
 function vInbox() {
   const list = notifications(), seen = S.inboxSeenBefore ?? ME.seen;
   return `<div class="pagehead"><h1>${esc(t('inbox'))}</h1></div><div class="panel" style="max-width:760px">${list.length ? `<ul class="list">${list.map((n) => `<li class="row"><a class="grow" href="${esc(n.href)}">${n.ts > seen ? '<span class="dot"></span> ' : ''}${esc(n.text)}</a></li>`).join('')}</ul>` : `<p class="note">${esc(t('caught_up'))}</p>`}
-  <p class="note" style="margin-top:14px">${esc(t('your_stores'))}: ${ME.fav.map((id) => esc(storeOf(id)?.name || '')).filter(Boolean).join(', ') || '—'} · ${esc(t('watches'))}: ${ME.watches.map(esc).join(', ') || '—'}</p></div>`;
+  <p class="note" style="margin-top:14px">${esc(t('your_stores'))}: ${ME.fav.map((id) => lname(storeOf(id))).filter(Boolean).join(' ') || '—'} · ${esc(t('watches'))}: ${ME.watches.map(esc).join(', ') || '—'}</p></div>`;
 }
 
 // ---------- shopper events ----------
