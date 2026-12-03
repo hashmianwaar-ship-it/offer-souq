@@ -760,6 +760,15 @@ function filterOffers(list, f = {}) {
   r.sort(by[f.sort] || by.discount);
   return localFirst(r);
 }
+function mergeExtraStores() {
+  const X = window.EXTRA_STORES; if (!X || !Array.isArray(S.stores)) return;
+  for (const [id, st] of Object.entries(X)) {
+    const cur = S.stores.find((x) => x.id === id);
+    if (!cur) S.stores.push(Object.assign({ id }, st));
+    else if ((st.branches || []).length) cur.branches = st.branches; // the file holds the fuller branch list with map locations
+  }
+  if (typeof nearestCache !== 'undefined') nearestCache.clear();
+}
 // ---------- Near me ----------
 // The shopper's location is kept in memory for this visit only (never saved or sent anywhere).
 const kmBetween = (a, b) => { const R = 6371, r = Math.PI / 180, dLa = (b.lat - a.lat) * r, dLo = (b.lng - a.lng) * r; const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
@@ -2664,6 +2673,8 @@ route();
 (async () => {
   const c = window.claude;
   if (!c || !c.use) { S.ready = true; render(true); return; }
+  // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
+  fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }
   S.db = db;
@@ -2674,6 +2685,7 @@ route();
   for (const name of names) {
     db.collection(name).onSnapshot((snap) => {
       S[name] = snap.docs.map((d) => { const o = Object.assign({ id: d.id }, d.data()); if (name === 'offers') { o.now = o.now == null ? null : Number(o.now); o.was = o.was == null ? null : Number(o.was); } return o; });
+      if (name === 'stores') mergeExtraStores();
       if (name === 'offers' || name === 'flyers') deriveAuto();
       if (name === 'sources' || name === 'runs') setTimeout(maybeAutoCollect, 0);
       if (!snap.metadata || !snap.metadata.fromCache) got[name] = true;
