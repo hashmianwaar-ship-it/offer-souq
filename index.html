@@ -480,6 +480,11 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .xfly .btn{justify-content:center}
 .vwcred{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:11px;color:#cbd5e1;pointer-events:none}
 #vwgo{white-space:nowrap}
+:is(.mono,.logo-b,.st i,.xfh i):has(.slogo){background:#fff!important;border:1px solid var(--line);padding:3px;overflow:hidden;border-radius:8px!important}
+:is(.mono,.logo-b,.xfh i):has(.slogo){width:68px!important;min-width:68px}
+.st i:has(.slogo){width:40px!important;min-width:40px;height:24px!important;padding:2px!important;display:inline-flex;align-items:center;justify-content:center}
+.st i .slogo{max-height:100%}
+.slogo{width:100%;height:100%;object-fit:contain;display:block}
 </style>
 </head>
 <body>
@@ -741,6 +746,9 @@ const uid = () => Math.random().toString(36).slice(2, 10);
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const okId = (s) => /^[A-Za-z0-9_-]{1,64}$/.test(s || '');
 const pct = (o) => (o.was && o.now && o.was > o.now ? Math.round((1 - o.now / o.was) * 100) : 0);
+// Store logos (taken from each store's own site, see logos/logos.json): an <img> inside the badge, initials when there is none.
+window.STORE_LOGOS = window.STORE_LOGOS || {};
+const mark = (st) => { const f = st && window.STORE_LOGOS[st.id]; return f ? `<img class="slogo" src="${esc(f)}" alt="${esc(st.name || '')}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${initials(st.name).replace(/'/g, '')}'))">` : initials(st?.name); };
 const initials = (n) => esc(String(n || '?').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
 // Bulk / multi-pack deals and near-expiry (short-dated) deals.
 const PACK_RE = /\bpack of \d+|\b\d+\s*x\s*\d|\bvalue pack|\bbulk\b|\b\d+\s*(?:rolls|pcs|pieces|bags)\b|\bpack of\b|\bmulti-?pack\b|\bcombo\b/i;
@@ -1450,9 +1458,9 @@ function vNear() {
   // one card per store (its nearest branch), shown in a horizontal row so the deals below stay in view
   const seen = new Set(), stores = []; for (const r of rows) if (!seen.has(r.st.id)) { seen.add(r.st.id); stores.push(r); }
   const near = stores.filter((r) => r.km <= 15);
-  const scard = ({ st, b, km }) => `<a class="ncard" href="#store-${esc(st.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${initials(st.name)}</span><b>${esc(st.name)}</b><span class="kmb">${esc(kmTxt(km))}</span><span class="note">${esc(b.name && b.name !== st.name ? b.name : b.address || b.emirate || '')}</span><span class="nc">${cnt.get(st.id) ? esc(t('n_offers', { n: cnt.get(st.id) })) : esc(t('svc_soon'))}</span></a>`;
+  const scard = ({ st, b, km }) => `<a class="ncard" href="#store-${esc(st.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${mark(st)}</span><b>${esc(st.name)}</b><span class="kmb">${esc(kmTxt(km))}</span><span class="note">${esc(b.name && b.name !== st.name ? b.name : b.address || b.emirate || '')}</span><span class="nc">${cnt.get(st.id) ? esc(t('n_offers', { n: cnt.get(st.id) })) : esc(t('svc_soon'))}</span></a>`;
   const ids = new Set(near.map((r) => r.st.id)), deals = localFirst(lo.filter((o) => ids.has(o.storeId))).slice(0, 60);
-  const list = rows.slice(0, 40).map(({ st, b, km }) => `<li class="row"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${initials(st.name)}</span><div class="grow"><b>${esc(st.name)}</b> <span class="kmb">${esc(kmTxt(km))}</span><div class="note">${esc([b.name && b.name !== st.name ? b.name : '', b.address, b.emirate].filter(Boolean).join(' · '))}</div></div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.lat + ',' + b.lng)}">${esc(t('directions'))} ↗</a></li>`).join('');
+  const list = rows.slice(0, 40).map(({ st, b, km }) => `<li class="row"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${mark(st)}</span><div class="grow"><b>${esc(st.name)}</b> <span class="kmb">${esc(kmTxt(km))}</span><div class="note">${esc([b.name && b.name !== st.name ? b.name : '', b.address, b.emirate].filter(Boolean).join(' · '))}</div></div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.lat + ',' + b.lng)}">${esc(t('directions'))} ↗</a></li>`).join('');
   return head + `<p class="note">${esc(t('near_private'))} <button class="ghost" data-act="nearoff">${esc(t('near_off'))}</button></p>
     <section class="sec"><div class="sech"><h2>${esc(t('near_stores'))}</h2></div><div class="hrow nrow">${(near.length ? near : stores.slice(0, 12)).slice(0, 20).map(scard).join('')}</div></section>
     <section class="sec"><div class="sech"><h2>${esc(t('near_deals'))}</h2></div>${grid(deals, t('near_noffers'))}</section>
@@ -1482,7 +1490,7 @@ function card(o) {
   const p = promoPct(o), d = left(o.end), st = storeOf(o.storeId), sv = isSaved(o.id);
   const promo = o.promo && !/^\d+\s*%\s*off$/i.test(o.promo) ? o.promo : '';
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
-  <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
+  <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${mark(st)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
   <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${(() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
@@ -1496,7 +1504,7 @@ function localRow() {
   const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
   const L = S.stores.filter((x) => x.local && !x.hidden).sort((a, b) => (S.loc ? nk(a) - nk(b) : 0) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (b.branches || []).length - (a.branches || []).length);
   if (!L.length) return '';
-  const card = (x) => { const r = S.loc && nearestBranch(x), nb = S.pf.em ? branchesIn(x, S.pf.em) : (x.branches || []).length; return `<a class="lcard" href="#store-${esc(x.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><b>${esc(x.name)}</b><span class="note">${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span> ` : ''}${esc(S.pf.em ? t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: S.pf.em }) : t('n_branches', { n: nb }))}</span></a>`; };
+  const card = (x) => { const r = S.loc && nearestBranch(x), nb = S.pf.em ? branchesIn(x, S.pf.em) : (x.branches || []).length; return `<a class="lcard" href="#store-${esc(x.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><b>${esc(x.name)}</b><span class="note">${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span> ` : ''}${esc(S.pf.em ? t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: S.pf.em }) : t('n_branches', { n: nb }))}</span></a>`; };
   return `<section class="sec"><div class="sech"><h2>${esc(t('local_row'))}</h2><a href="#${S.loc ? 'near' : 'stores'}">${esc(t('see_all'))} ›</a></div><div class="hrow lrow">${L.slice(0, 16).map(card).join('')}</div></section>`;
 }
 function rowSection(title, list, href) {
@@ -1511,7 +1519,7 @@ function flyerCard(f) {
   const cover = pg ? `<img alt="" src="${esc(pageSrc(f.pages[0]))}" loading="lazy">`
     : `<span class="mini" style="--k:${k}"><span class="mband"><b>${esc(st?.name || '')}</b><span>${esc(f.title || '')}</span></span>${top.map((o) => `<span class="mrow"><span class="mic" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}</span><span class="mtxt"><span class="mname">${esc(o.title)}</span><b class="shelf sm"><small>AED</small>${esc(money(o.now))}</b></span></span>`).join('')}</span>`;
   return `<a class="fcard" href="#fly-${esc(f.id)}"><span class="fcov">${cover}<span class="fbadges"><span class="fb">${pg ? esc(t('pages', { n: pg })) : esc(t('n_offers', { n: f.count || 0 }))}</span>${d <= 1 ? `<span class="fb hotb">${esc(endsTxt(f.end))}</span>` : ''}</span>${f.campaign && CAMPAIGNS[f.campaign] ? `<span class="camp">${esc(CAMPAIGNS[f.campaign])}</span>` : ''}</span>
-  <span class="fcb"><span class="st"><i style="--k:${k}">${initials(st?.name)}</i><b>${esc(st?.name || '')}</b></span><span class="ft">${esc(f.title || '')}</span><span class="fd">${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}${d > 1 ? ' · ' + esc(endsTxt(f.end)) : ''}</span></span></a>`;
+  <span class="fcb"><span class="st"><i style="--k:${k}">${mark(st)}</i><b>${esc(st?.name || '')}</b></span><span class="ft">${esc(f.title || '')}</span><span class="fd">${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}${d > 1 ? ' · ' + esc(endsTxt(f.end)) : ''}</span></span></a>`;
 }
 function filters(hide = []) {
   const pf = S.pf;
@@ -1538,7 +1546,7 @@ function storeStrip(active) {
     (S.loc ? nk(a) - nk(b) : 0) || (((n.get(b.id) || 0) > 0) - ((n.get(a.id) || 0) > 0)) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || ((b.branches || []).length - (a.branches || []).length) || String(a.name).localeCompare(String(b.name)));
   if (!list.length) return '';
   const sub = (x) => { const c = n.get(x.id) || 0, r = S.loc && nearestBranch(x); return (r ? kmTxt(r.km) + ' · ' : '') + (c ? t('n_offers', { n: c }) : t('n_branches', { n: S.pf.em ? branchesIn(x, S.pf.em) || (x.branches || []).length : (x.branches || []).length })); };
-  return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
+  return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
 function sideCats(active) {
   const lo = filterOffers(liveOffers(), { em: S.pf.em }), n = new Map(); for (const o of lo) n.set(catKey(o.cat), (n.get(catKey(o.cat)) || 0) + 1);
@@ -1634,7 +1642,7 @@ function extFlyers(list) {
     .sort((a, b) => (S.loc ? nk(a) - nk(b) : 0) || (branchesIn(b, em) - branchesIn(a, em)) || String(a.name).localeCompare(b.name));
   if (!st.length) return '';
   return `<section class="sec"><div class="sech"><h2>${esc(t('ext_fly'))}</h2></div><p class="note" style="margin:-4px 0 12px">${esc(t('ext_fly_sub'))}</p><div class="xfgrid">${st.map((x) => { const k = CATCOLOR[catKey(x.cat)], r = S.loc ? nearestBranch(x) : null;
-    return `<div class="xfly" style="--k:${k}"><a class="xfh" href="#store-${esc(x.id)}"><i>${initials(x.name)}</i><b>${esc(x.name)}</b>${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span>` : ''}</a><span class="note">${esc(x.flyerNote || t('ext_fly_note'))}</span><a class="btn pri" href="${esc(safeUrl(x.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('ext_fly_open', { s: x.name }))} ↗</a></div>`; }).join('')}</div></section>`;
+    return `<div class="xfly" style="--k:${k}"><a class="xfh" href="#store-${esc(x.id)}"><i>${mark(x)}</i><b>${esc(x.name)}</b>${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span>` : ''}</a><span class="note">${esc(x.flyerNote || t('ext_fly_note'))}</span><a class="btn pri" href="${esc(safeUrl(x.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('ext_fly_open', { s: x.name }))} ↗</a></div>`; }).join('')}</div></section>`;
 }
 
 function vFly() {
@@ -1652,7 +1660,7 @@ function vStores() {
   const lo = liveOffers();
   const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
   const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || (S.loc ? nk(a) - nk(b) : 0) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
-  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b>${S.loc && nearestBranch(s) ? ` <span class="kmb">${esc(kmTxt(nearestBranch(s).km))}</span>` : ''}<span>${s.local && !n ? esc(t('local_store', { n: (s.branches || []).length })) : esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
+  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${mark(s)}</span><span><b>${esc(s.name)}</b>${S.loc && nearestBranch(s) ? ` <span class="kmb">${esc(kmTxt(nearestBranch(s).km))}</span>` : ''}<span>${s.local && !n ? esc(t('local_store', { n: (s.branches || []).length })) : esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
 }
 function branchesBox(s) {
   const em = S.pf.em, all = s.branches || [], loc = safeUrl(s.locator);
@@ -2859,6 +2867,7 @@ route();
   if (!c || !c.use) { S.ready = true; render(true); return; }
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
   fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
+  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
   fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
   const db = await c.use('db');
