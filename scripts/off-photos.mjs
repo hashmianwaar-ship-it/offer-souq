@@ -20,8 +20,11 @@ function score(title, brand, p) {
   if (!want.length || !p.image_front_url) return 0;
   const b = words(brand)[0];
   if (b && !have.has(b)) return 0; // brand must match
-  return want.filter((w) => have.has(w)).length / want.length;
+  const fwd = want.filter((w) => have.has(w)).length / want.length;
+  return fwd >= 0.6 && back(title, p.product_name) >= 0.85 ? fwd : 0;
 }
+// how much of the matched product's name is in the offer title (stops "Sprite drink" matching "Sprite candy")
+function back(title, name) { const t = new Set(words(title)), n = [...new Set(words(name))]; return n.length ? n.filter((w) => t.has(w)).length / n.length : 0; }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function getJson(u) {
   for (let a = 0; a < 3; a++) { // back off and retry when the service is busy
@@ -67,7 +70,7 @@ for (const [key, o] of todo) {
 let applied = 0;
 for (const o of Object.values(D.offers)) {
   const c = cache[query(o.title)];
-  if (c && !c.miss) { o.ofi = { img: c.img, code: c.code, name: c.name }; applied++; } else if (o.ofi) delete o.ofi;
+  if (c && !c.miss && back(o.title, c.name) >= 0.85) { o.ofi = { img: c.img, code: c.code, name: c.name }; applied++; } else if (o.ofi) delete o.ofi;
 }
 fs.writeFileSync(FILE, JSON.stringify(D, null, 1));
 console.log(`Open Food Facts: checked ${n} titles, ${hit} matched; ${applied} offers have a product photo; ${todo.size - n} titles left for later runs.`);
