@@ -1,0 +1,18 @@
+name: Store flyers (demo)
+# Downloads the flyers listed in scripts/flyer-sources.json from each store's own site, turns them into page images and saves them on main.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  flyers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q poppler-utils imagemagick >/dev/null
+      - run: python3 scripts/flyers.py | tee flyers-report.txt
+      - name: Save
+        run: |
+          git config user.name "offer-souq-bot"; git config user.email "offer-souq-bot@users.noreply.github.com"
+          git add flyers flyers-demo.json flyers-report.txt
+          git commit -qm "Demo flyers $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs || git pull --rebase; git push

@@ -1,0 +1,6 @@
+[
+ { "id": "viva-weekly", "store": "viva", "title": "Weekly leaflet", "page": "https://myviva.com/promotions/", "match": "LEAFLET", "take": 1, "maxPages": 16 },
+ { "id": "almaya-bbq", "store": "almaya", "title": "BBQ specials", "page": "https://www.almaya.ae/offerdetails.php?id=345", "match": "flipbook", "take": 1, "maxPages": 12, "start": "2026-12-01", "emirates": ["Dubai"] },
+ { "id": "aswaaq-3011", "store": "aswaaq", "title": "Weekend offers", "page": "https://aswaaq.ae/offers/", "images": ["https://aswaaq.ae/wp-content/uploads/1-30112026.webp"], "start": "2026-11-30", "emirates": ["Dubai"] },
+ { "id": "aswaaq-2711", "store": "aswaaq", "title": "This week's offers", "page": "https://aswaaq.ae/offers/", "images": ["https://aswaaq.ae/wp-content/uploads/1-27112026.webp"], "start": "2026-11-27", "emirates": ["Dubai"] }
+]
