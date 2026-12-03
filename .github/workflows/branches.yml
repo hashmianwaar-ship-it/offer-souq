@@ -10,13 +10,22 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: Debug Overpass
+      - name: Debug All the Places
         run: |
-          Q='[out:json][timeout:60];area["ISO3166-2"="AE-AJ"]->.a;nwr(area.a)["shop"]["name"~"lulu",i];out center 3;'
-          curl -s -m 90 -A "OfferSouqBranches/1.0" --data-urlencode "data=$Q" https://overpass-api.de/api/interpreter | head -c 700; echo
-          curl -s -m 90 -A "OfferSouqBranches/1.0" --data-urlencode "data=$Q" https://overpass.kumi.systems/api/interpreter | head -c 700; echo
-          curl -s -m 90 -A "OfferSouqBranches/1.0" --data-urlencode "data=$Q" https://maps.mail.ru/osm/tools/overpass/api/interpreter | head -c 700; echo
+          curl -s -m 60 https://data.alltheplaces.xyz/runs/latest.json | head -c 1500; echo
+          U=$(curl -s -m 60 https://data.alltheplaces.xyz/runs/latest.json | python3 -c "import sys,json;d=json.load(sys.stdin);print(d.get('stats_url',''))")
+          echo "stats: $U"; [ -n "$U" ] && curl -s -m 120 "$U" | head -c 1200; echo
+          [ -n "$U" ] && curl -s -m 120 "$U" | python3 -c "
+          import sys,json,re
+          d=json.load(sys.stdin); items=d.get('results') or d.get('spiders') or d
+          names=[]
+          if isinstance(items,list):
+            for it in items: names.append(it.get('spider') or it.get('name'))
+          elif isinstance(items,dict): names=list(items.keys())
+          pat=re.compile(r'lulu|carrefour|nesto|grand|safari|west_?zone|madina|union|spinneys|waitrose|choithram|maya|viva|sharaf|jumbo|danube|life_?pharm|virgin|aswaaq|coop|day_to_day|km_trading|_ae$|_uae', re.I)
+          print([n for n in names if n and pat.search(n)])"
       - run: node scripts/branches.mjs
+        continue-on-error: true
       - run: |
           cd out && git init -q -b branches-data && git add -A
           git -c user.name=branches -c user.email=branches@users.noreply.github.com commit -qm "branches ${{ github.run_id }}"
