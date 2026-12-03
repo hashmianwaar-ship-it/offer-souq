@@ -20,7 +20,7 @@ async function fetchPage(url, format, wait) {
   const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
   if (wait) q.set('wait', String(wait)); // render in a browser for pages that load products with scripts
   for (let attempt = 1; attempt <= 2; attempt++) {
-    const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN } });
+    const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(230000) });
     if (r.ok) return await r.text();
     if (attempt === 2 || r.status < 500) throw new Error(`Apify answered HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
     await new Promise((res) => setTimeout(res, 3000));
