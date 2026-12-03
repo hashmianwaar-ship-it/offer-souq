@@ -450,6 +450,13 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .mmenu a{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:var(--ink);font-weight:700}
 .mmenu a span{font-weight:400;color:var(--mut);font-size:13px;display:block}
 .mmenu a i{font-style:normal;font-size:22px;width:30px;text-align:center}
+.city{display:flex;align-items:center;gap:6px}
+.nearb{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-weight:700;font-size:13px;white-space:nowrap;cursor:pointer}
+.nearb svg{width:18px;height:18px;display:block}
+.city .nearb svg{width:18px!important;height:18px!important;color:inherit}
+.nearb.on{background:var(--red);border-color:var(--red);color:#fff}
+.kmb{display:inline-block;font-size:12px;font-weight:700;color:#0f7a3a;background:#e7f6ec;border-radius:6px;padding:1px 6px;margin-left:4px}
+@media(max-width:760px){.nearb span{display:none}.nearb{padding:0 10px;min-height:36px}}
 </style>
 </head>
 <body>
@@ -507,6 +514,8 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    local_store: 'Neighbourhood store · {n} branches',
+    near_me: 'Near me', near_off: 'Stop using my location', near_title: 'Stores near me', near_sub: 'Nearest store branches and their deals.', near_ask: 'Share your location to see the store branches closest to you and put their deals first.', near_private: 'Your location is used on this device for this visit only. It is not saved or sent anywhere.', near_err: 'Location is not available. Allow location access in your browser, or pick your emirate instead.', near_noffers: 'No online deals collected yet', near_card: '{d} · {b}', br_nearest: 'Nearest branches', osm_credit: 'Branch locations:',
     more: 'More',
     br_near: '{n} branches in {e}', br_near1: '1 branch in {e}',
     photo_off: 'Product photo:', photo_gen: 'Illustrative photo, not the exact product:', credits: 'Photo credits', credits_sub: 'Freely licensed photos from Wikimedia Commons used to illustrate item types. Product photos come from Open Food Facts (CC BY-SA 3.0).',
@@ -536,6 +545,8 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    local_store: 'متجر الحي · {n} فرع',
+    near_me: 'بالقرب مني', near_off: 'إيقاف استخدام موقعي', near_title: 'المتاجر القريبة مني', near_sub: 'أقرب فروع المتاجر وعروضها.', near_ask: 'شارك موقعك لرؤية أقرب الفروع إليك ووضع عروضها أولاً.', near_private: 'يُستخدم موقعك على هذا الجهاز لهذه الزيارة فقط، ولا يُحفظ ولا يُرسل إلى أي مكان.', near_err: 'الموقع غير متاح. اسمح للمتصفح باستخدام الموقع أو اختر إمارتك.', near_noffers: 'لا توجد عروض أونلاين بعد', near_card: '{d} · {b}', br_nearest: 'أقرب الفروع', osm_credit: 'مواقع الفروع:',
     more: 'المزيد',
     br_near: '{n} فروع في {e}', br_near1: 'فرع واحد في {e}',
     photo_off: 'صورة المنتج:', photo_gen: 'صورة توضيحية وليست المنتج نفسه:', credits: 'حقوق الصور', credits_sub: 'صور بترخيص حر من ويكيميديا كومنز لتوضيح أنواع المنتجات. صور المنتجات من Open Food Facts (CC BY-SA 3.0).',
@@ -749,9 +760,25 @@ function filterOffers(list, f = {}) {
   r.sort(by[f.sort] || by.discount);
   return localFirst(r);
 }
+// ---------- Near me ----------
+// The shopper's location is kept in memory for this visit only (never saved or sent anywhere).
+const kmBetween = (a, b) => { const R = 6371, r = Math.PI / 180, dLa = (b.lat - a.lat) * r, dLo = (b.lng - a.lng) * r; const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
+const nearestCache = new Map();
+function nearestBranch(st) {
+  if (!S.loc || !st) return null;
+  const key = st.id + '|' + S.loc.lat + ',' + S.loc.lng; if (nearestCache.has(key)) return nearestCache.get(key);
+  let best = null; for (const b of st.branches || []) if (b.lat != null) { const km = kmBetween(S.loc, b); if (!best || km < best.km) best = { b, km }; }
+  nearestCache.set(key, best); return best;
+}
+const kmTxt = (km) => (km < 1 ? Math.round(km * 1000 / 50) * 50 + ' m' : (km < 10 ? km.toFixed(1) : Math.round(km)) + ' km');
 // With an emirate selected, deals from stores that have a branch there come first (stable, keeps the chosen sort within each group).
-const branchesIn = (st, em) => (st && em ? (st.branches || []).filter((b) => b.emirate === em).length : 0);
+const branchesIn = (st, em) => { if (!st || !em) return 0; const all = st.branches || [], shown = all.some((b) => !b.nearOnly) ? all.filter((b) => !b.nearOnly) : all; return shown.filter((b) => b.emirate === em).length; };
 function localFirst(list) {
+  if (S.loc) { // nearest store first; stores with no known branch location keep their order at the end
+    const d = new Map(); for (const o of list) if (!d.has(o.storeId)) { const n = nearestBranch(storeOf(o.storeId)); d.set(o.storeId, n ? n.km : 1e9); }
+    const band = (km) => (km <= 3 ? 0 : km <= 8 ? 1 : km <= 20 ? 2 : km < 1e9 ? 3 : 4);
+    return list.map((o, i) => [o, i]).sort((a, b) => band(d.get(a[0].storeId)) - band(d.get(b[0].storeId)) || a[1] - b[1]).map((x) => x[0]);
+  }
   const em = S.pf && S.pf.em; if (!em) return list;
   const has = new Map(); for (const o of list) if (!has.has(o.storeId)) has.set(o.storeId, branchesIn(storeOf(o.storeId), em) > 0);
   return list.map((o, i) => [o, i]).sort((a, b) => (has.get(b[0].storeId) - has.get(a[0].storeId)) || a[1] - b[1]).map((x) => x[0]);
@@ -847,7 +874,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
+const SHOP_ROUTES = ['home', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1240,7 +1267,7 @@ function render(force) {
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
     $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('bulk', t('bulk_deals'), cur === 'bulk') + L('expiry', t('near_expiry'), cur === 'expiry') + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
-    $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select></label>`;
+    $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select></label><button type="button" class="nearb${S.loc ? ' on' : ''}" id="nearbtn" aria-pressed="${!!S.loc}" aria-label="${esc(t(S.loc ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
     if ($('#sugg').childElementCount !== sug.length) $('#sugg').innerHTML = sug.map((x) => `<option value="${esc(x)}">`).join('');
@@ -1250,7 +1277,7 @@ function render(force) {
       + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
       + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('deals'), ['deals', 'category', 'offer'].includes(cur))
       + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'bulk', 'expiry', 'stores', 'store', 'coupons', 'credits'].includes(cur));
+      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'near', 'bulk', 'expiry', 'stores', 'store', 'coupons', 'credits'].includes(cur));
     const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
@@ -1260,7 +1287,7 @@ function render(force) {
   $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, near: vNear, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1286,10 +1313,26 @@ function photoCredit(o, st) {
   if (p.kind === 'off') return `<p class="note pcred">${esc(t('photo_off'))} <a href="https://world.openfoodfacts.org/product/${encodeURIComponent(o.ofi.code || '')}" target="_blank" rel="noopener">Open Food Facts</a> · CC BY-SA 3.0</p>`;
   return `<p class="note pcred">${esc(t('photo_gen'))} <a href="${esc(safeUrl(p.c.p) || '#')}" target="_blank" rel="noopener">${esc(p.c.t)}</a> · ${esc(p.c.a)} · ${esc(p.c.l)} · <a href="#credits">${esc(t('credits'))}</a></p>`;
 }
+function vNear() {
+  const head = `<div class="pagehead"><h1>${esc(t('near_title'))}</h1><p class="sub">${esc(t('near_sub'))}</p></div>`;
+  if (!S.loc) return head + `<section class="panel"><p>${esc(t('near_ask'))}</p><button class="pri" data-act="nearme">${esc(t('near_me'))}</button>${S.locErr ? `<p class="flash bad" style="margin-top:10px">${esc(S.locErr)}</p>` : ''}</section>`;
+  const lo = liveOffers(), cnt = new Map(); for (const o of lo) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
+  const rows = []; for (const st of S.stores) { if (st.hidden) continue; for (const b of st.branches || []) if (b.lat != null) rows.push({ st, b, km: kmBetween(S.loc, b) }); }
+  rows.sort((a, b) => a.km - b.km);
+  const list = rows.slice(0, 40).map(({ st, b, km }) => `<li class="row"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${initials(st.name)}</span><div class="grow"><b>${esc(st.name)}</b> <span class="kmb">${esc(kmTxt(km))}</span><div class="note">${esc([b.name && b.name !== st.name ? b.name : '', b.address, b.emirate].filter(Boolean).join(' · '))}</div><div class="note">${cnt.get(st.id) ? `<a href="#store-${esc(st.id)}">${esc(t('n_offers', { n: cnt.get(st.id) }))}</a>` : esc(t('near_noffers'))}</div></div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.lat + ',' + b.lng)}">${esc(t('directions'))} ↗</a></li>`).join('');
+  return head + `<p class="note">${esc(t('near_private'))} <button class="ghost" data-act="nearoff">${esc(t('near_off'))}</button></p><section class="panel"><ul class="list">${list || `<li class="empty">${esc(t('no_match'))}</li>`}</ul><p class="note" style="margin-top:8px">${esc(t('osm_credit'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p></section>`;
+}
+// location: asked only when the shopper presses Near me; kept in memory for this visit
+function askLocation() {
+  if (!navigator.geolocation) { S.locErr = t('near_err'); render(true); return; }
+  navigator.geolocation.getCurrentPosition((p) => { S.loc = { lat: Math.round(p.coords.latitude * 1e4) / 1e4, lng: Math.round(p.coords.longitude * 1e4) / 1e4 }; S.locErr = ''; nearestCache.clear(); render(true); },
+    () => { S.locErr = t('near_err'); if (S.route.name !== 'near') location.hash = '#near'; else render(true); }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
+}
+document.addEventListener('click', (e) => { const b = e.target.closest('#nearbtn'); if (!b) return; e.preventDefault(); if (S.loc) { S.loc = null; nearestCache.clear(); render(true); } else { askLocation(); if (S.route.name !== 'near') location.hash = '#near'; } });
 function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
-    ${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
+    ${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
     ${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
@@ -1305,7 +1348,7 @@ function card(o) {
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
-  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${(() => { const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
+  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${(() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
 function grid(list, empty) {
@@ -1347,7 +1390,7 @@ function results(extra = {}) {
 // ---------- home ----------
 function storeStrip(active) {
   const lo = liveOffers(), n = new Map(); for (const o of lo) n.set(o.storeId, (n.get(o.storeId) || 0) + 1);
-  const list = S.stores.filter((x) => !x.hidden).sort((a, b) => ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || String(a.name).localeCompare(String(b.name)));
+  const list = S.stores.filter((x) => !x.hidden && (n.get(x.id) || 0) > 0).sort((a, b) => ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || String(a.name).localeCompare(String(b.name)));
   if (!list.length) return '';
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(t('n_offers', { n: n.get(x.id) || 0 }))}</span></a>`).join('')}</section>`;
 }
@@ -1448,16 +1491,20 @@ function vFly() {
 // ---------- stores ----------
 function vStores() {
   const lo = liveOffers();
-  const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
-  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b><span>${esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
+  const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
+  const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || (S.loc ? nk(a) - nk(b) : 0) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
+  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b>${S.loc && nearestBranch(s) ? ` <span class="kmb">${esc(kmTxt(nearestBranch(s).km))}</span>` : ''}<span>${s.local && !n ? esc(t('local_store', { n: (s.branches || []).length })) : esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
 }
 function branchesBox(s) {
-  const em = S.pf.em, all = s.branches || [], list = em ? all.filter((b) => b.emirate === em) : all, loc = safeUrl(s.locator);
+  const em = S.pf.em, all = s.branches || [], loc = safeUrl(s.locator);
+  const shown = all.some((b) => !b.nearOnly) ? all.filter((b) => !b.nearOnly) : all; // nearOnly: extra map points used only for distances
+  let list = S.loc ? all.filter((b) => b.lat != null).map((b) => Object.assign({ km: kmBetween(S.loc, b) }, b)).sort((a, b) => a.km - b.km).slice(0, 12) : em ? shown.filter((b) => b.emirate === em) : shown;
+  if (S.loc && !list.length) list = em ? shown.filter((b) => b.emirate === em) : shown;
   if (!all.length && !loc) return '';
-  const row = (b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b><div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`;
-  const head = em ? t('br_in', { e: em }) : t('br_all');
+  const row = (b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b>${b.km != null ? ` <span class="kmb">${esc(kmTxt(b.km))}</span>` : ''}<div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${b.lat != null ? encodeURIComponent(b.lat + ',' + b.lng) : encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`;
+  const head = S.loc ? t('br_nearest') : em ? t('br_in', { e: em }) : t('br_all');
   const body = list.length ? `<ul class="list" style="margin-top:8px">${list.map(row).join('')}</ul>` : em ? `<p class="note" style="margin-top:8px">${esc(t('br_none', { s: s.name, e: em }))}</p>` : '';
-  return `<details class="panel" style="margin:10px 0"${em ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}</details>`;
+  return `<details class="panel" style="margin:10px 0"${em || S.loc ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}${all.some((b) => b.osm) ? `<p class="note">${esc(t('osm_credit'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>` : ''}</details>`;
 }
 function vStore() {
   const s = storeOf(S.route.id);
@@ -1604,6 +1651,8 @@ async function shopClick(a, b) {
   if (a === 'ftab') { S.ftab = b.dataset.k; render(true); return true; }
   if (a === 'fav') { toggleFav(b.dataset.s); render(true); return true; }
   if (a === 'cat') { S.pf.cat = b.dataset.c; render(true); return true; }
+  if (a === 'nearme') { askLocation(); return true; }
+  if (a === 'nearoff') { S.loc = null; nearestCache.clear(); render(true); return true; }
   if (a === 'clear') { S.pf = { q: '', cat: '', em: '', type: '', min: 0, sort: 'discount' }; render(true); return true; }
   if (a === 'up') { const id = b.dataset.o; setMe({ up: ME.up.includes(id) ? ME.up.filter((x) => x !== id) : [...ME.up, id] }); render(true); return true; }
   if (a === 'copy') { await copyText(b.dataset.v, b.dataset.m); return true; }
