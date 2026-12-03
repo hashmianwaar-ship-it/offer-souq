@@ -13,7 +13,6 @@
   "carrefour": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg",
   "sharaf-dg": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg",
   "unioncoop": "https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg",
-  "sharjahcoop": "https://www.sharjahcoop.ae/_ui/responsive/theme-sharjah-new/svg/SHJ_Brandmark.svg",
   "danube-home": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg",
   "choithrams": "https://www.choithrams.com/assets/brand/curated/logo_primary.png",
   "jumbo": "https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png",
@@ -27,6 +26,8 @@
  "skip": [],
  "keep": [
   "abudhabicoop",
-  "tradeling"
+  "sharjahcoop",
+  "tradeling",
+  "virgin"
  ]
 }
