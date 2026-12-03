@@ -1,0 +1,21 @@
+name: Photo candidates
+# Manual helper: gathers freely licensed Wikimedia Commons photos per item type for review (saved to the photo-candidates branch).
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: 'Comma-separated keys (blank = all)', required: false, default: '' }
+permissions: { contents: write }
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/photo-candidates.mjs
+        env: { ONLY: '${{ inputs.only }}' }
+      - run: |
+          cd out && git init -q -b photo-candidates && git add -A
+          git -c user.name=photos -c user.email=photos@users.noreply.github.com commit -qm "candidates ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" photo-candidates
