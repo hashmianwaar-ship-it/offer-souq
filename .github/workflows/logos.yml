@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y -q imagemagick >/dev/null
-      - run: python3 scripts/logos.py | tee logos/report.txt
+      - run: mkdir -p logos && python3 scripts/logos.py | tee logos/report.txt
       - name: Save
         run: |
           git config user.name "offer-souq-bot"; git config user.email "offer-souq-bot@users.noreply.github.com"
