@@ -21,7 +21,7 @@ jobs:
         run: node scripts/collect.mjs
       - name: Match grocery offers to Open Food Facts photos
         continue-on-error: true
-        timeout-minutes: 12
+        timeout-minutes: 14
         run: node scripts/off-photos.mjs
       - name: Save updated prices
         run: |

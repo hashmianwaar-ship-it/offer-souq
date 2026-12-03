@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 const FILE = new URL('../data.json', import.meta.url);
 const D = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-const MAX = Number(process.env.OFF_MAX || 45);
+const MAX = Number(process.env.OFF_MAX || 120);
 const UA = 'OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
 const T = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
 const FOOD = new Set(['groc', 'bev', 'baby']);
@@ -22,21 +22,33 @@ function score(title, brand, p) {
   if (b && !have.has(b)) return 0; // brand must match
   return want.filter((w) => have.has(w)).length / want.length;
 }
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function getJson(u) {
+  for (let a = 0; a < 3; a++) { // back off and retry when the service is busy
+    const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+    if (r.status !== 503 && r.status !== 429) return r.ok ? r.json() : null;
+    await sleep(20000 * (a + 1));
+  }
+  throw new Error('rate limited');
+}
+const nameOf = (p) => p.product_name || p.product_name_en || Object.entries(p).find(([k, v]) => /^product_name_/.test(k) && v)?.[1] || '';
 async function lookup(title, brand) {
   const q = query(title); if (q.split(' ').length < 2) return { miss: true, at: T };
-  const u = 'https://world.openfoodfacts.org/cgi/search.pl?' + new URLSearchParams({ search_terms: q, search_simple: '1', action: 'process', json: '1', page_size: '8', fields: 'code,product_name,brands,image_front_url,image_front_small_url' });
-  let r;
-  for (let a = 0; a < 3; a++) { // back off and retry when the shared search service is busy
-    r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-    if (r.status !== 503 && r.status !== 429) break;
-    await new Promise((ok) => setTimeout(ok, 30000 * (a + 1)));
-  }
-  if (r.status === 503 || r.status === 429) throw new Error('rate limited');
-  const j = await r.json();
+  // candidates from the Open Food Facts search service (search.openfoodfacts.org)
+  const j = await getJson('https://search.openfoodfacts.org/search?' + new URLSearchParams({ q, langs: 'en', page_size: '12', fields: 'code,product_name,product_name_en,brands' }));
   let best = null, bs = 0;
-  for (const p of j.products || []) { const s = score(title, brand, p); if (s > bs) { bs = s; best = p; } }
+  for (const h of (j && j.hits) || []) {
+    const p = { product_name: nameOf(h), brands: (Array.isArray(h.brands) ? h.brands : [h.brands]).map((x) => String(x || '').replace(/^[a-z]{2}:/, '')).join(' '), image_front_url: 'x' };
+    const sc = score(title, brand, p); if (sc > bs) { bs = sc; best = { code: h.code, name: p.product_name }; }
+  }
+  await sleep(1500);
   if (!best || bs < 0.6) return { miss: true, at: T };
-  return { img: best.image_front_url, code: best.code, name: String(best.product_name || '').slice(0, 120), score: Math.round(bs * 100) / 100, at: T };
+  // the front photo from the product record (15 reads a minute allowed)
+  const pr = await getJson(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(best.code)}?fields=image_front_url,product_name`);
+  await sleep(4500);
+  const img = pr && pr.product && pr.product.image_front_url;
+  if (!img) return { miss: true, at: T };
+  return { img, code: best.code, name: String(best.name || pr.product.product_name || '').slice(0, 120), score: Math.round(bs * 100) / 100, at: T };
 }
 const todo = new Map();
 for (const o of Object.values(D.offers)) {
@@ -50,7 +62,6 @@ for (const [key, o] of todo) {
   if (n >= MAX) break;
   try { const res = await lookup(o.title, o.brand || ''); cache[key] = res; n++; if (!res.miss) hit++; }
   catch (e) { console.log('stop:', e.message); break; }
-  await new Promise((r) => setTimeout(r, 8000));
 }
 // apply cache to offers
 let applied = 0;
