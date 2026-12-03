@@ -105,6 +105,71 @@
     "Dubai"
    ],
    "fetched": "2026-12-03"
+  },
+  {
+   "id": "demo-nesto-national-day",
+   "storeId": "nesto",
+   "title": "55th UAE National Day",
+   "start": "2026-12-01",
+   "end": "2026-12-06",
+   "pages": [
+    "flyers/nesto-national-day/p1.jpg",
+    "flyers/nesto-national-day/p2.jpg",
+    "flyers/nesto-national-day/p3.jpg",
+    "flyers/nesto-national-day/p4.jpg",
+    "flyers/nesto-national-day/p5.jpg",
+    "flyers/nesto-national-day/p6.jpg",
+    "flyers/nesto-national-day/p7.jpg",
+    "flyers/nesto-national-day/p8.jpg",
+    "flyers/nesto-national-day/p9.jpg",
+    "flyers/nesto-national-day/p10.jpg",
+    "flyers/nesto-national-day/p11.jpg",
+    "flyers/nesto-national-day/p12.jpg",
+    "flyers/nesto-national-day/p13.jpg",
+    "flyers/nesto-national-day/p14.jpg",
+    "flyers/nesto-national-day/p15.jpg",
+    "flyers/nesto-national-day/p16.jpg",
+    "flyers/nesto-national-day/p17.jpg",
+    "flyers/nesto-national-day/p18.jpg",
+    "flyers/nesto-national-day/p19.jpg",
+    "flyers/nesto-national-day/p20.jpg"
+   ],
+   "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46468&pdf=46457&page=1",
+   "emirates": [
+    "Sharjah"
+   ],
+   "fetched": "2026-12-03"
+  },
+  {
+   "id": "demo-nesto-camp-vibe",
+   "storeId": "nesto",
+   "title": "Camp Vibe offers",
+   "start": "2026-11-20",
+   "end": "2026-12-06",
+   "pages": [
+    "flyers/nesto-camp-vibe/p1.jpg",
+    "flyers/nesto-camp-vibe/p2.jpg",
+    "flyers/nesto-camp-vibe/p3.jpg",
+    "flyers/nesto-camp-vibe/p4.jpg",
+    "flyers/nesto-camp-vibe/p5.jpg",
+    "flyers/nesto-camp-vibe/p6.jpg",
+    "flyers/nesto-camp-vibe/p7.jpg",
+    "flyers/nesto-camp-vibe/p8.jpg",
+    "flyers/nesto-camp-vibe/p9.jpg",
+    "flyers/nesto-camp-vibe/p10.jpg",
+    "flyers/nesto-camp-vibe/p11.jpg",
+    "flyers/nesto-camp-vibe/p12.jpg",
+    "flyers/nesto-camp-vibe/p13.jpg",
+    "flyers/nesto-camp-vibe/p14.jpg",
+    "flyers/nesto-camp-vibe/p15.jpg",
+    "flyers/nesto-camp-vibe/p16.jpg",
+    "flyers/nesto-camp-vibe/p17.jpg",
+    "flyers/nesto-camp-vibe/p18.jpg",
+    "flyers/nesto-camp-vibe/p19.jpg",
+    "flyers/nesto-camp-vibe/p20.jpg"
+   ],
+   "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
+   "fetched": "2026-12-03"
   }
  ]
 }
