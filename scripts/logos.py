@@ -32,6 +32,7 @@ def main():
     for k, u in pins.get('sites', {}).items(): sites[k] = u
     os.makedirs('logos', exist_ok=True); res = {}; report = []
     for sid, site in sorted(sites.items()):
+        if sid in pins.get('skip', []): continue
         try:
             url = pins.get('logos', {}).get(sid)
             if not url:
@@ -53,5 +54,8 @@ def main():
             report.append(f'FAIL {sid}: {e}')
     old = json.load(open('logos/logos.json')) if os.path.exists('logos/logos.json') else {}
     for k, v in old.items(): res.setdefault(k, v)
+    for k in pins.get('skip', []):
+        v = res.pop(k, None)
+        if v and os.path.exists(v['file']): os.remove(v['file'])
     json.dump(res, open('logos/logos.json', 'w'), indent=1); print('\n'.join(report))
 main()
