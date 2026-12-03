@@ -1,0 +1,4 @@
+OK   viva-weekly: 16 pages from ['https://myviva.com/wp-content/uploads/2021/09/WK482026_LEAFLET_GFD_A4_FINAL.pdf']
+FAIL almaya-bbq: no flyer file found
+OK   aswaaq-3011: 1 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp']
+OK   aswaaq-2711: 1 pages from ['https://aswaaq.ae/wp-content/uploads/1-27112026.webp']
