@@ -6,6 +6,7 @@ on:
       urls: { description: 'Space-separated URLs', required: true }
       wait: { description: 'Browser wait ms (0 = none)', required: false, default: '0' }
       fmt: { description: 'markdown | text | links', required: false, default: 'markdown' }
+permissions: { contents: write }
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -21,5 +22,8 @@ jobs:
             curl -s -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=$u" "${args[@]}" -o "out/$i-$host.txt"
             echo "$i $u $(wc -c < out/$i-$host.txt) bytes" | tee -a out/index.txt
           done
-      - uses: actions/upload-artifact@v4
-        with: { name: probe, path: out }
+      - name: Save to the probe branch
+        run: |
+          cd out && git init -q -b probe && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "probe ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe
