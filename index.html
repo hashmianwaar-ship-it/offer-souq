@@ -472,6 +472,11 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .ncard b{font-size:14px;line-height:1.25}
 .ncard .note{font-size:12px;line-height:1.3;max-height:2.6em;overflow:hidden}
 .ncard .nc{font-size:12px;font-weight:700;color:var(--red)}
+.xfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.xfly{display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-top:4px solid var(--k);border-radius:14px;background:#fff}
+.xfh{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.xfh i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--k);color:#fff;font-weight:800;font-size:13px}
+.xfly .btn{justify-content:center}
 </style>
 </head>
 <body>
@@ -529,6 +534,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    ext_fly: 'Flyers on store websites', ext_fly_sub: 'These stores publish their printed flyer on their own site. Their prices also appear in our deals once we have read them.', ext_fly_note: "This week's flyer and branch offers", ext_fly_open: 'Open flyer on {s}',
     near_stores: 'Nearest stores', near_deals: 'Deals at stores near you', near_branches: 'All nearby branches',
     services: 'Services', svc_sub: 'Offers from salons, laundries, car washes, gyms, clinics, pet care and more, posted by the businesses themselves.', svc_salon: 'Salons & spas', svc_laundry: 'Laundry & dry cleaning', svc_carwash: 'Car wash', svc_food: 'Restaurants & cafés', svc_gym: 'Gyms & fitness', svc_clinic: 'Clinics & dental', svc_tailor: 'Tailoring', svc_repair: 'Phone & device repair', svc_vet: 'Pet clinics & grooming', svc_soon: 'Offers coming soon', svc_offers: 'Service offers', svc_near: 'Near you', svc_around: 'Businesses around you', svc_in: 'In {e}', svc_hint: 'See businesses close to you:', svc_pick: 'Choose your emirate at the top, or tap Near me, to see businesses around you.', svc_loading: 'Loading nearby businesses…', svc_empty: 'No businesses of this kind are mapped around you yet.', svc_none: 'No {c} offers yet. Businesses can post theirs for free.', svc_claim: 'Claim', svc_osm: 'Business locations:', svc_cta_t: 'Run a salon, laundry, car wash or clinic?', svc_cta: 'Post your offers for free and reach shoppers nearby. Add your business, then add an offer with its price and end date.', svc_cta_btn: 'Add your business', svc_cta_static: 'Listing for businesses opens soon.',
     p_svc_t: 'Add a service offer', p_svc_sub: 'For salons, laundries, car washes, gyms, clinics and other services. We check each offer before it goes live.', p_svc_title: 'Offer', p_svc_ph: 'e.g. Haircut + blow-dry, weekdays', p_svc_now: 'Offer price (AED)', p_svc_was: 'Usual price (AED)', p_svc_where: 'Branch or area (optional)', p_svc_where_ph: 'e.g. Al Nahda branch',
@@ -564,6 +570,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    ext_fly: 'نشرات على مواقع المتاجر', ext_fly_sub: 'تنشر هذه المتاجر نشرتها المطبوعة على موقعها. تظهر أسعارها أيضاً في عروضنا بعد قراءتها.', ext_fly_note: 'نشرة هذا الأسبوع وعروض الفروع', ext_fly_open: 'افتح النشرة على موقع {s}',
     near_stores: 'أقرب المتاجر', near_deals: 'عروض المتاجر القريبة منك', near_branches: 'كل الفروع القريبة',
     services: 'الخدمات', svc_sub: 'عروض من الصالونات والمغاسل وغسيل السيارات والنوادي والعيادات وغيرها، ينشرها أصحابها.', svc_salon: 'صالونات وسبا', svc_laundry: 'مغاسل وتنظيف جاف', svc_carwash: 'غسيل سيارات', svc_food: 'مطاعم ومقاهٍ', svc_gym: 'نوادٍ رياضية', svc_clinic: 'عيادات وأسنان', svc_tailor: 'خياطة', svc_repair: 'تصليح الهواتف والأجهزة', svc_vet: 'عيادات بيطرية وعناية بالحيوانات', svc_soon: 'العروض قريباً', svc_offers: 'عروض الخدمات', svc_near: 'بالقرب منك', svc_around: 'الأعمال من حولك', svc_in: 'في {e}', svc_hint: 'اعرض الأماكن القريبة منك:', svc_pick: 'اختر إمارتك في الأعلى أو اضغط بالقرب مني لرؤية الأماكن حولك.', svc_loading: 'جارٍ تحميل الأماكن القريبة…', svc_empty: 'لا توجد أماكن من هذا النوع على الخريطة بالقرب منك بعد.', svc_none: 'لا توجد عروض {c} بعد. يمكن لأصحاب الأعمال نشر عروضهم مجاناً.', svc_claim: 'تملك هذا؟', svc_osm: 'مواقع الأعمال:', svc_cta_t: 'تدير صالوناً أو مغسلة أو عيادة؟', svc_cta: 'انشر عروضك مجاناً وصل إلى المتسوقين القريبين. أضف نشاطك ثم أضف عرضاً بسعره وتاريخ انتهائه.', svc_cta_btn: 'أضف نشاطك', svc_cta_static: 'التسجيل لأصحاب الأعمال قريباً.',
     p_svc_t: 'أضف عرض خدمة', p_svc_sub: 'للصالونات والمغاسل وغسيل السيارات والنوادي والعيادات وغيرها. نراجع كل عرض قبل نشره.', p_svc_title: 'العرض', p_svc_ph: 'مثال: قص وتصفيف الشعر، أيام الأسبوع', p_svc_now: 'سعر العرض (درهم)', p_svc_was: 'السعر المعتاد (درهم)', p_svc_where: 'الفرع أو المنطقة (اختياري)', p_svc_where_ph: 'مثال: فرع النهدة',
@@ -1594,7 +1601,17 @@ function notFound() { return `<div class="pagehead"><h1>${esc(t('no_match'))}</h
 function vFlyers() {
   const list = liveFlyers();
   return `${storeStrip()}<div class="phead"><h1>${esc(t('flyers'))}</h1></div>
-  <div class="fgrid wide">${list.length ? list.map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>`;
+  <div class="fgrid wide">${list.length ? list.map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>${extFlyers(list)}`;
+}
+// stores whose printed flyer lives on their own site: we link to it (pages are shown here only with the store's permission)
+function extFlyers(list) {
+  const have = new Set(list.filter((f) => (f.pages || []).length).map((f) => f.storeId)), em = S.pf.em;
+  const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
+  const st = S.stores.filter((x) => !x.hidden && safeUrl(x.flyerUrl) && !have.has(x.id) && (!em || !(x.branches || []).length || branchesIn(x, em) > 0))
+    .sort((a, b) => (S.loc ? nk(a) - nk(b) : 0) || (branchesIn(b, em) - branchesIn(a, em)) || String(a.name).localeCompare(b.name));
+  if (!st.length) return '';
+  return `<section class="sec"><div class="sech"><h2>${esc(t('ext_fly'))}</h2></div><p class="note" style="margin:-4px 0 12px">${esc(t('ext_fly_sub'))}</p><div class="xfgrid">${st.map((x) => { const k = CATCOLOR[catKey(x.cat)], r = S.loc ? nearestBranch(x) : null;
+    return `<div class="xfly" style="--k:${k}"><a class="xfh" href="#store-${esc(x.id)}"><i>${initials(x.name)}</i><b>${esc(x.name)}</b>${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span>` : ''}</a><span class="note">${esc(x.flyerNote || t('ext_fly_note'))}</span><a class="btn pri" href="${esc(safeUrl(x.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('ext_fly_open', { s: x.name }))} ↗</a></div>`; }).join('')}</div></section>`;
 }
 
 function vFly() {
