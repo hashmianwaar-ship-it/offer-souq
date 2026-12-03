@@ -184,38 +184,30 @@ function parseScs(md) {
 // Text-format helpers for shops that print prices with the new dirham sign (shows up as a stray glyph) and no "AED".
 const toks = (txt) => String(txt).split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
 const isNum = (x) => /^[\d,]+(?:\.\d{1,2})?$/.test(x);
-// MAGRABi listing (text): brand, name, old price, new price, "-20.00%"
-function parseMagrabi(txt) {
-  const t = toks(txt), out = new Map();
-  for (let i = 4; i < t.length; i++) {
-    if (!/^-\d+(?:\.\d+)?%$/.test(t[i]) || !isNum(t[i - 1]) || !isNum(t[i - 2])) continue;
-    const was = n2(t[i - 2]), now = n2(t[i - 1]); if (!(now < was)) continue;
-    const name = t[i - 3], brand = t[i - 4]; if (isNum(name) || isNum(brand)) continue;
-    const title = `${brand} ${name}`.replace(/\s+/g, ' ').trim(), lens = /^excl\.?\s*lenses$/i.test(t[i + 1] || '');
-    const k = title + '|' + now; if (!out.has(k)) out.set(k, { title: title + (lens ? ' (frame only)' : ''), now, was, brand });
+// MAGRABi listing (markdown): "[Brand Name  420.00  336.00 \-20.00%](product url)" then "![Shop … online.](image)"
+function parseMagrabi(md) {
+  const re = /\[([^\]\n]{4,200}?)\s+[^\d\s\]]?\s*([\d,]+\.\d{2})\s+[^\d\s\]]?\s*([\d,]+\.\d{2})\s+\\?-\d+(?:\.\d+)?%\]\((https:\/\/www\.magrabi\.com\/ae-en\/[^)\s?]+)[^)]*\)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    const was = n2(m[2]), now = n2(m[3]); if (!(now < was) || out.has(m[4])) continue;
+    const after = md.slice(re.lastIndex, re.lastIndex + 900), im = /!\[Shop [^\]]*\]\((https:\/\/mcdn\.magrabi\.com\/[^)\s]+)\)/.exec(after);
+    const lens = /excl\.?\s*lenses/i.test(after.slice(0, 200));
+    out.set(m[4], { title: m[1].trim() + (lens ? ' (frame only)' : ''), url: m[4], now, was, img: im ? im[1].replace('w_128', 'w_500') : '' });
   }
   return [...out.values()];
 }
-// eyewa listing (text): "-20%", optional promo line(s), name, brand, [sign], new price, [sign], old price
-function parseEyewa(txt) {
-  const t = toks(txt), out = new Map();
-  for (let i = 0; i < t.length; i++) {
-    if (!/^-\d+%$/.test(t[i])) continue;
-    let j = i + 1, promo = ''; const words = [], nums = [];
-    while (j < t.length && j < i + 12 && nums.length < 2) {
-      const x = t[j++];
-      if (isNum(x)) nums.push(n2(x));
-      else if (/^buy 1 get 1/i.test(x)) promo = x;
-      else if (x.length > 1 && !/virtual try on/i.test(x)) words.push(x);
-    }
-    if (nums.length < 2 || words.length < 2) continue;
-    const [now, was] = nums; if (!(now < was)) continue;
-    const title = `${words[1]} ${words[0]}`, k = title + '|' + now;
-    if (!out.has(k)) out.set(k, { title, now, was, brand: words[1], promo: promo ? promo.replace(/!\s*Code:\s*/i, ' · code ') : '' });
+// eyewa listing (markdown): "[\-20% ![Buy …](image) Buy 1 Get 1 Free! Code: B1G1](url)" "[NAME Brand](url)" "ê 359" "ê 449"
+function parseEyewa(md) {
+  const re = /\[\\?-\d+%\s*!\[[^\]]*\]\((https:\/\/cdn\.eyewacdn\.com\/[^)\s]+)\)\s*([^\]\n]*)\]\((https:\/\/eyewa\.com\/ae-en\/[^)\s?]+)[^)]*\)\s*\[([^\]\n]+)\]\([^)]*\)\s*\S{0,3}\s*([\d,]+(?:\.\d{1,2})?)\s*\S{0,3}\s*([\d,]+(?:\.\d{1,2})?)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    const now = n2(m[5]), was = n2(m[6]); if (!(now < was) || out.has(m[3])) continue;
+    const promo = /buy 1 get 1/i.test(m[2]) ? m[2].trim().replace(/!\s*Code:\s*/i, ' · code ') : '';
+    out.set(m[3], { title: m[4].trim(), url: m[3], now, was, img: m[1], promo });
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'text', fn: parseMagrabi }, eyewa: { fmt: 'text', fn: parseEyewa } };
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
