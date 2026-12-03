@@ -715,7 +715,7 @@ function deriveAuto() {
   S._v = (S._v || 0) + 1;
 }
 const dropped = (o) => !!(o.prev && o.now && o.prev > o.now && o.dropAt && (left(o.dropAt) ?? -99) >= -7);
-function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); return !!(st && !st.hidden && f && f.status === 'published' && (left(o.end) ?? -1) >= 0 && (left(o.start) ?? 0) <= 0); }
+function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); return !!(st && !st.hidden && f && f.status === 'published' && (left(o.end) ?? -1) >= 0 && (left(o.start) ?? 0) <= 0 && !(/^\d{4}-\d{2}-\d{2}$/.test(o.bb || '') && left(o.bb) < 0)); }
 let _liveCache = null, _liveKey = '';
 function liveOffers() {
   const key = S.offers.length + ':' + S.flyers.length + ':' + S.stores.length + ':' + (S._v || 0);
@@ -1281,7 +1281,7 @@ function dealsPage(title, extra = {}, activeCat = '') {
 }
 function vDeals() { return dealsPage(t('deals')); }
 function vBulk() {
-  const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isBulk).sort((a, b) => promoPct(b) - promoPct(a));
+  const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a));
   return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('bulk_deals'))}</h1><p class="sub">${esc(t('bulk_sub', { n: r.length }))}</p></div>${grid(r, t('no_match'))}`;
 }
 function vExpiry() {
@@ -1310,7 +1310,7 @@ function vHome() {
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
     ${rowSection(t('trending'), trending, 'deals')}
-    ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => promoPct(b) - promoPct(a)), 'bulk')}
+    ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
     ${rowSection(t('near_expiry'), lo.filter(isExpiry).sort((a, b) => promoPct(b) - promoPct(a)), 'expiry')}
     ${rowSection(t('ending_soon'), ending, '')}
   </div></div>`;
@@ -2093,6 +2093,7 @@ function parseTmn(md) {
     let bb = h.bb; const d = /^(\d{2}) ([A-Za-z]{3}) (\d{4})$/.exec(bb); if (d && MON[d[2].toLowerCase()]) bb = `${d[3]}-${MON[d[2].toLowerCase()]}-${d[1]}`;
     const prev = out.get(h.url), now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
     const before = md.slice(Math.max(0, h.i - 700), h.i), img = (/\]\((https:\/\/throwmenot\.ae\/_next\/image\?url=[^)\s]+)\)/.exec(before.split('[![').pop() ? '[![' + before.split('[![').pop() : '') || [])[1] || '';
+    if (was && now / was < 0.2) return; // more than 80% off on a listing usually compares a single unit with a pack price: skip
     if (!prev || (!prev.bb && bb)) out.set(h.url, { title: h.title, url: h.url, now, was, bb: bb || (prev && prev.bb) || '', img });
   });
   return [...out.values()];

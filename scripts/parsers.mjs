@@ -113,6 +113,7 @@ function parseTmn(md) {
     let bb = h.bb; const d = /^(\d{2}) ([A-Za-z]{3}) (\d{4})$/.exec(bb); if (d && MON[d[2].toLowerCase()]) bb = `${d[3]}-${MON[d[2].toLowerCase()]}-${d[1]}`;
     const prev = out.get(h.url), now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
     const before = md.slice(Math.max(0, h.i - 700), h.i), img = (/\]\((https:\/\/throwmenot\.ae\/_next\/image\?url=[^)\s]+)\)/.exec(before.split('[![').pop() ? '[![' + before.split('[![').pop() : '') || [])[1] || '';
+    if (was && now / was < 0.2) return; // more than 80% off on a listing usually compares a single unit with a pack price: skip
     if (!prev || (!prev.bb && bb)) out.set(h.url, { title: h.title, url: h.url, now, was, bb: bb || (prev && prev.bb) || '', img });
   });
   return [...out.values()];
