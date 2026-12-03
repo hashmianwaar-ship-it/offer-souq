@@ -5,7 +5,7 @@
  },
  "almadina": {
   "file": "logos/almadina.png",
-  "from": "https://almadinahypermarket.com/wp-content/uploads/2025/08/logo.png"
+  "from": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png"
  },
  "almaya": {
   "file": "logos/almaya.png",
@@ -13,7 +13,27 @@
  },
  "aswaaq": {
   "file": "logos/aswaaq.png",
-  "from": "https://aswaaq.ae/wp-content/uploads/topBar-3logos-geant-min.png"
+  "from": "https://aswaaq.ae/wp-content/uploads/logo-1.png"
+ },
+ "choithrams": {
+  "file": "logos/choithrams.png",
+  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
+ },
+ "danube-home": {
+  "file": "logos/danube-home.svg",
+  "from": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg"
+ },
+ "daytoday": {
+  "file": "logos/daytoday.png",
+  "from": "https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png"
+ },
+ "grand": {
+  "file": "logos/grand.png",
+  "from": "https://ae.grandhyper.com/images/grand-logo.png"
+ },
+ "jumbo": {
+  "file": "logos/jumbo.png",
+  "from": "https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png"
  },
  "life-pharmacy": {
   "file": "logos/life-pharmacy.svg",
@@ -27,13 +47,21 @@
   "file": "logos/nesto.png",
   "from": "https://nestooffers.com/images/nesto-logo.png"
  },
+ "sharaf-dg": {
+  "file": "logos/sharaf-dg.svg",
+  "from": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg"
+ },
+ "sharjahcoop": {
+  "file": "logos/sharjahcoop.svg",
+  "from": "https://www.sharjahcoop.ae/_ui/responsive/theme-sharjah-new/svg/SHJ_Brandmark.svg"
+ },
+ "spinneys": {
+  "file": "logos/spinneys.svg",
+  "from": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
+ },
  "throwmenot": {
   "file": "logos/throwmenot.svg",
   "from": "https://throwmenot.ae/logo-throwmenot.svg"
- },
- "tradeling": {
-  "file": "logos/tradeling.png",
-  "from": "https://c8n.tradeling.com/img/plain/cms/rs:auto:1600::0/f:webp/q:90/Lauritz_web_9a3eb8b38a.png"
  },
  "virgin": {
   "file": "logos/virgin.svg",
@@ -41,7 +69,7 @@
  },
  "viva": {
   "file": "logos/viva.png",
-  "from": "https://myviva.com/wp-content/uploads/2026/02/KSA-Logo.png"
+  "from": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg"
  },
  "waitrose": {
   "file": "logos/waitrose.svg",
