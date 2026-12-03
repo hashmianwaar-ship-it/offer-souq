@@ -33,7 +33,7 @@ function parseListing(md) {
     const now = nums[0]; if (!now) return;
     const was = nums[1] && nums[1] > now ? nums[1] : null;
     const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i);
-    const imgs = [...before.matchAll(/\((https:\/\/[^)\s]+\.(?:jpe?g|png|webp))\)/gi)].map((m) => m[1]).filter((u) => !/\/(assets|static|_next)\//.test(u));
+    const imgs = [...before.matchAll(/\((https:\/\/[^)\s]+\.(?:jpe?g|png|webp)(?:\?[^)\s]*)?)(?:\s+\"[^\"]*\")?\)/gi)].map((m) => m[1]).filter((u) => !/\/(assets|static|_next)\//.test(u));
     out.set(h.url, { title: h.title, url: h.url, now, was, img: imgs.length ? imgs[imgs.length - 1] : '' });
   });
   return [...out.values()];
