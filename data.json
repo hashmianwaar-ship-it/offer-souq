@@ -116,7 +116,7 @@
      "id": "b5",
      "name": "Al Wahda Mall",
      "emirate": "Abu Dhabi",
-     "address": "Al Wahda Mall Extension level - \u0634\u0627\u0631\u0639 - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
+     "address": "Al Wahda Mall Extension level - شارع - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
      "hours": "",
      "phone": ""
     },
@@ -148,7 +148,7 @@
      "id": "b9",
      "name": "City Center Deira",
      "emirate": "Dubai",
-     "address": "West Court\u060c City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
+     "address": "West Court، City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
      "hours": "",
      "phone": ""
     },
@@ -560,7 +560,7 @@
   "crf-fresh": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fresh Savers \u2013 fruit & vegetables",
+   "title": "Fresh Savers – fruit & vegetables",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -587,7 +587,7 @@
   "crf-produce": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fruits & Vegetables \u2013 today's deals",
+   "title": "Fruits & Vegetables – today's deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -711,7 +711,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 6,
+   "count": 5,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -747,7 +747,7 @@
   "lulu-tv": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
-   "title": "TV deals \u2013 sorted by discount",
+   "title": "TV deals – sorted by discount",
    "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -790,7 +790,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 16,
+   "count": 15,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
@@ -878,6 +878,141 @@
    "publishedAt": 1796261000000,
    "auto": true,
    "seen": "2026-12-03"
+  },
+  "dh-sale": {
+   "storeId": "danube-home",
+   "storeName": "Danube Home",
+   "title": "Danube Home sale",
+   "sourceUrl": "https://www.danubehome.com/ae/en/c/sale",
+   "status": "published",
+   "auto": true,
+   "seen": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "count": 24,
+   "campaign": "",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "draft": [],
+   "publishedAt": 1796259047005,
+   "createdAt": 1796259047005,
+   "featured": false
+  },
+  "lp-dotd": {
+   "storeId": "life-pharmacy",
+   "storeName": "Life Pharmacy",
+   "title": "Deals of the day",
+   "sourceUrl": "https://www.lifepharmacy.com/products?collections=deals-of-the-day",
+   "status": "published",
+   "auto": true,
+   "seen": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "count": 13,
+   "campaign": "",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "draft": [],
+   "publishedAt": 1796259116018,
+   "createdAt": 1796259116018,
+   "featured": false
+  },
+  "lp-nd": {
+   "storeId": "life-pharmacy",
+   "storeName": "Life Pharmacy",
+   "title": "Eid Al Etihad deals",
+   "sourceUrl": "https://www.lifepharmacy.com/eid-al-etihad-deals",
+   "status": "published",
+   "auto": true,
+   "seen": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "count": 6,
+   "campaign": "national-day",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "draft": [],
+   "publishedAt": 1796259381587,
+   "createdAt": 1796259381587,
+   "featured": false
+  },
+  "jb-friday": {
+   "storeId": "jumbo",
+   "storeName": "Jumbo Electronics",
+   "title": "Big Friday Sale",
+   "sourceUrl": "https://www.jumbo.ae/big-friday-sale",
+   "status": "published",
+   "auto": true,
+   "seen": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "count": 21,
+   "campaign": "",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "draft": [],
+   "publishedAt": 1796259448926,
+   "createdAt": 1796259448926,
+   "featured": false
+  },
+  "jb-monitor": {
+   "storeId": "jumbo",
+   "storeName": "Jumbo Electronics",
+   "title": "Monitor deals",
+   "sourceUrl": "https://www.jumbo.ae/monitor-deals",
+   "status": "published",
+   "auto": true,
+   "seen": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "count": 1,
+   "campaign": "",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "pages": [],
+   "draft": [],
+   "publishedAt": 1796259516378,
+   "createdAt": 1796259516378,
+   "featured": false
   }
  },
  "offers": {
@@ -1748,7 +1883,7 @@
   "o032": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Swiss Roll Pastry (5\u20136 persons)",
+   "title": "Swiss Roll Pastry (5–6 persons)",
    "brand": "",
    "cat": "fresh",
    "was": 10.99,
@@ -1775,7 +1910,7 @@
   "o033": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Carrefour Black Forest Cake (6\u20138 persons)",
+   "title": "Carrefour Black Forest Cake (6–8 persons)",
    "brand": "Carrefour",
    "cat": "fresh",
    "was": 38.59,
@@ -3197,7 +3332,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-lemon-scent-value-pack-2-x-1-8-litres/p/605548/",
    "createdAt": 1796260000002,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/30/75154/0d04bee4-dbdc-4c83-8c2e-f59c052392c9_size1920x1799_cropCenter.jpg"
   },
   "l003": {
    "flyerId": "lulu-groc",
@@ -3223,7 +3359,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-lavender-scent-value-pack-2-x-1-8-litres/p/931541/",
    "createdAt": 1796260000003,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/30/75104/c0a5ed58-820f-40a0-adcc-98dbdf7f8464_size1920x1799_cropCenter.jpg"
   },
   "l004": {
    "flyerId": "lulu-groc",
@@ -3249,7 +3386,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sadia-frozen-tender-chicken-breast-2-kg-1-kg/p/1171632/",
    "createdAt": 1796260000004,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/04/22/129065/a192d6e3-5660-4973-a395-f005078c860a_size1920x1799_cropCenter.jpg"
   },
   "l005": {
    "flyerId": "lulu-groc",
@@ -3275,7 +3413,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/almarai-cooking-cream-2-1-litre/p/1290583/",
    "createdAt": 1796260000005,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/87361/6918795d-4cf3-4324-b219-af019e69cb02_size1920x1799_cropCenter.jpg"
   },
   "l006": {
    "flyerId": "lulu-groc",
@@ -3301,7 +3440,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-mozzarella-cheese-sticks-value-pack-2-250-g/p/1814427/",
    "createdAt": 1796260000006,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/54361/a1b59294-c9a1-42ab-abc6-d232185b9bca_size1920x1799_cropCenter.jpg"
   },
   "l007": {
    "flyerId": "lulu-groc",
@@ -3327,7 +3467,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/almarai-spreadable-cream-cheese-analogue-2-x-500-g/p/513089/",
    "createdAt": 1796260000007,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/07/79792/afac6499-f82f-4624-954c-b2d5c16e0826_size1920x1799_cropCenter.jpg"
   },
   "l008": {
    "flyerId": "lulu-groc",
@@ -3353,7 +3494,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lurpak-butter-block-unsalted-2-400-g/p/375197/",
    "createdAt": 1796260000008,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/09/60739/e8ff3e38-14dc-479a-80f2-87d312f2320f_size1920x1799_cropCenter.jpg"
   },
   "l009": {
    "flyerId": "lulu-groc",
@@ -3379,7 +3521,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/danette-dessert-chocolate-flavour-value-pack-8-x-90-g/p/573727/",
    "createdAt": 1796260000009,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/06/18/84244/b064fac2-3d97-4e46-b060-d45c0e1dfa39_size1920x1799_cropCenter.jpg"
   },
   "l010": {
    "flyerId": "lulu-groc",
@@ -3405,7 +3548,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/puck-cooking-cream-2-1-litre/p/1058741/",
    "createdAt": 1796260000010,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/87318/52e39dd5-8cff-4c01-bb03-0c94c0c9e8fd_size1920x1799_cropCenter.jpg"
   },
   "l011": {
    "flyerId": "lulu-groc",
@@ -3431,7 +3575,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/dettol-anti-bacterial-floor-cleaner-pine-scent-value-pack-2-x-1-8-litres/p/605547/",
    "createdAt": 1796260000011,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/30/75153/61557822-b5e0-43a1-9ac6-2d4037934e2f_size1920x1799_cropCenter.jpg"
   },
   "l012": {
    "flyerId": "lulu-groc",
@@ -3457,7 +3602,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hero-natural-honey-value-pack-2-360-g/p/682772/",
    "createdAt": 1796260000012,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/07/66361/1ae60663-994a-4aea-91ba-855e0a0d416e_size1920x1799_cropCenter.jpg"
   },
   "l013": {
    "flyerId": "lulu-groc",
@@ -3483,7 +3629,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/president-shredded-mozzarella-cheese-value-pack-2-200-g/p/410381/",
    "createdAt": 1796260000013,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/28/73977/227e89e3-91f6-4855-90f6-f829aae3cf65_size1920x1799_cropCenter.jpg"
   },
   "l014": {
    "flyerId": "lulu-groc",
@@ -3509,7 +3656,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/twinings-green-tea-assorted-100-teabags/p/1016972/",
    "createdAt": 1796260000014,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/12/94863/e87502aa-7af7-4442-9aad-91f467de9a81_size1920x1799_cropCenter.jpg"
   },
   "l015": {
    "flyerId": "lulu-groc",
@@ -3535,7 +3683,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-fabric-softener-lavender-4-litre-rose-1-litre/p/809312/",
    "createdAt": 1796260000015,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/65315/9dd33f43-b2b4-4d67-a055-e6322ba3738c_size1920x1799_cropCenter.jpg"
   },
   "l016": {
    "flyerId": "lulu-groc",
@@ -3561,7 +3710,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/barilla-arrabbiata-tomato-sauce-with-chilli-peppers-value-pack-2-x-400-g/p/1561135/",
    "createdAt": 1796260000016,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/10/23/96048/3eaaf6f7-29fe-4ec1-a165-fb5fa624044f_size1920x1799_cropCenter.jpg"
   },
   "l017": {
    "flyerId": "lulu-groc",
@@ -3587,7 +3737,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/maxwell-house-soluble-coffee-smooth-blend-2-x-95-g/p/1610167/",
    "createdAt": 1796260000017,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/13/97153/8ed1115e-b77a-4e44-9f51-86dba7290ee3_size1920x1799_cropCenter.jpg"
   },
   "l018": {
    "flyerId": "lulu-groc",
@@ -3613,7 +3764,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/philadelphia-original-cheese-spread-value-pack-2-280-g/p/1608274/",
    "createdAt": 1796260000018,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/79697/0b0fc163-8e39-4853-b1db-3bfc4c5633cf_size1920x1799_cropCenter.jpg"
   },
   "l019": {
    "flyerId": "lulu-groc",
@@ -3639,7 +3791,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/philadelphia-cheese-spread-light-value-pack-2-280-g/p/1614987/",
    "createdAt": 1796260000019,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/79587/c2e2bf27-b6ef-4f80-a584-674a6f9b876b_size1920x1799_cropCenter.jpg"
   },
   "l020": {
    "flyerId": "lulu-groc",
@@ -3665,7 +3818,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/kiri-spreadable-cream-cheese-squares-36-portions-value-pack-3-x-200-g/p/2069125/",
    "createdAt": 1796260000020,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/07/73468/314ab982-c297-440d-bf1f-e45defbf5ce5_size1920x1799_cropCenter.jpg"
   },
   "l021": {
    "flyerId": "lulu-groc",
@@ -3691,7 +3845,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/maxwell-house-smooth-blend-coffee-95-g-intense-blend-95-g/p/2076599/",
    "createdAt": 1796260000021,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/10/96672/375da029-53e2-40ab-823b-4eace8b2068b_size1920x1799_cropCenter.jpg"
   },
   "l022": {
    "flyerId": "lulu-groc",
@@ -3717,7 +3872,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-islami-frozen-white-fish-fillet-value-pack-2-x-1-kg/p/912668/",
    "createdAt": 1796260000022,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/20/82011/813b8063-42f6-4016-9daa-ba01215178cd_size1920x1799_cropCenter.jpg"
   },
   "l023": {
    "flyerId": "lulu-groc",
@@ -3743,7 +3899,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/cucina-chicken-tikka-strips-800-g/p/1911996/",
    "createdAt": 1796260000023,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/07/54332/6f583d49-67dd-4c4b-9cc4-4360fe7d7326_size1920x1799_cropCenter.jpg"
   },
   "l024": {
    "flyerId": "lulu-groc",
@@ -3769,7 +3926,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/igloo-ice-cream-assorted-value-pack-2-x-1-litre/p/479793/",
    "createdAt": 1796260000024,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/09/64715/c19a09ed-c542-4c8b-8b10-4c2a7ea86ca2_size1920x1799_cropCenter.jpg"
   },
   "l025": {
    "flyerId": "lulu-groc",
@@ -3795,7 +3953,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-islami-ground-beef-value-pack-3-400-g/p/848611/",
    "createdAt": 1796260000025,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/82053/c19d5c21-ce3e-43e9-bde2-97082dcd7f21_size1920x1799_cropCenter.jpg"
   },
   "l026": {
    "flyerId": "lulu-groc",
@@ -3821,7 +3980,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/harpic-active-fresh-toilet-rim-block-sparkling-citrus-scent-3-x-35-g/p/1754948/",
    "createdAt": 1796260000026,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/30/78515/46bd4f60-6eff-4295-9e84-78631c5a10d9_size1920x1799_cropCenter.png"
   },
   "l027": {
    "flyerId": "lulu-groc",
@@ -3847,7 +4007,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-spicy-chicken-strips-750-g/p/1194254/",
    "createdAt": 1796260000027,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/07/54403/e83ff649-604e-43c8-a69f-c7d4dac630d2_size1920x1799_cropCenter.jpg"
   },
   "l028": {
    "flyerId": "lulu-groc",
@@ -3873,7 +4034,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sunwhite-1121-extra-long-grain-classic-basmati-rice-5-kg/p/2458306/",
    "createdAt": 1796260000028,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/06/11/378573/9ed072a3-1aae-4329-beec-be1e83b7ce7d_size1920x1799_cropCenter.jpg"
   },
   "l029": {
    "flyerId": "lulu-groc",
@@ -3899,7 +4061,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-spicy-chicken-fillets-750-g/p/870999/",
    "createdAt": 1796260000029,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/54492/a3bbc9e8-84e4-4698-8d5b-1ab919679c78_size1920x1799_cropCenter.jpg"
   },
   "l030": {
    "flyerId": "lulu-groc",
@@ -3925,7 +4088,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-zing-chicken-strips-non-spicy-750-g/p/2074199/",
    "createdAt": 1796260000030,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/81921/170568f7-85e3-4779-afa7-1fa1c67998b2_size1920x1799_cropCenter.jpg"
   },
   "l031": {
    "flyerId": "lulu-groc",
@@ -3951,7 +4115,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-tempura-chicken-nuggets-non-spicy-750-g/p/2351860/",
    "createdAt": 1796260000031,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/12/14/320855/a00b3e72-4c1f-4936-94d5-c3a78b7a3aa6_size1920x1799_cropCenter.jpg"
   },
   "l032": {
    "flyerId": "lulu-groc",
@@ -3977,7 +4142,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/americana-zingz-hot-crunchy-chicken-strips-1-5-kg/p/2019078/",
    "createdAt": 1796260000032,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/06/81914/2949474c-a1bf-4cd9-b890-23f260e3720a_size1920x1799_cropCenter.jpg"
   },
   "l033": {
    "flyerId": "lulu-groc",
@@ -4003,7 +4169,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/americana-original-chicken-strips-1-5-kg/p/2019077/",
    "createdAt": 1796260000033,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/06/81911/035503c4-aa08-4422-9227-4b99ee65b06c_size1920x1799_cropCenter.jpg"
   },
   "l034": {
    "flyerId": "lulu-groc",
@@ -4029,7 +4196,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/persil-power-gel-liquid-laundry-detergent-value-pack-2-x-2-9-litres/p/2572268/",
    "createdAt": 1796260000034,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/24/621646/a52311cb-c662-4b22-b232-cf867f341a4b_size1920x1799_cropCenter.jpg"
   },
   "l035": {
    "flyerId": "lulu-groc",
@@ -4055,7 +4223,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-areesh-chicken-tempura-nuggets-value-pack-700-g/p/2075750/",
    "createdAt": 1796260000035,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/29/56048/c01498be-e267-4712-95d6-9289c5af12da_size1920x1799_cropCenter.jpg"
   },
   "l036": {
    "flyerId": "lulu-groc",
@@ -4081,7 +4250,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/al-kabeer-krazee-chicken-nuggets-750-g/p/1523494/",
    "createdAt": 1796260000036,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/56216/8167b500-0a0f-43b6-93cd-b5d0fb5c94a4_size1920x1799_cropCenter.jpg"
   },
   "l037": {
    "flyerId": "lulu-groc",
@@ -4107,7 +4277,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/persil-power-gel-white-flower-liquid-detergent-value-pack-2-x-2-9-litres/p/2572269/",
    "createdAt": 1796260000037,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/24/621642/4ce0e531-41d7-444a-962c-ce2e43b5d8a4_size1920x1799_cropCenter.jpg"
   },
   "l038": {
    "flyerId": "lulu-groc",
@@ -4133,7 +4304,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-breaded-mozzarella-cheese-stick-2-x-250-g/p/2359735/",
    "createdAt": 1796260000038,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/15/362232/c804c823-a7c7-4779-9f11-eeb2f74b3947_size1920x1799_cropCenter.jpg"
   },
   "l039": {
    "flyerId": "lulu-groc",
@@ -4146,7 +4318,7 @@
    "unit": "1 kg",
    "promo": "31% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4159,7 +4331,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/lulu-french-fries-1-kg/p/481769/",
    "createdAt": 1796260000039,
-   "auto": true
+   "auto": true,
+   "gone": true
   },
   "l040": {
    "flyerId": "lulu-elec",
@@ -4185,7 +4358,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/motorola-edge-70-5g-smartphone-12-gb-ram-512-gb-storage-bronze-green/p/2584699/",
    "createdAt": 1796260000040,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/06/624040/841dfb21-e7cd-48a2-9a07-0e53e66335e3_size1920x1799_cropCenter.jpg"
   },
   "l041": {
    "flyerId": "lulu-elec",
@@ -4211,7 +4385,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-a11-4g-tablet-4-gb-ram-64-gb-storage-silver-sm-x135gzsamea/p/2565246/",
    "createdAt": 1796260000041,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/09/23/615324/49a231fa-1982-46d6-bc1f-96a3dfd66b42_size1920x1799_cropCenter.jpg"
   },
   "l042": {
    "flyerId": "lulu-elec",
@@ -4237,7 +4412,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-65-inches-4k-smart-qled-tv-2024-ikvwq65/p/2288620/",
    "createdAt": 1796260000042,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/12/26/321974/971d98c9-8917-4fd2-9c2c-88f53dde6b17_size1920x1799_cropCenter.jpg"
   },
   "l043": {
    "flyerId": "lulu-elec",
@@ -4263,7 +4439,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-5-75-inches-4k-smart-mini-led-tv-2025-k-75xr50/p/2522161/",
    "createdAt": 1796260000043,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/06/21/379624/95acf811-2f77-43b9-b3c1-9631dace90ee_size1920x1799_cropCenter.jpg"
   },
   "l044": {
    "flyerId": "lulu-elec",
@@ -4289,7 +4466,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/philips-8500-series-75-inches-4k-smart-qled-tv-black-55pqt8530-56/p/2589923/",
    "createdAt": 1796260000044,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/21/624712/b1c0c0ac-c201-4e64-b674-f867aac8db86_size1920x1799_cropCenter.jpg"
   },
   "l045": {
    "flyerId": "lulu-elec",
@@ -4315,7 +4493,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-31-channel-soundbar-with-wireless-subwoofer-cinema-sb550/p/2325078/",
    "createdAt": 1796260000045,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/11/12/208917/b4aea45e-a31b-498c-ae70-fbfb592ae23a_size1920x1799_cropCenter.jpg"
   },
   "l046": {
    "flyerId": "lulu-elec",
@@ -4341,7 +4520,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/altec-lansing-in-ear-type-c-wired-earphone-black-wep-2022/p/2566339/",
    "createdAt": 1796260000046,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/03/19/640068/b4cd673d-c84d-42d2-94d8-b86377d4c4d2_size1920x1799_cropCenter.jpg"
   },
   "l047": {
    "flyerId": "lulu-elec",
@@ -4367,7 +4547,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-party-rocket-bluetooth-speaker-160w-black-pr-160/p/2566692/",
    "createdAt": 1796260000047,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/06/614587/8e3a4131-0054-4e5b-be62-158e87334593_size1920x1799_cropCenter.jpg"
   },
   "l048": {
    "flyerId": "lulu-elec",
@@ -4393,7 +4574,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/huawei-freebuds-7i-in-ear-true-wireless-earbuds-pink-huw-freebuds7i-pnk/p/2566560/",
    "createdAt": 1796260000048,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/09/24/615084/c837e569-8e48-40e3-9271-c064b0b53f37_size1920x1799_cropCenter.jpg"
   },
   "l049": {
    "flyerId": "lulu-elec",
@@ -4419,7 +4601,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/huawei-freebuds-7i-in-ear-true-wireless-earbuds-white-huw-freebuds7i-wht/p/2566558/",
    "createdAt": 1796260000049,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/09/24/615086/c530fa53-b710-4b7e-aa36-344344139af2_size1920x1799_cropCenter.jpg"
   },
   "l050": {
    "flyerId": "lulu-elec",
@@ -4445,7 +4628,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-bluetooth-home-theatre-system-350w-black-ht-b600/p/2557012/",
    "createdAt": 1796260000050,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/09/11/612953/c1f6ed42-57ab-4036-953b-b91254effe0a_size1920x1799_cropCenter.jpg"
   },
   "l051": {
    "flyerId": "lulu-elec",
@@ -4458,7 +4642,7 @@
    "unit": "",
    "promo": "5% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4471,7 +4655,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-5-1-ch-soundbar-with-wireless-subwoofer-750w-black-bar500mk2/p/2527153/",
    "createdAt": 1796260000051,
-   "auto": true
+   "auto": true,
+   "gone": true
   },
   "l052": {
    "flyerId": "lulu-elec",
@@ -4497,7 +4682,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/voz-inear-true-wireless-earbuds-assorted-per-pc-vtb105/p/2451422/",
    "createdAt": 1796260000052,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/03/28/357088/c5b192cf-ca33-4393-b63f-fde412559990_size1920x1799_cropCenter.jpg"
   },
   "l053": {
    "flyerId": "lulu-elec",
@@ -4523,7 +4709,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hifuture-gravity-two-way-portable-wireless-speaker-blue/p/2137566/",
    "createdAt": 1796260000053,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/06/29091/9cf482f6-1d4b-4a0c-a705-aeeb0e6bbf68_size1920x1799_cropCenter.jpg"
   },
   "l054": {
    "flyerId": "lulu-elec",
@@ -4549,7 +4736,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/hifuture-gravity-two-way-portable-wireless-speaker-black/p/2137567/",
    "createdAt": 1796260000054,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/06/29081/e11c6cca-735f-42a8-9900-b8878e9b887f_size1920x1799_cropCenter.jpg"
   },
   "l055": {
    "flyerId": "lulu-elec",
@@ -4575,7 +4763,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/jbl-authentics-200-smart-home-speaker-with-wifi-bluetooth-black/p/2161603/",
    "createdAt": 1796260000055,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/19/42836/dcd807dd-2c46-4bf9-8b3a-ad69b2b7ab4c_size1920x1799_cropCenter.jpg"
   },
   "l056": {
    "flyerId": "lulu-home",
@@ -4601,7 +4790,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/police-polarized-men-s-sunglass-aviator-spn83k58568p-gun-metal/p/2223456/",
    "createdAt": 1796260000056,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/26/138078/18c85697-f470-44ed-874f-0359711dd78b_size1920x1799_cropCenter.jpg"
   },
   "l057": {
    "flyerId": "lulu-home",
@@ -4627,7 +4817,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/tramontina-aluminium-non-stick-cookware-set-9-pcs-assorted/p/2217138/",
    "createdAt": 1796260000057,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/05/40541/4a223557-0d9d-43c6-8c46-5d5b0d5c91fd_size1920x1799_cropCenter.jpg"
   },
   "l058": {
    "flyerId": "lulu-home",
@@ -4653,7 +4844,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/korkmaz-astra2-stainless-steel-cookware-set-9-pcs-ka2050/p/2251980/",
    "createdAt": 1796260000058,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/06/40543/26465c25-3008-4bfd-9c21-f7a3b9131c99_size1920x1799_cropCenter.jpg"
   },
   "l059": {
    "flyerId": "lulu-home",
@@ -4679,7 +4871,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/gigilli-aluminium-cookware-set-7-pcs/p/2337547/",
    "createdAt": 1796260000059,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/12/06/221726/c72c51f3-9ba5-4fde-8f43-406b3b6be5ec_size1920x1799_cropCenter.jpg"
   },
   "l060": {
    "flyerId": "lulu-home",
@@ -4705,7 +4898,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/gigilli-non-stick-aluminium-cookware-set-7pcs-black-granite/p/2329538/",
    "createdAt": 1796260000060,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/12/26/324301/94c0e5a6-0207-4268-bb15-8e9f742f9738_size1920x1799_cropCenter.jpg"
   },
   "l061": {
    "flyerId": "lulu-home",
@@ -4731,7 +4925,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/luminarc-25-pcs-diwali-opulensa-dinner-set-x2586/p/2616344/",
    "createdAt": 1796260000061,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/08/635820/bcc67379-0a2b-496b-8437-d76ccb7f1468_size1920x1799_cropCenter.jpg"
   },
   "l062": {
    "flyerId": "lulu-home",
@@ -4757,7 +4952,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/luminarc-25-pcs-diwali-oakena-peach-dinner-set-x2584/p/2616307/",
    "createdAt": 1796260000062,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/08/635817/7e621625-5d38-4b8f-8491-dc0362110fd3_size1920x1799_cropCenter.jpg"
   },
   "l063": {
    "flyerId": "lulu-home",
@@ -4783,7 +4979,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-8-pcs-marble-coated-non-stick-cookware-set/p/2631356/",
    "createdAt": 1796260000063,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/04/22/664011/76f7cc4c-938c-4564-9ecf-223621f382c5_size1920x1799_cropCenter.jpg"
   },
   "l064": {
    "flyerId": "lulu-home",
@@ -4809,7 +5006,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-30-cm-granite-wok-pan-w30/p/2529027/",
    "createdAt": 1796260000064,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/03/17/654375/cfac3e56-59fa-4f0d-ba62-958fee3b418b_size1920x1799_cropCenter.jpg"
   },
   "l065": {
    "flyerId": "lulu-home",
@@ -4835,7 +5033,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-28-cm-die-cast-marble-coated-crepe-pan/p/2529010/",
    "createdAt": 1796260000065,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/02/17/640911/a9dd2df5-d018-412e-8a8d-5fbdc73b6fde_size1920x1799_cropCenter.jpg"
   },
   "l066": {
    "flyerId": "lulu-home",
@@ -4861,7 +5060,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/tramontina-sicilia-non-stick-aluminum-frypan-set-2-pcs-black-27899502/p/2612848/",
    "createdAt": 1796260000066,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/30/635774/61beb753-bedf-4062-887a-8f22f914bfc5_size1920x1799_cropCenter.jpg"
   },
   "l067": {
    "flyerId": "lulu-home",
@@ -4887,7 +5087,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-12-pcs-stainless-steel-cookware-set-as01/p/2550541/",
    "createdAt": 1796260000067,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/30/635094/698ae631-96d4-4a6d-b4a9-463f9f0c0747_size1920x1799_cropCenter.jpg"
   },
   "l068": {
    "flyerId": "lulu-home",
@@ -4913,7 +5114,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-aluminium-3l-pressure-cooker-with-tawa-bottle/p/2530792/",
    "createdAt": 1796260000068,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/18/625371/064f1b23-54b6-4467-802e-edc27d3e76a8_size1920x1799_cropCenter.jpg"
   },
   "l069": {
    "flyerId": "lulu-home",
@@ -4939,7 +5141,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/att-granite-coated-cookware-set-9-pcs-at9/p/2573616/",
    "createdAt": 1796260000069,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/18/621493/a722cbff-d42e-4d31-a8bd-e2f3a9df9c51_size1920x1799_cropCenter.jpg"
   },
   "l070": {
    "flyerId": "lulu-home",
@@ -4965,7 +5168,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/chefline-9-pcs-alumnium-granito-cookware-set/p/2530767/",
    "createdAt": 1796260000070,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/17/624802/967d009c-7aaf-482f-883d-b3c8f90899fe_size1920x1799_cropCenter.jpg"
   },
   "l071": {
    "flyerId": "lulu-home",
@@ -4991,7 +5195,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/vivaldi-stainless-steel-cookware-set-9-pcs-g235/p/2565598/",
    "createdAt": 1796260000071,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/10/29/622912/4195b6c9-461a-4dfe-b40c-6945a230aee7_size1920x1799_cropCenter.jpg"
   },
   "l072": {
    "flyerId": "lulu-home",
@@ -5017,7 +5222,8 @@
    "campaign": "",
    "url": "https://gcc.luluhypermarket.com/en-ae/korkmaz-tombik-stainless-steel-cookware-set-9-pcs-a1800/p/130236/",
    "createdAt": 1796260000072,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/06/41517/d22e9037-b9ff-4395-99bf-eb8f3465caae_size1920x1799_cropCenter.jpg"
   },
   "l073": {
    "flyerId": "lulu-tv",
@@ -5043,7 +5249,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-58-inches-4k-smart-led-tv-ik-58a71wos/p/2157374/",
    "createdAt": 1796260000073,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/02/19/378282/338c5adc-5929-4ca2-a9bf-29a1a3730fdf_size1920x1799_cropCenter.jpg"
   },
   "l074": {
    "flyerId": "lulu-tv",
@@ -5069,12 +5276,13 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q6s-65-inch-4k-smart-qled-tv-65q6s/p/2712563/",
    "createdAt": 1796260000074,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/28/689630/bdf1d45a-a2a2-4a52-9542-cf56d786580b_size1920x1799_cropCenter.jpg"
   },
   "l075": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Ikon 70 inches 4K Google Smart LED TV,\u00a0IK-GTV70",
+   "title": "Ikon 70 inches 4K Google Smart LED TV, IK-GTV70",
    "brand": "Ikon",
    "cat": "elec",
    "was": 2499,
@@ -5095,7 +5303,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-70-inches-4k-google-smart-led-tv-ik-gtv70/p/2254972/",
    "createdAt": 1796260000075,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/30/378963/a5c88924-1f92-4991-8e23-2691501dcca0_size1920x1799_cropCenter.jpg"
   },
   "l076": {
    "flyerId": "lulu-tv",
@@ -5121,7 +5330,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7l-series-65-inches-4k-qled-smart-google-tv-2026-65p7l/p/2688081/",
    "createdAt": 1796260000076,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/06/11/672120/74d760b9-0d54-4ac8-b73c-3d5e61b8a4e6_size1920x1799_cropCenter.jpg"
   },
   "l077": {
    "flyerId": "lulu-tv",
@@ -5147,7 +5357,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7l-series-55-inches-4k-qled-smart-google-tv-2026-55p7l/p/2688080/",
    "createdAt": 1796260000077,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/06/11/672120/74d760b9-0d54-4ac8-b73c-3d5e61b8a4e6_size1920x1799_cropCenter.jpg"
   },
   "l078": {
    "flyerId": "lulu-tv",
@@ -5173,12 +5384,13 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/ikon-65-inches-4k-smart-led-tv-ikgtv65/p/2194464/",
    "createdAt": 1796260000078,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/19/46002/11f87af0-f5b1-4386-ac16-85bd51063d0a_size1920x1799_cropCenter.jpg"
   },
   "l079": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Sony Bravia 2 \u2161 75 inches 4K Smart LED TV (2025), K-75S20",
+   "title": "Sony Bravia 2 Ⅱ 75 inches 4K Smart LED TV (2025), K-75S20",
    "brand": "Sony",
    "cat": "elec",
    "was": 4099,
@@ -5199,7 +5411,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-2-ii-75-inches-4k-smart-led-tv-2025-k-75s20/p/2538536/",
    "createdAt": 1796260000079,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/08/23/600734/8cc39245-86eb-4aaa-afee-1fb530d0ec58_size1920x1799_cropCenter.jpg"
   },
   "l080": {
    "flyerId": "lulu-tv",
@@ -5225,7 +5438,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-55-inch-qned-ai-qned70-mini-led-4k-smart-tv-magic-remote-dolby-webos/p/2753296/",
    "createdAt": 1796260000080,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/10/09/717212/879aef36-e38d-4802-9471-b6a0e27f4e8b_size1920x1799_cropCenter.jpg"
   },
   "l081": {
    "flyerId": "lulu-tv",
@@ -5251,7 +5465,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q71q-series-85-inches-4k-smart-qled-tv-black-85q71q/p/2589881/",
    "createdAt": 1796260000081,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/11/25/625626/b6faff61-247e-4cd5-8621-4e0e56888e8e_size1920x1799_cropCenter.jpg"
   },
   "l082": {
    "flyerId": "lulu-tv",
@@ -5277,7 +5492,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-98-inches-4k-smart-led-tv-fw98bz50l/p/2163728/",
    "createdAt": 1796260000082,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/06/44803/92c18504-27a6-419a-baa8-01e0f7c3dba1_size1920x1799_cropCenter.jpg"
   },
   "l083": {
    "flyerId": "lulu-tv",
@@ -5303,7 +5519,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-75-inch-4k-smart-qled-tv-75q6s/p/2712564/",
    "createdAt": 1796260000083,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/18/701378/8fe45ae0-2ef2-4cfa-ba1e-8ee37f826230_size1920x1799_cropCenter.jpg"
   },
   "l084": {
    "flyerId": "lulu-tv",
@@ -5329,7 +5546,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-55-inches-4k-smart-led-tv-2026-ua55u8000huxzn/p/2712099/",
    "createdAt": 1796260000084,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/31/683357/06a22298-4ae8-4899-86f3-2ef66dec00dd_size1920x1799_cropCenter.jpg"
   },
   "l085": {
    "flyerId": "lulu-tv",
@@ -5355,7 +5573,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-u7q-85-inches-4k-smart-uled-tv-2025-85u7q/p/2602778/",
    "createdAt": 1796260000085,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/07/631327/93c75c7c-6611-4b5b-b80f-27702695c73a_size1920x1799_cropCenter.jpg"
   },
   "l086": {
    "flyerId": "lulu-tv",
@@ -5381,7 +5600,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-75-inches-4k-smart-neo-qled-tv-2026-qa75qn70hauxzn/p/2711429/",
    "createdAt": 1796260000086,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/01/683143/439fe918-41e9-4339-87ed-8ab330b798d1_size1920x1799_cropCenter.jpg"
   },
   "l087": {
    "flyerId": "lulu-tv",
@@ -5407,7 +5627,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-65-inches-4k-smart-led-tv-2026-ua65u8000huxzn/p/2712098/",
    "createdAt": 1796260000087,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/31/683357/06a22298-4ae8-4899-86f3-2ef66dec00dd_size1920x1799_cropCenter.jpg"
   },
   "l088": {
    "flyerId": "lulu-tv",
@@ -5433,7 +5654,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-u7q-75-inches-4k-smart-uled-tv-2025-75u7q/p/2602779/",
    "createdAt": 1796260000088,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/01/07/631326/90b89a7c-6178-466e-857b-4a5593fd466b_size1920x1799_cropCenter.jpg"
   },
   "l089": {
    "flyerId": "lulu-tv",
@@ -5459,7 +5681,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-100-inches-4k-smart-mini-uled-tv-100u7q/p/2576665/",
    "createdAt": 1796260000089,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/11/13/621489/fa65fc5f-6e9b-4158-ac2e-983e0c8f47c6_size1920x1799_cropCenter.jpg"
   },
   "l090": {
    "flyerId": "lulu-tv",
@@ -5485,7 +5708,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-75-inch-nano-4k-uhd-ai-nu85-smart-tv-2026/p/2747949/",
    "createdAt": 1796260000090,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/30/708016/2d12a7dd-9e2c-4b69-a857-cb091f695b54_size1920x1799_cropCenter.jpg"
   },
   "l091": {
    "flyerId": "lulu-tv",
@@ -5511,7 +5735,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-65-inches-oled-evo-ai-c6-4k-smart-tv-with-freesync-premium-2026/p/2709558/",
    "createdAt": 1796260000091,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/27/683637/ff1634a1-7a4a-4fa3-a16c-add06deba732_size1920x1799_cropCenter.jpg"
   },
   "l092": {
    "flyerId": "lulu-tv",
@@ -5537,7 +5762,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-q71q-series-75-inches-4k-smart-qled-tv-black-75q71q/p/2586968/",
    "createdAt": 1796260000092,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/12/31/624417/504168ce-9091-459f-aebf-625ad753b923_size1920x1799_cropCenter.jpg"
   },
   "l093": {
    "flyerId": "lulu-tv",
@@ -5563,7 +5789,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7k-115-inches-4k-smart-qd-miniled-tv-2025-115c7k/p/2490872/",
    "createdAt": 1796260000093,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/07/24/606244/b39aa3c4-0661-42c5-88cb-a3a07a034059_size1920x1799_cropCenter.jpg"
   },
   "l094": {
    "flyerId": "lulu-tv",
@@ -5589,7 +5816,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-6-65-inch-4k-smart-oled-tv-2026-k-65a60/p/2759505/",
    "createdAt": 1796260000094,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/10/19/718956/c0633316-4c56-4432-a029-993f80ac33ee_size1920x1799_cropCenter.jpg"
   },
   "l095": {
    "flyerId": "lulu-tv",
@@ -5615,7 +5843,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/skyworth-100-inches-4k-uhd-smart-qled-tv-100q7800g/p/2432098/",
    "createdAt": 1796260000095,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/03/04/351457/39b831fd-e80c-4cdf-a539-006f05aa652b_size1920x1799_cropCenter.jpg"
   },
   "l096": {
    "flyerId": "lulu-tv",
@@ -5641,7 +5870,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-a61s-75-inch-4k-smart-led-tv-75a61s/p/2711888/",
    "createdAt": 1796260000096,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/11/696751/b6e64fbe-3d64-4ae3-9093-b970a3b1d3f5_size1920x1799_cropCenter.jpg"
   },
   "l097": {
    "flyerId": "lulu-tv",
@@ -5667,7 +5897,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-65-inches-4k-smart-mini-led-tv-2026-tarnish-65e8s/p/2708397/",
    "createdAt": 1796260000097,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/21/688362/80a598f6-9799-4a40-9dd8-0157584a4cdc_size1920x1799_cropCenter.jpg"
   },
   "l098": {
    "flyerId": "lulu-tv",
@@ -5693,7 +5924,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-65-inch-ultra-hd-4k-smart-led-tv-black-xr65x90l/p/2138327/",
    "createdAt": 1796260000098,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/10/44855/8ccb0ce7-cf88-4d0f-a121-2fe89354e160_size1920x1799_cropCenter.jpg"
   },
   "l099": {
    "flyerId": "lulu-tv",
@@ -5719,7 +5951,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/samsung-85-inches-4k-smart-led-tv-2026-ua85u8000huxzn/p/2712096/",
    "createdAt": 1796260000099,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/31/683357/06a22298-4ae8-4899-86f3-2ef66dec00dd_size1920x1799_cropCenter.jpg"
   },
   "l108": {
    "flyerId": "lulu-tv",
@@ -5745,7 +5978,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-65-inches-4k-mini-uled-smart-tv-65u7s/p/2726391/",
    "createdAt": 1796260000108,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/09/693755/4f88a58d-0fa3-4474-a6bc-4b81d84a196a_size1920x1799_cropCenter.jpg"
   },
   "l112": {
    "flyerId": "lulu-tv",
@@ -5771,7 +6005,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/sony-bravia-75-inches-4k-smart-led-tv-2023-xr-75x90l/p/2138181/",
    "createdAt": 1796260000112,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/20/112892/d9df1caa-60f6-4e6a-981a-3d4cc1425523_size1920x1799_cropCenter.jpg"
   },
   "l114": {
    "flyerId": "lulu-tv",
@@ -5797,7 +6032,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-series-55-inch-4k-hi-qled-miniled-smart-tv-2026-black-55e8s/p/2730130/",
    "createdAt": 1796260000114,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/28/693166/b249085b-df9b-44de-8501-fca2025a095f_size1920x1799_cropCenter.jpg"
   },
   "l115": {
    "flyerId": "lulu-tv",
@@ -5823,7 +6059,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-55-inch-nano-4k-uhd-ai-nu85-smart-tv-magic-remote-hdr10-pro-webos-2026/p/2737649/",
    "createdAt": 1796260000115,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/07/694101/6d0de7c0-b1f5-4f27-b311-05540713fa7a_size1920x1799_cropCenter.jpg"
   },
   "l116": {
    "flyerId": "lulu-tv",
@@ -5849,7 +6086,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-65-inches-4k-mini-smart-led-tv-2025-65c6k/p/2468643/",
    "createdAt": 1796260000116,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/15/358425/87af6fc4-f9ab-430f-89c3-2a108cce27a4_size1920x1799_cropCenter.jpg"
   },
   "l117": {
    "flyerId": "lulu-tv",
@@ -5875,7 +6113,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p7k-85-inches-4k-smart-qled-tv-2025-85p7k/p/2457289/",
    "createdAt": 1796260000117,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/15/358651/7be16236-4a62-4d14-975b-7a723cdf9688_size1920x1799_cropCenter.jpg"
   },
   "l119": {
    "flyerId": "lulu-tv",
@@ -5901,7 +6140,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/hisense-e8s-75-inches-4k-smart-mini-led-tv-2026-75e8s/p/2708396/",
    "createdAt": 1796260000119,
-   "auto": true
+   "auto": true,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/21/688351/a6435cc5-ddd6-4c50-8bb7-33afafa9718c_size1920x1799_cropCenter.jpg"
   },
   "l120": {
    "flyerId": "lulu-groc",
@@ -6230,7 +6470,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-98-inches-4k-mini-smart-led-tv-2025-98c6k/p/2468640/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/22/363750/c350334a-05e0-4cba-8c9f-c59d2954d887_size1920x1799_cropCenter.jpg"
   },
   "a1iubqso": {
    "flyerId": "lulu-tv",
@@ -6256,7 +6497,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-85-inches-4k-mini-smart-led-tv-2025-85c6k/p/2474805/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/22/363694/9ee8565b-3a6d-4e09-a52d-429863be17f8_size1920x1799_cropCenter.jpg"
   },
   "a1oyrzwq": {
    "flyerId": "lulu-tv",
@@ -6282,7 +6524,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-98-inches-4k-smart-sqd-mini-led-tv-2026-98x11l/p/2672988/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664606/465c1286-e203-4b0b-aa11-aa403b272bd3_size1920x1799_cropCenter.jpg"
   },
   "ajach5q": {
    "flyerId": "lulu-tv",
@@ -6308,7 +6551,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-a400u-98-inches-smart-qd-mini-led-tv-2026-98a400u/p/2719978/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/11/686424/5242d9b1-d8b9-4302-bb41-7d4135625595_size1920x1799_cropCenter.jpg"
   },
   "afofdfy": {
    "flyerId": "lulu-tv",
@@ -6334,7 +6578,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-p8l-85-inches-4k-smart-qd-mini-led-tv-2026-85p8l/p/2700350/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/08/22/679650/63e3d607-b90d-41f3-95f4-dbe79ab5d436_size1920x1799_cropCenter.jpg"
   },
   "a1xkyunc": {
    "flyerId": "lulu-tv",
@@ -6360,7 +6605,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-85-inches-4k-smart-sqd-mini-led-tv-2026-85x11l/p/2672991/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664606/465c1286-e203-4b0b-aa11-aa403b272bd3_size1920x1799_cropCenter.jpg"
   },
   "a16wt5ma": {
    "flyerId": "lulu-tv",
@@ -6386,7 +6632,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7l-85-inches-4k-smart-sqd-mini-led-tv-2026-85c7l/p/2672993/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664605/a9f1f326-1473-4f1d-ab24-698cc60981fd_size1920x1799_cropCenter.jpg"
   },
   "a10rau3r": {
    "flyerId": "lulu-tv",
@@ -6412,7 +6659,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c7l-98-inches-4k-smart-sqd-mini-led-tv-2026-98c7l/p/2672989/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664595/a8490a2c-5b9f-4c3e-bef3-63510c9f501e_size1920x1799_cropCenter.jpg"
   },
   "a1d8f3ak": {
    "flyerId": "lulu-tv",
@@ -6438,7 +6686,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c8l-75-inches-4k-smart-sqd-mini-led-tv-2026-75c8l/p/2672995/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664598/142886d6-b1b1-4fe5-914e-13be99907239_size1920x1799_cropCenter.jpg"
   },
   "a1f2yl5p": {
    "flyerId": "lulu-tv",
@@ -6464,7 +6713,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c8l-98-inches-4k-smart-sqd-mini-led-tv-2026-98c8l/p/2672990/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664603/c33fcfcb-8dab-435a-b132-e1473c8c3a1a_size1920x1799_cropCenter.jpg"
   },
   "a1xgaw6l": {
    "flyerId": "lulu-tv",
@@ -6490,7 +6740,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-x11l-75-inches-4k-smart-sqd-mini-led-tv-2026-75x11l/p/2672994/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/05/04/664606/465c1286-e203-4b0b-aa11-aa403b272bd3_size1920x1799_cropCenter.jpg"
   },
   "afdves2": {
    "flyerId": "lulu-tv",
@@ -6516,7 +6767,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/lg-83-inches-oled-evo-ai-c6-4k-smart-tv-with-x3-2-higher-peak-brightness-2026/p/2709560/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/07/22/683337/fd461021-6e03-4a63-b08c-d8678dbcfb62_size1920x1799_cropCenter.jpg"
   },
   "ay6o7u8": {
    "flyerId": "lulu-tv",
@@ -6542,7 +6794,8 @@
    "campaign": "national-day",
    "url": "https://gcc.luluhypermarket.com/en-ae/tcl-c6k-75-inches-4k-mini-smart-led-tv-2025-75c6k/p/2457352/",
    "auto": true,
-   "createdAt": 1796252661752
+   "createdAt": 1796252661752,
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/15/358425/87af6fc4-f9ab-430f-89c3-2a108cce27a4_size1920x1799_cropCenter.jpg"
   },
   "a1wjihoc": {
    "flyerId": "crf-fresh",
@@ -7322,7 +7575,8 @@
    "campaign": "",
    "url": "https://www.carrefouruae.com/mafuae/en/arabic-bread/samoon-x-12/p/425026",
    "auto": true,
-   "createdAt": 1796252713718
+   "createdAt": 1796252713718,
+   "img": "https://cdnprod.mafretailproxy.com/categories/v5/taxonomy/0021_Traditional_Ethnic_Sweets.png"
   },
   "a3yzt9f": {
    "flyerId": "crf-bakery",
@@ -8003,7 +8257,7 @@
   "a189bsrm": {
    "flyerId": "crf-tv",
    "storeId": "carrefour",
-   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 \u2013 QA85LS03FWUXZN",
+   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 – QA85LS03FWUXZN",
    "brand": "SAMSUNG",
    "cat": "elec",
    "was": 12999,
@@ -8284,7 +8538,8 @@
    "campaign": "",
    "url": "https://www.carrefouruae.com/mafuae/en/ball-pen/fc-ball-pen-0-7mm-bl-5pcs-bc/p/1104691",
    "auto": true,
-   "createdAt": 1796252732591
+   "createdAt": 1796252732591,
+   "img": "https://hybrisproduction.blob.core.windows.net/sys-master-prod/L3-images/StationerySchoolSupplies/1390100.png"
   },
   "ac2or67": {
    "flyerId": "crf-stat",
@@ -8609,7 +8864,7 @@
    "unit": "",
    "promo": "34% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -8622,7 +8877,8 @@
    "campaign": "",
    "url": "https://www.carrefouruae.com/mafuae/en/inflatable-pools/intex-tropical-fam-pool305x183x56cm/p/27362",
    "auto": true,
-   "createdAt": 1796252747501
+   "createdAt": 1796252747501,
+   "gone": true
   },
   "a1qdec0r": {
    "flyerId": "crf-outdoor",
@@ -8679,7 +8935,7 @@
   "aybu1a0": {
    "flyerId": "crf-outdoor",
    "storeId": "carrefour",
-   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink \u200e137x142x97cm",
+   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink ‎137x142x97cm",
    "brand": "Intex",
    "cat": "kids",
    "was": 97.99,
@@ -8909,6 +9165,1734 @@
    "url": "",
    "auto": true,
    "createdAt": 1796252856164
+  },
+  "a1gfj5dp": {
+   "flyerId": "lulu-groc",
+   "storeId": "lulu",
+   "title": "Haagen-Dazs Macadamia Nut Brittle Ice Cream 460 ml",
+   "brand": "Haagen-Dazs",
+   "cat": "fresh",
+   "was": 34.5,
+   "now": 20.6,
+   "unit": "460 ml",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://gcc.luluhypermarket.com/en-ae/haagendazs-macadamia-nut-brittle-ice-cream-460-ml/p/1627622/",
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/25/64444/33a1df78-f6d4-4b7d-ab09-fc71291381a5_size1920x1799_cropCenter.jpg",
+   "auto": true,
+   "createdAt": 1796258677532
+  },
+  "am4kr5e": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Stellar 6-Seater Fabric Sofa Set-Grey",
+   "brand": "Stellar",
+   "cat": "home",
+   "was": 3999,
+   "now": 2199,
+   "unit": "",
+   "promo": "45% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/stellar-fabric-3+2+1-sofa-set-grey-810302800568",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "aayfztz": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Royal Pillow Top Bonnell Side Encased King Mattress-180x200x30 cm",
+   "brand": "Royal",
+   "cat": "home",
+   "was": 1730,
+   "now": 899,
+   "unit": "",
+   "promo": "48% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/royal-pillow-top-bonnel-side-encased-mattress-180x200x30-cm-810806001366",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "aknh59p": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Viola 1 + 4 Dining Set-Light Oak",
+   "brand": "Viola",
+   "cat": "home",
+   "was": 409,
+   "now": 325,
+   "unit": "",
+   "promo": "21% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/viola-1-+-4-dining-set-light-oak-811600100370",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1eltuuc": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Herald Office Chair-Black/Chrome",
+   "brand": "Herald",
+   "cat": "home",
+   "was": 169,
+   "now": 135,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/herald-office-chair-black-chrome-811900900073",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1lrbid3": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Elvie L 60 x W 60 x H 54 cm End Table-2 Years Warranty",
+   "brand": "Elvie",
+   "cat": "home",
+   "was": 439,
+   "now": 189,
+   "unit": "",
+   "promo": "57% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/elvie-end-table-white-golden-812700100066",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1psi1h4": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Best Bonnell Spring Firm King Mattress With Pillow-180X200X22 Cm",
+   "brand": "Best",
+   "cat": "home",
+   "was": 820,
+   "now": 549,
+   "unit": "",
+   "promo": "33% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/best-bonnell-spring-king-mattress-180-x-200-x-22-cm-810806001004",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1rs6xqp": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Aurora 180x200 King Bed-White/Natural Oak",
+   "brand": "Aurora",
+   "cat": "home",
+   "was": 1109,
+   "now": 699,
+   "unit": "",
+   "promo": "37% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/aurora-180x200-king-bed-white-natural-oak-810100100266",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1r07cm1": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Elaine Serving Trolley",
+   "brand": "Elaine",
+   "cat": "home",
+   "was": 929,
+   "now": 425,
+   "unit": "",
+   "promo": "54% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/elaine-serving-trolley-812001000017",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a5p0s6t": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "King 2 Seater Fabric Sofa Bed - Beige",
+   "brand": "King",
+   "cat": "home",
+   "was": 1665,
+   "now": 1245,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/king-2-seater-fabric-sofa-beige-810400200103",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "apk1bcn": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Valira 4-Seater Fabric Sofa - Beige",
+   "brand": "Valira",
+   "cat": "home",
+   "was": 5059,
+   "now": 4045,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/valira-4-seater-fabric-sofa-gray-810302801366",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1af6ehu": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Vincenzo Display Cabinet-Walnut/Black",
+   "brand": "Vincenzo",
+   "cat": "home",
+   "was": 459,
+   "now": 215,
+   "unit": "",
+   "promo": "53% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/vincenzo-display-cabinet-walnut-black-812700200091",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a18aap24": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Mineo Bookcase/Display Cabinet - Ash White",
+   "brand": "Mineo",
+   "cat": "home",
+   "was": 329,
+   "now": 229,
+   "unit": "",
+   "promo": "30% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/mineo-bookcase-display-cabinet-ash-white-811900900032",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "amqwqu5": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Zirco Chest of 4 Drawers - Brown Oak",
+   "brand": "Zirco",
+   "cat": "home",
+   "was": 535,
+   "now": 399,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/zirco-chest-of-4-drawer-brown-oak-810101800160",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1200gu7": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Deborah Coat Hanger - Black",
+   "brand": "Deborah",
+   "cat": "home",
+   "was": 150,
+   "now": 89,
+   "unit": "",
+   "promo": "41% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/deborah-coat-hanger-black-813200400042",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "aapor2h": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Barak Coat Hanger-Satin Nickel",
+   "brand": "Barak",
+   "cat": "home",
+   "was": 229,
+   "now": 135,
+   "unit": "",
+   "promo": "41% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/barak-coat-hanger-satin-nickel-813200400043",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1guc2xw": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Terizla Coat Hanger",
+   "brand": "Terizla",
+   "cat": "home",
+   "was": 185,
+   "now": 109,
+   "unit": "",
+   "promo": "41% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/terizla-coat-hanger-813200300004",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1wbq2gg": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Liyan Coat Hanger - Black",
+   "brand": "Liyan",
+   "cat": "home",
+   "was": 215,
+   "now": 149,
+   "unit": "",
+   "promo": "31% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/liyan-coat-hanger-black-810300400131",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "af8gvew": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Dalton Console Table With   Mirror- Silver / Glass",
+   "brand": "Dalton",
+   "cat": "elec",
+   "was": 1285,
+   "now": 799,
+   "unit": "",
+   "promo": "38% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/dalton-console-table-w-mirror-silver-glass-810302600750",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1s1j4hz": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Bolivar 6-Drawer Dresser with Mirror-Vintage Oak/Black Faux Marble",
+   "brand": "Bolivar",
+   "cat": "home",
+   "was": 785,
+   "now": 625,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/bolivar-6-drawer-dresser-with-mirror-v-oak-black-faux-marble-810101800167",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a14e2lx3": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Rays High Back Gaming Chair-Black/Red",
+   "brand": "Rays",
+   "cat": "home",
+   "was": 570,
+   "now": 455,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/rays-high-back-gaming-chair-black-red-811900900090",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1u7rj58": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Cambridge 4-Drawer Young Dresser - Oak & White Oak",
+   "brand": "Cambridge",
+   "cat": "home",
+   "was": 625,
+   "now": 449,
+   "unit": "",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/cambridge-4-drawers-young-dresser-oak-and-white-oak-813300100138",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1p24xco": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Kinder 90x140/170/200 Extendable Kids Bed-White/Sonoma Oak",
+   "brand": "Kinder",
+   "cat": "home",
+   "was": 925,
+   "now": 625,
+   "unit": "",
+   "promo": "32% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/kinder-90x140-170-200-extendable-kids-bed-white-and-sonoma-oak-810201000119",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1ee1i12": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Swann 3-Door Wardrobe with Mirror-Summer Oak/Pearl White",
+   "brand": "Swann",
+   "cat": "home",
+   "was": 1245,
+   "now": 909,
+   "unit": "",
+   "promo": "27% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/swann-3-door-wardrobe-w-mirror-summer-oak+pearl-white-810100700665",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "aurq35p": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Olivos 180x200 King Bed-Ash Grey/Oak",
+   "brand": "Olivos",
+   "cat": "home",
+   "was": 1149,
+   "now": 915,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/olivos-180x200-king-bed-ash-grey-oak-810100100364",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796259047005
+  },
+  "a1o9p2zs": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Ensure Powder 850g",
+   "brand": "Ensure",
+   "cat": "health",
+   "was": 54.54,
+   "now": 39.95,
+   "unit": "850g",
+   "promo": "27% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/ensure-powder-850-g",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/ensure-powder-850-g/122740-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116017
+  },
+  "a15o282t": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Sunshine Nutrition Omega 3 Fish Oil Concentrate 1000mg 100 Softgels",
+   "brand": "Sunshine",
+   "cat": "health",
+   "was": 141.75,
+   "now": 63.99,
+   "unit": "",
+   "promo": "55% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/sunshine-nutrition-omega-3-fish-oil-concentrate-1000mg-100-softgels",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/EcomApp/products/Siddhu/122276-1.png",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a89r4ji": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "La Roche Posay Cicaplast Baume B5+ Ultra-Repairing Balm 40ml",
+   "brand": "La",
+   "cat": "health",
+   "was": 90.01,
+   "now": 29.95,
+   "unit": "40ml",
+   "promo": "67% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/la-roche-posay-cicaplast-baume-b5-healing-balm-40ml",
+   "img": "https://cdn.lifepharmacy.com/products/la-roche-posay-cicaplast-baume-b5-healing-balm-40ml/112438-1.avif",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "alih89p": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Bioderma Atoderm Cream Ultra – Intensive Moisturizer for Very Dry, Sensitive & Irritated Skin, 500ml",
+   "brand": "Bioderma",
+   "cat": "beau",
+   "was": 156.45,
+   "now": 44.95,
+   "unit": "500ml",
+   "promo": "71% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/bioderma-atoderm-pp-baume-200-ml",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/bioderma-atoderm-pp-baume-200-ml/108656-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "amvk9t2": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Sunshine Nutrition Chelated Magnesium 400mg Tablet 100's",
+   "brand": "Sunshine",
+   "cat": "health",
+   "was": 120.75,
+   "now": 60.4,
+   "unit": "",
+   "promo": "50% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/sunshine-nutrition-chelated-magnesium-400mg-tablet-100-s",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/sunshine-nutrition-chelated-magnesium-400mg-tablet-100-s/131106-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a12u4p4b": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Cerave Moisturizing Cream 454g",
+   "brand": "Cerave",
+   "cat": "health",
+   "was": 128.01,
+   "now": 61.33,
+   "unit": "454g",
+   "promo": "52% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/cerave-moisturizing-cream-454-gm",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/cerave-moisturizing-cream-454-gm/132532-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "anres66": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Sunshine Nutrition Hair Max 100 Tablets",
+   "brand": "Sunshine",
+   "cat": "beau",
+   "was": 236.25,
+   "now": 142,
+   "unit": "",
+   "promo": "40% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/sunshine-nutrition-hair-max-100-tablets",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/lrp-anthelios-uvmune400-hydrating-cream-spf50-50ml/133116-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "agclx6l": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Sunshine Nutrition Derma Glow – 1000mg L-Glutathione Skin Brightening & Antioxidant Support, 60 Veg Capsules",
+   "brand": "Sunshine",
+   "cat": "beau",
+   "was": 366.45,
+   "now": 274,
+   "unit": "",
+   "promo": "25% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/sunshine-n-derma-glow-60-caps-08920",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/EcomApp/products/anwar/134106-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a1j7m51x": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Cosrx AHA/BHA Clarifying Treatment Toner 150ml",
+   "brand": "Cosrx",
+   "cat": "health",
+   "was": 72.45,
+   "now": 19.99,
+   "unit": "150ml",
+   "promo": "72% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/cosrx-aha-bha-clarifying-treatment-toner-150ml",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/cosrx-aha-bha-clarifying-treatment-toner-150ml/135558-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a146e2mb": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Organic Earth Vitamin D3 + K2 , Supports Bone and Immune Health, 60 Capsules",
+   "brand": "Organic",
+   "cat": "health",
+   "was": 187.95,
+   "now": 117.9,
+   "unit": "",
+   "promo": "37% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/organic-earth-vitamin-d3-k2-60-capsules-22704",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/organic-earth-vitamin-d3-k2-60-capsules-22704/137448-1.png",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "acpoo93": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Radiant Platinum Magnesium 400mg, Stress Relief, Sleep, Muscle Recovery & Nerve Support 90 Tablets",
+   "brand": "Radiant",
+   "cat": "health",
+   "was": 110.25,
+   "now": 40.01,
+   "unit": "",
+   "promo": "64% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/radiant-platinum-chelated-magnesium-400-mg-90-tabs-08911",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/radiant-platinum-chelated-magnesium-400-mg-90-tabs-08911/137614-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a1uew1ss": {
+   "flyerId": "lp-dotd",
+   "storeId": "life-pharmacy",
+   "title": "Skin1004 Centella Tone Brightening Capsule Ampoule 100ml",
+   "brand": "Skin1004",
+   "cat": "health",
+   "was": 43.58,
+   "now": 31.9,
+   "unit": "100ml",
+   "promo": "27% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/skin1004-centella-tone-brightening-capsule-amp-100ml-61172",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/EcomApp/products/Siddhu/141898-1.png",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "a3mx9ed": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Axis-Y Dark Spot Correcting Glow Serum – Fade Hyperpigmentation, Brighten Skin & Boost Radiance 50ml",
+   "brand": "Axis-Y",
+   "cat": "beau",
+   "was": 99.75,
+   "now": 25.99,
+   "unit": "50ml",
+   "promo": "74% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.lifepharmacy.com/product/axis-y-dark-spot-correcting-glow-serum-50ml-610034",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/axis-y-dark-spot-correcting-glow-serum-50ml-610034/142170-1.jpg",
+   "auto": true,
+   "createdAt": 1796259116018
+  },
+  "alu2i82": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Medicube PDRN Pink Collagen Capsule Cream, Brightening, Firming and Glass Glow Moisturizer, 55g",
+   "brand": "Medicube",
+   "cat": "beau",
+   "was": 129.15,
+   "now": 35.1,
+   "unit": "55g",
+   "promo": "73% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.lifepharmacy.com/product/medicube-pdrn-pink-collagen-capsule-cream-55g-8885",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/images/11-26/oid3S8TzXY2qBOrZmlSlaIKfhIdt3tf5nCWLpJ5V.png",
+   "auto": true,
+   "createdAt": 1796259381587
+  },
+  "a1eycbcm": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Shiseido Fino Premium Touch Beauty Serum Shampoo, Moisturizing Repair for Dry, Damaged Hair - 550ml",
+   "brand": "Shiseido",
+   "cat": "beau",
+   "was": 68.25,
+   "now": 24.5,
+   "unit": "550ml",
+   "promo": "64% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.lifepharmacy.com/product/shiseido-fino-premium-touch-beauty-serum-shampoo-550ml",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/shiseido-fino-premium-touch-beauty-serum-shampoo-550ml/142376-1.png",
+   "auto": true,
+   "createdAt": 1796259381587
+  },
+  "a3ju28h": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Shiseido Fino Premium Touch Beauty Serum Conditioner, Deep Repair & Hydration for Dry, Damaged Hair - 550ml",
+   "brand": "Shiseido",
+   "cat": "beau",
+   "was": 68.25,
+   "now": 24.5,
+   "unit": "550ml",
+   "promo": "64% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.lifepharmacy.com/product/shiseido-fino-premium-touch-beauty-serum-conditioner-550ml",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/shiseido-fino-premium-touch-beauty-serum-conditioner-550ml/142374-1.jpg",
+   "auto": true,
+   "createdAt": 1796259381587
+  },
+  "a17egz4m": {
+   "flyerId": "lp-nd",
+   "storeId": "life-pharmacy",
+   "title": "Medicube Zero Pore Pad 155g, Dual Texture Exfoliating Toner Pads with AHA and BHA for Pore Care, 70 Pads",
+   "brand": "Medicube",
+   "cat": "beau",
+   "was": 129.15,
+   "now": 39.9,
+   "unit": "155g",
+   "promo": "69% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "national-day",
+   "url": "https://www.lifepharmacy.com/product/medicube-zero-pore-pad-155g-70s-8374",
+   "img": "https://cdn.lifepharmacy.com/cdn-cgi/image/width=828,format=webp,fit=scale-down,onerror=redirect/products/medicube-zero-pore-pad-155g-70s-8374/142859-1.png",
+   "auto": true,
+   "createdAt": 1796259381587
+  },
+  "ax6mltw": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S25 Ultra 5G Smartphone, Titanium Black, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 3699,
+   "now": 3099,
+   "unit": "5G",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s25-ultra-5g-smartphone-titanium-black-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s938_galaxys25ultra_front_titaniumblack_241107_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448924
+  },
+  "a1rg3rb": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S26 Ultra 12GB RAM 5G Smartphone, Cobalt Violet, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 5099,
+   "now": 4199,
+   "unit": "5G",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s26-ultra-12gb-ram-5g-smartphone-cobalt-violet-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s948_galaxys26ultra_front_cobaltviolet_251120.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1usdryr": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Oppo A7 Pro 6GB RAM, 5G Smartphone, Surfing Blue, 256 GB",
+   "brand": "Oppo",
+   "cat": "mobile",
+   "was": 1649,
+   "now": 1579,
+   "unit": "5G",
+   "promo": "4% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/oppo-a7-pro-6gb-ram-5g-smartphone-surfing-blue-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/6/7/676ad157-f2a7-4bb8-a04c-f3181313ec4f.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a64xhuy": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S26 Ultra 12GB RAM 5G Smartphone, Cobalt Violet, 512 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 5899,
+   "now": 4799,
+   "unit": "5G",
+   "promo": "19% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s26-ultra-12gb-ram-5g-smartphone-cobalt-violet-512-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s948_galaxys26ultra_front_cobaltviolet_251120_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a77vn2": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S25 Ultra 5G Smartphone, Titanium Silverblue, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 3699,
+   "now": 3099,
+   "unit": "5G",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s25-ultra-5g-smartphone-titanium-silverblue-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s938_galaxys25ultra_front_titaniumsilverblue_241217.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "amgbsaw": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy A57 8GB RAM 5G Smartphone, Awesome Navy, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 1999,
+   "now": 1699,
+   "unit": "5G",
+   "promo": "15% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-a57-8gb-ram-5g-smartphone-awesome-navy-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-a576_galaxya57_5g_front_awesomenavy_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1ktheo9": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy A37 8GB RAM 5G Smartphone, Awesome Charcoal, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 1749,
+   "now": 1399,
+   "unit": "5G",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-a37-8gb-ram-5g-smartphone-awesome-charcoal-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-a376_galaxya37_5g_front_awesomecharcoal_2.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a17bxa3u": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Oppo Reno 16F 8GB RAM 5G Smartphone, Twilight Violet, 256 GB",
+   "brand": "Oppo",
+   "cat": "mobile",
+   "was": 1999,
+   "now": 1919,
+   "unit": "5G",
+   "promo": "4% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/oppo-reno-16f-8gb-ram-5g-smartphone-twilight-violet-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/r/e/reno16series_buynow__hero_reno16f_7.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "aw72ovb": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Huawei Nova 15 Max 8GB RAM 4G Smartphone, Blush Gold, 256 GB",
+   "brand": "Huawei",
+   "cat": "mobile",
+   "was": 1499,
+   "now": 1229,
+   "unit": "4G",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/huawei-nova-15-max-8gb-ram-4g-smartphone-blush-gold-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/n/o/nova-15-max_gold-1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1pyn1do": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Motorola Razr 60 Swarovski Edition 8GB 256GB 5G Smartphone + Moto Buds Loop - Ice Melt",
+   "brand": "Motorola",
+   "cat": "mobile",
+   "was": 2999,
+   "now": 2149,
+   "unit": "5G",
+   "promo": "28% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/motorola-razr-60-swarovski-edition-8gb-256gb-5g-smartphone-moto-buds-loop-ice-melt.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/m/o/motorola-collections_01-co-mktg.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1qk0ylo": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S26 Ultra 12GB RAM 5G Smartphone, Black, 512 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 5899,
+   "now": 4799,
+   "unit": "5G",
+   "promo": "19% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s26-ultra-12gb-ram-5g-smartphone-black-512-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s948_galaxys26ultra_front_black_251120_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a9pzcg5": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Oppo Reno 16F 8GB RAM 5G Smartphone, Pop White, 256 GB",
+   "brand": "Oppo",
+   "cat": "mobile",
+   "was": 1999,
+   "now": 1919,
+   "unit": "5G",
+   "promo": "4% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/oppo-reno-16f-8gb-ram-5g-smartphone-pop-white-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/r/e/reno16series_buynow__hero_reno16f_4.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1wxzxfp": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy Z Fold 8 Ultra 12GB RAM 5G Smartphone, Violet Shadow, 512 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 8799,
+   "now": 7799,
+   "unit": "5G",
+   "promo": "11% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-z-fold-8-ultra-12gb-ram-5g-smartphone-violet-shadow-512-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-f976_zfold8-ultra_openback_techno-violet_260514_zzizz8z_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "apwqm7s": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung A07s 4GB RAM 4G Smartphone, Black, 64 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 589,
+   "now": 569,
+   "unit": "4G",
+   "promo": "3% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-a07s-4gb-ram-4g-smartphone-black-64-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-a075_galaxy-a07_lte_black_front_2.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1y75wdg": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Samsung Galaxy S26 Ultra 12GB RAM 5G Smartphone, Sky Blue, 256 GB",
+   "brand": "Samsung",
+   "cat": "mobile",
+   "was": 5099,
+   "now": 4199,
+   "unit": "5G",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/samsung-galaxy-s26-ultra-12gb-ram-5g-smartphone-sky-blue-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/s/m/sm-s948_galaxys26ultra_front_skyblue_251114.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1nl0cpf": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Huawei Nova 15 Max 8GB RAM 4G Smartphone, Lake Cyan, 256 GB",
+   "brand": "Huawei",
+   "cat": "mobile",
+   "was": 1499,
+   "now": 1229,
+   "unit": "4G",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/huawei-nova-15-max-8gb-ram-4g-smartphone-lake-cyan-256-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/n/o/nova-15-max_cyan-_1_.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "azrw7d2": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "HUAWEI Mate XT Ultimate Smartphone, Arabic Black, 512 GB",
+   "brand": "HUAWEI",
+   "cat": "mobile",
+   "was": 10999,
+   "now": 8999,
+   "unit": "",
+   "promo": "18% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/huawei-mate-xt-ultimate-smartphone-arabic-black-512-gb.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/h/u/huawei-mate-xt_black-_11__1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "anqpn6c": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Dyson Robot Vacuum Cleaner, RB05-A 804A BK/BU",
+   "brand": "Dyson",
+   "cat": "appl",
+   "was": 4999,
+   "now": 3999,
+   "unit": "",
+   "promo": "20% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/dyson-spot-scrub-ai-robot-vacuum-cleaner-dys-586181-01.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/d/y/dys_586181-01_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "aknq21k": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Midea 1000W Hand Blender With DC Motor, Stainless Steel Wander, Multi-functional For Whisking - Chopping - Mashing, Variable Speed For Turbo & Stepless, 1L Chopper Bowl, 600ml beaker, MJ-BH1001W",
+   "brand": "Midea",
+   "cat": "appl",
+   "was": 199,
+   "now": 189,
+   "unit": "600ml",
+   "promo": "5% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/midea-1000w-hand-blender-with-dc-motor-stainless-steel-wander-multi-functional-for-whisking-chopping-mashing-variable-speed-for-turbo-stepless-1l-chopper-bowl-600ml-beaker-mj-bh1001w.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/m/j/mj-bh1001w_1.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1vhynya": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Nutribullet Blender Combo 1000",
+   "brand": "Nutribullet",
+   "cat": "appl",
+   "was": 499,
+   "now": 469,
+   "unit": "",
+   "promo": "6% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/nutribullet-blender-combo-1000.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/1/1/111.1.5daa2e8229.999xx_jljurkaecn0vffyc.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448925
+  },
+  "a1vgnr5k": {
+   "flyerId": "jb-friday",
+   "storeId": "jumbo",
+   "title": "Apple AirPods Pro 3",
+   "brand": "Apple",
+   "cat": "elec",
+   "was": 949,
+   "now": 799,
+   "unit": "",
+   "promo": "16% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/apple-airpods-pro-3-earbuds.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/d/o/download_78__4.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259448926
+  },
+  "a1s86o9f": {
+   "flyerId": "jb-monitor",
+   "storeId": "jumbo",
+   "title": "LG UltraGear 32 Inch UHD 4K 144Hz Gaming Monitor with webOS 24",
+   "brand": "LG",
+   "cat": "elec",
+   "was": 2799,
+   "now": 2499,
+   "unit": "",
+   "promo": "11% OFF",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.jumbo.ae/lg-32-inch-ultrageartm-uhd-4k-gaming-monitor-with-144hz-refresh-rate-and-webos-24-lg-32g810sa-w.html",
+   "img": "https://mcprod.jumbo.ae/media/catalog/product/3/2/32g810sa-w_large18.jpg?optimize=medium&fit=bounds&width=224&height=224",
+   "auto": true,
+   "createdAt": 1796259516378
   }
  },
  "coupons": {
@@ -8981,7 +10965,7 @@
  "sources": {
   "lulu-tv": {
    "storeId": "lulu",
-   "title": "TV deals \u2013 sorted by discount",
+   "title": "TV deals – sorted by discount",
    "url": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "cat": "elec",
    "campaign": "national-day",
@@ -9020,7 +11004,7 @@
   },
   "crf-fresh": {
    "storeId": "carrefour",
-   "title": "Fresh Savers \u2013 fruit & vegetables",
+   "title": "Fresh Savers – fruit & vegetables",
    "url": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "cat": "fresh",
    "campaign": "",
@@ -9029,7 +11013,7 @@
   },
   "crf-produce": {
    "storeId": "carrefour",
-   "title": "Fruits & Vegetables \u2013 today's deals",
+   "title": "Fruits & Vegetables – today's deals",
    "url": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "cat": "fresh",
    "campaign": "",
@@ -9134,11 +11118,11 @@
  },
  "meta": {
   "updated": "2026-12-03",
-  "ranAt": "2026-12-02T23:14:51.448Z",
+  "ranAt": "2026-12-03T00:58:36.379Z",
   "runs": [
    {
     "id": "lulu-tv",
-    "title": "TV deals \u2013 sorted by discount",
+    "title": "TV deals – sorted by discount",
     "ok": true,
     "found": 50,
     "added": 0,
@@ -9150,21 +11134,21 @@
     "id": "lulu-elec",
     "title": "Electronics & appliances deals",
     "ok": true,
-    "found": 16,
+    "found": 15,
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 0
+    "gone": 1
    },
    {
     "id": "lulu-groc",
     "title": "Grocery, fresh & household savers",
     "ok": true,
     "found": 38,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "drops": 0,
-    "gone": 3
+    "gone": 1
    },
    {
     "id": "lulu-home",
@@ -9178,7 +11162,7 @@
    },
    {
     "id": "crf-fresh",
-    "title": "Fresh Savers \u2013 fruit & vegetables",
+    "title": "Fresh Savers – fruit & vegetables",
     "ok": true,
     "found": 26,
     "added": 0,
@@ -9188,7 +11172,7 @@
    },
    {
     "id": "crf-produce",
-    "title": "Fruits & Vegetables \u2013 today's deals",
+    "title": "Fruits & Vegetables – today's deals",
     "ok": true,
     "found": 10,
     "added": 0,
@@ -9209,12 +11193,8 @@
    {
     "id": "crf-tv",
     "title": "UHD TV deals",
-    "ok": true,
-    "found": 27,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
+    "ok": false,
+    "err": "no products found (layout may have changed)"
    },
    {
     "id": "crf-stat",
@@ -9229,8 +11209,12 @@
    {
     "id": "crf-outdoor",
     "title": "Outdoor & pool toys deals",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
+    "ok": true,
+    "found": 5,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 1
    },
    {
     "id": "sdg-nd",
@@ -9238,6 +11222,56 @@
     "ok": true,
     "found": 8,
     "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "dh-sale",
+    "title": "Danube Home sale",
+    "ok": true,
+    "found": 24,
+    "added": 24,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lp-dotd",
+    "title": "Deals of the day",
+    "ok": true,
+    "found": 13,
+    "added": 13,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lp-nd",
+    "title": "Eid Al Etihad deals",
+    "ok": true,
+    "found": 6,
+    "added": 4,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "jb-friday",
+    "title": "Big Friday Sale",
+    "ok": true,
+    "found": 21,
+    "added": 21,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "jb-monitor",
+    "title": "Monitor deals",
+    "ok": true,
+    "found": 1,
+    "added": 1,
     "changed": 0,
     "drops": 0,
     "gone": 0
