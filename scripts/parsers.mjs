@@ -53,8 +53,56 @@ function parseSdgText(txt) {
   }
   return out;
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : 'listing');
+// Danube Home sale pages: "[AED{now}{was}{pct}% OFF Name …](…/p/…)"; the three numbers run together, so split them
+// where now/was matches the printed percentage.
+function parseDanube(md) {
+  const re = /\[AED([\d,.]+?)(\d{1,2})% OFF ([^\]!]+?)\s*(?:!\[[^\]]*\]\(([^)\s]+)\)[^\]]*)?\]\((https:\/\/www\.danubehome\.com\/[^)\s]+\/p\/[^)\s]+)\)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    const digits = m[1], pctv = Number(m[2]); let best = null;
+    for (let i = 1; i < digits.length; i++) {
+      const a = digits.slice(0, i), b = digits.slice(i); if (/^[,.]|[,.]$/.test(a) || /^[,.0]/.test(b)) continue;
+      if (/,\d{0,2}$|,\d{4,}/.test(a) || /,\d{0,2}$|,\d{4,}/.test(b)) continue;
+      const now = n2(a), was = n2(b); if (!now || !was || was <= now) continue;
+      if (Math.abs((1 - now / was) * 100 - pctv) < 1.01) { best = { now, was }; break; }
+    }
+    const url = m[5].split('?')[0];
+    if (best && !out.has(url)) out.set(url, { title: m[3].replace(/\s*[-–]?\s*With \d+-Years? Warranty/i, '').trim().slice(0, 160), url, now: best.now, was: best.was, img: /\.(jpe?g|png|webp)$/i.test(m[4] || '') ? m[4] : '' });
+  }
+  return [...out.values()];
+}
+// Life Pharmacy collections: "[Name](…/product/…)" then "D 39.95" (now) and "54.54" (was).
+function parseLife(md) {
+  const re = /^\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/www\.lifepharmacy\.com\/product\/[^)\s]+)\)\s*$/gm;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /^\s*D\s*([\d,]+(?:\.\d{1,2})?)\s*$/m.exec(seg); if (!a) return;
+    const rest = seg.slice(a.index + a[0].length), b = /^\s*([\d,]+\.\d{2})\s*$/m.exec(rest);
+    const now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i);
+    const img = (/\]\((https:\/\/cdn\.lifepharmacy\.com\/[^)\s]+)\)\]\(/.exec(before) || [])[1] || '';
+    out.set(h.url, { title: h.title, url: h.url, now, was, img });
+  });
+  return [...out.values()];
+}
+// Jumbo deal pages: "[Name](….html …)" then "[D was D now](….html …)".
+function parseJumbo(md) {
+  const re = /^\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/www\.jumbo\.ae\/[^)\s]+\.html)[^)]*\)\s*\n\s*\n\[D ([\d,]+\.\d{2})(?: D ([\d,]+\.\d{2}))?\]/gm;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    if (out.has(m[2])) continue;
+    const p1 = n2(m[3]), p2 = m[4] ? n2(m[4]) : null, now = p2 && p2 < p1 ? p2 : p1, was = p2 && p2 < p1 ? p1 : null;
+    const before = md.slice(Math.max(0, m.index - 900), m.index);
+    const img = (before.match(/\((https:\/\/mcprod\.jumbo\.ae\/media\/[^)\s]+)\)/g) || []).pop();
+    out.set(m[2], { title: m[1].trim(), url: m[2], now, was, img: img ? img.slice(1, -1) : '' });
+  }
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -71,6 +119,7 @@ function catFor(title, def) {
     ['home', /\b(cookware|frypan|pan|wok|dinner set|plate|bedsheet|pillow|towel|curtain|sofa|chair|table|lamp|pressure cooker|storage box)\b/],
     ['fash', /\b(sunglass|shirt|dress|abaya|shoe|sneaker|handbag|jeans)\b/],
   ];
+  if (def === 'health' || def === 'beau') { for (const [k, re] of R) if ((k === 'beau' || k === 'baby') && re.test(t0)) return k; return def; }
   if (def === 'elec' || def === 'home') { for (const [k, re] of R) if ((k === 'elec' || k === 'mobile' || k === 'appl' || k === 'home' || k === 'fash') && re.test(t0)) return k; return def; }
   for (const [k, re] of R) if (re.test(t0)) return k;
   return CATKEYS.includes(def) ? def : 'groc';
@@ -80,4 +129,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { robotsRules, robotsAllows, parseListing, parseSdgText, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };

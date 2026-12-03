@@ -51,7 +51,8 @@
      "phone": ""
     }
    ],
-   "createdAt": 1796239900001
+   "createdAt": 1796239900001,
+   "locator": "https://www.carrefouruae.com/mafuae/en/storelocator"
   },
   "sharaf-dg": {
    "name": "Sharaf DG",
@@ -78,9 +79,179 @@
      "last": "2026-12-03"
     }
    ],
-   "branches": [],
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Abu Dhabi Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Abu Dhabi National Exhibition Centre - Al Zahiyah - Abu Dhabi - United Arab Emirates",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b2",
+     "name": "Al Ain Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Unit No. F -110, First Floor, Al Ain Mall, Othman Bin Affan Street - Abu Dhabi",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b3",
+     "name": "Al Jimi Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Hamdan Bin Mohammad St - Al Jimi - Ugdat Al Ameriya - Abu Dhabi, Retail Park",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b4",
+     "name": "Al Raffa, Mankhool Street",
+     "emirate": "Dubai",
+     "address": "Al Gadhir Building, Mankhool Street, Al Raffa",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b5",
+     "name": "Al Wahda Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Al Wahda Mall Extension level - \u0634\u0627\u0631\u0639 - 3 - next to Cinemas - Al Nahyan - Zone 1 - Abu Dhabi, Abu Dhabi",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b6",
+     "name": "Burjuman Centre",
+     "emirate": "Dubai",
+     "address": "Level 2, BurJuman Centre, Sheikh Khalifa bin Zayed Road, Mankhool",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b7",
+     "name": "City Center",
+     "emirate": "Ajman",
+     "address": "Ground Floor - Al Ittihad St - Al Jerf 2 - Ajman",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b8",
+     "name": "City Center Al Zahia",
+     "emirate": "Sharjah",
+     "address": "Level 3 - near VOX Cinemas - Al Zahia - Sharjah",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b9",
+     "name": "City Center Deira",
+     "emirate": "Dubai",
+     "address": "West Court\u060c City Centre - Level 2 - Sheikh Rashid Rd - Deira - Dubai - United Arab Emirates",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b10",
+     "name": "City Center Sharjah",
+     "emirate": "Sharjah",
+     "address": "Parking lot - Level 1 - Al Wahda St - Industrial Areas - Industrial Area - Sharjah",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b11",
+     "name": "City Centre Mirdif",
+     "emirate": "Dubai",
+     "address": "City Centre - Level 1 Tripoli St - near North Food court, Nearest parking : North-East Parking - Mirdif - Dubai",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b12",
+     "name": "Dalma Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Abu Dhabi Sector - 9 - Mohamed Bin Zayed City - ME10 - Abu Dhabi, Dalma St",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b13",
+     "name": "Dubai Hill Store",
+     "emirate": "Dubai",
+     "address": "Al Khail Rd - Hadaeq Sheikh Mohammed Bin Rashid - Dubai",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b14",
+     "name": "Dubai Mall",
+     "emirate": "Dubai",
+     "address": "Level 2, Electronics Zone",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b15",
+     "name": "Ibn Battuta Persia Court",
+     "emirate": "Dubai",
+     "address": "Persia Court, IBN Battuta Mall, Dubai",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b16",
+     "name": "Mall of the Emirates",
+     "emirate": "Dubai",
+     "address": "Level 1, Metro Link corridor (next to Coldstone Creamery)",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b17",
+     "name": "Meena Bazaar, Bur Dubai",
+     "emirate": "Dubai",
+     "address": "Meena Bazaar, Al Fahidi street, Opposite to Astoria",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b18",
+     "name": "Mega Mall, Sharjah",
+     "emirate": "Sharjah",
+     "address": "Unit No - A5, Second Floor",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b19",
+     "name": "Mushrif Mall",
+     "emirate": "Abu Dhabi",
+     "address": "25th st ,Airport Road, Al Mushrif",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b20",
+     "name": "Reem Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Reem Mall - Al Reem Island - Najmat Abu Dhabi - Abu Dhabi",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b21",
+     "name": "Times Square Centre",
+     "emirate": "Dubai",
+     "address": "Level 2, Sheikh Zayed Road, Between 3rd & 4th Interchange",
+     "hours": "",
+     "phone": ""
+    }
+   ],
    "createdAt": 1796239900002,
-   "flyerUrl": "https://uae.sharafdg.com/catalogue-uae/"
+   "flyerUrl": "https://uae.sharafdg.com/catalogue-uae/",
+   "locator": "https://uae.sharafdg.com/store-locator/"
   },
   "lulu": {
    "cat": "groc",
@@ -100,14 +271,296 @@
    "online": "https://gcc.luluhypermarket.com/en-ae/",
    "perm": "not-asked",
    "type": "hyper",
-   "flyerUrl": "https://www.calameo.com/lulu"
+   "flyerUrl": "https://www.calameo.com/lulu",
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Al Wahda Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Al Wahda Mall, Al Nahyan",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b2",
+     "name": "Mushrif Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Sheikh Rashid Bin Saeed St, Al Mushrif",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b3",
+     "name": "World Trade Center Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Hamdan Bin Mohammed St",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b4",
+     "name": "Madinat Zayed Shopping Centre",
+     "emirate": "Abu Dhabi",
+     "address": "Sultan Bin Zayed The First St",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b5",
+     "name": "Al Foah Mall",
+     "emirate": "Abu Dhabi",
+     "address": "Al Ain",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b6",
+     "name": "Al Qusais",
+     "emirate": "Dubai",
+     "address": "Al Qusais",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b7",
+     "name": "Al Hamriya",
+     "emirate": "Dubai",
+     "address": "Deira",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b8",
+     "name": "Moopans Mall",
+     "emirate": "Dubai",
+     "address": "Oud Al Muteena",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b9",
+     "name": "Al Nuaimiya",
+     "emirate": "Ajman",
+     "address": "Al Nuaimiya",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b10",
+     "name": "Dibba",
+     "emirate": "Fujairah",
+     "address": "Dibba",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b11",
+     "name": "LuLu Mall Fujairah",
+     "emirate": "Fujairah",
+     "address": "Fujairah City",
+     "hours": "",
+     "phone": ""
+    }
+   ]
+  },
+  "danube-home": {
+   "name": "Danube Home",
+   "cat": "home",
+   "type": "home",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.danubehome.com/ae/en",
+   "locator": "https://www.danubehome.com/ae/en/store-locator",
+   "notes": "Prices read from danubehome.com sale pages.",
+   "channels": [
+    {
+     "id": "dh-web",
+     "type": "website",
+     "url": "https://www.danubehome.com/ae/en",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [
+    {
+     "id": "b1",
+     "name": "ICT",
+     "emirate": "Abu Dhabi",
+     "address": "ICT, Abu Dhabi",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b2",
+     "name": "Musaffah",
+     "emirate": "Abu Dhabi",
+     "address": "Musaffah",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b3",
+     "name": "Festival Plaza",
+     "emirate": "Dubai",
+     "address": "Jebel Ali",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b4",
+     "name": "Al Ain",
+     "emirate": "Abu Dhabi",
+     "address": "Al Ain",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b5",
+     "name": "Dibba",
+     "emirate": "Fujairah",
+     "address": "Dibba",
+     "hours": "",
+     "phone": ""
+    }
+   ],
+   "createdAt": 1796257204889
+  },
+  "life-pharmacy": {
+   "name": "Life Pharmacy",
+   "cat": "health",
+   "type": "pharmacy",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.lifepharmacy.com",
+   "notes": "Prices read from lifepharmacy.com deal collections.",
+   "channels": [
+    {
+     "id": "lp-web",
+     "type": "website",
+     "url": "https://www.lifepharmacy.com",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Mall of the Emirates",
+     "emirate": "Dubai",
+     "address": "Ground floor, near parking D",
+     "hours": "",
+     "phone": ""
+    }
+   ],
+   "createdAt": 1796257204890
+  },
+  "jumbo": {
+   "name": "Jumbo Electronics",
+   "cat": "elec",
+   "type": "elec",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.jumbo.ae",
+   "notes": "Prices read from jumbo.ae deal pages.",
+   "channels": [
+    {
+     "id": "jb-web",
+     "type": "website",
+     "url": "https://www.jumbo.ae",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Dubai Mall",
+     "emirate": "Dubai",
+     "address": "Level 2, Shop 85, Downtown Dubai",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b2",
+     "name": "City Centre Deira",
+     "emirate": "Dubai",
+     "address": "Deira",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b3",
+     "name": "Dubai Hills Mall",
+     "emirate": "Dubai",
+     "address": "Dubai Hills",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b4",
+     "name": "Bur Dubai",
+     "emirate": "Dubai",
+     "address": "Bur Dubai",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b5",
+     "name": "The Galleria Al Maryah Island",
+     "emirate": "Abu Dhabi",
+     "address": "Level 1, parking section A",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b6",
+     "name": "City Centre Sharjah",
+     "emirate": "Sharjah",
+     "address": "Al Wahda St",
+     "hours": "",
+     "phone": ""
+    },
+    {
+     "id": "b7",
+     "name": "Manar Mall",
+     "emirate": "Ras Al Khaimah",
+     "address": "Manar Mall",
+     "hours": "",
+     "phone": ""
+    }
+   ],
+   "createdAt": 1796257204891
   }
  },
  "flyers": {
   "crf-fresh": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fresh Savers – fruit & vegetables",
+   "title": "Fresh Savers \u2013 fruit & vegetables",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -134,7 +587,7 @@
   "crf-produce": {
    "storeId": "carrefour",
    "storeName": "Carrefour",
-   "title": "Fruits & Vegetables – today's deals",
+   "title": "Fruits & Vegetables \u2013 today's deals",
    "sourceUrl": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -294,7 +747,7 @@
   "lulu-tv": {
    "storeId": "lulu",
    "storeName": "LuLu Hypermarket",
-   "title": "TV deals – sorted by discount",
+   "title": "TV deals \u2013 sorted by discount",
    "sourceUrl": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "start": "2026-12-03",
    "end": "2026-12-06",
@@ -1295,7 +1748,7 @@
   "o032": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Swiss Roll Pastry (5–6 persons)",
+   "title": "Swiss Roll Pastry (5\u20136 persons)",
    "brand": "",
    "cat": "fresh",
    "was": 10.99,
@@ -1322,7 +1775,7 @@
   "o033": {
    "flyerId": "crf-bakery",
    "storeId": "carrefour",
-   "title": "Carrefour Black Forest Cake (6–8 persons)",
+   "title": "Carrefour Black Forest Cake (6\u20138 persons)",
    "brand": "Carrefour",
    "cat": "fresh",
    "was": 38.59,
@@ -4621,7 +5074,7 @@
   "l075": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Ikon 70 inches 4K Google Smart LED TV, IK-GTV70",
+   "title": "Ikon 70 inches 4K Google Smart LED TV,\u00a0IK-GTV70",
    "brand": "Ikon",
    "cat": "elec",
    "was": 2499,
@@ -4725,7 +5178,7 @@
   "l079": {
    "flyerId": "lulu-tv",
    "storeId": "lulu",
-   "title": "Sony Bravia 2 Ⅱ 75 inches 4K Smart LED TV (2025), K-75S20",
+   "title": "Sony Bravia 2 \u2161 75 inches 4K Smart LED TV (2025), K-75S20",
    "brand": "Sony",
    "cat": "elec",
    "was": 4099,
@@ -7550,7 +8003,7 @@
   "a189bsrm": {
    "flyerId": "crf-tv",
    "storeId": "carrefour",
-   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 – QA85LS03FWUXZN",
+   "title": "SAMSUNG 85 Inch The Frame Pro 4K Vision AI Smart TV 2025 \u2013 QA85LS03FWUXZN",
    "brand": "SAMSUNG",
    "cat": "elec",
    "was": 12999,
@@ -8226,7 +8679,7 @@
   "aybu1a0": {
    "flyerId": "crf-outdoor",
    "storeId": "carrefour",
-   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink ‎137x142x97cm",
+   "title": "Intex Flamingo Ride-On Pool Float 57558NP Pink \u200e137x142x97cm",
    "brand": "Intex",
    "cat": "kids",
    "was": 97.99,
@@ -8528,7 +8981,7 @@
  "sources": {
   "lulu-tv": {
    "storeId": "lulu",
-   "title": "TV deals – sorted by discount",
+   "title": "TV deals \u2013 sorted by discount",
    "url": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "cat": "elec",
    "campaign": "national-day",
@@ -8567,7 +9020,7 @@
   },
   "crf-fresh": {
    "storeId": "carrefour",
-   "title": "Fresh Savers – fruit & vegetables",
+   "title": "Fresh Savers \u2013 fruit & vegetables",
    "url": "https://www.carrefouruae.com/mafuae/en/c/fresh-savers",
    "cat": "fresh",
    "campaign": "",
@@ -8576,7 +9029,7 @@
   },
   "crf-produce": {
    "storeId": "carrefour",
-   "title": "Fruits & Vegetables – today's deals",
+   "title": "Fruits & Vegetables \u2013 today's deals",
    "url": "https://www.carrefouruae.com/mafuae/en/c/F11600000",
    "cat": "fresh",
    "campaign": "",
@@ -8627,6 +9080,56 @@
    "campaign": "national-day",
    "parser": "sdg",
    "on": true
+  },
+  "dh-sale": {
+   "storeId": "danube-home",
+   "title": "Danube Home sale",
+   "url": "https://www.danubehome.com/ae/en/c/sale",
+   "cat": "home",
+   "campaign": "",
+   "parser": "danube",
+   "on": true,
+   "wait": 8000
+  },
+  "lp-dotd": {
+   "storeId": "life-pharmacy",
+   "title": "Deals of the day",
+   "url": "https://www.lifepharmacy.com/products?collections=deals-of-the-day",
+   "cat": "health",
+   "campaign": "",
+   "parser": "life",
+   "on": true,
+   "wait": 8000
+  },
+  "lp-nd": {
+   "storeId": "life-pharmacy",
+   "title": "Eid Al Etihad deals",
+   "url": "https://www.lifepharmacy.com/eid-al-etihad-deals",
+   "cat": "beau",
+   "campaign": "national-day",
+   "parser": "life",
+   "on": true,
+   "wait": 8000
+  },
+  "jb-friday": {
+   "storeId": "jumbo",
+   "title": "Big Friday Sale",
+   "url": "https://www.jumbo.ae/big-friday-sale",
+   "cat": "elec",
+   "campaign": "",
+   "parser": "jumbo",
+   "on": true,
+   "wait": 8000
+  },
+  "jb-monitor": {
+   "storeId": "jumbo",
+   "title": "Monitor deals",
+   "url": "https://www.jumbo.ae/monitor-deals",
+   "cat": "elec",
+   "campaign": "",
+   "parser": "jumbo",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
@@ -8635,7 +9138,7 @@
   "runs": [
    {
     "id": "lulu-tv",
-    "title": "TV deals – sorted by discount",
+    "title": "TV deals \u2013 sorted by discount",
     "ok": true,
     "found": 50,
     "added": 0,
@@ -8675,7 +9178,7 @@
    },
    {
     "id": "crf-fresh",
-    "title": "Fresh Savers – fruit & vegetables",
+    "title": "Fresh Savers \u2013 fruit & vegetables",
     "ok": true,
     "found": 26,
     "added": 0,
@@ -8685,7 +9188,7 @@
    },
    {
     "id": "crf-produce",
-    "title": "Fruits & Vegetables – today's deals",
+    "title": "Fruits & Vegetables \u2013 today's deals",
     "ok": true,
     "found": 10,
     "added": 0,

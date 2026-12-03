@@ -435,6 +435,7 @@ body.con .hbar{grid-template-columns:auto 1fr}
  .sech{flex-wrap:wrap}
 }
 @media(max-width:400px){.mrow:nth-child(4){display:none}}
+.card .onl{display:block;margin-top:6px;font-size:11.5px;color:#5b6170}
 </style>
 </head>
 <body>
@@ -492,6 +493,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    online_uae: 'Online price · UAE-wide', online_note: "Online price from the store's website, valid across the UAE. In-store prices can differ.", br_in: 'Branches in {e}', br_all: 'Branches', br_none: 'No {s} branches listed in {e} yet.', br_find: 'Find all {s} branches', br_count: '{n} listed',
     orig_flyer: 'View original flyer', view_on_store: 'See these deals on {s}',
     p_footer: "Are you a store? Upload your flyers", p_title: "Store portal", p_sub: "Upload your flyers and offers. Our team checks them and publishes them for shoppers across the UAE, free during the pilot.", p_signin: "Open this page in Claude and sign in to use the store portal.", p_access: "Your account can view but not upload. Ask Offer Souq to give you store (Contributor) access.", p_store: "Your store", p_linked: "Linked to {s} in the app.", p_name: "Store name", p_type: "Store type", p_web: "Website", p_phone: "Contact phone", p_emirates: "Emirates you have branches in", p_consent: "By uploading, you confirm you may share these flyers and allow Offer Souq to show them and their offers in the app.", p_save: "Save store details", p_create: "Create store profile", p_page: "Page {n}", p_found: "{n} offers found. Remove any that are wrong.", p_none_found: "No offers were found. You can still send the flyer; our team will add them.", p_upload: "Upload a flyer", p_ftitle: "Flyer title", p_ftitle_ph: "e.g. Weekend Savers", p_from: "Valid from", p_until: "Valid until", p_files: "Choose a PDF or page images (up to 12 pages), or drop them here", p_read: "Read offers with AI", p_send: "Send for review", p_no_ai: "AI reading is not available for your account. Send the flyer and our team will read it.", p_yours: "Your flyers", p_untitled: "Untitled flyer", p_pages: "{n} pages", p_none_yet: "Nothing sent yet.", p_st_changes: "Needs changes", p_st_live: "Live", p_st_ended: "Ended", p_st_review: "In review", p_st_waiting: "Waiting for review", p_rendering: "Preparing page {i} of {n}", p_bad_file: "That file could not be read. Try page images (JPG or PNG).", p_saved: "Store details saved", p_dates: "The end date is before the start date.", p_uploading: "Uploading page {i} of {n}", p_sent: "Sent. We will review it shortly.", p_ai_busy: "The AI is busy or your usage limit is reached. Send the flyer anyway; our team will read it.", p_ai_fail: "The AI could not read these pages. Send the flyer anyway; our team will read it.", p_preparing: "Preparing pages", p_reading: "AI is reading the pages", price_drop: "Price drop", n_drop: "Price drop: {item} is now AED {now} (was AED {prev})", n_drop_watch: "“{w}”: {item} dropped to AED {now}",
     deals: 'Product deals', top_picks: 'Top picks', latest: 'Latest', all_uae: 'All UAE', n_offers: '{n} offers', categories: 'Categories', retailers: 'Retailers', home: 'Home', view_offers: 'View offers', shop_now: 'Shop online', off: 'off',
@@ -516,6 +518,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    online_uae: 'سعر أونلاين · كل الإمارات', online_note: 'سعر أونلاين من موقع المتجر، صالح في جميع أنحاء الإمارات. قد تختلف الأسعار في الفروع.', br_in: 'الفروع في {e}', br_all: 'الفروع', br_none: 'لا توجد فروع مدرجة لـ {s} في {e} بعد.', br_find: 'جميع فروع {s}', br_count: '{n} مدرجة',
     orig_flyer: 'عرض النشرة الأصلية', view_on_store: 'شاهد هذه العروض على موقع {s}',
     p_footer: "هل أنت متجر؟ ارفع نشراتك", p_title: "بوابة المتاجر", p_sub: "ارفع نشراتك وعروضك. يراجعها فريقنا وينشرها للمتسوقين في جميع أنحاء الإمارات، مجانًا خلال المرحلة التجريبية.", p_signin: "افتح هذه الصفحة في Claude وسجّل الدخول لاستخدام بوابة المتاجر.", p_access: "يمكن لحسابك المشاهدة فقط. اطلب من Offer Souq منحك صلاحية المتجر (مساهم).", p_store: "متجرك", p_linked: "مرتبط بـ {s} في التطبيق.", p_name: "اسم المتجر", p_type: "نوع المتجر", p_web: "الموقع الإلكتروني", p_phone: "هاتف التواصل", p_emirates: "الإمارات التي لديك فروع فيها", p_consent: "برفعك النشرات تؤكد أنه يحق لك مشاركتها وتسمح لـ Offer Souq بعرضها وعروضها في التطبيق.", p_save: "حفظ بيانات المتجر", p_create: "إنشاء ملف المتجر", p_page: "الصفحة {n}", p_found: "تم العثور على {n} عرضًا. احذف أي عرض غير صحيح.", p_none_found: "لم يتم العثور على عروض. يمكنك إرسال النشرة وسيضيفها فريقنا.", p_upload: "رفع نشرة", p_ftitle: "عنوان النشرة", p_ftitle_ph: "مثال: عروض نهاية الأسبوع", p_from: "صالحة من", p_until: "صالحة حتى", p_files: "اختر ملف PDF أو صور الصفحات (حتى 12 صفحة)، أو اسحبها إلى هنا", p_read: "قراءة العروض بالذكاء الاصطناعي", p_send: "إرسال للمراجعة", p_no_ai: "القراءة بالذكاء الاصطناعي غير متاحة لحسابك. أرسل النشرة وسيقرؤها فريقنا.", p_yours: "نشراتك", p_untitled: "نشرة بدون عنوان", p_pages: "{n} صفحات", p_none_yet: "لم يتم إرسال شيء بعد.", p_st_changes: "تحتاج تعديلات", p_st_live: "منشورة", p_st_ended: "انتهت", p_st_review: "قيد المراجعة", p_st_waiting: "بانتظار المراجعة", p_rendering: "تجهيز الصفحة {i} من {n}", p_bad_file: "تعذّرت قراءة الملف. جرّب صور الصفحات (JPG أو PNG).", p_saved: "تم حفظ بيانات المتجر", p_dates: "تاريخ الانتهاء قبل تاريخ البدء.", p_uploading: "رفع الصفحة {i} من {n}", p_sent: "تم الإرسال. سنراجعها قريبًا.", p_ai_busy: "الذكاء الاصطناعي مشغول أو تم بلوغ حد الاستخدام. أرسل النشرة وسيقرؤها فريقنا.", p_ai_fail: "تعذّر على الذكاء الاصطناعي قراءة الصفحات. أرسل النشرة وسيقرؤها فريقنا.", p_preparing: "تجهيز الصفحات", p_reading: "الذكاء الاصطناعي يقرأ الصفحات", price_drop: "انخفض السعر", n_drop: "انخفاض السعر: {item} أصبح {now} درهم (كان {prev} درهم)", n_drop_watch: "«{w}»: انخفض سعر {item} إلى {now} درهم",
     deals: 'عروض المنتجات', top_picks: 'الأكثر اختياراً', latest: 'الأحدث', all_uae: 'كل الإمارات', n_offers: '{n} عرض', categories: 'الفئات', retailers: 'المتاجر', home: 'الرئيسية', view_offers: 'عرض العروض', shop_now: 'تسوق أونلاين', off: 'خصم',
@@ -1098,19 +1101,28 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
     },
     jar(t) { const c = /tomato|arrabbiata|red/i.test(t) ? '#c62828' : /pesto|green/i.test(t) ? '#4d7c0f' : '#b45309'; return ground(50, 90, 26) + multi(`<path d="M30 34 H70 V80 Q70 88 62 88 H38 Q30 88 30 80Z" fill="${c}"/><path d="M30 34 H70 V80 Q70 88 62 88 H38 Q30 88 30 80Z" fill="url(#a-glass)"/><rect x="28" y="22" width="44" height="13" rx="3" fill="#d4a94a"/><rect x="28" y="22" width="44" height="13" rx="3" fill="url(#a-gl)"/>` + label(35, 50, 30, 22, '#fff', '#e5b3a8'), packOf(t)); },
     noodles() { return ground(50, 88, 36) + `<path d="M14 50 H86 Q84 84 50 84 Q16 84 14 50Z" fill="#fff"/><path d="M14 50 H86 Q84 84 50 84 Q16 84 14 50Z" fill="url(#a-sh)"/>` + Array.from({ length: 6 }, (_, i) => `<path d="M${20 + i * 2} ${50 - i} q8 -12 16 0 t16 0 t16 0" stroke="${i % 2 ? '#f6c945' : '#fbd960'}" stroke-width="3" fill="none"/>`).join('') + `<path d="M62 16 L78 46 M70 14 L82 44" stroke="url(#a-wood)" stroke-width="3.5" stroke-linecap="round"/>`; },
+    sofa(t) { const c = colorOf(t, '#8a8f99'); return ground(50, 88, 42) + box(10, 34, 80, 26, 8, shade(c, .9)) + box(6, 50, 16, 30, 6, c) + box(78, 50, 16, 30, 6, c) + box(18, 54, 64, 20, 4, shade(c, 1.12)) + `<path d="M50 54 v20" stroke="${shade(c, .75)}" stroke-width="1.4"/><rect x="14" y="80" width="5" height="6" fill="#4a3324"/><rect x="81" y="80" width="5" height="6" fill="#4a3324"/>`; },
+    bed(t) { if (/mattress/i.test(t)) return ground(50, 88, 42) + `<path d="M8 56 L30 40 H92 L72 56Z" fill="#fafafa"/><path d="M8 56 H72 V76 H8Z" fill="#eef0f4"/><path d="M72 56 L92 40 V60 L72 76Z" fill="#dfe2e8"/><path d="M8 66 H72" stroke="#c9ccd4" stroke-dasharray="3 3"/><path d="M14 52 L34 42 M30 52 L50 42 M46 52 L66 42" stroke="#e3e6ec" stroke-width="2"/>`; const c = /oak|wood|natural/i.test(t) ? 'url(#a-wood)' : colorOf(t, '#e9e6e0'); return ground(50, 88, 42) + `<rect x="8" y="30" width="12" height="54" rx="2" fill="${c}"/><rect x="20" y="58" width="72" height="14" rx="2" fill="${c}"/><rect x="20" y="58" width="72" height="14" rx="2" fill="url(#a-sh)"/><rect x="20" y="48" width="72" height="12" rx="4" fill="#fafafa"/><rect x="24" y="40" width="22" height="10" rx="5" fill="#fff"/><rect x="24" y="40" width="22" height="10" rx="5" fill="url(#a-ball)"/><path d="M50 50 H92 V60 H50Z" fill="#cfd8e6"/><rect x="88" y="70" width="4" height="14" fill="#5a4030"/>`; },
+    table(t) { const top = /glass/i.test(t) ? '#cfe3ea' : /white|marble/i.test(t) ? '#f2f2f0' : 'url(#a-wood)'; const din = /dining|1\s*\+\s*\d/i.test(t); return ground(50, 88, 40) + (din ? `<rect x="6" y="40" width="14" height="44" rx="3" fill="#5a4030"/><rect x="80" y="40" width="14" height="44" rx="3" fill="#5a4030"/><rect x="4" y="58" width="18" height="6" rx="2" fill="#7a5a44"/><rect x="78" y="58" width="18" height="6" rx="2" fill="#7a5a44"/>` : '') + `<path d="M16 52 L28 44 H84 L72 52Z" fill="${top}"/><path d="M16 52 H72 V56 H16Z" fill="#6d4428"/><path d="M72 52 L84 44 V48 L72 56Z" fill="#5a3820"/><path d="M20 56 V84 M68 56 V84 M80 48 V76" stroke="#3a3b42" stroke-width="3"/>`; },
+    chair(t) { const c = colorOf(t, '#2b2b33'); return ground(50, 90, 26) + box(32, 10, 36, 40, 10, c) + box(28, 50, 44, 12, 5, shade(c, 1.15)) + `<rect x="47" y="62" width="6" height="14" fill="#9aa0aa"/><path d="M30 86 L50 76 L70 86 M50 76 V88" stroke="#9aa0aa" stroke-width="3" fill="none"/><circle cx="30" cy="87" r="2.4" fill="#2b2b33"/><circle cx="70" cy="87" r="2.4" fill="#2b2b33"/><circle cx="50" cy="89" r="2.4" fill="#2b2b33"/><rect x="22" y="42" width="6" height="14" rx="3" fill="${shade(c, .8)}"/><rect x="72" y="42" width="6" height="14" rx="3" fill="${shade(c, .8)}"/>`; },
+    monitor(t) { return ground(50, 88, 30) + `<rect x="10" y="14" width="80" height="48" rx="3" fill="url(#a-metal)"/><rect x="12.5" y="16.5" width="75" height="43" rx="1.5" fill="${/gaming|ultragear|odyssey|rog/i.test(t) ? 'url(#a-scr2)' : 'url(#a-scr)'}"/><path d="M12.5 59.5 L44 16.5 H58 L26 59.5Z" fill="#fff" opacity=".12" class="shine"/><path d="M44 62 L40 80 H60 L56 62Z" fill="#2a2a31"/><ellipse cx="50" cy="82" rx="18" ry="3.5" fill="#2a2a31"/>`; },
+    serum(t) { const c = /niacinamide|ordinary/i.test(t) ? '#f4f1ea' : /vitamin c|glow|bright/i.test(t) ? '#f6b26b' : /mask|collagen/i.test(t) ? '#f7a1c4' : '#b9d7e8'; return ground(50, 90, 24) + `<path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="${c}"/><path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="url(#a-glass)"/><path d="M36 40 H64 V82 Q64 88 58 88 H42 Q36 88 36 82Z" fill="url(#a-side)"/><rect x="42" y="28" width="16" height="13" rx="2" fill="#2b2b33"/><rect x="46" y="12" width="8" height="17" rx="4" fill="#3a3b42"/>` + label(39, 56, 22, 18, '#fff', '#d6d9df'); },
+    pills(t) { const c = /omega|fish/i.test(t) ? '#f6c945' : /ensure|powder|protein|whey/i.test(t) ? '#3b82f6' : '#e9eaee'; if (/softgel|omega|fish oil|capsule/i.test(t)) return ground(50, 90, 32) + multi(`<path d="M28 34 H64 V82 Q64 88 58 88 H34 Q28 88 28 82Z" fill="#fff"/><path d="M28 34 H64 V82 Q64 88 58 88 H34 Q28 88 28 82Z" fill="url(#a-side)"/><rect x="26" y="24" width="40" height="11" rx="3" fill="${shade(c, .85)}"/>` + label(31, 50, 30, 22, c, '#fff'), 1) + `<g>${egg(76, 70, 7, 4, '#f6c945')}${egg(82, 80, 7, 4, '#eab308')}</g>`; return ground(50, 90, 30) + `<path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="${c}"/><path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="url(#a-gl)"/><path d="M24 32 H76 V82 Q76 88 70 88 H30 Q24 88 24 82Z" fill="url(#a-side)"/><rect x="22" y="22" width="56" height="12" rx="3" fill="#f4f4f6"/>` + label(32, 50, 36, 24, '#fff', shade(c, 1.2)); },
     basket() { return ground(50, 88, 38) + `<path d="M14 48 H86 L78 84 H22Z" fill="#c98a3f"/><path d="M14 48 H86 L78 84 H22Z" fill="url(#a-sh)"/><path d="M20 58 H80 M22 68 H78 M24 78 H76" stroke="#a66b2a" stroke-width="2"/><path d="M28 48 Q50 10 72 48" stroke="#a66b2a" stroke-width="4" fill="none"/>${ball(38, 44, 9, '#e53935')}${ball(56, 42, 10, '#f28c28')}<path d="M64 30 L74 46 L58 46Z" fill="#78bf5a"/>`; },
   };
 
   const RULES = [
+    ['monitor', /monitor/i], ['sofa', /sofa|couch|recliner/i], ['bed', /\bbed\b|mattress|bunk/i], ['chair', /chair/i], ['table', /\btables?\b|dining set|\bdesk\b/i],
+    ['pills', /softgel|capsule|supplement|vitamin|omega|ensure|protein|whey|multivit/i], ['serum', /serum|mask|moisturi[sz]er|sunscreen|lotion|cream\b.*ml|cleanser|toner/i],
     ['soundbar', /soundbar|home theat/i], ['tv', /\b(tv|television|oled|qled|uhd|led tv)\b/i],
     ['earbuds', /earbud|freebuds|earphone|earpods|freeclip/i], ['headphones', /headphone/i], ['speaker', /speaker/i],
-    ['watch', /smartwatch|\bwatch\b/i], ['laptop', /laptop|vivobook|notebook|macbook/i], ['tablet', /tablet|\bpad\b|ipad/i],
+    ['watch', /smartwatch|\bwatch\b/i], ['laptop', /laptop|vivobook|notebook|macbook/i], ['tablet', /tablet|\bpad\b|ipad|galaxy tab/i],
     ['phone', /smartphone|\bphone\b|iphone|galaxy [asz]/i], ['camera', /camera|osmo|gopro/i],
     ['microwave', /microwave|\boven\b/i], ['vacuum', /vacuum/i], ['dryer', /airwrap|styler|hair ?dryer/i],
     ['pan', /cookware|frypan|fry pan|\bpan\b|\bwok\b|pressure cooker|crepe/i], ['plates', /dinner set|plate/i],
     ['sunglasses', /sunglass/i], ['pool', /\bpool\b|float|play balls/i], ['pen', /\bpens?\b|pencil|marker|correction/i],
     ['detergent', /detergent|laundry|softener|washing (gel|powder)/i], ['cleaner', /cleaner|toilet|bleach|disinfect|rim block/i],
-    ['jar', /sauce|paste|jam|\bjar\b|capsule|supplement/i], ['noodles', /noodle|pasta|spaghetti/i],
+    ['jar', /sauce|paste|jam|\bjar\b/i], ['noodles', /noodle|pasta|spaghetti/i],
     ['icecream', /ice cream/i], ['dessert', /dessert|danette|pudding|yogh?urt/i], ['milk', /\bmilk\b|laban/i],
     ['cheese', /cheese|mozzarella/i], ['butter', /butter|cooking cream|\bcream\b/i], ['egg', /\beggs?\b/i],
     ['fish', /\bfish\b|shrimp|prawn|salmon/i], ['meat', /chicken|nugget|strips|beef|mince|meat|veal|lamb|mutton|tikka/i],
@@ -1123,7 +1135,7 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
     ['chilli', /chill?i/i], ['tofu', /tofu/i],
     ['rice', /\brice\b/i], ['honey', /honey/i], ['coffee', /coffee/i], ['tea', /\btea\b|teabag/i],
   ];
-  const BY_CAT = { elec: 'tv', mobile: 'phone', appl: 'microwave', home: 'pan', fresh: 'basket', bev: 'tea', house: 'cleaner', beau: 'dryer', stat: 'pen', kids: 'pool', sports: 'pool', fash: 'sunglasses', groc: 'basket' };
+  const BY_CAT = { health: 'pills', elec: 'tv', mobile: 'phone', appl: 'microwave', home: 'sofa', fresh: 'basket', bev: 'tea', house: 'cleaner', beau: 'dryer', stat: 'pen', kids: 'pool', sports: 'pool', fash: 'sunglasses', groc: 'basket' };
   function artKind(o) { const t0 = String(o.title || ''); for (const [k, re] of RULES) if (re.test(t0)) return k; return BY_CAT[o.cat] || 'basket'; }
   const cache = new Map();
   function art(o) {
@@ -1198,7 +1210,7 @@ function card(o) {
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${initials(st?.name)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}
-  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div></div></a>
+  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
 function grid(list, empty) {
@@ -1332,6 +1344,14 @@ function vStores() {
   const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || String(a.name).localeCompare(String(b.name)));
   return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${initials(s.name)}</span><span><b>${esc(s.name)}</b><span>${esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
 }
+function branchesBox(s) {
+  const em = S.pf.em, all = s.branches || [], list = em ? all.filter((b) => b.emirate === em) : all, loc = safeUrl(s.locator);
+  if (!all.length && !loc) return '';
+  const row = (b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b><div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`;
+  const head = em ? t('br_in', { e: em }) : t('br_all');
+  const body = list.length ? `<ul class="list" style="margin-top:8px">${list.map(row).join('')}</ul>` : em ? `<p class="note" style="margin-top:8px">${esc(t('br_none', { s: s.name, e: em }))}</p>` : '';
+  return `<details class="panel" style="margin:10px 0"${em ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}</details>`;
+}
 function vStore() {
   const s = storeOf(S.route.id);
   if (!s || s.hidden) return S.ready ? notFound() : '';
@@ -1339,7 +1359,7 @@ function vStore() {
   return `${storeStrip(s.id)}<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a></div>
     <div class="actions" style="justify-content:space-between"><h1>${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
     <p class="sub">${esc(STYPES[s.type] || '')}${s.type ? ' · ' : ''}${(s.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((s.emirates || []).join(', '))}</p></div>
-    ${(s.branches || []).length ? `<details class="panel" style="margin:10px 0"><summary><b>${esc(t('branches'))} (${s.branches.length})</b></summary><ul class="list" style="margin-top:8px">${s.branches.map((b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b><div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`).join('')}</ul></details>` : ''}
+    ${branchesBox(s)}
     ${fl.length ? `<section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2></div><div class="hrow">${fl.map(flyerCard).join('')}</div></section>` : ''}
     ${filters()}${results({ store: s.id })}`;
 }
@@ -1367,7 +1387,7 @@ function vOffer() {
     <tr><th>${esc(t('store'))}</th><td><a href="#store-${esc(st.id)}">${esc(st.name)}</a></td></tr>
     ${o.promo ? `<tr><th>${esc(t('promo'))}</th><td>${esc(o.promo)}</td></tr>` : ''}
     <tr><th>${esc(t('valid'))}</th><td>${esc(fmtD(o.start))} – ${esc(fmtD(o.end))} · <span class="${d <= 1 ? 'hot' : ''}">${esc(endsTxt(o.end))}</span></td></tr>
-    <tr><th>${esc(t('where'))}</th><td>${(o.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((o.emirates || []).join(', '))}</td></tr>
+    <tr><th>${esc(t('where'))}</th><td>${o.auto ? esc(t('online_note')) : (o.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((o.emirates || []).join(', '))}</td></tr>
     <tr><th>${esc(t('category'))}</th><td><a href="#category-${esc(catKey(o.cat))}">${esc(catName(o.cat))}</a></td></tr>
     ${src ? `<tr><th>${esc(t('source'))}</th><td><a href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('open'))} ↗</a></td></tr>` : ''}
     ${on ? `<tr><th>${esc(t('shop_online'))}</th><td><a href="${esc(on)}" target="_blank" rel="noopener">${esc(st.name)} ↗</a></td></tr>` : ''}
@@ -1989,8 +2009,56 @@ function parseSdgText(txt) {
   }
   return out;
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : 'listing');
+// Danube Home sale pages: "[AED{now}{was}{pct}% OFF Name …](…/p/…)"; the three numbers run together, so split them
+// where now/was matches the printed percentage.
+function parseDanube(md) {
+  const re = /\[AED([\d,.]+?)(\d{1,2})% OFF ([^\]!]+?)\s*(?:!\[[^\]]*\]\(([^)\s]+)\)[^\]]*)?\]\((https:\/\/www\.danubehome\.com\/[^)\s]+\/p\/[^)\s]+)\)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    const digits = m[1], pctv = Number(m[2]); let best = null;
+    for (let i = 1; i < digits.length; i++) {
+      const a = digits.slice(0, i), b = digits.slice(i); if (/^[,.]|[,.]$/.test(a) || /^[,.0]/.test(b)) continue;
+      if (/,\d{0,2}$|,\d{4,}/.test(a) || /,\d{0,2}$|,\d{4,}/.test(b)) continue;
+      const now = n2(a), was = n2(b); if (!now || !was || was <= now) continue;
+      if (Math.abs((1 - now / was) * 100 - pctv) < 1.01) { best = { now, was }; break; }
+    }
+    const url = m[5].split('?')[0];
+    if (best && !out.has(url)) out.set(url, { title: m[3].replace(/\s*[-–]?\s*With \d+-Years? Warranty/i, '').trim().slice(0, 160), url, now: best.now, was: best.was, img: /\.(jpe?g|png|webp)$/i.test(m[4] || '') ? m[4] : '' });
+  }
+  return [...out.values()];
+}
+// Life Pharmacy collections: "[Name](…/product/…)" then "D 39.95" (now) and "54.54" (was).
+function parseLife(md) {
+  const re = /^\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/www\.lifepharmacy\.com\/product\/[^)\s]+)\)\s*$/gm;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), url: m[2] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const a = /^\s*D\s*([\d,]+(?:\.\d{1,2})?)\s*$/m.exec(seg); if (!a) return;
+    const rest = seg.slice(a.index + a[0].length), b = /^\s*([\d,]+\.\d{2})\s*$/m.exec(rest);
+    const now = n2(a[1]), was = b && n2(b[1]) > now ? n2(b[1]) : null;
+    const before = md.slice(k > 0 ? hits[k - 1].end : 0, h.i);
+    const img = (/\]\((https:\/\/cdn\.lifepharmacy\.com\/[^)\s]+)\)\]\(/.exec(before) || [])[1] || '';
+    out.set(h.url, { title: h.title, url: h.url, now, was, img });
+  });
+  return [...out.values()];
+}
+// Jumbo deal pages: "[Name](….html …)" then "[D was D now](….html …)".
+function parseJumbo(md) {
+  const re = /^\[([^\]\n!][^\]\n]{2,200})\]\((https:\/\/www\.jumbo\.ae\/[^)\s]+\.html)[^)]*\)\s*\n\s*\n\[D ([\d,]+\.\d{2})(?: D ([\d,]+\.\d{2}))?\]/gm;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    if (out.has(m[2])) continue;
+    const p1 = n2(m[3]), p2 = m[4] ? n2(m[4]) : null, now = p2 && p2 < p1 ? p2 : p1, was = p2 && p2 < p1 ? p1 : null;
+    const before = md.slice(Math.max(0, m.index - 900), m.index);
+    const img = (before.match(/\((https:\/\/mcprod\.jumbo\.ae\/media\/[^)\s]+)\)/g) || []).pop();
+    out.set(m[2], { title: m[1].trim(), url: m[2], now, was, img: img ? img.slice(1, -1) : '' });
+  }
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -2007,6 +2075,7 @@ function catFor(title, def) {
     ['home', /\b(cookware|frypan|pan|wok|dinner set|plate|bedsheet|pillow|towel|curtain|sofa|chair|table|lamp|pressure cooker|storage box)\b/],
     ['fash', /\b(sunglass|shirt|dress|abaya|shoe|sneaker|handbag|jeans)\b/],
   ];
+  if (def === 'health' || def === 'beau') { for (const [k, re] of R) if ((k === 'beau' || k === 'baby') && re.test(t0)) return k; return def; }
   if (def === 'elec' || def === 'home') { for (const [k, re] of R) if ((k === 'elec' || k === 'mobile' || k === 'appl' || k === 'home' || k === 'fash') && re.test(t0)) return k; return def; }
   for (const [k, re] of R) if (re.test(t0)) return k;
   return CATKEYS.includes(def) ? def : 'groc';
