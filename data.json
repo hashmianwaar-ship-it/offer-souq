@@ -3961,7 +3961,12 @@
    "img": "https://bf1af2.akinoncloudcdn.com/products/2024/09/07/66361/1ae60663-994a-4aea-91ba-855e0a0d416e_size1920x1799_cropCenter.jpg",
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "ofi": {
+    "img": "https://images.openfoodfacts.org/images/products/622/102/499/2629/front_en.4.400.jpg",
+    "code": "6221024992629",
+    "name": "hero natural honey"
+   }
   },
   "l013": {
    "flyerId": "lulu-groc",
@@ -19711,6 +19716,13 @@
   "offCache": {
    "lurpak butter block unsalted": {
     "miss": true,
+    "at": "2026-12-03"
+   },
+   "hero natural honey": {
+    "img": "https://images.openfoodfacts.org/images/products/622/102/499/2629/front_en.4.400.jpg",
+    "code": "6221024992629",
+    "name": "hero natural honey",
+    "score": 1,
     "at": "2026-12-03"
    }
   }
