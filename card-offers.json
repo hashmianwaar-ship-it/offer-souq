@@ -1,0 +1,2697 @@
+{
+"note": "Bank-card discounts at service businesses, read from the bank offer pages. Shown with the bank named; the shopper pays with that bank's card.",
+"stores": {
+"svc-soul-senses-spa-wellness": {
+"name": "Soul Senses Spa & Wellness",
+"type": "salon",
+"cat": "salon",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-shookra-inner-circle": {
+"name": "Shookra Inner Circle",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-aesthetics-international": {
+"name": "Aesthetics International",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-elite-style-polyclinic": {
+"name": "Elite Style Polyclinic",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-verv-wellness": {
+"name": "Vervé Wellness",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-valeo-health": {
+"name": "Valeo Health",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-orderlywell": {
+"name": "Orderlywell",
+"type": "clinic",
+"cat": "clinic",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-iv-wellness-lounge-clinic": {
+"name": "IV Wellness Lounge Clinic",
+"type": "salon",
+"cat": "salon",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-enigma-palazzo-versace-dubai": {
+"name": "Enigma - Palazzo Versace Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-amalfi-palazzo-versace-dubai": {
+"name": "Amalfi - Palazzo Versace Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-aqua-pool-terrace": {
+"name": "Aqua Pool Terrace",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-fish-market": {
+"name": "Fish Market",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-zoco": {
+"name": "Zoco",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-v-deck": {
+"name": "V Deck",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-bombay-brasserie": {
+"name": "Bombay Brasserie",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-sabaa": {
+"name": "Sabaa",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-market-24-hyatt-regency-dubai-creek-heights": {
+"name": "Market 24 - Hyatt Regency Dubai Creek Heights",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-l-olivo-restaurant-rixos-the-palm-dubai": {
+"name": "L'Olivo Restaurant - Rixos The Palm Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-bijou-patisserie-sofitel-dubai-the-obelisk": {
+"name": "Bijou Patisserie - Sofitel Dubai The Obelisk",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-brasserie-boulud-sofitel-dubai-the-obelisk": {
+"name": "Brasserie Boulud - Sofitel Dubai The Obelisk",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-estrellas-canvas-hotel-mgallery": {
+"name": "Estrellas - Canvas Hotel MGallery",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-harvesters": {
+"name": "Harvesters",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-mowsem": {
+"name": "Mowsem",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-godiva-caf-rixos-premium-dubai-jbr": {
+"name": "Godiva Café - Rixos Premium Dubai JBR",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-a-la-turca-rixos-the-palm-dubai": {
+"name": "A La Turca - Rixos The Palm Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-al-fresco": {
+"name": "Al Fresco",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-shamiana": {
+"name": "Shamiana",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-turquoise-restaurant-rixos-premium-dubai-jbr": {
+"name": "Turquoise Restaurant - Rixos Premium Dubai JBR",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-boulevard-gourmet": {
+"name": "Boulevard Gourmet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-boulvar": {
+"name": "Boulvar",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-mosaico-palazzo-versace-dubai": {
+"name": "Mosaico - Palazzo Versace Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-tj-s": {
+"name": "TJ's",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-sidra": {
+"name": "Sidra",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-the-eloquent-elephant": {
+"name": "The Eloquent Elephant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-world-cut-steakhouse": {
+"name": "World Cut Steakhouse",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-giardino-palazzo-versace-dubai": {
+"name": "Giardino - Palazzo Versace Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-level-7": {
+"name": "Level 7",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-skafos": {
+"name": "Skafos",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-eat-meat": {
+"name": "Eat & Meat",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-aloft-aloha-beach": {
+"name": "Aloft Aloha Beach",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-new-season-restaurant-city-seasons-towers": {
+"name": "New Season Restaurant - City Seasons Towers",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-new-season-restaurant-abu-dhabi": {
+"name": "New Season Restaurant - Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-meda": {
+"name": "Meda",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-ku-bu": {
+"name": "Ku Bu",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-aqua-more-rixos-the-palm-dubai": {
+"name": "Aqua & More - Rixos The Palm Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-nonya": {
+"name": "Nonya",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-pizzaexpress": {
+"name": "PizzaExpress",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-aseelah": {
+"name": "Aseelah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-turquoise-restaurant-rixos-marina-abu-dhabi": {
+"name": "Turquoise Restaurant - Rixos Marina Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-jones-the-grocer": {
+"name": "Jones the Grocer",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-socialbee": {
+"name": "SocialBee",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-minato": {
+"name": "Minato",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-st-trop-waldorf-astoria-difc": {
+"name": "St. Trop - Waldorf Astoria DIFC",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-gazebo-palazzo-versace-dubai": {
+"name": "Gazebo - Palazzo Versace Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-punjab-grill-abu-dhabi": {
+"name": "Punjab Grill, Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-terra-mare-rixos-marina-abu-dhabi": {
+"name": "Terra Mare - Rixos Marina Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-vero-italiano-rixos-marina-abu-dhabi": {
+"name": "Vero Italiano - Rixos Marina Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-people-s-restaurant-rixos-marina-abu-dhabi": {
+"name": "People's Restaurant - Rixos Marina Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-printania-restaurant": {
+"name": "Printania Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-hong-loong": {
+"name": "Hong Loong",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-manava": {
+"name": "Manava",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-latest-recipe-le-meridien-mina-seyahi": {
+"name": "Latest Recipe - Le Meridien Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-horizon-le-meridien-mina-seyahi": {
+"name": "Horizon - Le Meridien Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-ginger-moon-the-westin-dubai-mina-seyahi": {
+"name": "Ginger Moon - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-farrago-the-westin-dubai-mina-seyahi": {
+"name": "Farrago - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-mina-s-kitchen-the-westin-dubai-mina-seyahi": {
+"name": "Mina's Kitchen - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-the-world-eatery": {
+"name": "The World Eatery",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-el-sur-the-westin-dubai-mina-seyahi": {
+"name": "El Sur - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-baba-the-westin-dubai-mina-seyahi": {
+"name": "Baba - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-bussola-pizzeria-the-westin-dubai-mina-seyahi": {
+"name": "Bussola Pizzeria - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-bounty-beets-le-meridien-mina-seyahi": {
+"name": "Bounty Beets - Le Meridien Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-mare-by-bussola-the-westin-dubai-mina-seyahi": {
+"name": "Mare by Bussola - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-bussola-the-westin-dubai-mina-seyahi": {
+"name": "Bussola - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-conservatory-the-westin-dubai-mina-seyahi": {
+"name": "Conservatory - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-sui-mui-the-westin-dubai-mina-seyahi": {
+"name": "Sui Mui - The Westin Dubai Mina Seyahi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-moana-seafood-restaurant": {
+"name": "Moana Seafood Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-the-peacock-chinese-restaurant": {
+"name": "The Peacock Chinese Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-marbles": {
+"name": "Marbles",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-alsafina-restaurant": {
+"name": "Alsafina Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-alyasamen-restaurant": {
+"name": "Alyasamen Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-miss-tess": {
+"name": "Miss Tess",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-up-on-the-tenth": {
+"name": "Up On The Tenth",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-punjab-grill-dubai": {
+"name": "Punjab Grill, Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-house-of-zaika": {
+"name": "House of Zaika",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-treehouse": {
+"name": "Treehouse",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-signature-by-sanjeev-kapoor-the-canvas-hotel": {
+"name": "Signature by Sanjeev Kapoor - The Canvas Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-sumibiya": {
+"name": "Sumibiya",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+},
+"svc-shabestan-radisson-blu-dubai-deira-creek": {
+"name": "Shabestan - Radisson Blu Dubai Deira Creek",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates NBD"
+}
+},
+"flyers": {
+"card-enbd-salon": {
+"storeId": "svc-iv-wellness-lounge-clinic",
+"storeName": "Emirates NBD",
+"title": "Emirates NBD card · Spa & beauty offers",
+"sourceUrl": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 2,
+"card": true
+},
+"card-enbd-clinic": {
+"storeId": "svc-orderlywell",
+"storeName": "Emirates NBD",
+"title": "Emirates NBD card · Clinic & wellness offers",
+"sourceUrl": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 6,
+"card": true
+},
+"card-enbd-food": {
+"storeId": "svc-shabestan-radisson-blu-dubai-deira-creek",
+"storeName": "Emirates NBD",
+"title": "Emirates NBD card · Dining offers",
+"sourceUrl": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 80,
+"card": true
+}
+},
+"offers": {
+"card-enbd-soul-senses-spa-wellness": {
+"flyerId": "card-enbd-salon",
+"storeId": "svc-soul-senses-spa-wellness",
+"title": "25% off treatments",
+"cat": "salon",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Spa · Oasis Center",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-shookra-inner-circle": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-shookra-inner-circle",
+"title": "20% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Medical · Business Bay",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-aesthetics-international": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-aesthetics-international",
+"title": "20% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Medical & salon · Al Wasl",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-elite-style-polyclinic": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-elite-style-polyclinic",
+"title": "20% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Medical · Dubai",
+"start": "2026-12-04",
+"end": "2027-04-15",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-verv-wellness": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-verv-wellness",
+"title": "15% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "15% off · Emirates NBD card",
+"unit": "Home healthcare · Dubai",
+"start": "2026-12-04",
+"end": "2027-02-28",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-valeo-health": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-valeo-health",
+"title": "25% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Medical & health club",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-orderlywell": {
+"flyerId": "card-enbd-clinic",
+"storeId": "svc-orderlywell",
+"title": "10% off",
+"cat": "clinic",
+"was": null,
+"now": null,
+"promo": "10% off · Emirates NBD card",
+"unit": "Medical · Dubai",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-iv-wellness-lounge-clinic": {
+"flyerId": "card-enbd-salon",
+"storeId": "svc-iv-wellness-lounge-clinic",
+"title": "15% off treatments",
+"cat": "salon",
+"was": null,
+"now": null,
+"promo": "15% off · Emirates NBD card",
+"unit": "Beauty · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-09-01",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-enigma-palazzo-versace-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-enigma-palazzo-versace-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Jaddaf",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-amalfi-palazzo-versace-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-amalfi-palazzo-versace-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Jaddaf",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-aqua-pool-terrace": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-aqua-pool-terrace",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Italian · Business Bay",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-fish-market": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-fish-market",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Seafood · Deira",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-zoco": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-zoco",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Tex-Mex",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-v-deck": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-v-deck",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Continental",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-bombay-brasserie": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-bombay-brasserie",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Indian · Business Bay",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-sabaa": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-sabaa",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Seef",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-market-24-hyatt-regency-dubai-creek-heights": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-market-24-hyatt-regency-dubai-creek-heights",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Café · Dubai Healthcare City",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-l-olivo-restaurant-rixos-the-palm-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-l-olivo-restaurant-rixos-the-palm-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-bijou-patisserie-sofitel-dubai-the-obelisk": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-bijou-patisserie-sofitel-dubai-the-obelisk",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "French · Umm Hurair",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-brasserie-boulud-sofitel-dubai-the-obelisk": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-brasserie-boulud-sofitel-dubai-the-obelisk",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "French · Umm Hurair",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-estrellas-canvas-hotel-mgallery": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-estrellas-canvas-hotel-mgallery",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Bur Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-harvesters": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-harvesters",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Finger food · Sheikh Zayed Road",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-mowsem": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-mowsem",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-godiva-caf-rixos-premium-dubai-jbr": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-godiva-caf-rixos-premium-dubai-jbr",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Café · JBR",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-a-la-turca-rixos-the-palm-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-a-la-turca-rixos-the-palm-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Turkish · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-al-fresco": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-al-fresco",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Fine dining · Sheikh Zayed Road",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-shamiana": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-shamiana",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Indian · Jumeirah Lake Towers",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-turquoise-restaurant-rixos-premium-dubai-jbr": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-turquoise-restaurant-rixos-premium-dubai-jbr",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Russian · JBR",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-boulevard-gourmet": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-boulevard-gourmet",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Café, international · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-boulvar": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-boulvar",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "American, Indian · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-mosaico-palazzo-versace-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-mosaico-palazzo-versace-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Jaddaf",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-tj-s": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-tj-s",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Jumeirah Lake Towers",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-sidra": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-sidra",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Habtoor City",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-the-eloquent-elephant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-the-eloquent-elephant",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "British · Business Bay",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-world-cut-steakhouse": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-world-cut-steakhouse",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Steakhouse · Al Habtoor City",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-giardino-palazzo-versace-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-giardino-palazzo-versace-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Jaddaf",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-level-7": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-level-7",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Habtoor City",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-skafos": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-skafos",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Seef",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-eat-meat": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-eat-meat",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "International · Sheikh Zayed Road",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-aloft-aloha-beach": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-aloft-aloha-beach",
+"title": "30% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "30% off · Emirates NBD card",
+"unit": "International, burger · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-new-season-restaurant-city-seasons-towers": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-new-season-restaurant-city-seasons-towers",
+"title": "15% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · Emirates NBD card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-new-season-restaurant-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-new-season-restaurant-abu-dhabi",
+"title": "15% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · Emirates NBD card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-meda": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-meda",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Business Bay",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-ku-bu": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-ku-bu",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Finger food · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-aqua-more-rixos-the-palm-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-aqua-more-rixos-the-palm-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-nonya": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-nonya",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Asian, Singaporean · Jumeirah Lake Towers",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-pizzaexpress": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-pizzaexpress",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Italian, pizza · Dubai Mall",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-aseelah": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-aseelah",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Emirati · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-turquoise-restaurant-rixos-marina-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-turquoise-restaurant-rixos-marina-abu-dhabi",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Marina, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-jones-the-grocer": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-jones-the-grocer",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Café · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-socialbee": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-socialbee",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-minato": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-minato",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Japanese, Chinese · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-st-trop-waldorf-astoria-difc": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-st-trop-waldorf-astoria-difc",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "French · DIFC",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-gazebo-palazzo-versace-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-gazebo-palazzo-versace-dubai",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Fine dining · Jaddaf",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-punjab-grill-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-punjab-grill-abu-dhabi",
+"title": "30% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "30% off · Emirates NBD card",
+"unit": "Indian fine dining · Ritz-Carlton Grand Canal, Al Maqta, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-04-01",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-terra-mare-rixos-marina-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-terra-mare-rixos-marina-abu-dhabi",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Marina, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-vero-italiano-rixos-marina-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-vero-italiano-rixos-marina-abu-dhabi",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Italian · Al Marina, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-people-s-restaurant-rixos-marina-abu-dhabi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-people-s-restaurant-rixos-marina-abu-dhabi",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Al Marina, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-printania-restaurant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-printania-restaurant",
+"title": "15% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · Emirates NBD card",
+"unit": "Italian · Electra Street, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-hong-loong": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-hong-loong",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Chinese · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-03-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-manava": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-manava",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Polynesian · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-03-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-latest-recipe-le-meridien-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-latest-recipe-le-meridien-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "French, European · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-horizon-le-meridien-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-horizon-le-meridien-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Mediterranean · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-ginger-moon-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-ginger-moon-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "International · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-farrago-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-farrago-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Arabian · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-mina-s-kitchen-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-mina-s-kitchen-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "International · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-the-world-eatery": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-the-world-eatery",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "International · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-03-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-el-sur-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-el-sur-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Spanish · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-baba-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-baba-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-bussola-pizzeria-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-bussola-pizzeria-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Italian · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-bounty-beets-le-meridien-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-bounty-beets-le-meridien-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Café · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-mare-by-bussola-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-mare-by-bussola-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Italian · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-bussola-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-bussola-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Italian · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-conservatory-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-conservatory-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "International · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-sui-mui-the-westin-dubai-mina-seyahi": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-sui-mui-the-westin-dubai-mina-seyahi",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Asian · Mina Seyahi",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-moana-seafood-restaurant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-moana-seafood-restaurant",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Seafood · Palm Jumeirah",
+"start": "2026-12-04",
+"end": "2027-03-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-the-peacock-chinese-restaurant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-the-peacock-chinese-restaurant",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Chinese · JBR",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-marbles": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-marbles",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Finger food · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-alsafina-restaurant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-alsafina-restaurant",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "",
+"start": "2026-12-04",
+"end": "2027-06-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-alyasamen-restaurant": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-alyasamen-restaurant",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "",
+"start": "2026-12-04",
+"end": "2027-06-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-miss-tess": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-miss-tess",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Asian, sushi · Business Bay",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-up-on-the-tenth": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-up-on-the-tenth",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Finger food · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-punjab-grill-dubai": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-punjab-grill-dubai",
+"title": "30% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "30% off · Emirates NBD card",
+"unit": "Indian · Anantara Downtown, Business Bay",
+"start": "2026-12-04",
+"end": "2027-04-01",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-house-of-zaika": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-house-of-zaika",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Indian · Ibn Battuta Mall",
+"start": "2026-12-04",
+"end": "2027-04-07",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-treehouse": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-treehouse",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "Mediterranean · Business Bay",
+"start": "2026-12-04",
+"end": "2027-08-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-signature-by-sanjeev-kapoor-the-canvas-hotel": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-signature-by-sanjeev-kapoor-the-canvas-hotel",
+"title": "20% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · Emirates NBD card",
+"unit": "North Indian · Mankhool",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-sumibiya": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-sumibiya",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Japanese, Korean · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+},
+"card-enbd-shabestan-radisson-blu-dubai-deira-creek": {
+"flyerId": "card-enbd-food",
+"storeId": "svc-shabestan-radisson-blu-dubai-deira-creek",
+"title": "25% off the bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · Emirates NBD card",
+"unit": "Iranian · Deira",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
+"card": "Emirates NBD",
+"auto": true
+}
+}
+}
