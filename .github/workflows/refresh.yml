@@ -19,6 +19,10 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: node scripts/collect.mjs
+      - name: Match grocery offers to Open Food Facts photos
+        continue-on-error: true
+        timeout-minutes: 12
+        run: node scripts/off-photos.mjs
       - name: Save updated prices
         run: |
           git config user.name "offer-souq-bot"
