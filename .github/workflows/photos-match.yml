@@ -16,10 +16,11 @@ jobs:
       - name: Debug
         if: ${{ inputs.debug != '' }}
         run: |
-          curl -s -A "OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)" "https://search.openfoodfacts.org/search?q=lindt+lindor+silver&page_size=2" | head -c 2500; echo
-          curl -s -o /dev/null -w "cgi %{http_code}\n" -A "OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)" "https://world.openfoodfacts.org/cgi/search.pl?search_terms=lindt+lindor&search_simple=1&action=process&json=1&page_size=2"
-          curl -s -o /dev/null -w "v2 %{http_code}\n" -A "OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)" "https://world.openfoodfacts.org/api/v2/search?brands_tags=lindt&page_size=2&fields=code"
+          UA="OfferSouq/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)"
+          for q in "lindt" "nutella" "q=lindt&langs=en" "q=brands:lindt" ; do echo "== $q"; case "$q" in q=*) U="https://search.openfoodfacts.org/search?$q&page_size=1";; *) U="https://search.openfoodfacts.org/search?q=$q&page_size=1";; esac; curl -s -A "$UA" "$U" | head -c 900; echo; done
+          echo "== status"; curl -s -A "$UA" "https://search.openfoodfacts.org/" | head -c 300; echo
       - run: node scripts/off-photos.mjs
+        if: ${{ inputs.debug == '' }}
       - run: |
           git config user.name "offer-souq-bot"; git config user.email "actions@users.noreply.github.com"
           git add data.json; git diff --cached --quiet || git commit -m "Match product photos $(date -u +%F)"; git push
