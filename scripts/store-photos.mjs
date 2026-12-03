@@ -41,24 +41,29 @@ async function viaPlain(u) { const r = await fetch(u, { headers: { 'User-Agent':
 async function viaApify(u) {
   if (!TOKEN) return '';
   const q = new URLSearchParams({ url: u, formats: 'html', unwrap: 'true' });
-  const r = await fetch('https://apify--web-fetch.apify.actor/?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(90000) });
+  const r = await fetch('https://apify--web-fetch.apify.actor/?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(45000) });
   return r.ok ? await r.text() : '';
 }
-let done = 0, found = 0;
+let done = 0, found = 0; const t0 = Date.now(), BUDGET = Number(process.env.PHOTO_MINUTES || 10) * 60e3;
+const hostFail = {}; // a host whose pages give no photo 3 times running is skipped for this run
+const save = () => fs.writeFileSync(FILE, JSON.stringify(D));
 const todo = Object.values(D.offers).filter((o) => !o.img && o.url && /^https:/.test(o.url));
 for (const o of todo) {
   const c = cache[o.url];
   if (c) { if (c.img) o.img = c.img; continue; }
-  if (done >= MAX) continue; done++;
+  const host = new URL(o.url).host;
+  if (done >= MAX || Date.now() - t0 > BUDGET || (hostFail[host] || 0) >= 3) continue; done++;
   let img = '';
   try {
     if (await allowed(o.url)) {
       img = pick(await viaPlain(o.url).catch(() => ''), o.url);
-      if (!img) img = pick(await viaApify(o.url).catch(() => ''), o.url);
+      if (!img && (hostFail[host] || 0) < 2) img = pick(await viaApify(o.url).catch(() => ''), o.url);
     }
   } catch {}
   cache[o.url] = img ? { img, at: T } : { miss: true, at: T };
-  if (img) { o.img = img; found++; }
+  if (img) { o.img = img; found++; hostFail[host] = 0; } else hostFail[host] = (hostFail[host] || 0) + 1;
+  if (done % 20 === 0) save();
 }
-fs.writeFileSync(FILE, JSON.stringify(D));
+save();
+console.log(Object.entries(hostFail).map(([h, n]) => h + ':' + n).join(' '));
 console.log(`store photos: looked up ${done}, found ${found}, offers still without photo ${Object.values(D.offers).filter((o) => !o.img).length}`);
