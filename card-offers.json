@@ -27,8 +27,8 @@
 },
 "svc-aesthetics-international": {
 "name": "Aesthetics International",
-"type": "clinic",
-"cat": "clinic",
+"type": "aesthetic",
+"cat": "aesthetic",
 "emirates": [
 "Dubai"
 ],
@@ -87,8 +87,8 @@
 },
 "svc-iv-wellness-lounge-clinic": {
 "name": "IV Wellness Lounge Clinic",
-"type": "salon",
-"cat": "salon",
+"type": "aesthetic",
+"cat": "aesthetic",
 "emirates": [
 "Dubai"
 ],
@@ -1056,11 +1056,37 @@
 "online": "",
 "perm": "not-asked",
 "cardOffer": "Emirates NBD"
+},
+"svc-novomed": {
+"name": "Novomed",
+"type": "aesthetic",
+"cat": "aesthetic",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-poco-optics": {
+"name": "Poco Optics",
+"type": "optical",
+"cat": "eye",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "Emirates Islamic"
 }
 },
 "flyers": {
 "card-enbd-salon": {
-"storeId": "svc-iv-wellness-lounge-clinic",
+"storeId": "svc-soul-senses-spa-wellness",
 "storeName": "Emirates NBD",
 "title": "Emirates NBD card · Spa & beauty offers",
 "sourceUrl": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
@@ -1072,7 +1098,7 @@
 "Abu Dhabi"
 ],
 "pages": [],
-"count": 2,
+"count": 1,
 "card": true
 },
 "card-enbd-clinic": {
@@ -1088,7 +1114,23 @@
 "Abu Dhabi"
 ],
 "pages": [],
-"count": 6,
+"count": 5,
+"card": true
+},
+"card-enbd-aesthetic": {
+"storeId": "svc-iv-wellness-lounge-clinic",
+"storeName": "Emirates NBD",
+"title": "Emirates NBD card · Aesthetics offers",
+"sourceUrl": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 2,
 "card": true
 },
 "card-enbd-food": {
@@ -1105,6 +1147,38 @@
 ],
 "pages": [],
 "count": 80,
+"card": true
+},
+"card-hsbc-aesthetic": {
+"storeId": "svc-novomed",
+"storeName": "HSBC",
+"title": "HSBC card · Aesthetics offers",
+"sourceUrl": "https://www.hsbc.ae/credit-cards/special-offers/novomed-up-to-30-discount-with-novomed-clinic-14-02-2027",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 1,
+"card": true
+},
+"card-ei-optical": {
+"storeId": "svc-poco-optics",
+"storeName": "Emirates Islamic",
+"title": "Emirates Islamic card · Eyewear offers",
+"sourceUrl": "https://www.emiratesislamic.ae/en/deals/shopping/poco-optics",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"pages": [],
+"count": 1,
 "card": true
 }
 },
@@ -1146,14 +1220,14 @@
 "auto": true
 },
 "card-enbd-aesthetics-international": {
-"flyerId": "card-enbd-clinic",
+"flyerId": "card-enbd-aesthetic",
 "storeId": "svc-aesthetics-international",
-"title": "20% off",
-"cat": "clinic",
+"title": "Up to 20% off aesthetic treatments",
+"cat": "aesthetic",
 "was": null,
 "now": null,
-"promo": "20% off · Emirates NBD card",
-"unit": "Medical & salon · Al Wasl",
+"promo": "Up to 20% off · Emirates NBD card",
+"unit": "Laser hair removal & facials 20%, injectables 15% · Al Wasl, Dubai",
 "start": "2026-12-04",
 "end": "2027-01-14",
 "emirates": [
@@ -1236,14 +1310,14 @@
 "auto": true
 },
 "card-enbd-iv-wellness-lounge-clinic": {
-"flyerId": "card-enbd-salon",
+"flyerId": "card-enbd-aesthetic",
 "storeId": "svc-iv-wellness-lounge-clinic",
-"title": "15% off treatments",
-"cat": "salon",
+"title": "Up to 15% off aesthetic treatments",
+"cat": "aesthetic",
 "was": null,
 "now": null,
-"promo": "15% off · Emirates NBD card",
-"unit": "Beauty · Palm Jumeirah",
+"promo": "Up to 15% off · Emirates NBD card",
+"unit": "IV drips & beauty · Palm Jumeirah, Dubai",
 "start": "2026-12-04",
 "end": "2027-09-01",
 "emirates": [
@@ -2691,6 +2765,44 @@
 ],
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
+"auto": true
+},
+"card-hsbc-novomed": {
+"flyerId": "card-hsbc-aesthetic",
+"storeId": "svc-novomed",
+"title": "Up to 20% off aesthetic treatments",
+"cat": "aesthetic",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Botox, fillers, PRP, laser hair removal, facials 20%; plastic surgery 15% · Dubai & Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-02-14",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/special-offers/novomed-up-to-30-discount-with-novomed-clinic-14-02-2027",
+"card": "HSBC",
+"auto": true
+},
+"card-ei-poco-optics": {
+"flyerId": "card-ei-optical",
+"storeId": "svc-poco-optics",
+"title": "Up to 20% off eyewear",
+"cat": "eye",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · Emirates Islamic card",
+"unit": "Free eye test; up to 20% off frames & lenses; 50% off or buy-one-get-one on selected brands · Yas Mall Abu Dhabi, City Centre Mirdif & Dubai Hills Mall Dubai",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi"
+],
+"url": "https://www.emiratesislamic.ae/en/deals/shopping/poco-optics",
+"card": "Emirates Islamic",
 "auto": true
 }
 }

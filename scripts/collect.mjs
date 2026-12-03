@@ -33,7 +33,7 @@ async function allowed(url) {
   return robotsAllows(robots[u.host], u.pathname + u.search);
 }
 
-const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`);
+const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`) + (it.promo ? ` · ${it.promo}` : '');
 const results = [];
 const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean); // manual runs: only these source ids (prefixes)
 for (const [id, src] of Object.entries(D.sources || {})) {

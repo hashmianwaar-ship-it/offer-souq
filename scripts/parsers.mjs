@@ -180,11 +180,47 @@ function parseScs(md) {
   });
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs } };
+
+// Text-format helpers for shops that print prices with the new dirham sign (shows up as a stray glyph) and no "AED".
+const toks = (txt) => String(txt).split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
+const isNum = (x) => /^[\d,]+(?:\.\d{1,2})?$/.test(x);
+// MAGRABi listing (text): brand, name, old price, new price, "-20.00%"
+function parseMagrabi(txt) {
+  const t = toks(txt), out = new Map();
+  for (let i = 4; i < t.length; i++) {
+    if (!/^-\d+(?:\.\d+)?%$/.test(t[i]) || !isNum(t[i - 1]) || !isNum(t[i - 2])) continue;
+    const was = n2(t[i - 2]), now = n2(t[i - 1]); if (!(now < was)) continue;
+    const name = t[i - 3], brand = t[i - 4]; if (isNum(name) || isNum(brand)) continue;
+    const title = `${brand} ${name}`.replace(/\s+/g, ' ').trim(), lens = /^excl\.?\s*lenses$/i.test(t[i + 1] || '');
+    const k = title + '|' + now; if (!out.has(k)) out.set(k, { title: title + (lens ? ' (frame only)' : ''), now, was, brand });
+  }
+  return [...out.values()];
+}
+// eyewa listing (text): "-20%", optional promo line(s), name, brand, [sign], new price, [sign], old price
+function parseEyewa(txt) {
+  const t = toks(txt), out = new Map();
+  for (let i = 0; i < t.length; i++) {
+    if (!/^-\d+%$/.test(t[i])) continue;
+    let j = i + 1, promo = ''; const words = [], nums = [];
+    while (j < t.length && j < i + 12 && nums.length < 2) {
+      const x = t[j++];
+      if (isNum(x)) nums.push(n2(x));
+      else if (/^buy 1 get 1/i.test(x)) promo = x;
+      else if (x.length > 1 && !/virtual try on/i.test(x)) words.push(x);
+    }
+    if (nums.length < 2 || words.length < 2) continue;
+    const [now, was] = nums; if (!(now < was)) continue;
+    const title = `${words[1]} ${words[0]}`, k = title + '|' + now;
+    if (!out.has(k)) out.set(k, { title, now, was, brand: words[1], promo: promo ? promo.replace(/!\s*Code:\s*/i, ' · code ') : '' });
+  }
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'text', fn: parseMagrabi }, eyewa: { fmt: 'text', fn: parseEyewa } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
+  if (def === 'eye') return 'eye'; // eyewear shops: everything is eyewear
   const t0 = String(title).toLowerCase();
   const R = [
     ['elec', /\b(tv|television|oled|qled|soundbar|speaker|earbud|earphone|headphone|laptop|notebook|monitor|camera|smartwatch|watch gt|game console|gaming console|playstation|xbox|printer|router|power ?bank)\b/],
@@ -196,6 +232,7 @@ function catFor(title, def) {
     ['beau', /\b(shampoo|soap|lotion|toothpaste|deodorant|perfume|razor|hair|skin|body wash|airwrap|makeup)\b/],
     ['baby', /\b(diaper|nappy|baby|pampers|huggies)\b/],
     ['home', /\b(cookware|frypan|pan|wok|dinner set|plate|bedsheet|pillow|towel|curtain|sofa|chair|table|lamp|pressure cooker|storage box)\b/],
+    ['eye', /\b(eyeglass|eyewear|spectacle|optical frame|contact lens|reading glasses)\b/],
     ['fash', /\b(sunglass|shirt|dress|abaya|shoe|sneaker|handbag|jeans)\b/],
   ];
   if (def === 'mixed') { // a store-wide sale page: classify by title, electronics if nothing matches
