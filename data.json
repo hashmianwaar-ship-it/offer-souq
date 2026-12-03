@@ -631,7 +631,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 12,
+   "count": 10,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -658,7 +658,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 12,
+   "count": 13,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -845,7 +845,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 39,
+   "count": 38,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
@@ -917,7 +917,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 23,
+   "count": 24,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -1295,7 +1295,7 @@
    "seen": "2026-12-03",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "count": 10,
+   "count": 9,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -4724,7 +4724,7 @@
    "unit": "2 x 250 g",
    "promo": "47% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -4741,7 +4741,8 @@
    "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/15/362232/c804c823-a7c7-4779-9f11-eeb2f74b3947_size1920x1799_cropCenter.jpg",
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "l039": {
    "flyerId": "lulu-groc",
@@ -7768,7 +7769,7 @@
    "deal": ""
   },
   "a1cg0bon": {
-   "flyerId": "crf-produce",
+   "flyerId": "crf-fresh",
    "storeId": "carrefour",
    "title": "Tofu 500g",
    "brand": "Tofu",
@@ -8000,7 +8001,7 @@
    "deal": ""
   },
   "a1ymg748": {
-   "flyerId": "crf-produce",
+   "flyerId": "crf-fresh",
    "storeId": "carrefour",
    "title": "Sweet Potato (Orange)",
    "brand": "Sweet",
@@ -8039,7 +8040,7 @@
    "unit": "",
    "promo": "38% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -8055,7 +8056,8 @@
    "createdAt": 1796252685538,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a14u5f8j": {
    "flyerId": "crf-produce",
@@ -8097,7 +8099,7 @@
    "unit": "",
    "promo": "17% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -8113,7 +8115,8 @@
    "createdAt": 1796252685538,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a1ryew0s": {
    "flyerId": "crf-produce",
@@ -8646,9 +8649,9 @@
    "brand": "Samsung",
    "cat": "elec",
    "was": 1469,
-   "now": 1244.98,
+   "now": 1239,
    "unit": "",
-   "promo": "15% OFF",
+   "promo": "16% OFF",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "emirates": [
@@ -8666,7 +8669,9 @@
    "createdAt": 1796252727417,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "prev": 1244.98,
+   "dropAt": "2026-12-03"
   },
   "ay3tz92": {
    "flyerId": "crf-tv",
@@ -8704,9 +8709,9 @@
    "brand": "Samsung",
    "cat": "elec",
    "was": 3749,
-   "now": 2547,
+   "now": 2599,
    "unit": "",
-   "promo": "32% OFF",
+   "promo": "31% OFF",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "emirates": [
@@ -9195,9 +9200,9 @@
    "brand": "Samsung",
    "cat": "elec",
    "was": 2799,
-   "now": 1699,
+   "now": 1749,
    "unit": "",
-   "promo": "39% OFF",
+   "promo": "38% OFF",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "emirates": [
@@ -9831,10 +9836,10 @@
    "title": "Apple Slimming Healthy Weight Loss Capsule (Malaysia)",
    "brand": "Apple",
    "cat": "fresh",
-   "was": 199,
-   "now": 119,
+   "was": 165,
+   "now": 118,
    "unit": "",
-   "promo": "40% OFF",
+   "promo": "28% OFF",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "emirates": [
@@ -9852,7 +9857,9 @@
    "createdAt": 1796252747502,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "prev": 119,
+   "dropAt": "2026-12-03"
   },
   "aybu1a0": {
    "flyerId": "crf-outdoor",
@@ -10126,7 +10133,7 @@
    "unit": "460 ml",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -10141,7 +10148,7 @@
    "img": "https://bf1af2.akinoncloudcdn.com/products/2026/09/25/64444/33a1df78-f6d4-4b7d-ab09-fc71291381a5_size1920x1799_cropCenter.jpg",
    "auto": true,
    "createdAt": 1796258677532,
-   "gone": false,
+   "gone": true,
    "bb": "",
    "per": "",
    "deal": ""
@@ -18680,7 +18687,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-03",
-   "end": "2026-12-06",
+   "end": "2026-12-02",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -18694,7 +18701,8 @@
    "url": "https://www.carrefouruae.com/mafuae/en/baby-pants/pampers-pc-pant-mp-s5-3x42s-pk/p/2229634",
    "img": "",
    "auto": true,
-   "createdAt": 1796261630998
+   "createdAt": 1796261630998,
+   "gone": true
   },
   "at23iie": {
    "flyerId": "crf-bulk-baby-care",
@@ -18965,6 +18973,126 @@
    "img": "",
    "auto": true,
    "createdAt": 1796272924577
+  },
+  "a1m0eldd": {
+   "flyerId": "lulu-groc",
+   "storeId": "lulu",
+   "title": "Kotex Natural Maxi Protect Thick 100% Cotton Overnight Sanitary Pads with Wings 44 pcs",
+   "brand": "Kotex",
+   "cat": "groc",
+   "was": 63,
+   "now": 26.9,
+   "unit": "",
+   "promo": "57% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://gcc.luluhypermarket.com/en-ae/kotex-natural-maxi-protect-thick-100-cotton-overnight-sanitary-pads-with/p/1966970/",
+   "img": "https://bf1af2.akinoncloudcdn.com/products/2026/02/18/92420/e458b1a2-ad0c-47e9-a2c8-166aa856ac89_size1920x1799_cropCenter.jpg",
+   "auto": true,
+   "createdAt": 1796289387573
+  },
+  "ao7wo92": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Green Beans",
+   "brand": "Green",
+   "cat": "fresh",
+   "was": 8.5,
+   "now": 5.5,
+   "unit": "",
+   "promo": "35% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/beans-peas/beans-green/p/449353",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796289521335
+  },
+  "a1g0qocy": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "White Bloomer Sourdough Bread",
+   "brand": "White",
+   "cat": "fresh",
+   "was": 8.49,
+   "now": 4.99,
+   "unit": "",
+   "promo": "41% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/sourdough-bread/wb-white-bloomer-sourdough-pc/p/1885817",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796289550120
+  },
+  "auaamcw": {
+   "flyerId": "dh-sale",
+   "storeId": "danube-home",
+   "title": "Zirco 2-Drawer Night Stand-Brown Oak",
+   "brand": "Zirco",
+   "cat": "home",
+   "was": 299,
+   "now": 219,
+   "unit": "",
+   "promo": "27% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.danubehome.com/ae/en/p/zirco-2-drawer-night-stand-brown-oak-810101800158",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796289747784
   }
  },
  "coupons": {
@@ -19307,7 +19435,7 @@
  },
  "meta": {
   "updated": "2026-12-03",
-  "ranAt": "2026-12-03T04:51:25.295Z",
+  "ranAt": "2026-12-03T09:34:43.206Z",
   "runs": [
    {
     "id": "lulu-tv",
@@ -19333,11 +19461,11 @@
     "id": "lulu-groc",
     "title": "Grocery, fresh & household savers",
     "ok": true,
-    "found": 39,
-    "added": 0,
+    "found": 38,
+    "added": 1,
     "changed": 0,
     "drops": 0,
-    "gone": 0
+    "gone": 2
    },
    {
     "id": "lulu-home",
@@ -19354,16 +19482,16 @@
     "title": "Fresh Savers – fruit & vegetables",
     "ok": true,
     "found": 26,
-    "added": 0,
+    "added": 1,
     "changed": 0,
     "drops": 0,
-    "gone": 0
+    "gone": 2
    },
    {
     "id": "crf-produce",
     "title": "Fruits & Vegetables – today's deals",
     "ok": true,
-    "found": 12,
+    "found": 10,
     "added": 0,
     "changed": 0,
     "drops": 0,
@@ -19373,11 +19501,11 @@
     "id": "crf-bakery",
     "title": "Bakery, meat & fresh food deals",
     "ok": true,
-    "found": 12,
-    "added": 0,
-    "changed": 1,
+    "found": 13,
+    "added": 1,
+    "changed": 0,
     "drops": 0,
-    "gone": 1
+    "gone": 0
    },
    {
     "id": "crf-tv",
@@ -19385,8 +19513,8 @@
     "ok": true,
     "found": 26,
     "added": 0,
-    "changed": 0,
-    "drops": 0,
+    "changed": 3,
+    "drops": 1,
     "gone": 0
    },
    {
@@ -19405,8 +19533,8 @@
     "ok": true,
     "found": 7,
     "added": 0,
-    "changed": 0,
-    "drops": 0,
+    "changed": 1,
+    "drops": 1,
     "gone": 0
    },
    {
@@ -19423,11 +19551,11 @@
     "id": "dh-sale",
     "title": "Danube Home sale",
     "ok": true,
-    "found": 23,
+    "found": 24,
     "added": 1,
     "changed": 0,
     "drops": 0,
-    "gone": 2
+    "gone": 0
    },
    {
     "id": "lp-dotd",
@@ -19563,11 +19691,11 @@
     "id": "crf-bulk-baby-care",
     "title": "Bulk buys – baby care",
     "ok": true,
-    "found": 10,
+    "found": 9,
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 0
+    "gone": 1
    },
    {
     "id": "crf-bulk-bio-organic",
@@ -19579,6 +19707,7 @@
     "drops": 0,
     "gone": 0
    }
-  ]
+  ],
+  "offCache": {}
  }
 }
