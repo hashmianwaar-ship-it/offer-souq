@@ -19,6 +19,12 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: node scripts/collect.mjs
+      - name: Fetch the stores' own product photos
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node scripts/store-photos.mjs
       - name: Match grocery offers to Open Food Facts photos
         continue-on-error: true
         timeout-minutes: 14

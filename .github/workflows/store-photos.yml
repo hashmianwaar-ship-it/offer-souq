@@ -1,0 +1,20 @@
+name: Store product photos
+# Manual helper: same photo step as the daily refresh, run on its own.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: refresh
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/store-photos.mjs
+        env: { APIFY_TOKEN: '${{ secrets.APIFY_TOKEN }}', PHOTO_MAX: '300' }
+      - name: Save
+        run: |
+          git config user.name "offer-souq-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data.json; git commit -qm "Store product photos $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs || git pull --rebase; git push
