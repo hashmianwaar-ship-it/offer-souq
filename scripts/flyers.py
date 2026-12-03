@@ -53,14 +53,17 @@ def main():
             for u in urls:
                 if not allowed(u): raise Exception('robots.txt disallows ' + u)
             d = f'flyers/{fid}'; shutil.rmtree(d, ignore_errors=True); pages = []
-            for u in urls:
-                body, ct = get(u, 120)
+            for n, u in enumerate(urls):
+                try: body, ct = get(u, 120)
+                except Exception:
+                    if n and s.get('optional'): continue  # extra pages guessed from the first page's name
+                    raise
                 k = len(pages)
                 got = to_jpgs(body, ct, d + f'/tmp{k}', s.get('maxPages', 16))
                 for g in got:
                     dst = f'{d}/p{len(pages) + 1}.jpg'; os.replace(g, dst); pages.append(dst)
                 shutil.rmtree(d + f'/tmp{k}', ignore_errors=True)
-            out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': s.get('start', today), 'end': s.get('end', ''),
+            out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': s.get('start', today), 'end': s.get('end') or (datetime.date.fromisoformat(s.get('start', today)) + datetime.timedelta(days=6)).isoformat(),
                         'pages': pages, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
         except Exception as e:

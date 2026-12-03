@@ -1,6 +1,8 @@
 name: Store flyers (demo)
 # Downloads the flyers listed in scripts/flyer-sources.json from each store's own site, turns them into page images and saves them on main.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch: {}
+  schedule: [ { cron: '41 4 * * *' } ]
 permissions: { contents: write }
 jobs:
   flyers:
