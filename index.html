@@ -457,6 +457,10 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .nearb.on{background:var(--red);border-color:var(--red);color:#fff}
 .kmb{display:inline-block;font-size:12px;font-weight:700;color:#0f7a3a;background:#e7f6ec;border-radius:6px;padding:1px 6px;margin-left:4px}
 @media(max-width:760px){.nearb span{display:none}.nearb{padding:0 10px;min-height:36px}}
+.lrow{grid-auto-columns:minmax(150px,180px)}
+.lcard{display:grid;justify-items:start;gap:6px;padding:14px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:var(--ink)}
+.lcard b{font-size:14px;line-height:1.25}
+.sbub.loc .sc{color:#0f7a3a}
 </style>
 </head>
 <body>
@@ -514,6 +518,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    n_branches: '{n} branches', local_row: 'Neighbourhood stores', local_none_t: 'Weekly offers coming soon', local_none: 'This store publishes its weekly offers in its own flyers and app. They will appear here once the store shares them with Offer Souq. Meanwhile you can find its nearest branches below.', local_site: 'Store website', local_owner: 'Own this store? Share your offers',
     local_store: 'Neighbourhood store · {n} branches',
     near_me: 'Near me', near_off: 'Stop using my location', near_title: 'Stores near me', near_sub: 'Nearest store branches and their deals.', near_ask: 'Share your location to see the store branches closest to you and put their deals first.', near_private: 'Your location is used on this device for this visit only. It is not saved or sent anywhere.', near_err: 'Location is not available. Allow location access in your browser, or pick your emirate instead.', near_noffers: 'No online deals collected yet', near_card: '{d} · {b}', br_nearest: 'Nearest branches', osm_credit: 'Branch locations:',
     more: 'More',
@@ -545,6 +550,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    n_branches: '{n} فرع', local_row: 'متاجر الحي', local_none_t: 'العروض الأسبوعية قريباً', local_none: 'ينشر هذا المتجر عروضه الأسبوعية في نشراته وتطبيقه، وستظهر هنا عندما يشاركها مع عروض سوق. يمكنك الآن معرفة أقرب فروعه أدناه.', local_site: 'موقع المتجر', local_owner: 'تملك هذا المتجر؟ شارك عروضك',
     local_store: 'متجر الحي · {n} فرع',
     near_me: 'بالقرب مني', near_off: 'إيقاف استخدام موقعي', near_title: 'المتاجر القريبة مني', near_sub: 'أقرب فروع المتاجر وعروضها.', near_ask: 'شارك موقعك لرؤية أقرب الفروع إليك ووضع عروضها أولاً.', near_private: 'يُستخدم موقعك على هذا الجهاز لهذه الزيارة فقط، ولا يُحفظ ولا يُرسل إلى أي مكان.', near_err: 'الموقع غير متاح. اسمح للمتصفح باستخدام الموقع أو اختر إمارتك.', near_noffers: 'لا توجد عروض أونلاين بعد', near_card: '{d} · {b}', br_nearest: 'أقرب الفروع', osm_credit: 'مواقع الفروع:',
     more: 'المزيد',
@@ -1365,6 +1371,13 @@ function grid(list, empty) {
   list = localFirst(list);
   return `<div class="grid">${list.length ? list.map(card).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(empty || t('try_other'))}</div>`}</div>`;
 }
+function localRow() {
+  const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
+  const L = S.stores.filter((x) => x.local && !x.hidden).sort((a, b) => (S.loc ? nk(a) - nk(b) : 0) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (b.branches || []).length - (a.branches || []).length);
+  if (!L.length) return '';
+  const card = (x) => { const r = S.loc && nearestBranch(x), nb = S.pf.em ? branchesIn(x, S.pf.em) : (x.branches || []).length; return `<a class="lcard" href="#store-${esc(x.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><b>${esc(x.name)}</b><span class="note">${r ? `<span class="kmb">${esc(kmTxt(r.km))}</span> ` : ''}${esc(S.pf.em ? t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: S.pf.em }) : t('n_branches', { n: nb }))}</span></a>`; };
+  return `<section class="sec"><div class="sech"><h2>${esc(t('local_row'))}</h2><a href="#${S.loc ? 'near' : 'stores'}">${esc(t('see_all'))} ›</a></div><div class="hrow lrow">${L.slice(0, 16).map(card).join('')}</div></section>`;
+}
 function rowSection(title, list, href) {
   if (!list.length) return '';
   list = localFirst(list);
@@ -1399,9 +1412,12 @@ function results(extra = {}) {
 // ---------- home ----------
 function storeStrip(active) {
   const lo = liveOffers(), n = new Map(); for (const o of lo) n.set(o.storeId, (n.get(o.storeId) || 0) + 1);
-  const list = S.stores.filter((x) => !x.hidden && (n.get(x.id) || 0) > 0).sort((a, b) => ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || String(a.name).localeCompare(String(b.name)));
+  const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
+  const list = S.stores.filter((x) => !x.hidden && ((n.get(x.id) || 0) > 0 || x.local)).sort((a, b) =>
+    (S.loc ? nk(a) - nk(b) : 0) || (((n.get(b.id) || 0) > 0) - ((n.get(a.id) || 0) > 0)) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || (n.get(b.id) || 0) - (n.get(a.id) || 0) || ((b.branches || []).length - (a.branches || []).length) || String(a.name).localeCompare(String(b.name)));
   if (!list.length) return '';
-  return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(t('n_offers', { n: n.get(x.id) || 0 }))}</span></a>`).join('')}</section>`;
+  const sub = (x) => { const c = n.get(x.id) || 0, r = S.loc && nearestBranch(x); return (r ? kmTxt(r.km) + ' · ' : '') + (c ? t('n_offers', { n: c }) : t('n_branches', { n: S.pf.em ? branchesIn(x, S.pf.em) || (x.branches || []).length : (x.branches || []).length })); };
+  return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${initials(x.name)}</span><span class="sn">${esc(x.name)}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
 function sideCats(active) {
   const lo = filterOffers(liveOffers(), { em: S.pf.em }), n = new Map(); for (const o of lo) n.set(catKey(o.cat), (n.get(catKey(o.cat)) || 0) + 1);
@@ -1447,6 +1463,7 @@ function vHome() {
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
     ${rowSection(t('trending'), trending, 'deals')}
+    ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
     ${rowSection(t('near_expiry'), lo.filter(isExpiry).sort((a, b) => promoPct(b) - promoPct(a)), 'expiry')}
     ${rowSection(t('ending_soon'), ending, '')}
@@ -1513,7 +1530,7 @@ function branchesBox(s) {
   const row = (b) => `<li class="row"><div class="grow"><b>${esc(b.name)}</b>${b.km != null ? ` <span class="kmb">${esc(kmTxt(b.km))}</span>` : ''}<div class="note">${esc(b.emirate || '')}${b.address ? ' · ' + esc(b.address) : ''}</div>${b.hours ? `<div class="note">${esc(t('hours'))}: ${esc(b.hours)}</div>` : ''}${b.phone ? `<div class="note">${esc(b.phone)}</div>` : ''}</div><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${b.lat != null ? encodeURIComponent(b.lat + ',' + b.lng) : encodeURIComponent(s.name + ' ' + (b.name || '') + ' ' + (b.address || '') + ' ' + (b.emirate || ''))}">${esc(t('directions'))} ↗</a></li>`;
   const head = S.loc ? t('br_nearest') : em ? t('br_in', { e: em }) : t('br_all');
   const body = list.length ? `<ul class="list" style="margin-top:8px">${list.map(row).join('')}</ul>` : em ? `<p class="note" style="margin-top:8px">${esc(t('br_none', { s: s.name, e: em }))}</p>` : '';
-  return `<details class="panel" style="margin:10px 0"${em || S.loc ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}${all.some((b) => b.osm) ? `<p class="note">${esc(t('osm_credit'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>` : ''}</details>`;
+  return `<details class="panel" style="margin:10px 0"${em || S.loc || (s.local && !liveOffers().some((o) => o.storeId === s.id)) ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}${all.some((b) => b.osm) ? `<p class="note">${esc(t('osm_credit'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>` : ''}</details>`;
 }
 function vStore() {
   const s = storeOf(S.route.id);
@@ -1522,9 +1539,10 @@ function vStore() {
   return `${storeStrip(s.id)}<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a></div>
     <div class="actions" style="justify-content:space-between"><h1>${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
     <p class="sub">${esc(STYPES[s.type] || '')}${s.type ? ' · ' : ''}${(s.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((s.emirates || []).join(', '))}</p></div>
+    ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? `<section class="panel" style="margin:10px 0"><b>${esc(t('local_none_t'))}</b><p class="note">${esc(t('local_none'))}</p><div class="actions" style="margin-top:8px">${on ? `<a class="btn small" href="${esc(on)}" target="_blank" rel="noopener nofollow">${esc(t('local_site'))} ↗</a>` : ''}${window.__STATIC ? '' : `<a class="btn small" href="#partner">${esc(t('local_owner'))}</a>`}</div></section>` : ''}
     ${branchesBox(s)}
     ${fl.length ? `<section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2></div><div class="hrow">${fl.map(flyerCard).join('')}</div></section>` : ''}
-    ${filters()}${results({ store: s.id })}`;
+    ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? '' : filters() + results({ store: s.id })}`;
 }
 
 // ---------- offer ----------
@@ -2288,8 +2306,23 @@ function parseVirgin(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
+// Sharjah Coop (Hybris store): "[![Full name](img "…")](…/p/CODE)", then "ê  47.00" (old price) and "ê **20.95**" (offer price).
+function parseScs(md) {
+  const re = /\[!\[([^\]\n]{2,200})\]\((https:\/\/www\.sharjahcoop\.ae\/medias\/[^)\s]+)[^)]*\)\]\((https:\/\/www\.sharjahcoop\.ae\/en\/[^)\s]+\/p\/\d+)\)/g;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), img: m[2], url: m[3] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const now = /\*\*\s*([\d,]+\.\d{2})\s*\*\*/.exec(seg), olds = [...seg.matchAll(/^\s*\S?\s+([\d,]+\.\d{2})\s*$/gm)].map((x) => n2(x[1]));
+    if (!now) return;
+    const nv = n2(now[1]), was = olds.find((v) => v > nv) || null;
+    out.set(h.url, { title: h.title, url: h.url, now: nv, was, img: h.img });
+  });
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {

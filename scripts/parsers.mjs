@@ -165,8 +165,23 @@ function parseVirgin(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin } };
-const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
+// Sharjah Coop (Hybris store): "[![Full name](img "…")](…/p/CODE)", then "ê  47.00" (old price) and "ê **20.95**" (offer price).
+function parseScs(md) {
+  const re = /\[!\[([^\]\n]{2,200})\]\((https:\/\/www\.sharjahcoop\.ae\/medias\/[^)\s]+)[^)]*\)\]\((https:\/\/www\.sharjahcoop\.ae\/en\/[^)\s]+\/p\/\d+)\)/g;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, title: m[1].trim(), img: m[2], url: m[3] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const seg = md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length);
+    const now = /\*\*\s*([\d,]+\.\d{2})\s*\*\*/.exec(seg), olds = [...seg.matchAll(/^\s*\S?\s+([\d,]+\.\d{2})\s*$/gm)].map((x) => n2(x[1]));
+    if (!now) return;
+    const nv = n2(now[1]), was = olds.find((v) => v > nv) || null;
+    out.set(h.url, { title: h.title, url: h.url, now: nv, was, img: h.img });
+  });
+  return [...out.values()];
+}
+const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs } };
+const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
 function catFor(title, def) {
@@ -197,4 +212,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };

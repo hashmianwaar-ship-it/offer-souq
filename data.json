@@ -5204,7 +5204,7 @@
    "perm": "not-asked",
    "online": "https://www.sharjahcoop.ae",
    "local": true,
-   "notes": "Neighbourhood chain listed for its branches. Its weekly offers appear here once the store shares them through the store portal or its website allows reading them.",
+   "notes": "Cooperative society with branches across Sharjah. Prices read from sharjahcoop.ae promotion pages.",
    "channels": [],
    "branches": [
     {
@@ -32850,6 +32850,56 @@
    "cat": "mixed",
    "campaign": "",
    "parser": "virgin",
+   "on": true,
+   "wait": 8000
+  },
+  "scs-promo": {
+   "storeId": "sharjahcoop",
+   "title": "In-store promotions",
+   "url": "https://www.sharjahcoop.ae/c/instorepromotion",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true,
+   "wait": 8000
+  },
+  "scs-nd": {
+   "storeId": "sharjahcoop",
+   "title": "Eid Al Etihad offers",
+   "url": "https://www.sharjahcoop.ae/en/ghosts-eid-al-etihad-offers/c/nationaldaypartone2026nov",
+   "cat": "groc",
+   "campaign": "national-day",
+   "parser": "scs",
+   "on": true,
+   "wait": 8000
+  },
+  "scs-fresh": {
+   "storeId": "sharjahcoop",
+   "title": "Fresh deals",
+   "url": "https://www.sharjahcoop.ae/en/ghosts-fresh-deals/c/winterfresh",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true,
+   "wait": 8000
+  },
+  "scs-weekend": {
+   "storeId": "sharjahcoop",
+   "title": "Weekend offers",
+   "url": "https://www.sharjahcoop.ae/en/ghosts-weekend-killer-offer/c/weekendofferdec03till062026",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true,
+   "wait": 8000
+  },
+  "scs-essentials": {
+   "storeId": "sharjahcoop",
+   "title": "Stock up on essentials",
+   "url": "https://www.sharjahcoop.ae/en/ghosts-stock-up-on-essentials/c/instorejulydeals2026",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
    "on": true,
    "wait": 8000
   }
