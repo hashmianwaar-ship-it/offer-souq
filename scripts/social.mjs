@@ -40,7 +40,7 @@ async function viaApify(u) {
 
 const OUT = 'scripts/social.json';
 const out = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
-const BAD = /^(sharer|share|dialog|plugins|tr|intent|home|login|hashtag|explore|p|reel|reels|stories|watch|groups|events|pages|profile\.php|people|policy|legal|privacy|help|about)$/i;
+const BAD = /^(sharer|share|dialog|plugins|tr|intent|home|login|hashtag|explore|p|reel|reels|stories|watch|groups|events|pages|profile\.php|people|policy|legal|privacy|help|about|appstore|apple|google)$/i;
 function grab(html) {
   const r = {}, cnt = (re, k) => { const c = {}; for (const m of html.matchAll(re)) { const h = decodeURIComponent(m[1]).replace(/\/$/, ''); if (!h || BAD.test(h)) continue; c[h] = (c[h] || 0) + 1; } const best = Object.entries(c).sort((a, b) => b[1] - a[1])[0]; if (best) r[k] = best[0]; };
   cnt(/https?:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9_.]{2,30})\/?(?=["'?#\s<])/g, 'ig');
