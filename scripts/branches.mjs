@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 const EMS = [['AE-AZ', 'Abu Dhabi'], ['AE-DU', 'Dubai'], ['AE-SH', 'Sharjah'], ['AE-AJ', 'Ajman'], ['AE-UQ', 'Umm Al Quwain'], ['AE-RK', 'Ras Al Khaimah'], ['AE-FU', 'Fujairah']];
 const BR = [
-  ['nesto', /\bnesto\b/i], ['grand', /\bgrand (hyper|super|fresh|mart)/i], ['safari', /\bsafari (hyper|mall|super)/i], ['westzone', /\bwest ?zone\b/i],
+  ['nesto', /\bnesto\b/i], ['grand', /\bgrand (hyper|super|fresh|mart)/i], ['safari-hypermarket', /\bsafari (hyper|mall|super)/i], ['westzone', /\bwest ?zone\b/i],
   ['almadina', /\bal[ -]?madina (hyper|super|shopping)/i], ['kmtrading', /\bk\.? ?m\.? trading\b/i], ['daytoday', /\bday to day\b/i], ['viva', /^viva\b|\bviva (super|discount)/i],
   ['unioncoop', /\bunion co-?op/i], ['sharjahcoop', /\bsharjah co-?op|sharjah cooperative/i], ['abudhabicoop', /\babu dhabi co-?op/i], ['ajmancoop', /\bajman co-?op/i],
   ['spinneys', /\bspinneys\b/i], ['waitrose', /\bwaitrose\b/i], ['choithrams', /\bchoithram/i], ['almaya', /\bal[ -]?maya\b/i], ['aswaaq', /\baswaaq\b/i],
@@ -11,12 +11,15 @@ const BR = [
   ['life-pharmacy', /\blife pharmacy\b/i], ['virgin', /\bvirgin megastore\b/i],
 ];
 const NAME_RE = 'nesto|grand|safari|west ?zone|madina|trading|day to day|viva|union|co-?op|cooperative|spinneys|waitrose|choithram|maya|aswaaq|lulu|carrefour|sharaf|jumbo|danube|life pharmacy|virgin';
+// More stores (scripts/stores-new.json): each has its own name pattern.
+try { const NEW = JSON.parse(fs.readFileSync(new URL('./stores-new.json', import.meta.url))); for (const [id, st] of Object.entries(NEW)) if (st.re) BR.push([id, new RegExp(st.re, 'i')]); } catch {}
+const NAME_RE_ALL = NAME_RE + '|' + BR.slice(24).map(([, re]) => re.source.replace(/\\b|\^|\$/g, '').replace(/\\s/g, ' ')).join('|').replace(/"/g, '');
 const UA = 'OfferSouqBranches/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
 const out = {}, sites = {};
 let PREV = {}; try { const old = JSON.parse(fs.readFileSync('prev/branches.json', 'utf8')); for (const [id, list] of Object.entries(old.branches || {})) for (const b of list) ((PREV[b.emirate] = PREV[b.emirate] || {})[id] = PREV[b.emirate][id] || []).push(b); } catch {}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 for (const [iso, em] of EMS) {
-  const q = `[out:json][timeout:180];area["ISO3166-2"="${iso}"]->.a;(nwr(area.a)["shop"]["name"~"${NAME_RE}",i];nwr(area.a)["shop"]["brand"~"${NAME_RE}",i];nwr(area.a)["amenity"="pharmacy"]["name"~"life pharmacy",i];);out center tags;`;
+  const q = `[out:json][timeout:180];area["ISO3166-2"="${iso}"]->.a;(nwr(area.a)["shop"]["name"~"${NAME_RE_ALL}",i];nwr(area.a)["shop"]["brand"~"${NAME_RE_ALL}",i];nwr(area.a)["amenity"="pharmacy"]["name"~"life pharmacy|nahdi|docib",i];);out center tags;`;
   let j = null;
   const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
   for (let round = 0; round < 4 && !j; round++) { // the public servers are often busy: rotate mirrors and wait between rounds

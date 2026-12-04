@@ -1,0 +1,1201 @@
+{
+ "emirates-co-op": {
+  "name": "Emirates Co-op",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "emirates co-?op",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "afcoop-hypermarket": {
+  "name": "AFCOOP Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "afcoop|al ain co-?op|fujairah co-?op",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "safari-hypermarket": {
+  "name": "Safari Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://safarihypermarket.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bsafari (hyper|mall|super)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "azhar-al-madina-hypermarket": {
+  "name": "Azhar Al Madina Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "azhar al madina",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "ainas-al-madina-hypermarket": {
+  "name": "Ainas Al Madina Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "ainas",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "express-al-madeena-hypermarket": {
+  "name": "Express Al Madeena Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "al madeena",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "ramez": {
+  "name": "Ramez",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bramez\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "pasons-hypermarket": {
+  "name": "Pasons Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bpasons\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "talal-market": {
+  "name": "Talal Market",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\btalal (market|super|hyper)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "safeer-market": {
+  "name": "Safeer Market",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://www.safeermarket.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\b(al )?safeer\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "mark-save": {
+  "name": "Mark & Save",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "mark (&|and) save",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "shaklan": {
+  "name": "Shaklan",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bshaklan\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "mango-hypermarket": {
+  "name": "Mango Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bmango (hyper|super)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "kenz-hypermarket": {
+  "name": "Kenz Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bkenz (hyper|super)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "kerala-hypermarket": {
+  "name": "Kerala Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "kerala (hyper|super)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "hashim-hypermarket": {
+  "name": "Hashim Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bhashim (hyper|super)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "leptis-hypermarket": {
+  "name": "Leptis Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bleptis\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "lucky-center": {
+  "name": "Lucky Center",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "lucky cent",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "last-chance": {
+  "name": "Last Chance",
+  "type": "wholesale",
+  "cat": "groc",
+  "emirates": [
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "last chance",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "grand-emirates-market": {
+  "name": "Grand Emirates Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "grand emirates",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "istanbul-supermarket": {
+  "name": "Istanbul Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "istanbul (super|hyper|market)",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "seven-emirates-supermarket": {
+  "name": "Seven Emirates Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "seven emirates",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "baniyas-spike": {
+  "name": "Baniyas Spike",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "baniyas spike",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "big-mart": {
+  "name": "Big Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ajman",
+   "Umm Al Quwain",
+   "Fujairah"
+  ],
+  "online": "https://www.bigmart.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bbig ?mart\\b",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "adil-supermarket": {
+  "name": "Adil Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\badil (super|hyper|trading)|\\bal adil",
+  "listedOn": [
+   "D4D",
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "dream-land": {
+  "name": "Dream Land",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "dream ?land (dep|cent|store)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "night-to-night-department-store": {
+  "name": "Night to Night Department Store",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "night to night",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "aiko-mall-hypermarket": {
+  "name": "AIKO Mall & Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.aikohyper.com",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\baiko\\b",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "al-nadi-hypermarket": {
+  "name": "Al Nadi Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "al nadi (hyper|super)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "al-nahda-gifts-center": {
+  "name": "Al Nahda Gifts Center",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "nahda gift",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "al-safa": {
+  "name": "Al Safa",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "^al safa (super|hyper|market)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "day-star-department-store": {
+  "name": "Day Star Department Store",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "day ?star",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "desert-fresh-market": {
+  "name": "Desert Fresh Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "desert fresh",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "delta-centre": {
+  "name": "Delta Centre",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "delta cent",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "everyday-center": {
+  "name": "Everyday Center",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "everyday cent",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "friday-center": {
+  "name": "Friday Center",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "friday cent",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "green-gift-department-store": {
+  "name": "Green Gift Department Store",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "green gift",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "gulf-hypermarket": {
+  "name": "Gulf Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "gulf hyper",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "madhoor-supermarket": {
+  "name": "Madhoor Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "madhoor",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "metro-discount-center": {
+  "name": "Metro Discount Center",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "metro discount",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "neomart-hypermarket": {
+  "name": "Neomart Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "neo ?mart",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "plus-mart": {
+  "name": "Plus Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "plus ?mart",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "riviera-supermarket": {
+  "name": "Riviera Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "riviera (super|hyper)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "rawabi-market": {
+  "name": "Rawabi Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\brawabi (market|super)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "safa-hyper-safa-express": {
+  "name": "Safa Hyper / Safa Express",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bsafa (hyper|express)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "select-market": {
+  "name": "Select Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "^select (market|super)",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "souk-al-mubarak-hypermarket": {
+  "name": "Souk Al Mubarak Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "souk al mubarak",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "sun-and-sand-hypermarket": {
+  "name": "Sun and Sand Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "sun (and|&) sand hyper",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "trolleys-supermarket": {
+  "name": "Trolleys Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "trolleys",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "united-hypermarket": {
+  "name": "United Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "united hyper",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "zain-mart-supermarket": {
+  "name": "Zain Mart Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "zain ?mart",
+  "listedOn": [
+   "D4D"
+  ],
+  "createdAt": 1796400000000
+ },
+ "al-hoot": {
+  "name": "Al Hoot",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bal hoot\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "ansar-gallery": {
+  "name": "Ansar Gallery",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bansar (gallery|mall)",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "coops-supermarket": {
+  "name": "Coops Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "^coops\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "earth-supermarket": {
+  "name": "Earth Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "earth (super|hyper)",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "gala-supermarket": {
+  "name": "Gala Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bgala (super|hyper)",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "gate": {
+  "name": "Gate",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bgate (hyper|super)",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "grand-mart-supermarket": {
+  "name": "Grand Mart Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "grand ?mart",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "parco-hypermarkets": {
+  "name": "Parco Hypermarkets",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bparco\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "rishees-the-new-gen-hypermarket": {
+  "name": "Rishees The New Gen Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "rishees",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "royal-gulf-hypermarket": {
+  "name": "Royal Gulf Hypermarket",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "royal gulf",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "emax": {
+  "name": "Emax",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bemax\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "ecity": {
+  "name": "eCity",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\be-?city\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "home-box": {
+  "name": "Home Box",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "\\bhome ?box\\b",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "home-style-furniture-homeware": {
+  "name": "Home Style Furniture & Homeware",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "home ?style",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "al-nahdi-pharmacy": {
+  "name": "Al Nahdi Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "nahdi",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "docib-pharmacy": {
+  "name": "Docib Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "docib",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ },
+ "smart-baby": {
+  "name": "Smart Baby",
+  "type": "super",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "re": "smart baby",
+  "listedOn": [
+   "ClicFlyer"
+  ],
+  "createdAt": 1796400000000
+ }
+}
