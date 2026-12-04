@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 const EMS = [['AE-AZ', 'Abu Dhabi'], ['AE-DU', 'Dubai'], ['AE-SH', 'Sharjah'], ['AE-AJ', 'Ajman'], ['AE-UQ', 'Umm Al Quwain'], ['AE-RK', 'Ras Al Khaimah'], ['AE-FU', 'Fujairah']];
 const CATS = { salon: ['shop=hairdresser', 'shop=beauty', 'shop=cosmetics_salon', 'leisure=spa', 'amenity=spa', 'shop=massage'], laundry: ['shop=laundry', 'shop=dry_cleaning'], carwash: ['amenity=car_wash'],
-  gym: ['leisure=fitness_centre', 'leisure=sports_centre'], clinic: ['amenity=clinic', 'amenity=dentist', 'healthcare=clinic', 'healthcare=dentist'], tailor: ['shop=tailor', 'craft=tailor'], repair: ['shop=mobile_phone', 'craft=electronics_repair', 'shop=electronics_repair', 'shop=computer'], vet: ['amenity=veterinary', 'shop=pet_grooming', 'shop=pet'] };
+  gym: ['leisure=fitness_centre', 'leisure=sports_centre'], clinic: ['amenity=clinic', 'amenity=dentist', 'healthcare=clinic', 'healthcare=dentist'], tailor: ['shop=tailor', 'craft=tailor'], repair: ['shop=mobile_phone', 'craft=electronics_repair', 'shop=electronics_repair', 'shop=computer'], vet: ['amenity=veterinary', 'shop=pet_grooming', 'shop=pet'], travel: ['shop=travel_agency', 'office=travel_agent'], fun: ['tourism=theme_park', 'amenity=cinema', 'leisure=water_park'] };
 const UA = 'OfferSouqServices/1.0 (https://github.com/hashmianwaar-ship-it/offer-souq)';
 const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
