@@ -135,7 +135,9 @@ for (const s of SRC) {
         else { try { if (rx.test(new URL(loc).pathname)) locs.push({ loc, mod }); } catch {} }
       }
     };
-    for (const sm of s.sitemap) await walk(sm, 0);
+    const sms = new Set(s.sitemap);
+    try { const rb = await fetch(new URL(s.home).origin + '/robots.txt', { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15000) }); if (rb.ok) for (const m of (await rb.text()).matchAll(/^\s*sitemap:\s*(\S+)/gim)) sms.add(m[1]); } catch {}
+    for (const sm of sms) await walk(sm, 0);
     locs.sort((a, b) => (b.mod || '').localeCompare(a.mod || ''));
     for (const l of locs) links.add(l.loc);
     if (locs.length) listOk = true;
