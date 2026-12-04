@@ -471,5 +471,269 @@
   "link": "^/(offers|promotions)/[a-z0-9-]+/?$",
   "max": 15,
   "skip": "bank|card|cbd|adcb|enbd|fab|hsbc|mashreq|citi|rak|nbf|uab|visa|mastercard"
+ },
+ {
+  "id": "flydubai",
+  "name": "flydubai",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.flydubai.com",
+  "list": [
+   "https://www.flydubai.com/en/offers/",
+   "https://www.flydubai.com/en/plan/special-offers"
+  ],
+  "link": "^/en/offers/[a-z0-9_-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "etihad",
+  "name": "Etihad Airways",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.etihad.com",
+  "list": [
+   "https://www.etihad.com/en-ae/deals",
+   "https://www.etihad.com/en-ae/offers"
+  ],
+  "link": "^/en-ae/(deals|offers)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "airarabia",
+  "name": "Air Arabia",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.airarabia.com",
+  "list": [
+   "https://www.airarabia.com/en/offers",
+   "https://www.airarabia.com/en/special-offers"
+  ],
+  "link": "/(offers|special-offers|promotions)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "emirates-holidays",
+  "name": "Emirates Holidays",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.emiratesholidays.com/ae_en/",
+  "list": [
+   "https://www.emiratesholidays.com/ae_en/offers",
+   "https://www.emiratesholidays.com/ae_en/special-offers"
+  ],
+  "link": "^/ae_en/(offers|special-offers|holidays)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "dnata-travel",
+  "name": "dnata Travel",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.dnatatravel.com",
+  "list": [
+   "https://www.dnatatravel.com/holiday-offers",
+   "https://www.dnatatravel.com/offers",
+   "https://www.dnatatravel.com/beach-holidays"
+  ],
+  "link": "/(offers|holidays|deals)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "arabian-adventures",
+  "name": "Arabian Adventures",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://arabian-adventures.com",
+  "list": [
+   "https://arabian-adventures.com/special-offers"
+  ],
+  "link": "^/(special-offers|offers)/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "musafir",
+  "name": "Musafir",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.musafir.com",
+  "list": [
+   "https://www.musafir.com/offers",
+   "https://www.musafir.com/deals"
+  ],
+  "link": "/(offers|deals)/[a-z0-9-]+/?$",
+  "max": 12
+ },
+ {
+  "id": "rotana",
+  "name": "Rotana Hotels",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.rotana.com",
+  "list": [
+   "https://www.rotana.com/offers",
+   "https://www.rotana.com/alloffers"
+  ],
+  "link": "/offers/\\d+/?$",
+  "max": 25,
+  "kinds": []
+ },
+ {
+  "id": "jumeirah",
+  "name": "Jumeirah Hotels",
+  "kind": "travel",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://www.jumeirah.com",
+  "list": [
+   "https://www.jumeirah.com/en/offers"
+  ],
+  "link": "^/en/offers/[a-z0-9/-]+$",
+  "max": 15
+ },
+ {
+  "id": "atlantis",
+  "name": "Atlantis Dubai",
+  "kind": "travel",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.atlantis.com/dubai",
+  "list": [
+   "https://www.atlantis.com/dubai/offers"
+  ],
+  "link": "^/dubai/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "ja-resorts",
+  "name": "JA Resorts & Hotels",
+  "kind": "travel",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.jaresortshotels.com",
+  "list": [
+   "https://www.jaresortshotels.com/offers"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "yas",
+  "name": "Yas Island theme parks",
+  "kind": "fun",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "home": "https://www.yasisland.com",
+  "list": [
+   "https://www.yasisland.com/en/offers",
+   "https://www.ferrariworldabudhabi.com/en/offers",
+   "https://www.yaswaterworld.com/en/offers"
+  ],
+  "link": "/en/offers/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "dpr",
+  "name": "Dubai Parks and Resorts",
+  "kind": "fun",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.dubaiparksandresorts.com",
+  "list": [
+   "https://www.dubaiparksandresorts.com/en/offers"
+  ],
+  "link": "^/en/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "img",
+  "name": "IMG Worlds of Adventure",
+  "kind": "fun",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.imgworlds.com",
+  "list": [
+   "https://www.imgworlds.com/offers/",
+   "https://www.imgworlds.com/en/offers/"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "globalvillage",
+  "name": "Global Village",
+  "kind": "fun",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.globalvillage.ae",
+  "list": [
+   "https://www.globalvillage.ae/en/offers"
+  ],
+  "link": "/en/offers/[a-z0-9-]+/?$",
+  "max": 10
  }
 ]
