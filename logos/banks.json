@@ -6,5 +6,13 @@
  "fab": {
   "file": "logos/banks/fab.svg",
   "from": "https://www.bankfab.com/-/media/project/fab2/fab2/data/media/img/fab-logo.svg"
+ },
+ "enbd": {
+  "file": "logos/banks/enbd.svg",
+  "from": "https://lifestyle.emiratesnbd.com/assets/image/logo.svg"
+ },
+ "ei": {
+  "file": "logos/banks/ei.svg",
+  "from": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg"
  }
 }

@@ -23,6 +23,14 @@
   "file": "logos/big-mart.png",
   "from": "https://www.bigmart.ae/img/site_logo.png"
  },
+ "carrefour": {
+  "file": "logos/carrefour.svg",
+  "from": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg"
+ },
+ "choithrams": {
+  "file": "logos/choithrams.png",
+  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
+ },
  "danube-home": {
   "file": "logos/danube-home.svg",
   "from": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg"
@@ -51,6 +59,10 @@
   "file": "logos/lulu.svg",
   "from": "https://gcc.luluhypermarket.com/akn-logo-mark.svg"
  },
+ "magrabi": {
+  "file": "logos/magrabi.svg",
+  "from": "https://cdn.sanity.io/images/miyrzh5r/magrabi-prod/39805c90283f0ad6f91bffebc3b3d4088fca0f0b-312x65.svg"
+ },
  "nesto": {
   "file": "logos/nesto.png",
   "from": "https://nestooffers.com/images/nesto-logo.png"
@@ -78,10 +90,6 @@
  "westzone": {
   "file": "logos/westzone.png",
   "from": "https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png"
- },
- "choithrams": {
-  "file": "logos/choithrams.png",
-  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
  },
  "sharjahcoop": {
   "file": "logos/sharjahcoop.png",
