@@ -222,5 +222,21 @@
  "aswaaq": {
   "file": "logos/aswaaq.png",
   "from": "shared by owner"
+ },
+ "freshplus": {
+  "file": "logos/freshplus.png",
+  "from": "shared by owner"
+ },
+ "emax": {
+  "file": "logos/emax.png",
+  "from": "shared by owner"
+ },
+ "bluemart": {
+  "file": "logos/bluemart.png",
+  "from": "shared by owner"
+ },
+ "al-manara-pharmacy": {
+  "file": "logos/al-manara-pharmacy.png",
+  "from": "shared by owner"
  }
 }
