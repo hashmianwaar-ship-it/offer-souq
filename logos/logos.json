@@ -202,5 +202,9 @@
  "medicina-pharmacy": {
   "file": "logos/medicina-pharmacy.png",
   "from": "shared by owner"
+ },
+ "binsina-pharmacy": {
+  "file": "logos/binsina-pharmacy.png",
+  "from": "shared by owner"
  }
 }
