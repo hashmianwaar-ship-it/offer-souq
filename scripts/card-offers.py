@@ -20,6 +20,7 @@ ERX = [('Dubai', r'dubai|mirdif|jumeirah|deira|business bay|jbr|difc|festival ci
 NOT_FAMILY = re.compile(r'\b(bar|pub|lounge|cellar|tavern|nightclub|brews?|beer)\b', re.I)
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:48]
 today = datetime.date.today().isoformat()
+PHOTOS = json.load(open('scripts/card-photos.json')) if os.path.exists('scripts/card-photos.json') else {}  # offer page -> venue photo (scripts/card-photos.mjs)
 out = {'note': 'Bank-card discounts read from each bank\'s own offer pages. The shopper pays with that bank\'s card; the bank\'s terms apply.',
        'banks': {}, 'stores': {}, 'flyers': {}, 'offers': {}}
 for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
@@ -29,7 +30,7 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
     out['banks'][bid] = {'name': bank, 'url': base.rstrip('/').rsplit('/', 0)[0]}
     for line in open(path, encoding='utf-8'):
         if line.startswith('#') or not line.strip(): continue
-        p, name, area, end, kind, note, url, head = (line.rstrip('\n').split('|') + [''] * 8)[:8]
+        p, name, area, end, kind, note, url, head, img = (line.rstrip('\n').split('|') + [''] * 9)[:9]
         if not p.strip().isdigit() or kind not in TITLE or (end and end < today): continue
         if kind == 'food' and (NOT_FAMILY.search(name) and not re.search(r'juice', name, re.I)): continue
         hay = name + ' ' + area
@@ -49,8 +50,40 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
                               'unit': ' · '.join(x for x in [note if note != head else '', area] if x), 'start': today, 'end': end or '2027-12-31',
                               'emirates': ems, 'url': link, 'card': bank, 'bank': bid, 'auto': True,
                               'svc': 'jewel' if re.search(r'jewel', note + ' ' + name, re.I) else kind}
+        im = img or PHOTOS.get(link, {}).get('img', '')
+        if im: out['offers'][oid]['img'] = im
 for f in out['flyers'].values(): f['count'] = sum(1 for o in out['offers'].values() if out['flyers'].get(o['flyerId']) is f)
+# ---- service providers' own offers (no card needed): scripts/svc-offers-*.tsv ----
+# Columns: source|provider|kind|emirates|expires|title|now|was|pct|note|url|img|home
+SCAT = {'optical': 'eye', 'fun': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
+soon = (datetime.date.today() + datetime.timedelta(days=14)).isoformat()
+nsvc = 0
+for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):
+    for line in open(path, encoding='utf-8'):
+        if line.startswith('#') or not line.strip(): continue
+        f = (line.rstrip('\n').split('|') + [''] * 13)[:13]
+        src, prov, kind, ems, end, title, now, was, pct, note, url, img, home = [x.strip() for x in f]
+        if not title or (end and end < today): continue
+        ems = [e for e in ems.split(',') if e in EMS] or ['Dubai']
+        num = lambda x: float(x) if re.fullmatch(r'\d+(\.\d+)?', x or '') else None
+        n, w = num(now), num(was)
+        if w is not None and n is not None and w <= n: w = None
+        sid = 'svc-' + slug(prov)
+        st = out['stores'].setdefault(sid, {'name': prov, 'type': kind, 'cat': SCAT.get(kind, kind), 'emirates': [], 'branches': [], 'online': home, 'perm': 'not-asked'})
+        st['online'] = st.get('online') or home
+        if st.get('cardOffer') and kind: st['type'] = kind
+        st['emirates'] = sorted(set(st['emirates']) | set(ems), key=EMS.index)
+        fid = 'svc-' + src
+        out['flyers'].setdefault(fid, {'storeId': sid, 'storeName': prov, 'title': f'{prov} offers', 'sourceUrl': home, 'status': 'published', 'start': today, 'end': '2027-12-31', 'emirates': ems, 'pages': [], 'count': 0})
+        oid = f'svc-{src}-{slug(title)}'
+        promo = (f"Save AED {w - n:,.0f}".replace('.0', '') if w else f"{pct}% off" if pct else 'Package price')
+        o = {'flyerId': fid, 'storeId': sid, 'title': title[0].upper() + title[1:], 'cat': SCAT.get(kind, kind), 'was': w, 'now': n,
+             'promo': promo, 'unit': note[:200], 'start': today, 'end': end or soon, 'emirates': ems, 'url': url, 'auto': True, 'svc': kind}
+        if img: o['img'] = img
+        out['offers'][oid] = o; nsvc += 1; out['flyers'][fid]['count'] += 1
 json.dump(out, open('card-offers.json', 'w'), ensure_ascii=False, indent=0)
+print(nsvc, 'service provider offers')
 by = {}
-for o in out['offers'].values(): by[o['card']] = by.get(o['card'], 0) + 1
+for o in out['offers'].values():
+    if 'card' in o: by[o['card']] = by.get(o['card'], 0) + 1
 print(len(out['offers']), 'offers', by)

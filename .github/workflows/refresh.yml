@@ -22,10 +22,20 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           ONLY: ${{ inputs.only }}
         run: node scripts/collect.mjs
+      - name: Service providers' own offers (clinics, salons, vets, car care, gyms, cinemas)
+        continue-on-error: true
+        timeout-minutes: 16
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node scripts/svc-collect.mjs
       - name: Bank card offers (HSBC pages are read daily; others from their lists)
         continue-on-error: true
         timeout-minutes: 10
-        run: node scripts/card-collect.mjs && python3 scripts/card-offers.py
+        run: node scripts/card-collect.mjs; python3 scripts/card-offers.py
+      - name: Venue photos for card and service offers
+        continue-on-error: true
+        timeout-minutes: 10
+        run: node scripts/card-photos.mjs
       - name: Fetch the stores' own product photos
         continue-on-error: true
         timeout-minutes: 15
@@ -40,7 +50,7 @@ jobs:
         run: |
           git config user.name "offer-souq-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data.json card-offers.json scripts/card-offers-*.tsv
+          git add data.json card-offers.json scripts/card-offers-*.tsv scripts/svc-offers-*.tsv scripts/card-photos.json
           git diff --cached --quiet || git commit -m "Refresh offers $(date -u +%F)"
           git pull --rebase -X theirs || git pull --rebase
           git push

@@ -20,10 +20,12 @@ async function hsbc() {
     let total = 0, got = 0;
     for (let p = 1; p <= 20; p++) {
       const url = `${base}/credit-cards/i-love-dining.${slug}.all-categories${p > 1 ? '.page-' + p : ''}/`;
-      let t; try { t = text(await get(url)); } catch { break; }
+      let t, raw; try { raw = await get(url); t = text(raw); } catch { break; }
+      // each tile links to the merchant's own offer page and carries the restaurant's photo
+      const tiles = {}; for (const a of raw.matchAll(/<a href="(\/credit-cards\/i-love-dining\/[^"]+)"[^>]*>\s*<span class="visuallyhidden">Offer (\d+) of \d+<\/span>(?=([\s\S]{0,1500}))/g)) { const seg = a[3].split('visuallyhidden')[0].split('</picture>')[0], im = /srcset="([^" ]+)/.exec(seg); tiles[a[2]] = { url: base + a[1], img: im ? base + im[1] : '' }; }
       const re = /Offer (\d+) of (\d+)\s*\n\s*([^\n]+?)\s*\n\s*([^\n]+?)\s*\n\s*Expires ([^\n]+)/g; let m, n = 0;
       while ((m = re.exec(t))) { total = +m[2]; n++; got++; const pct = (/(\d+)\s*%/.exec(m[4]) || [])[1]; if (!pct) continue;
-        const name = m[3].replace(/\s+/g, ' ').trim(), k = name + '|' + em; if (!rows.has(k)) rows.set(k, [pct, name, em, iso(m[5]), 'food', m[4].trim(), `${base}/credit-cards/i-love-dining.${slug}.all-categories/`, m[4].trim()]); }
+        const name = m[3].replace(/\s+/g, ' ').trim(), k = name + '|' + em; const tl = tiles[m[1]] || {}; if (!rows.has(k)) rows.set(k, [pct, name, em, iso(m[5]), 'food', m[4].trim(), tl.url || `${base}/credit-cards/i-love-dining.${slug}.all-categories/`, m[4].trim(), tl.img || '']); }
       if (!n || got >= total) break; await sleep(1200);
     }
   }
@@ -34,7 +36,7 @@ const today = new Date().toISOString().slice(0, 10);
 for (const [key, fn, src] of [['hsbc', hsbc, 'hsbc.ae/credit-cards/i-love-dining']]) {
   try {
     const rows = await fn();
-    fs.writeFileSync(`scripts/card-offers-${key}.tsv`, `# ${key.toUpperCase()} card offers (${src}), read ${today} by scripts/card-collect.mjs. pct|merchant|area|expires|kind|note|url|headline\n` + [...rows.values()].map((r) => r.join('|')).join('\n') + '\n');
+    fs.writeFileSync(`scripts/card-offers-${key}.tsv`, `# ${key.toUpperCase()} card offers (${src}), read ${today} by scripts/card-collect.mjs. pct|merchant|area|expires|kind|note|url|headline|img\n` + [...rows.values()].map((r) => r.join('|')).join('\n') + '\n');
     console.log(`✓ ${key}: ${rows.size} offers`);
   } catch (e) { console.log(`✗ ${key}: ${e.message} (kept the previous list)`); }
 }

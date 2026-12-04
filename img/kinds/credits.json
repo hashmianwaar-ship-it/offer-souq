@@ -718,5 +718,317 @@
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "author": "Willis Lam"
+ },
+ "svc-salon": {
+  "file": "img/kinds/svc-salon.jpg",
+  "title": "Hair salon - Arlington, MA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hair_salon_-_Arlington,_MA.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Daderot"
+ },
+ "svc-nails": {
+  "file": "img/kinds/svc-nails.jpg",
+  "title": "Nail technician applies a nail design at a manicure table during a salon appointment.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nail_technician_applies_a_nail_design_at_a_manicure_table_during_a_salon_appointment.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-spa": {
+  "file": "img/kinds/svc-spa.jpg",
+  "title": "YHI Spa treatment room at Paradisus by Meliá Bali.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YHI_Spa_treatment_room_at_Paradisus_by_Meli%C3%A1_Bali.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Paradisus Bali"
+ },
+ "svc-laundry": {
+  "file": "img/kinds/svc-laundry.jpg",
+  "title": "Laundromat image.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laundromat_image.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Sanasante0"
+ },
+ "svc-carwash": {
+  "file": "img/kinds/svc-carwash.jpg",
+  "title": "Mobile Wash partner washing a car.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_Wash_partner_washing_a_car.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Juanacosta84"
+ },
+ "svc-carservice": {
+  "file": "img/kinds/svc-carservice.jpg",
+  "title": "Car mechanic worker repairing suspension with drill in garage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_with_drill_in_garage.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-gym": {
+  "file": "img/kinds/svc-gym.jpg",
+  "title": "Interior of The Gym Group showing gym equipment and signage, Strood Retail Park, Kent, 20 September 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Gym_Group_showing_gym_equipment_and_signage,_Strood_Retail_Park,_Kent,_20_September_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "OathOn"
+ },
+ "svc-clinic": {
+  "file": "img/kinds/svc-clinic.jpg",
+  "title": "Doctor giving medication to child during a consultation in a modern medical office undefined.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Doctor_giving_medication_to_child_during_a_consultation_in_a_modern_medical_office_undefined.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-dental": {
+  "file": "img/kinds/svc-dental.jpg",
+  "title": "Full automatic Dental Chair in Kar Clinic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_automatic_Dental_Chair_in_Kar_Clinic.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "AuliRaha"
+ },
+ "svc-lab": {
+  "file": "img/kinds/svc-lab.jpg",
+  "title": "Laboratory Test Tubes; from a medical laboratory in Abuja, Nigeria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Frankincense Diala"
+ },
+ "svc-vet": {
+  "file": "img/kinds/svc-vet.jpg",
+  "title": "Close-up of a veterinarian examining a maltese dog with a stethoscope. (51687314898).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._(51687314898).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Nenad Stojkovic"
+ },
+ "svc-grooming": {
+  "file": "img/kinds/svc-grooming.jpg",
+  "title": "Grooming Poodle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grooming_Poodle.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "daveynin"
+ },
+ "svc-aesthetic": {
+  "file": "img/kinds/svc-aesthetic.jpg",
+  "title": "Facial mask.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facial_mask.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Sérgio (Savaman) Savarese"
+ },
+ "svc-optical": {
+  "file": "img/kinds/svc-optical.jpg",
+  "title": "A Ghanaian Optician finishes up the glazing process.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Ghanaian_Optician_finishes_up_the_glazing_process.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Gkbediako"
+ },
+ "svc-hotel": {
+  "file": "img/kinds/svc-hotel.jpg",
+  "title": "Bed in hotel room 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Kurt Kaiser"
+ },
+ "svc-travel": {
+  "file": "img/kinds/svc-travel.jpg",
+  "title": "Airplane wing sky and clouds.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Airplane_wing_sky_and_clouds.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Tobias1984"
+ },
+ "svc-cinema": {
+  "file": "img/kinds/svc-cinema.jpg",
+  "title": "Auditorium at Gilda on an afternoon in January 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auditorium_at_Gilda_on_an_afternoon_in_January_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "JIP"
+ },
+ "svc-fun": {
+  "file": "img/kinds/svc-fun.jpg",
+  "title": "Children in an amusement ride.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Children_in_an_amusement_ride.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ethan2039"
+ },
+ "svc-tailor": {
+  "file": "img/kinds/svc-tailor.jpg",
+  "title": "African tailor sewing a leather bag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:African_tailor_sewing_a_leather_bag.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Wuzyprod"
+ },
+ "svc-repair": {
+  "file": "img/kinds/svc-repair.jpg",
+  "title": "Repair Lab (48115787881).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Repair_Lab_(48115787881).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Redaktion NdW"
+ },
+ "svc-jewel": {
+  "file": "img/kinds/svc-jewel.jpg",
+  "title": "HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop jewellery window display gold June 2022 Px3 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_PopCorn_mall_shop_jewellery_window_display_gold_June_2022_Px3_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Nadihauming Hong"
+ },
+ "svc-shop": {
+  "file": "img/kinds/svc-shop.jpg",
+  "title": "Petrovsky Passage interior 06-2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Petrovsky_Passage_interior_06-2015.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "A.Savin"
+ },
+ "food-cafe": {
+  "file": "img/kinds/food-cafe.jpg",
+  "title": "Two Hands Cafe latte art (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Hands_Cafe_latte_art_(Unsplash).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Drew Coffman drewcoffman"
+ },
+ "food-burger": {
+  "file": "img/kinds/food-burger.jpg",
+  "title": "Burger and fries on a wooden plate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burger_and_fries_on_a_wooden_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Pattaya Patrol"
+ },
+ "food-pizza": {
+  "file": "img/kinds/food-pizza.jpg",
+  "title": "Pizza-napoletana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Fabryx98"
+ },
+ "food-sushi": {
+  "file": "img/kinds/food-sushi.jpg",
+  "title": "Sushi platter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "chidorian from Japan"
+ },
+ "food-indian": {
+  "file": "img/kinds/food-indian.jpg",
+  "title": "Biryani Home.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Shyamveer.singh1982"
+ },
+ "food-arabic": {
+  "file": "img/kinds/food-arabic.jpg",
+  "title": "Nourriture terreste dans un restaurant libanais, quartie des Grottes à Genêve (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nourriture_terreste_dans_un_restaurant_libanais,_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Tatakdh"
+ },
+ "food-italian": {
+  "file": "img/kinds/food-italian.jpg",
+  "title": "Pasta alla zozzona at restaurant Basilios.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pasta_alla_zozzona_at_restaurant_Basilios.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "JIP"
+ },
+ "food-asian": {
+  "file": "img/kinds/food-asian.jpg",
+  "title": "Chinese dishes, Munich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_dishes,_Munich.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Gerda Arendt"
+ },
+ "food-steak": {
+  "file": "img/kinds/food-steak.jpg",
+  "title": "Perfectly grilled steak (8469274783).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Perfectly_grilled_steak_(8469274783).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA"
+ },
+ "food-seafood": {
+  "file": "img/kinds/food-seafood.jpg",
+  "title": "Platter of grilled seafood, Charco Azul, La Palma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Platter_of_grilled_seafood,_Charco_Azul,_La_Palma.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Gerda Arendt"
+ },
+ "food-bakery": {
+  "file": "img/kinds/food-bakery.jpg",
+  "title": "Bakery products on the counter of Jacob's Bakery + Cafe 2024-04-15.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bakery_products_on_the_counter_of_Jacob%27s_Bakery_%2B_Cafe_2024-04-15.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Andy Li"
+ },
+ "food-dessert": {
+  "file": "img/kinds/food-dessert.jpg",
+  "title": "Café liégeois.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_li%C3%A9geois.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Arnaud 25"
+ },
+ "food-breakfast": {
+  "file": "img/kinds/food-breakfast.jpg",
+  "title": "Liat Portal for Foodie Disorder - Israeli breakfast plate with fried egg and avocado.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Israeli_breakfast_plate_with_fried_egg_and_avocado.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "HaJunkiyada"
+ },
+ "food-restaurant": {
+  "file": "img/kinds/food-restaurant.jpg",
+  "title": "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Basile Morin"
+ },
+ "food-mexican": {
+  "file": "img/kinds/food-mexican.jpg",
+  "title": "001 Tacos de carnitas, carne asada y al pastor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Larry Miller"
+ },
+ "food-juice": {
+  "file": "img/kinds/food-juice.jpg",
+  "title": "Fresh fruit for squeezing natural juices 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fresh_fruit_for_squeezing_natural_juices_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Miomir Magdevski"
+ },
+ "food-chicken": {
+  "file": "img/kinds/food-chicken.jpg",
+  "title": "Fried Chicken (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Brian Chan tigerrulezzz"
  }
 }

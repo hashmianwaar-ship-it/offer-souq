@@ -57,22 +57,27 @@ function parseDate(s) {
   if (m) return `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
   return '';
 }
-const NUM = String.raw`(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?`;
+const NUM = String.raw`(\d{1,3}(?:[,   ]\d{3})+|\d+)(?:\.(\d{1,2}))?`;
 const CUR = String.raw`(?:AED|Dhs?\.?|د\.إ|dirhams?)`;
-const toN = (a, b) => Number(a.replace(/,/g, '') + (b ? '.' + b : ''));
+const toN = (a, b) => Number(a.replace(/[,\u00a0\u202f ]/g, '') + (b ? '.' + b : ''));
 function prices(html) {
   // crossed-out price first, then the price shown
   const was = []; for (const m of html.matchAll(/<(del|s|strike)\b[^>]*>([\s\S]{0,200}?)<\/\1>/gi)) { const t = clean(m[2]); const p = new RegExp(NUM).exec(t); if (p && /\d/.test(t)) was.push(toN(p[1], p[2])); }
   const body = clean(html.replace(/<(script|style|noscript|header|footer|nav)\b[\s\S]*?<\/\1>/gi, ' '));
   const found = [];
   for (const m of body.matchAll(new RegExp(`${CUR}\\s*${NUM}|${NUM}\\s*${CUR}`, 'gi'))) {
-    const n = m[1] ? toN(m[1], m[2]) : toN(m[3], m[4]); if (n >= 10 && n < 200000) found.push({ n, at: m.index });
+    const n = m[1] ? toN(m[1], m[2]) : toN(m[3], m[4]);
+    if (/payments? of|instal+ments?|split|x\s*4|per (week|day)|\bpts\b|points|cashback of|up to|minimum|min\.? spend|worth\s*$/i.test(body.slice(Math.max(0, m.index - 40), m.index))) continue;
+    if (n >= 10 && n < 200000) found.push({ n, at: m.index });
   }
   return { was: was.filter((n) => n >= 10), found, body };
 }
 function readOffer(html, url, src) {
   let title = meta(html, 'og:title') || clean((/<h1\b[^>]*>([\s\S]*?)<\/h1>/i.exec(html) || [])[1]) || clean((/<title>([\s\S]*?)<\/title>/i.exec(html) || [])[1]);
-  title = title.replace(/\s*[|–-]\s*[^|–-]{2,60}$/, '').replace(/\s+in (Dubai|Abu Dhabi|UAE)(,? [A-Za-z ]+)?$/i, '').trim();
+  title = ent(ent(title).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16))));
+  title = title.replace(/\s*\|.*$/, '').replace(new RegExp('\\s*[–—-]\\s*[^–—-]*(' + src.name.split(/\W+/).filter((w) => w.length > 3).join('|') + '|hospital|clinic|special offer|special prices?)[^–—-]*$', 'i'), '')
+    .replace(/^book\s+/i, '').replace(/,?\s*(near me|price|cost)\b.*$/i, '').replace(/\s+(in|at) (Dubai|Abu Dhabi|Sharjah|UAE|Emirates [A-Za-z ]+|Innovation [A-Za-z .]+)\b.*$/i, '').replace(/\s+(Dubai|Package at .*)$/i, '').trim();
+  if (src.titleFmt) title = src.titleFmt.replace('{t}', title);
   const { was, found, body } = prices(html);
   let now = null, before = null;
   const h1at = body.indexOf(title.slice(0, 20));
@@ -80,7 +85,7 @@ function readOffer(html, url, src) {
   const cand = (after.length ? after : found).slice(0, 6).map((f) => f.n);
   if (cand.length) { now = cand[0]; const w = was.find((x) => x > now) || (cand[1] && cand[1] > now && cand[1] < now * 4 && /was|original|regular|instead|save/i.test(body) ? cand[1] : null); before = w || null; }
   if (before && was.length && cand.includes(was[0]) && cand.length > 1) { const lower = cand.filter((n) => n < was[0]); if (lower.length) now = lower[0]; }
-  const pct = (/(\d{1,2})\s?%\s*(?:off|discount)/i.exec(title + ' ' + body.slice(0, 4000)) || [])[1] || '';
+  const pct = (/(\d{1,2})\s?%\s*(?:off|discount)/i.exec(title + ' ' + (h1at >= 0 ? body.slice(h1at, h1at + 600) : '')) || [])[1] || '';
   const vm = /(?:valid|available|offer ends?|ends|until|till|through)\s+(?:until|till|up to|through|on|from [^.]{0,40}? to)?\s*([^.;|]{4,40})/i.exec(body);
   let end = vm ? parseDate(vm[1]) : '';
   if (end && end < T) end = 'EXPIRED';

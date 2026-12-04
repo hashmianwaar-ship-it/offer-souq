@@ -1,59 +1,440 @@
 [
- {"id": "emh", "name": "Emirates Hospitals", "kind": "clinic", "emirates": ["Dubai", "Abu Dhabi", "Ras Al Khaimah"], "home": "https://emirateshospitals.ae",
-  "list": ["https://emirateshospitals.ae/cost-packages/"], "link": "^/cost-packages/[a-z0-9-]+/?$", "max": 60, "maxPrice": 6000,
+ {
+  "id": "emh",
+  "name": "Emirates Hospitals",
+  "kind": "clinic",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "home": "https://emirateshospitals.ae",
+  "list": [
+   "https://emirateshospitals.ae/cost-packages/"
+  ],
+  "link": "^/cost-packages/[a-z0-9-]+/?$",
+  "max": 60,
+  "maxPrice": 6000,
   "skip": "delivery|angioplasty|angiogram|bariatric|implant-surgery|breast-implant|breast-reduction|gynecomastia|rhinoplasty|knee-replacement|jaw-surgery|retinal|cataract|antenatal|premature",
-  "kinds": [["dental|teeth|tooth|smile|halitosis", "clinic"], ["botox|filler|profhilo|skin|peel|derma|bleach", "aesthetic"], ["lasik|prk|eye-screening", "optical"]]},
- {"id": "polyclinic", "name": "Polyclinic.ae", "kind": "clinic", "emirates": ["Dubai"], "home": "https://polyclinic.ae",
-  "list": ["https://polyclinic.ae/promo/"], "link": "^/promo/[a-z]+/[a-z0-9-]+/?$", "max": 30,
-  "kinds": [["cosmetology|facial", "aesthetic"]]},
- {"id": "aster", "name": "Aster Clinics", "kind": "clinic", "emirates": ["Dubai", "Sharjah", "Abu Dhabi", "Ajman"], "home": "https://www.myaster.com",
-  "list": ["https://www.myaster.com/en/health-hub/packages"], "link": "^/en/health-hub/packages/p/", "max": 45, "maxPrice": 3500,
-  "kinds": [["iv-drip|skin-glow|prp", "aesthetic"]]},
- {"id": "kaya", "name": "Kaya Skin Clinic", "kind": "aesthetic", "emirates": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah"], "home": "https://www.kayaskinclinic.com",
-  "list": ["https://www.kayaskinclinic.com/uae/en/offers", "https://www.kayaskinclinic.com/uae/en/offers/"], "link": "/offers?/[a-z0-9-]+/?$", "max": 20},
- {"id": "dynamic", "name": "Dynamic Clinic", "kind": "aesthetic", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://www.dynamiclinic.com/en-ae/",
-  "list": ["https://www.dynamiclinic.com/en-ae/offers/", "https://www.dynamiclinic.com/en-ae/deals/"], "link": "/(offers|deals)/[a-z0-9-]+/?$", "max": 20,
-  "kinds": [["dental|teeth|tooth|smile|veneer|braces", "clinic"]]},
- {"id": "medcare", "name": "Medcare", "kind": "clinic", "emirates": ["Dubai", "Sharjah"], "home": "https://www.medcare.ae",
-  "list": ["https://www.medcare.ae/en/offers.html", "https://www.medcare.ae/en/packages.html"], "link": "/en/(offers|packages)/[a-z0-9-]+(\\.html)?$", "max": 25},
- {"id": "nmc", "name": "NMC Healthcare", "kind": "clinic", "emirates": ["Abu Dhabi", "Dubai", "Sharjah"], "home": "https://nmc.ae",
-  "list": ["https://nmc.ae/en/offers", "https://nmc.ae/en/health-packages"], "link": "/en/(offers|health-packages)/[a-z0-9-]+$", "max": 25},
- {"id": "thumbay", "name": "Thumbay Clinic", "kind": "clinic", "emirates": ["Ajman", "Sharjah", "Dubai"], "home": "https://thumbay.com",
-  "list": ["https://thumbay.com/offers", "https://thumbayhospital.com/offers"], "link": "/offers?/[a-z0-9-]+/?$", "max": 25},
- {"id": "drsnicolas", "name": "Drs Nicolas & Asp", "kind": "clinic", "emirates": ["Dubai", "Abu Dhabi"], "home": "https://www.nicolasandasp.com",
-  "list": ["https://www.nicolasandasp.com/offers/", "https://www.nicolasandasp.com/promotions/"], "link": "/(offers|promotions)/[a-z0-9-]+/?$", "max": 20},
- {"id": "modernvet", "name": "Modern Vet", "kind": "vet", "emirates": ["Dubai"], "home": "https://modernvet.com",
-  "list": ["https://modernvet.com/packages/"], "link": "^/packages/[a-z0-9-]+/?$", "max": 20},
- {"id": "bvh", "name": "British Veterinary Hospital", "kind": "vet", "emirates": ["Dubai", "Abu Dhabi"], "home": "https://www.britishvet.com",
-  "list": ["https://www.britishvet.com/offers/", "https://www.britishvet.com/packages/"], "link": "/(offers|packages)/[a-z0-9-]+/?$", "max": 15},
- {"id": "tipsandtoes", "name": "Tips & Toes", "kind": "salon", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://www.tipsandtoes.com",
-  "list": ["https://www.tipsandtoes.com/offers", "https://www.tipsandtoes.com/promotions"], "link": "/(offers|promotions|packages)/[a-z0-9-]+/?$", "max": 20},
- {"id": "nstyle", "name": "NStyle Beauty Lounge", "kind": "salon", "emirates": ["Dubai", "Abu Dhabi"], "home": "https://www.nstyleinternational.com",
-  "list": ["https://www.nstyleinternational.com/offers", "https://www.nstyleinternational.com/promotions"], "link": "/(offers|promotions|packages)/[a-z0-9-]+/?$", "max": 15},
- {"id": "1847", "name": "1847 The Grooming Company", "kind": "salon", "emirates": ["Dubai", "Abu Dhabi"], "home": "https://www.1847.ae",
-  "list": ["https://www.1847.ae/offers", "https://www.1847.ae/packages"], "link": "/(offers|packages)/[a-z0-9-]+/?$", "max": 15},
- {"id": "pitstop", "name": "PitStopArabia", "kind": "carwash", "emirates": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman"], "home": "https://www.pitstoparabia.com",
-  "list": ["https://www.pitstoparabia.com/en/offers"], "link": "^/en/offers/[a-z0-9-]+/?$", "max": 25},
- {"id": "autopro", "name": "AutoPro", "kind": "carwash", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://www.autopro.ae",
-  "list": ["https://www.autopro.ae/offers", "https://autopro.ae/offers/"], "link": "/offers/[a-z0-9-]+/?$", "max": 20},
- {"id": "afac", "name": "Al-Futtaim Auto Centers", "kind": "carwash", "emirates": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah"], "home": "https://www.autocentres.ae",
-  "list": ["https://www.autocentres.ae/offers", "https://www.autocentres.ae/en/offers"], "link": "/offers/[a-z0-9-]+/?$", "max": 20},
- {"id": "maxgarage", "name": "Max Garage", "kind": "carwash", "emirates": ["Dubai"], "home": "https://www.maxgarage.com",
-  "list": ["https://www.maxgarage.com/offers/", "https://maxgarage.com/offers"], "link": "/offers/[a-z0-9-]+/?$", "max": 15},
- {"id": "adnoc", "name": "ADNOC Distribution", "kind": "carwash", "emirates": ["Abu Dhabi", "Dubai", "Sharjah", "Ajman", "Umm Al Quwain", "Ras Al Khaimah", "Fujairah"], "home": "https://www.adnocdistribution.ae",
-  "list": ["https://www.adnocdistribution.ae/en/offers", "https://www.adnocdistribution.ae/en/promotions"], "link": "/en/(offers|promotions)/[a-z0-9-]+/?$", "max": 15},
- {"id": "laundrybox", "name": "Laundry Box", "kind": "laundry", "emirates": ["Dubai"], "home": "https://laundrybox.com",
-  "list": ["https://laundrybox.com/offers", "https://laundrybox.com/promotions"], "link": "/(offers|promotions)/[a-z0-9-]+/?$", "max": 10},
- {"id": "champion", "name": "Champion Cleaners", "kind": "laundry", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://www.championcleaners.com",
-  "list": ["https://www.championcleaners.com/offers", "https://www.championcleaners.com/promotions"], "link": "/(offers|promotions)/[a-z0-9-]+/?$", "max": 10},
- {"id": "gymnation", "name": "GymNation", "kind": "gym", "emirates": ["Dubai", "Abu Dhabi", "Sharjah", "Al Ain"], "home": "https://www.gymnation.com",
-  "list": ["https://www.gymnation.com/offers", "https://www.gymnation.com/memberships"], "link": "/(offers|memberships)/[a-z0-9-]+/?$", "max": 10},
- {"id": "fitnessfirst", "name": "Fitness First", "kind": "gym", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://www.fitnessfirstme.com",
-  "list": ["https://www.fitnessfirstme.com/uae/offers", "https://www.fitnessfirstme.com/en-ae/offers"], "link": "/offers/[a-z0-9-]+/?$", "max": 10},
- {"id": "novo", "name": "Novo Cinemas", "kind": "fun", "emirates": ["Dubai", "Abu Dhabi", "Sharjah"], "home": "https://uae.novocinemas.com",
-  "list": ["https://uae.novocinemas.com/offers", "https://uae.novocinemas.com/en/offers"], "link": "/offers/[a-z0-9-]+/?$", "max": 15},
- {"id": "reel", "name": "Reel Cinemas", "kind": "fun", "emirates": ["Dubai"], "home": "https://www.reelcinemas.com",
-  "list": ["https://www.reelcinemas.com/en-ae/offers", "https://www.reelcinemas.com/en-ae/offers/"], "link": "/offers/[a-z0-9-]+/?$", "max": 15},
- {"id": "vox", "name": "VOX Cinemas", "kind": "fun", "emirates": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah"], "home": "https://uae.voxcinemas.com",
-  "list": ["https://uae.voxcinemas.com/offers"], "link": "^/(offers|promotions)/[a-z0-9-]+/?$", "max": 15}
+  "kinds": [
+   [
+    "dental|teeth|tooth|smile|halitosis",
+    "clinic"
+   ],
+   [
+    "botox|filler|profhilo|skin|peel|derma|bleach",
+    "aesthetic"
+   ],
+   [
+    "lasik|prk|eye-screening",
+    "optical"
+   ]
+  ]
+ },
+ {
+  "id": "polyclinic",
+  "name": "Polyclinic.ae",
+  "kind": "clinic",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://polyclinic.ae",
+  "list": [
+   "https://polyclinic.ae/promo/"
+  ],
+  "link": "^/promo/[a-z]+/[a-z0-9-]+/?$",
+  "max": 30,
+  "kinds": [
+   [
+    "cosmetology|facial",
+    "aesthetic"
+   ]
+  ]
+ },
+ {
+  "id": "aster",
+  "name": "Aster Clinics",
+  "kind": "clinic",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ajman"
+  ],
+  "home": "https://www.myaster.com",
+  "list": [
+   "https://www.myaster.com/en/health-hub/packages"
+  ],
+  "link": "^/en/health-hub/packages/p/",
+  "max": 45,
+  "maxPrice": 3500,
+  "kinds": [
+   [
+    "iv-drip|skin-glow|prp",
+    "aesthetic"
+   ]
+  ]
+ },
+ {
+  "id": "kaya",
+  "name": "Kaya Skin Clinic",
+  "kind": "aesthetic",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.kayaskinclinic.com",
+  "list": [
+   "https://www.kayaskinclinic.com/uae/en/offers",
+   "https://www.kayaskinclinic.com/uae/en/offers/"
+  ],
+  "link": "/offers?/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "dynamic",
+  "name": "Dynamic Clinic",
+  "kind": "aesthetic",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://www.dynamiclinic.com/en-ae/",
+  "list": [
+   "https://www.dynamiclinic.com/en-ae/offers/",
+   "https://www.dynamiclinic.com/en-ae/deals/"
+  ],
+  "link": "/(offers|deals)/[a-z0-9-]+/?$",
+  "max": 20,
+  "kinds": [
+   [
+    "dental|teeth|tooth|smile|veneer|braces",
+    "clinic"
+   ]
+  ]
+ },
+ {
+  "id": "medcare",
+  "name": "Medcare",
+  "kind": "clinic",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "home": "https://www.medcare.ae",
+  "list": [
+   "https://www.medcare.ae/en/offers.html",
+   "https://www.medcare.ae/en/packages.html"
+  ],
+  "link": "/en/(offers|packages)/[a-z0-9-]+(\\.html)?$",
+  "max": 25
+ },
+ {
+  "id": "nmc",
+  "name": "NMC Healthcare",
+  "kind": "clinic",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "home": "https://nmc.ae",
+  "list": [
+   "https://nmc.ae/en/offers",
+   "https://nmc.ae/en/health-packages"
+  ],
+  "link": "/en/(offers|health-packages)/[a-z0-9-]+$",
+  "max": 25
+ },
+ {
+  "id": "thumbay",
+  "name": "Thumbay Clinic",
+  "kind": "clinic",
+  "emirates": [
+   "Ajman",
+   "Sharjah",
+   "Dubai"
+  ],
+  "home": "https://thumbay.com",
+  "list": [
+   "https://thumbay.com/offers",
+   "https://thumbayhospital.com/offers"
+  ],
+  "link": "/offers?/[a-z0-9-]+/?$",
+  "max": 25
+ },
+ {
+  "id": "drsnicolas",
+  "name": "Drs Nicolas & Asp",
+  "kind": "clinic",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://www.nicolasandasp.com",
+  "list": [
+   "https://www.nicolasandasp.com/offers/",
+   "https://www.nicolasandasp.com/promotions/"
+  ],
+  "link": "/(offers|promotions)/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "bvh",
+  "name": "British Veterinary Hospital",
+  "kind": "vet",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://www.britishvet.com",
+  "list": [
+   "https://www.britishvet.com/offers/",
+   "https://www.britishvet.com/packages/"
+  ],
+  "link": "/(offers|packages)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "tipsandtoes",
+  "name": "Tips & Toes",
+  "kind": "salon",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://www.tipsandtoes.com",
+  "list": [
+   "https://www.tipsandtoes.com/offers",
+   "https://www.tipsandtoes.com/promotions"
+  ],
+  "link": "/(offers|promotions|packages)/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "nstyle",
+  "name": "NStyle Beauty Lounge",
+  "kind": "salon",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://www.nstyleinternational.com",
+  "list": [
+   "https://www.nstyleinternational.com/offers",
+   "https://www.nstyleinternational.com/promotions"
+  ],
+  "link": "/(offers|promotions|packages)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "1847",
+  "name": "1847 The Grooming Company",
+  "kind": "salon",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "home": "https://www.1847.ae",
+  "list": [
+   "https://www.1847.ae/offers",
+   "https://www.1847.ae/packages"
+  ],
+  "link": "/(offers|packages)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "autopro",
+  "name": "AutoPro",
+  "kind": "carwash",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://www.autopro.ae",
+  "list": [
+   "https://www.autopro.ae/offers",
+   "https://autopro.ae/offers/"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "afac",
+  "name": "Al-Futtaim Auto Centers",
+  "kind": "carwash",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "home": "https://www.autocentres.ae",
+  "list": [
+   "https://www.autocentres.ae/offers",
+   "https://www.autocentres.ae/en/offers"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "maxgarage",
+  "name": "Max Garage",
+  "kind": "carwash",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.maxgarage.com",
+  "list": [
+   "https://www.maxgarage.com/offers/",
+   "https://maxgarage.com/offers"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "adnoc",
+  "name": "ADNOC Distribution",
+  "kind": "carwash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.adnocdistribution.ae",
+  "list": [
+   "https://www.adnocdistribution.ae/en/offers",
+   "https://www.adnocdistribution.ae/en/promotions"
+  ],
+  "link": "/en/(offers|promotions)/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "laundrybox",
+  "name": "Laundry Box",
+  "kind": "laundry",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://laundrybox.com",
+  "list": [
+   "https://laundrybox.com/offers",
+   "https://laundrybox.com/promotions"
+  ],
+  "link": "/(offers|promotions)/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "champion",
+  "name": "Champion Cleaners",
+  "kind": "laundry",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://www.championcleaners.com",
+  "list": [
+   "https://www.championcleaners.com/offers",
+   "https://www.championcleaners.com/promotions"
+  ],
+  "link": "/(offers|promotions)/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "gymnation",
+  "name": "GymNation",
+  "kind": "gym",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Al Ain"
+  ],
+  "home": "https://www.gymnation.com",
+  "list": [
+   "https://www.gymnation.com/offers",
+   "https://www.gymnation.com/memberships"
+  ],
+  "link": "/(offers|memberships)/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "fitnessfirst",
+  "name": "Fitness First",
+  "kind": "gym",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://www.fitnessfirstme.com",
+  "list": [
+   "https://www.fitnessfirstme.com/uae/offers",
+   "https://www.fitnessfirstme.com/en-ae/offers"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 10
+ },
+ {
+  "id": "novo",
+  "name": "Novo Cinemas",
+  "kind": "fun",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://uae.novocinemas.com",
+  "list": [
+   "https://uae.novocinemas.com/offers",
+   "https://uae.novocinemas.com/en/offers"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "reel",
+  "name": "Reel Cinemas",
+  "kind": "fun",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://www.reelcinemas.com",
+  "list": [
+   "https://www.reelcinemas.com/en-ae/offers",
+   "https://www.reelcinemas.com/en-ae/offers/"
+  ],
+  "link": "/offers/[a-z0-9-]+/?$",
+  "max": 15
+ },
+ {
+  "id": "puregym",
+  "name": "PureGym",
+  "kind": "gym",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "home": "https://uae.puregymarabia.com",
+  "list": [
+   "https://uae.puregymarabia.com/gyms/"
+  ],
+  "link": "^/gyms/[a-z0-9-]+/?$",
+  "max": 25,
+  "titleFmt": "PureGym {t}: membership"
+ }
 ]
