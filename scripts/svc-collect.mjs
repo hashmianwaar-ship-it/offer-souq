@@ -44,7 +44,7 @@ async function get(u, useApify, render) {
       if (r.ok) { const h = await r.text(); if (h.length > 2000) return { html: h, final: u, via: 'apify-render' }; }
     } catch {}
   }
-  try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); if (r.ok) { const h = await r.text(); if (h.length > 2000 && !/cf-chl|captcha|Just a moment/i.test(h.slice(0, 5000))) return { html: h, final: r.url }; } } catch {}
+  try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); if (r.ok) { const h = await r.text(); if ((h.length > 2000 || /^\s*<\?xml|<urlset|<sitemapindex/i.test(h)) && !/cf-chl|captcha|Just a moment/i.test(h.slice(0, 5000))) return { html: h, final: r.url }; } } catch {}
   if (!TOKEN || useApify === false) return { html: '', why: 'blocked' };
   try {
     const q = new URLSearchParams({ url: u, formats: 'html', unwrap: 'true' });

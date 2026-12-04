@@ -496,8 +496,7 @@
    "https://www.flydubai.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "etihad",
@@ -523,8 +522,7 @@
    "https://www.etihad.com/sitemap.xml"
   ],
   "sitemapHint": "en-ae|deal|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "airarabia",
@@ -549,8 +547,7 @@
   "sitemap": [
    "https://www.airarabia.com/sitemap.xml"
   ],
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "emirates-holidays",
@@ -576,9 +573,7 @@
    "https://www.emiratesholidays.com/sitemap.xml"
   ],
   "sitemapHint": "ae_en|offer",
-  "datedPages": true,
-  "render": true,
-  "renderPages": true
+  "datedPages": true
  },
  {
   "id": "dnata-travel",
@@ -605,9 +600,7 @@
    "https://www.dnatatravel.com/sitemap.xml"
   ],
   "sitemapHint": "offer|holiday|deal",
-  "datedPages": true,
-  "render": true,
-  "renderPages": true
+  "datedPages": true
  },
  {
   "id": "arabian-adventures",
@@ -622,8 +615,7 @@
    "https://arabian-adventures.com/special-offers"
   ],
   "link": "^/(special-offers|offers)/[a-z0-9-]+/?$",
-  "max": 10,
-  "render": true
+  "max": 10
  },
  {
   "id": "musafir",
@@ -649,9 +641,7 @@
    "https://www.musafir.com/sitemap.xml"
   ],
   "sitemapHint": "offer|deal",
-  "datedPages": true,
-  "render": true,
-  "renderPages": true
+  "datedPages": true
  },
  {
   "id": "rotana",
@@ -701,8 +691,7 @@
    "https://www.jumeirah.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "atlantis",
@@ -721,8 +710,7 @@
    "https://www.atlantis.com/sitemap.xml"
   ],
   "sitemapHint": "dubai|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "ja-resorts",
@@ -740,8 +728,7 @@
   "sitemap": [
    "https://www.jaresortshotels.com/sitemap.xml"
   ],
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "yas",
@@ -763,8 +750,7 @@
    "https://www.ferrariworldabudhabi.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "dpr",
@@ -783,8 +769,7 @@
    "https://www.dubaiparksandresorts.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "img",
@@ -804,8 +789,7 @@
    "https://www.imgworlds.com/sitemap.xml",
    "https://www.imgworlds.com/sitemap_index.xml"
   ],
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  },
  {
   "id": "globalvillage",
@@ -823,7 +807,6 @@
   "sitemap": [
    "https://www.globalvillage.ae/sitemap.xml"
   ],
-  "datedPages": true,
-  "render": true
+  "datedPages": true
  }
 ]
