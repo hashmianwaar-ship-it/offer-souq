@@ -55,6 +55,10 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
 for f in out['flyers'].values(): f['count'] = sum(1 for o in out['offers'].values() if out['flyers'].get(o['flyerId']) is f)
 # ---- service providers' own offers (no card needed): scripts/svc-offers-*.tsv ----
 # Columns: source|provider|kind|emirates|expires|title|now|was|pct|note|url|img|home
+def short(note):  # first plain sentence of the page summary, without search-engine filler
+    parts = [x.strip() for x in re.split(r'(?<=[.!])\s+', note) if x.strip() and not re.search(r'near me|best .* in dubai|book (now|online)|call us', x, re.I)]
+    t = parts[0] if parts else ''
+    return t if len(t) <= 140 else t[:137].rsplit(' ', 1)[0] + '…'
 SCAT = {'optical': 'eye', 'fun': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
 soon = (datetime.date.today() + datetime.timedelta(days=14)).isoformat()
 nsvc = 0
@@ -76,9 +80,9 @@ for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):
         fid = 'svc-' + src
         out['flyers'].setdefault(fid, {'storeId': sid, 'storeName': prov, 'title': f'{prov} offers', 'sourceUrl': home, 'status': 'published', 'start': today, 'end': '2027-12-31', 'emirates': ems, 'pages': [], 'count': 0})
         oid = f'svc-{src}-{slug(title)}'
-        promo = (f"Save AED {w - n:,.0f}".replace('.0', '') if w else f"{pct}% off" if pct else 'Package price')
+        promo = (f"Save AED {w - n:,.0f}" if w else f"{pct}% off" if pct else 'Package price' if n is not None else 'Special offer')
         o = {'flyerId': fid, 'storeId': sid, 'title': title[0].upper() + title[1:], 'cat': SCAT.get(kind, kind), 'was': w, 'now': n,
-             'promo': promo, 'unit': note[:200], 'start': today, 'end': end or soon, 'emirates': ems, 'url': url, 'auto': True, 'svc': kind}
+             'promo': promo, 'unit': short(note), 'start': today, 'end': end or soon, 'emirates': ems, 'url': url, 'auto': True, 'svc': kind}
         if img: o['img'] = img
         out['offers'][oid] = o; nsvc += 1; out['flyers'][fid]['count'] += 1
 json.dump(out, open('card-offers.json', 'w'), ensure_ascii=False, indent=0)

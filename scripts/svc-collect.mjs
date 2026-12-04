@@ -96,6 +96,8 @@ function readOffer(html, url, src) {
   if (/logo|favicon|placeholder|default|cropped-images|icon/i.test(img)) img = '';
   const note = (meta(html, 'og:description') || meta(html, 'description')).replace(/\s+/g, ' ').slice(0, 220);
   let kind = src.kind; for (const [re, k] of src.kinds || []) if (new RegExp(re, 'i').test(title + ' ' + url)) { kind = k; break; }
+  if (src.noPrice || new RegExp('save (up to )?' + CUR + '\\s*' + NUM, 'i').test(title)) { now = null; before = null; }
+  const tp = (/(\d{1,2})\s?%\s*off/i.exec(title) || [])[1]; if (tp) return { title, now, was: before, pct: tp, end, img, note, kind };
   return { title, now, was: before, pct, end, img, note, kind };
 }
 const old = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8').split('\n').filter((l) => l && !l.startsWith('#')) : [];
@@ -116,7 +118,7 @@ for (const s of SRC) {
     if (s.skip && new RegExp(s.skip, 'i').test(u)) continue;
     const { html } = await get(u, s.apify); if (!html) continue;
     const o = readOffer(html, u, s);
-    if (!o.title || (o.now == null && !o.pct) || o.end === 'EXPIRED') continue;
+    if (!o.title || (o.now == null && !o.pct && !s.noPrice) || o.end === 'EXPIRED') continue;
     if (s.maxPrice && o.now > s.maxPrice) continue;
     const row = [s.id, s.name, o.kind, s.emirates.join(','), o.end, o.title, o.now ?? '', o.was ?? '', o.pct, o.note, u, o.img, s.home].map((x) => String(x).replace(/[|\n\r\t]/g, ' ').trim());
     out.push(row.join('|'));

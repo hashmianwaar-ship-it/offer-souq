@@ -1449,7 +1449,15 @@ function photoOf(o, st) {
   const k = window.photoKey ? window.photoKey(o) : '', c = k && (window.KIND_PHOTOS || {})[k];
   return c ? { src: 'img/kinds/' + k + '.jpg', kind: 'gen', key: k, c } : null;
 }
-const photo = (o, st) => { const p = photoOf(o, st); return p ? `<img class="pimg ${p.kind}" alt="" src="${esc(p.src)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''; };
+// If the provider's own photo fails to load, fall back to the freely licensed photo of that kind of item or place.
+const photo = (o, st) => {
+  const p = photoOf(o, st); if (!p) return '';
+  const k = p.kind !== 'gen' && window.photoKey ? window.photoKey(o) : '', fb = k && (window.KIND_PHOTOS || {})[k] ? 'img/kinds/' + k + '.jpg' : '';
+  const err = fb ? `if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb='';this.className='pimg gen'}else this.remove()` : 'this.remove()';
+  return `<img class="pimg ${p.kind}" alt="" src="${esc(p.src)}"${fb ? ` data-fb="${esc(fb)}"` : ''} loading="lazy" referrerpolicy="no-referrer" onerror="${err}">`;
+};
+// Mix providers so one business doesn't fill the first rows.
+function interleave(list) { const by = new Map(); for (const o of list) { if (!by.has(o.storeId)) by.set(o.storeId, []); by.get(o.storeId).push(o); } const qs = [...by.values()], out = []; while (qs.some((q) => q.length)) for (const q of qs) if (q.length) out.push(q.shift()); return out; }
 function photoCredit(o, st) {
   const p = photoOf(o, st); if (!p) return '';
   if (p.kind === 'store') return `<p class="note pcred">${esc(t('photo_store', { s: st?.name || '' }))}${safeUrl(o.url) ? ` <a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener nofollow">${esc(t('view_product'))} ↗</a>` : ''}</p>`;
@@ -1479,7 +1487,7 @@ function svcCta() {
     : `<section class="panel svccta"><b>${esc(t('svc_cta_t'))}</b><p class="note">${esc(t('svc_cta'))}</p><a class="btn pri small" href="#partner">${esc(t('svc_cta_btn'))}</a></section>`;
 }
 function vServices() {
-  const so = liveServiceOffers(), cnt = (k) => so.filter((o) => svcKind(o) === k).length;
+  const so = interleave(liveServiceOffers()), cnt = (k) => so.filter((o) => svcKind(o) === k).length;
   const tiles = SVC.map(([k, ic, col]) => `<a class="svct" href="#svc-${k}" style="--k:${col}"><i aria-hidden="true">${ic}</i><b>${esc(svcName(k))}</b><span class="note">${cnt(k) ? esc(t('n_offers', { n: cnt(k) })) : esc(t('svc_soon'))}</span></a>`).join('');
   const near = (S.loc || S.pf.em) ? svcList('', 12) : [];
   return `<div class="pagehead"><h1>${esc(t('services'))}</h1><p class="sub">${esc(t('svc_sub'))}</p></div>
@@ -1490,7 +1498,7 @@ function vServices() {
 }
 function vSvc() {
   const k = S.route.id; if (!SVC_KEYS.includes(k)) return notFound();
-  const so = liveServiceOffers().filter((o) => svcKind(o) === k);
+  const so = interleave(liveServiceOffers().filter((o) => svcKind(o) === k));
   const list = (S.loc || S.pf.em) ? svcList(k, 80) : [];
   const ready = svcEms().every((em) => SVCDIR[SVC_ISO[em]] && !SVCDIR[SVC_ISO[em]].loading);
   return `<div class="pagehead"><div class="crumbs"><a href="#services">${esc(t('services'))}</a></div><h1>${(SVC.find((x) => x[0] === k) || [])[1]} ${esc(svcName(k))}</h1></div>
@@ -1542,7 +1550,7 @@ function card(o) {
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${mark(st)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
-  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.card ? `<span class="onl loc">${bankLogo(o)}${esc(t('card_where', { b: o.card, e: (o.emirates || []).length >= 7 ? t('all_uae') : (o.emirates || []).join(', ') }))}</span>` : (() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
+  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.card ? `<span class="onl loc">${bankLogo(o)}${esc(t('card_where', { b: o.card, e: (o.emirates || []).length >= 7 ? t('all_uae') : (o.emirates || []).join(', ') }))}</span>` : (() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.svc ? `<span class="onl loc">${esc((o.emirates || []).length >= 7 ? t('all_uae') : (o.emirates || []).join(', '))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
 function grid(list, empty) {
@@ -1660,6 +1668,7 @@ function vHome() {
     ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
     ${rowSection(t('near_expiry'), lo.filter(isExpiry).sort((a, b) => promoPct(b) - promoPct(a)), 'expiry')}
+    ${rowSection(t('svc_offers'), interleave(liveServiceOffers().filter((o) => !S.pf.em || (o.emirates || []).includes(S.pf.em)).sort((a, b) => promoPct(b) - promoPct(a))), 'services')}
     ${rowSection(t('card_offers'), liveCardOffers().filter((o) => !S.pf.em || (o.emirates || []).includes(S.pf.em)).sort((a, b) => promoPct(b) - promoPct(a)), 'cards')}
     ${rowSection(t('ending_soon'), ending, '')}
   </div></div>`;
