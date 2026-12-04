@@ -1,4 +1,44 @@
 {
+ "ace-hardware": {
+  "file": "logos/ace-hardware.png",
+  "from": "https://dam.alfuttaim.com/dx/api/dam/v1/collections/cf4c65b3-543d-4f7a-92ce-7bc562d93d8e/items/341e2957-94c3-4239-bca4-9f4a6152354f/renditions/fd7f665d-ce4f-4505-b18b-600191c2f721?binary=true"
+ },
+ "aster-pharmacy": {
+  "file": "logos/aster-pharmacy.svg",
+  "from": "https://www.asterpharmacy.ae/fileadmin/user_upload/myaster_green_logo.svg"
+ },
+ "baqer-mohebi": {
+  "file": "logos/baqer-mohebi.png",
+  "from": "https://mohebi.com/wp-content/uploads/2016/04/logo_85_video.png"
+ },
+ "boots": {
+  "file": "logos/boots.png",
+  "from": "https://me.boots.com/permanent-b0b701/assets/images/logos/boots-logo.c600e250.jpeg"
+ },
+ "geant": {
+  "file": "logos/geant.png",
+  "from": "https://geantuae.com/wp-content/uploads/topBar-3logos-geant-min.png"
+ },
+ "home-centre": {
+  "file": "logos/home-centre.svg",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_static-pages_brand_exp_images_HomeCentre_logo_variant2?fmt=auto"
+ },
+ "mumuso": {
+  "file": "logos/mumuso.png",
+  "from": "https://static.wixstatic.com/media/721b16_39cf979340aa4520971248aad1cee3e2~mv2.png/v1/crop/x_0,y_1,w_1207,h_217/fill/w_300,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mumusologo.png"
+ },
+ "pan-home": {
+  "file": "logos/pan-home.svg",
+  "from": "https://www.panhomestores.com/media/logo/stores/2/panhome.svg"
+ },
+ "shaklan": {
+  "file": "logos/shaklan.png",
+  "from": "https://shaklangroup.com/assets/uploads/2022/09/Shaklan-Logo-png-min.png"
+ },
+ "supercare-pharmacy": {
+  "file": "logos/supercare-pharmacy.png",
+  "from": "https://www.super-care.ae/wp-content/uploads/2021/01/cropped-supercare_logo.png"
+ },
  "baniyas-spike": {
   "file": "logos/baniyas-spike.svg",
   "from": "https://www.baniyasspike.com/icon/logo.svg"
