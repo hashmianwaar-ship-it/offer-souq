@@ -1,27 +1,2 @@
-emh: list ok, links 108, offers 39
-polyclinic: list ok, links 20, offers 20
-aster: list ok, links 56, offers 40
-kaya: list FAILED failed, links 0, offers 0
-dynamic: list ok, links 0, offers 0
-medcare: list ok, links 0, offers 0
-nmc: list ok, links 4, offers 4
-thumbay: list FAILED failed, links 0, offers 0
-drsnicolas: list FAILED failed, links 0, offers 0
-bvh: list ok, links 0, offers 0
-tipsandtoes: list ok, links 0, offers 0
-nstyle: list FAILED failed, links 0, offers 0
-1847: list FAILED failed, links 0, offers 0
-autopro: list ok, links 0, offers 0
-afac: list FAILED failed, links 0, offers 0
-maxgarage: list ok, links 0, offers 0
-adnoc: list FAILED failed, links 0, offers 0
-laundrybox: list FAILED failed, links 0, offers 0
-champion: list FAILED failed, links 0, offers 0
-gymnation: list FAILED failed, links 0, offers 0
-fitnessfirst: list FAILED failed, links 0, offers 0
-novo: list ok, links 0, offers 0
-reel: list ok, links 0, offers 0
-modernvet: list ok, links 0, offers 0
 pitstop: list ok, links 8, offers 6
-vox: list FAILED failed, links 0, offers 0
 total 109
