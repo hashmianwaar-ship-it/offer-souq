@@ -208,5 +208,88 @@
   "emirates": [
    "Dubai"
   ]
+ },
+ {
+  "id": "bigmart-hot",
+  "store": "big-mart",
+  "title": "Hot offers",
+  "page": "https://www.bigmart.ae/",
+  "match": "hotoffers",
+  "take": 1,
+  "maxPages": 12
+ },
+ {
+  "id": "bigmart-corniche",
+  "store": "big-mart",
+  "title": "Corniche, Abu Dhabi",
+  "pdfs": [
+   "https://www.bigmart.ae/promotions/files/Abudhabi/Abudhabicity/BigmartCorniche/Bigmart_Corniche.pdf"
+  ],
+  "page": "https://www.bigmart.ae/promotions.html",
+  "maxPages": 12,
+  "emirates": [
+   "Abu Dhabi"
+  ]
+ },
+ {
+  "id": "bigmart-musaffah",
+  "store": "big-mart",
+  "title": "Musaffah M40, Abu Dhabi",
+  "pdfs": [
+   "https://www.bigmart.ae/promotions/files/Abudhabi/Musaffah/Bigmartm40/bigmartm40.pdf"
+  ],
+  "page": "https://www.bigmart.ae/promotions.html",
+  "maxPages": 12,
+  "emirates": [
+   "Abu Dhabi"
+  ]
+ },
+ {
+  "id": "bigmart-nahda",
+  "store": "big-mart",
+  "title": "Al Nahda, Dubai",
+  "pdfs": [
+   "https://www.bigmart.ae/promotions/files/Dubai/AlNahda/Bigmart/bigmartna.pdf"
+  ],
+  "page": "https://www.bigmart.ae/promotions.html",
+  "maxPages": 12,
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "bigmart-ajman",
+  "store": "big-mart",
+  "title": "Al Nuaimiya, Ajman",
+  "pdfs": [
+   "https://www.bigmart.ae/promotions/files/Ajman/AlNuyaimiya/Bigmart/bigmartnu.pdf"
+  ],
+  "page": "https://www.bigmart.ae/promotions.html",
+  "maxPages": 12,
+  "emirates": [
+   "Ajman"
+  ]
+ },
+ {
+  "id": "bigmart-fujairah",
+  "store": "big-mart",
+  "title": "Al Haiyl, Fujairah",
+  "pdfs": [
+   "https://www.bigmart.ae/promotions/files/Fujairah/AlHaiyl/Bigmart/bigmartah.pdf"
+  ],
+  "page": "https://www.bigmart.ae/promotions.html",
+  "maxPages": 12,
+  "emirates": [
+   "Fujairah"
+  ]
+ },
+ {
+  "id": "aiko-brochure",
+  "store": "aiko-mall-hypermarket",
+  "title": "Current brochure",
+  "page": "https://www.aikohyper.com/",
+  "match": "brochure",
+  "take": 1,
+  "maxPages": 16
  }
 ]
