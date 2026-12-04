@@ -32,6 +32,7 @@ def candidates(html, base):
         h = re.search(r'''href=["']([^"']+)["']''', m.group(0)); sz = re.search(r'''sizes=["'](\d+)''', m.group(0))
         if h: out.append(('icon', urllib.parse.urljoin(base, h.group(1)), int(sz.group(1)) if sz else (180 if 'apple' in m.group(1).lower() else 32)))
     return out
+ONLY = [x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()]
 def main():
     stores = json.load(open('data.json'))['stores']
     extra = json.load(open('scripts/stores-extra.json')) if os.path.exists('scripts/stores-extra.json') else {}
@@ -40,7 +41,8 @@ def main():
     for k, u in pins.get('sites', {}).items(): sites[k] = u
     os.makedirs('logos', exist_ok=True); res = {}; report = []
     for sid, site in sorted(sites.items()):
-        if sid in pins.get('skip', []) or sid in pins.get('keep', []): continue  # 'keep': logo files supplied by hand
+        if sid in pins.get('skip', []) or sid in pins.get('keep', []): continue
+        if ONLY and sid not in ONLY: continue  # 'keep': logo files supplied by hand
         try:
             url = pins.get('logos', {}).get(sid)
             if not url:
