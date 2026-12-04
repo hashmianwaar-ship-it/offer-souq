@@ -207,7 +207,19 @@ function parseEyewa(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa } };
+// Shopify stores: /collections/<handle>/products.json (price and compare-at price per variant)
+function parseShopify(txt, url) {
+  let j; try { j = JSON.parse(String(txt).replace(/^[^{]*/, '')); } catch { return []; }
+  const base = url ? new URL(url).origin : '';
+  const out = [];
+  for (const p of j.products || []) {
+    const v = (p.variants || []).filter((x) => x.available !== false).sort((a, b) => Number(a.price) - Number(b.price))[0] || (p.variants || [])[0]; if (!v) continue;
+    const now = Number(v.price), was = Number(v.compare_at_price) || null; if (!now) continue;
+    out.push({ title: String(p.title).replace(/\s+/g, ' ').trim(), now, was: was && was > now ? was : null, url: base + '/products/' + p.handle, img: (p.images || [])[0]?.src || '' });
+  }
+  return out;
+}
+const PARSERS = { shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
@@ -241,4 +253,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { parseShopify, robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
