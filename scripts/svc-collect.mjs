@@ -12,13 +12,15 @@ const UA = 'Mozilla/5.0 (compatible; OfferSouqBot/0.1; +https://hashmianwaar-shi
 const T = new Date().toISOString().slice(0, 10);
 const COLS = 'source|provider|kind|emirates|expires|title|now|was|pct|note|url|img|home';
 const robots = {};
+// robots.txt path rule: '*' matches anything, a trailing '$' anchors the end
+const robotMatch = (p, path) => new RegExp('^' + p.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$|\$$/, '$')).test(path);
 function parseRobots(txt) {
   const out = []; let on = false, seen = false;
   for (const line of txt.split(/\r?\n/)) {
     const m = /^\s*(user-agent|allow|disallow)\s*:\s*(.*?)\s*(#.*)?$/i.exec(line); if (!m) continue;
     const k = m[1].toLowerCase(), v = m[2];
     if (k === 'user-agent') { if (seen) { on = false; seen = false; } on = on || v === '*' || /offersouq/i.test(v); }
-    else { seen = true; if (on && v) out.push({ p: v.replace(/\*.*$/, ''), allow: k === 'allow' }); }
+    else { seen = true; if (on && v) out.push({ p: v, allow: k === 'allow' }); }
   }
   return out;
 }
@@ -30,7 +32,7 @@ async function allowed(u) {
     robots[x.host] = rules;
   }
   const path = x.pathname + x.search; let best = null;
-  for (const r of robots[x.host]) if (path.startsWith(r.p) && (!best || r.p.length > best.p.length)) best = r;
+  for (const r of robots[x.host]) if (robotMatch(r.p, x.pathname + x.search) && (!best || r.p.length > best.p.length)) best = r;
   return !best || best.allow;
 }
 async function get(u, useApify) {

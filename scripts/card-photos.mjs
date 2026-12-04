@@ -9,6 +9,8 @@ const cache = fs.existsSync(CF) ? JSON.parse(fs.readFileSync(CF, 'utf8')) : {};
 for (const [k, v] of Object.entries(cache)) if (!v.img && v.at < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10)) delete cache[k];
 const J = JSON.parse(fs.readFileSync(JF, 'utf8'));
 const robots = {};
+// robots.txt path rule: '*' matches anything, a trailing '$' anchors the end
+const robotMatch = (p, path) => new RegExp('^' + p.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$|\$$/, '$')).test(path);
 async function allowed(u) {
   const x = new URL(u);
   if (!(x.host in robots)) {
@@ -18,12 +20,12 @@ async function allowed(u) {
       if (r.ok) for (const line of (await r.text()).split(/\r?\n/)) {
         const m = /^\s*(user-agent|allow|disallow)\s*:\s*(.*?)\s*(#.*)?$/i.exec(line); if (!m) continue;
         const k = m[1].toLowerCase(), v = m[2];
-        if (k === 'user-agent') { if (seen) { on = false; seen = false; } on = on || v === '*'; } else { seen = true; if (on && v) rules.push({ p: v.replace(/\*.*$/, ''), allow: k === 'allow' }); }
+        if (k === 'user-agent') { if (seen) { on = false; seen = false; } on = on || v === '*'; } else { seen = true; if (on && v) rules.push({ p: v, allow: k === 'allow' }); }
       }
     } catch {}
     robots[x.host] = rules;
   }
-  let best = null; for (const r of robots[x.host]) if ((x.pathname + x.search).startsWith(r.p) && (!best || r.p.length > best.p.length)) best = r;
+  let best = null; for (const r of robots[x.host]) if (robotMatch(r.p, x.pathname + x.search) && (!best || r.p.length > best.p.length)) best = r;
   return !best || best.allow;
 }
 const BAD = /logo|favicon|icon|sprite|placeholder|default|banner-generic|share-image|og-default|cropped-images|\.svg/i;

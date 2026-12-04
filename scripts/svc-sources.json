@@ -419,5 +419,56 @@
   ],
   "link": "/offers/[a-z0-9-]+/?$",
   "max": 15
+ },
+ {
+  "id": "modernvet",
+  "name": "Modern Vet",
+  "kind": "vet",
+  "emirates": [
+   "Dubai"
+  ],
+  "home": "https://modernvet.com",
+  "list": [
+   "https://modernvet.com/packages/"
+  ],
+  "link": "^/packages/[a-z0-9-]+/?$",
+  "max": 20
+ },
+ {
+  "id": "pitstop",
+  "name": "PitStopArabia",
+  "kind": "carwash",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "home": "https://www.pitstoparabia.com",
+  "list": [
+   "https://www.pitstoparabia.com/en/offers"
+  ],
+  "link": "^/en/offers/[a-z0-9-]+/?$",
+  "max": 25
+ },
+ {
+  "id": "vox",
+  "name": "VOX Cinemas",
+  "kind": "fun",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://uae.voxcinemas.com",
+  "list": [
+   "https://uae.voxcinemas.com/offers"
+  ],
+  "link": "^/(offers|promotions)/[a-z0-9-]+/?$",
+  "max": 15,
+  "skip": "bank|card|cbd|adcb|enbd|fab|hsbc|mashreq|citi|rak|nbf|uab|visa|mastercard"
  }
 ]
