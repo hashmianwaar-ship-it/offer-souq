@@ -457,7 +457,7 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .city .nearb svg{width:18px!important;height:18px!important;color:inherit}
 .nearb.on{background:var(--red);border-color:var(--red);color:#fff}
 .city .cityp select.areas{border-inline-start:1.5px solid var(--line);padding-inline-start:8px;max-width:170px}
-@media(max-width:760px){.city .cityp select.areas{max-width:110px}}
+@media(max-width:760px){.hbar:has(select.areas) .city{grid-column:1/-1;grid-row:2}.hbar:has(select.areas) .city .cityp{flex:1;min-width:0}.city .cityp select.areas{max-width:none;flex:1;min-width:0}.city .cityp select#city{max-width:120px}.hbar:has(select.areas) .gsearch{grid-column:1/-1;grid-row:3}}
 .kmb{display:inline-block;font-size:12px;font-weight:700;color:#0f7a3a;background:#e7f6ec;border-radius:6px;padding:1px 6px;margin-left:4px}
 @media(max-width:760px){.nearb span{display:none}.nearb{padding:0 10px;min-height:36px}}
 .lrow{grid-auto-columns:minmax(150px,180px)}
