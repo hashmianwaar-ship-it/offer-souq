@@ -691,7 +691,15 @@
    "https://www.jumeirah.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "noPrice": true,
+  "prefix": [
+   [
+    "/mj-",
+    "Madinat Jumeirah: "
+   ]
+  ],
+  "skipTitle": "^luxury hotels and resorts$|redemption"
  },
  {
   "id": "atlantis",

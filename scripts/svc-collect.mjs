@@ -87,6 +87,7 @@ function readOffer(html, url, src) {
   title = title.replace(/\s*\|.*$/, '').replace(new RegExp('\\s+[–—-]\\s+[^–—-]*(' + src.name.split(/\W+/).filter((w) => w.length > 3).join('|') + '|hospital|clinic|special offer|special prices?)[^–—-]*$', 'i'), '')
     .replace(/^book\s+/i, '').replace(/,?\s*(near me|price|cost)\b.*$/i, '').replace(/\s+(in|at) (Dubai|Abu Dhabi|Sharjah|UAE|Emirates [A-Za-z ]+|Innovation [A-Za-z .]+)\b.*$/i, '').replace(/\s+(Dubai|Package at .*)$/i, '').trim();
   if (src.titleFmt) title = src.titleFmt.replace('{t}', title);
+  for (const [re, pre] of src.prefix || []) if (new RegExp(re, 'i').test(url) && !title.startsWith(pre)) title = pre + title;
   const { was, found, body } = prices(html);
   let now = null, before = null;
   const h1at = body.indexOf(title.slice(0, 20));
@@ -127,7 +128,7 @@ for (const s of SRC) {
   if (!links.size && s.sitemap) {
     const locs = [];
     const walk = async (sm, depth) => {
-      const { html: xml } = await get(sm, false); if (!xml) return;
+      const { html: xml } = await get(sm); if (!xml) return;
       for (const m of xml.matchAll(/<(sitemap|url)>([\s\S]*?)<\/\1>/g)) {
         const loc = ent((/<loc>([^<]+)<\/loc>/.exec(m[2]) || [])[1] || '').trim(), mod = (/<lastmod>([^<]+)/.exec(m[2]) || [])[1] || '';
         if (!loc) continue;
@@ -147,7 +148,7 @@ for (const s of SRC) {
     if (s.skip && new RegExp(s.skip, 'i').test(u)) continue;
     const { html } = await get(u, s.apify, s.renderPages); if (!html) continue;
     const o = readOffer(html, u, s);
-    if (!o.title || (o.now == null && !o.pct && !s.noPrice) || o.end === 'EXPIRED') continue;
+    if (!o.title || (o.now == null && !o.pct && !s.noPrice) || o.end === 'EXPIRED' || (s.skipTitle && new RegExp(s.skipTitle, 'i').test(o.title))) continue;
     if (s.maxPrice && o.now > s.maxPrice) continue;
     const row = [s.id, s.name, o.kind, s.emirates.join(','), o.end, o.title, o.now ?? '', o.was ?? '', o.pct, o.note, u, o.img, s.home].map((x) => String(x).replace(/[|\n\r\t]/g, ' ').trim());
     out.push(row.join('|'));
