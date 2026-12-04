@@ -208,14 +208,5 @@
   "emirates": [
    "Dubai"
   ]
- },
- {
-  "id": "bigmart-hot",
-  "store": "big-mart",
-  "title": "Hot offers",
-  "page": "https://www.bigmart.ae/",
-  "match": "hotoffers",
-  "take": 1,
-  "maxPages": 12
  }
 ]
