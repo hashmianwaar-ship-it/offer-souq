@@ -491,7 +491,12 @@
    "https://www.flydubai.com/en/plan/special-offers"
   ],
   "link": "^/en/offers/[a-z0-9_-]+/?$",
-  "max": 20
+  "max": 20,
+  "sitemap": [
+   "https://www.flydubai.com/sitemap.xml"
+  ],
+  "sitemapHint": "en|offer",
+  "datedPages": true
  },
  {
   "id": "etihad",
@@ -512,7 +517,12 @@
    "https://www.etihad.com/en-ae/offers"
   ],
   "link": "^/en-ae/(deals|offers)/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.etihad.com/sitemap.xml"
+  ],
+  "sitemapHint": "en-ae|deal|offer",
+  "datedPages": true
  },
  {
   "id": "airarabia",
@@ -533,7 +543,11 @@
    "https://www.airarabia.com/en/special-offers"
   ],
   "link": "/(offers|special-offers|promotions)/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.airarabia.com/sitemap.xml"
+  ],
+  "datedPages": true
  },
  {
   "id": "emirates-holidays",
@@ -554,7 +568,12 @@
    "https://www.emiratesholidays.com/ae_en/special-offers"
   ],
   "link": "^/ae_en/(offers|special-offers|holidays)/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.emiratesholidays.com/sitemap.xml"
+  ],
+  "sitemapHint": "ae_en|offer",
+  "datedPages": true
  },
  {
   "id": "dnata-travel",
@@ -576,7 +595,12 @@
    "https://www.dnatatravel.com/beach-holidays"
   ],
   "link": "/(offers|holidays|deals)/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.dnatatravel.com/sitemap.xml"
+  ],
+  "sitemapHint": "offer|holiday|deal",
+  "datedPages": true
  },
  {
   "id": "arabian-adventures",
@@ -612,7 +636,12 @@
    "https://www.musafir.com/deals"
   ],
   "link": "/(offers|deals)/[a-z0-9-]+/?$",
-  "max": 12
+  "max": 12,
+  "sitemap": [
+   "https://www.musafir.com/sitemap.xml"
+  ],
+  "sitemapHint": "offer|deal",
+  "datedPages": true
  },
  {
   "id": "rotana",
@@ -632,7 +661,12 @@
   ],
   "link": "/offers/\\d+/?$",
   "max": 25,
-  "kinds": []
+  "kinds": [],
+  "sitemap": [
+   "https://www.rotana.com/sitemap.xml"
+  ],
+  "sitemapHint": "offer|united",
+  "datedPages": true
  },
  {
   "id": "jumeirah",
@@ -647,7 +681,12 @@
    "https://www.jumeirah.com/en/offers"
   ],
   "link": "^/en/offers/[a-z0-9/-]+$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.jumeirah.com/sitemap.xml"
+  ],
+  "sitemapHint": "en|offer",
+  "datedPages": true
  },
  {
   "id": "atlantis",
@@ -661,7 +700,12 @@
    "https://www.atlantis.com/dubai/offers"
   ],
   "link": "^/dubai/offers/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.atlantis.com/sitemap.xml"
+  ],
+  "sitemapHint": "dubai|offer",
+  "datedPages": true
  },
  {
   "id": "ja-resorts",
@@ -675,7 +719,11 @@
    "https://www.jaresortshotels.com/offers"
   ],
   "link": "/offers/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.jaresortshotels.com/sitemap.xml"
+  ],
+  "datedPages": true
  },
  {
   "id": "yas",
@@ -691,7 +739,13 @@
    "https://www.yaswaterworld.com/en/offers"
   ],
   "link": "/en/offers/[a-z0-9-]+/?$",
-  "max": 20
+  "max": 20,
+  "sitemap": [
+   "https://www.yasisland.com/sitemap.xml",
+   "https://www.ferrariworldabudhabi.com/sitemap.xml"
+  ],
+  "sitemapHint": "en|offer",
+  "datedPages": true
  },
  {
   "id": "dpr",
@@ -705,7 +759,12 @@
    "https://www.dubaiparksandresorts.com/en/offers"
   ],
   "link": "^/en/offers/[a-z0-9-]+/?$",
-  "max": 15
+  "max": 15,
+  "sitemap": [
+   "https://www.dubaiparksandresorts.com/sitemap.xml"
+  ],
+  "sitemapHint": "en|offer",
+  "datedPages": true
  },
  {
   "id": "img",
@@ -720,7 +779,12 @@
    "https://www.imgworlds.com/en/offers/"
   ],
   "link": "/offers/[a-z0-9-]+/?$",
-  "max": 10
+  "max": 10,
+  "sitemap": [
+   "https://www.imgworlds.com/sitemap.xml",
+   "https://www.imgworlds.com/sitemap_index.xml"
+  ],
+  "datedPages": true
  },
  {
   "id": "globalvillage",
@@ -734,6 +798,10 @@
    "https://www.globalvillage.ae/en/offers"
   ],
   "link": "/en/offers/[a-z0-9-]+/?$",
-  "max": 10
+  "max": 10,
+  "sitemap": [
+   "https://www.globalvillage.ae/sitemap.xml"
+  ],
+  "datedPages": true
  }
 ]

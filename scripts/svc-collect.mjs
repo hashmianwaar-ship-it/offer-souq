@@ -90,6 +90,9 @@ function readOffer(html, url, src) {
   let pct = ''; for (const m of (title + ' ' + (h1at >= 0 ? body.slice(h1at, h1at + 600) : '')).matchAll(/(\d{1,2})\s?%\s*(?:off|discount)([^.]{0,50})/gi)) if (!/code|pharmacy|1st|first|purchase|app\b|order/i.test(m[2])) { pct = m[1]; break; }
   const vm = /(?:valid|available|offer ends?|ends|until|till|through)\s+(?:until|till|up to|through|on|from [^.]{0,40}? to)?\s*([^.;|]{4,40})/i.exec(body);
   let end = vm ? parseDate(vm[1]) : '';
+  const all = [...body.matchAll(/(\d{1,2})(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*,?\s+(20\d\d)|(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)/gi)].map((m) => parseDate(m[0])).filter(Boolean);
+  const lim = new Date(Date.now() + 400 * 864e5).toISOString().slice(0, 10), fut = all.filter((d) => d >= T && d <= lim).sort();
+  if (!end && all.length) end = fut.length ? fut[fut.length - 1] : (src.datedPages ? 'EXPIRED' : '');
   if (end && end < T) end = 'EXPIRED';
   let img = meta(html, 'og:image') || meta(html, 'twitter:image');
   try { img = img ? new URL(img, url).href : ''; } catch { img = ''; }
@@ -112,6 +115,23 @@ for (const s of SRC) {
     const { html, why: w } = await get(lu); if (!html) { why = w; continue; } listOk = true;
     if (!rx) { links.add(lu); continue; }
     for (const m of html.matchAll(/href=["']([^"'#]+)["']/gi)) { try { const u = new URL(ent(m[1]), lu); u.hash = ''; if (rx.test(u.pathname) && u.host === new URL(lu).host && u.href.replace(/\/$/, '') !== lu.replace(/\/$/, '')) links.add(u.href); } catch {} }
+  }
+  // sites that draw their lists with scripts: take offer pages from the sitemap, newest first
+  if (!links.size && s.sitemap) {
+    const locs = [];
+    const walk = async (sm, depth) => {
+      const { html: xml } = await get(sm, false); if (!xml) return;
+      for (const m of xml.matchAll(/<(sitemap|url)>([\s\S]*?)<\/\1>/g)) {
+        const loc = ent((/<loc>([^<]+)<\/loc>/.exec(m[2]) || [])[1] || '').trim(), mod = (/<lastmod>([^<]+)/.exec(m[2]) || [])[1] || '';
+        if (!loc) continue;
+        if (m[1] === 'sitemap') { if (depth < 2 && (!s.sitemapHint || new RegExp(s.sitemapHint, 'i').test(loc))) await walk(loc, depth + 1); }
+        else { try { if (rx.test(new URL(loc).pathname)) locs.push({ loc, mod }); } catch {} }
+      }
+    };
+    for (const sm of s.sitemap) await walk(sm, 0);
+    locs.sort((a, b) => (b.mod || '').localeCompare(a.mod || ''));
+    for (const l of locs) links.add(l.loc);
+    if (locs.length) listOk = true;
   }
   const out = [];
   for (const u of [...links].slice(0, s.max || 40)) {
