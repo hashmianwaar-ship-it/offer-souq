@@ -103,5 +103,110 @@
   "maxPages": 20,
   "start": "2026-11-20",
   "end": "2026-12-06"
+ },
+ {
+  "id": "grand-gmj",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GMJ",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b961130283dbb49612f",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-02",
+  "end": "2026-12-06",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-gcm",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GCM",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1244501130283dbb496db0",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796359247888-GCM%20EID%20Al%20Etihad%2003%20to%2004%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-03",
+  "end": "2026-12-04",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-gcm2",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GCM",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9a581130283dbb49612d",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-02",
+  "end": "2026-12-06",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-gsj",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GSJ",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e525c1130283dbb495aa9",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-01",
+  "end": "2026-12-06",
+  "emirates": [
+   "Sharjah"
+  ]
+ },
+ {
+  "id": "grand-ghw",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GHW",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e4f671130283dbb495a95",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-01",
+  "end": "2026-12-06",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-gms",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GMS",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e510d1130283dbb495a9e",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-01",
+  "end": "2026-12-06",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-ghb",
+  "store": "grand",
+  "title": "Eid Al Etihad offers \u00b7 branch GHB",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b061130283dbb49612e",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-02",
+  "end": "2026-12-06",
+  "emirates": [
+   "Dubai"
+  ]
  }
 ]
