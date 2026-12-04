@@ -29,5 +29,12 @@
   "sharjahcoop",
   "tradeling",
   "virgin"
- ]
+ ],
+ "banks": {
+  "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
+  "fab": "https://www.bankfab.com/-/media/project/fab2/fab2/data/media/img/fab-logo.svg",
+  "enbd": "https://lifestyle.emiratesnbd.com/assets/image/logo.svg",
+  "ei": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg",
+  "rak": "https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png"
+ }
 }

@@ -57,5 +57,15 @@ def main():
     for k in pins.get('skip', []):
         v = res.pop(k, None)
         if v and os.path.exists(v['file']): os.remove(v['file'])
-    json.dump(res, open('logos/logos.json', 'w'), indent=1); print('\n'.join(report))
+    json.dump(res, open('logos/logos.json', 'w'), indent=1)
+    # bank logos for the Card offers section (taken from each bank's own site; skipped where robots.txt disallows the file)
+    os.makedirs('logos/banks', exist_ok=True); banks = json.load(open('logos/banks.json')) if os.path.exists('logos/banks.json') else {}
+    for bid, url in pins.get('banks', {}).items():
+        try:
+            if not allowed(url): raise Exception('robots.txt disallows ' + url)
+            data, ct, _ = get(url); ext = 'svg' if ('svg' in ct or url.split('?')[0].endswith('.svg')) else 'png'
+            dst = f'logos/banks/{bid}.{ext}'; open(dst, 'wb').write(data); banks[bid] = {'file': dst, 'from': url}; report.append(f'OK   bank {bid}')
+        except Exception as e: report.append(f'FAIL bank {bid}: {e}')
+    json.dump(banks, open('logos/banks.json', 'w'), indent=1)
+    print('\n'.join(report))
 main()
