@@ -43,7 +43,16 @@ for (const o of offers) {
   const c = cache[o.url]; if (c) { if (c.img) o.img = c.img; continue; }
   if (looked >= MAX || Date.now() - t0 > BUDGET) continue; looked++;
   let img = '';
-  try { if (await allowed(o.url)) { const r = await fetch(o.url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, signal: AbortSignal.timeout(20000) }); if (r.ok) img = pick(await r.text(), o.url); } } catch {}
+  try {
+    if (await allowed(o.url)) {
+      try { const r = await fetch(o.url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, signal: AbortSignal.timeout(20000) }); if (r.ok) img = pick(await r.text(), o.url); } catch {}
+      if (!img && process.env.APIFY_TOKEN) { // some bank sites refuse plain requests from cloud servers
+        const q = new URLSearchParams({ url: o.url, formats: 'html', unwrap: 'true' });
+        const r = await fetch('https://apify--web-fetch.apify.actor/?' + q, { headers: { Authorization: 'Bearer ' + process.env.APIFY_TOKEN }, signal: AbortSignal.timeout(60000) });
+        if (r.ok) img = pick(await r.text(), o.url);
+      }
+    }
+  } catch {}
   cache[o.url] = img ? { img, at: T } : { at: T };
   if (img) { o.img = img; found++; }
   await new Promise((r) => setTimeout(r, 500));

@@ -75,7 +75,7 @@ function prices(html) {
 function readOffer(html, url, src) {
   let title = meta(html, 'og:title') || clean((/<h1\b[^>]*>([\s\S]*?)<\/h1>/i.exec(html) || [])[1]) || clean((/<title>([\s\S]*?)<\/title>/i.exec(html) || [])[1]);
   title = ent(ent(title).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16))));
-  title = title.replace(/\s*\|.*$/, '').replace(new RegExp('\\s*[–—-]\\s*[^–—-]*(' + src.name.split(/\W+/).filter((w) => w.length > 3).join('|') + '|hospital|clinic|special offer|special prices?)[^–—-]*$', 'i'), '')
+  title = title.replace(/\s*\|.*$/, '').replace(new RegExp('\\s+[–—-]\\s+[^–—-]*(' + src.name.split(/\W+/).filter((w) => w.length > 3).join('|') + '|hospital|clinic|special offer|special prices?)[^–—-]*$', 'i'), '')
     .replace(/^book\s+/i, '').replace(/,?\s*(near me|price|cost)\b.*$/i, '').replace(/\s+(in|at) (Dubai|Abu Dhabi|Sharjah|UAE|Emirates [A-Za-z ]+|Innovation [A-Za-z .]+)\b.*$/i, '').replace(/\s+(Dubai|Package at .*)$/i, '').trim();
   if (src.titleFmt) title = src.titleFmt.replace('{t}', title);
   const { was, found, body } = prices(html);

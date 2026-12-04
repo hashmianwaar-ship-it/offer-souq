@@ -35,6 +35,8 @@ jobs:
       - name: Venue photos for card and service offers
         continue-on-error: true
         timeout-minutes: 10
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: node scripts/card-photos.mjs
       - name: Fetch the stores' own product photos
         continue-on-error: true

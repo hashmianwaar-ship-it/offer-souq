@@ -18,6 +18,7 @@ jobs:
         env: { APIFY_TOKEN: '${{ secrets.APIFY_TOKEN }}', ONLY: '${{ inputs.only }}', SVC_MINUTES: '22' }
         run: node scripts/svc-collect.mjs | tee scripts/svc-report.txt
       - name: Save
+        env: { APIFY_TOKEN: '${{ secrets.APIFY_TOKEN }}' }
         run: |
           node scripts/card-collect.mjs || true; python3 scripts/card-offers.py || true; node scripts/card-photos.mjs || true
           git config user.name "offer-souq-bot"; git config user.email "actions@users.noreply.github.com"
