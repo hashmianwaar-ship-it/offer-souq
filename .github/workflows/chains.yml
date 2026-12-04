@@ -1,0 +1,17 @@
+name: Shop chains (OpenStreetMap)
+# Manual helper: shop chains with 3+ places in the UAE, with mapped websites and social links; saved to the chains branch.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  chains:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/chains.mjs
+      - name: Save
+        run: |
+          cd out && git init -q -b chains && git add chains.json && git -c user.name=offer-souq-bot -c user.email=actions@users.noreply.github.com commit -qm chains
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" chains
