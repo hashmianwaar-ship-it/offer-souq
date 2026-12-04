@@ -126,9 +126,10 @@
   "from": "osm"
  },
  "shaklan": {
-  "ig": "shaklanmarketuae",
+  "ig": "shaklan_group",
   "fb": "shaklaanuae",
-  "from": "osm"
+  "from": "site",
+  "at": "2026-12-04"
  },
  "unioncoop": {
   "ig": "union.coop",
@@ -138,5 +139,55 @@
  "spinneys": {
   "ig": "spinneysuae",
   "from": "osm"
+ },
+ "geant": {
+  "ig": "geantuae",
+  "fb": "GeantUAE",
+  "tt": "geantuae",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "aster-pharmacy": {
+  "ig": "aster_pharmacy",
+  "fb": "AsterPharmacy",
+  "tt": "aster_uae",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "boots": {
+  "ig": "bootsmiddleeast",
+  "fb": "BootsMiddleEast",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "supercare-pharmacy": {
+  "ig": "supercarepharmacy",
+  "fb": "supercarepharmacyUAE",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "home-centre": {
+  "ig": "homecentrestores",
+  "fb": "Homecentrestores",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "pan-home": {
+  "ig": "panhomeuae",
+  "fb": "PanHome.uae",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "ace-hardware": {
+  "ig": "alfuttaimace",
+  "fb": "ACEHardwareUAE",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "mumuso": {
+  "ig": "mumuso_me",
+  "fb": "MumusoME",
+  "from": "site",
+  "at": "2026-12-04"
  }
 }
