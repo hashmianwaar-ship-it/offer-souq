@@ -1,4 +1,8 @@
 {
+ "aiko-mall-hypermarket": {
+  "file": "logos/aiko-mall-hypermarket.png",
+  "from": "https://www.aikohyper.com/public/assets/FrondEnd/images/logo.png"
+ },
  "ajmancoop": {
   "file": "logos/ajmancoop.png",
   "from": "https://ajmancoop.ae/wp-content/uploads/2021/06/ajman_logo.png"
@@ -14,6 +18,10 @@
  "aswaaq": {
   "file": "logos/aswaaq.png",
   "from": "https://aswaaq.ae/wp-content/uploads/logo-1.png"
+ },
+ "big-mart": {
+  "file": "logos/big-mart.png",
+  "from": "https://www.bigmart.ae/img/site_logo.png"
  },
  "danube-home": {
   "file": "logos/danube-home.svg",
