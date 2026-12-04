@@ -1,33 +1,646 @@
 {
- "tv": ["flat screen television", "LED television set"], "soundbar": ["soundbar subwoofer", "soundbar"], "earbuds": ["true wireless earbuds case", "wireless earbuds"],
- "headphones": ["over-ear headphones", "wireless headphones"], "speaker": ["bluetooth speaker portable", "portable speaker"], "watch": ["smartwatch", "smart watch wrist"],
- "laptop": ["laptop computer open", "notebook computer"], "tablet": ["tablet computer", "android tablet"], "phone": ["smartphone back cameras", "smartphone"],
- "camera": ["action camera", "gimbal camera pocket"], "microwave": ["microwave oven", "microwave oven kitchen"], "vacuum": ["cordless stick vacuum cleaner", "vacuum cleaner"],
- "dryer": ["hair dryer", "hair styler"], "cookware-set": ["cookware set pots", "set of pots and pans"], "pressure-cooker": ["pressure cooker"], "frying-pan": ["frying pan non-stick", "frying pan"],
- "wok": ["wok pan"], "plates": ["dinner set plates", "dinnerware set"], "sunglasses": ["aviator sunglasses", "sunglasses"], "pool": ["inflatable swimming pool", "paddling pool"],
- "pool-float": ["inflatable pool float", "flamingo pool float"], "play-balls": ["ball pit balls colorful", "plastic play balls"], "pens": ["ballpoint pens", "pens"], "pencils": ["pencils", "graphite pencils"],
- "markers": ["whiteboard markers", "marker pens"], "milk": ["milk carton", "carton of milk"], "cheese-wedge": ["cheese wedge", "gouda cheese"], "cheese-shredded": ["shredded cheese", "grated mozzarella"],
- "cheese-spread": ["cream cheese tub", "cream cheese"], "cheese-sticks": ["mozzarella sticks", "cheese sticks fried"], "cheese-portions": ["processed cheese portions", "cheese slices"],
- "butter": ["block of butter", "butter"], "cream": ["cooking cream", "heavy cream carton"], "icecream": ["ice cream tub", "ice cream scoops"], "dessert": ["chocolate pudding cup", "chocolate dessert cup"],
- "egg": ["eggs carton", "chicken eggs"], "shrimp": ["raw shrimp", "prawns"], "fish-fillet": ["fish fillet raw", "white fish fillet"], "fish": ["whole fish fresh market", "fresh fish"],
- "chicken-whole": ["whole raw chicken", "whole chicken"], "nuggets": ["chicken nuggets"], "chicken-strips": ["chicken strips fried", "chicken tenders"], "tikka": ["chicken tikka skewers", "chicken tikka"],
- "mince": ["minced beef", "ground beef raw"], "meat-cubes": ["beef cubes raw", "diced lamb"], "chicken-breast": ["raw chicken breast", "chicken breast fillet"],
- "cake": ["black forest cake", "chocolate cake"], "croissant": ["croissant"], "cookies": ["chocolate chip cookies", "cookies"], "maamoul": ["maamoul"], "swiss-roll": ["swiss roll cake"],
- "buns": ["bread rolls", "samoon bread"], "bread": ["loaf of bread", "white bread loaf"], "fries": ["french fries"], "apple": ["red apple", "apples"], "orange": ["oranges fruit", "orange fruit"],
- "grapes": ["green grapes bunch", "grapes"], "avocado": ["avocado halved", "avocado"], "lime": ["limes", "lime fruit"], "lemon": ["lemons", "lemon fruit"], "coconut": ["coconut", "coconut fruit"],
- "guava": ["guava fruit"], "persimmon": ["persimmon fruit"], "banana": ["bananas bunch", "banana"], "tomato": ["tomatoes", "tomato"], "cherry-tomato": ["cherry tomatoes"], "onion": ["red onion", "onions"],
- "potato": ["potatoes", "potato"], "sweet-potato": ["sweet potato"], "pumpkin": ["pumpkin", "pumpkins"], "gourd": ["bottle gourd", "long gourd"], "lettuce": ["lettuce head", "lettuce"],
- "mushroom": ["white mushrooms", "button mushrooms"], "enoki": ["enoki mushrooms"], "corn": ["sweet corn cob", "corn on the cob"], "capsicum": ["bell peppers", "capsicum"],
- "carrot": ["carrots", "carrot"], "beet": ["beetroot", "beets"], "ginger": ["ginger root"], "okra": ["okra"], "beans": ["green beans"], "drumstick": ["moringa drumsticks", "drumstick vegetable"],
- "chilli": ["green chillies", "green chili peppers"], "tofu": ["tofu block", "tofu"], "rice": ["basmati rice", "rice grains"], "honey": ["jar of honey", "honey jar"],
- "coffee-jar": ["instant coffee jar", "instant coffee"], "coffee": ["cup of coffee", "coffee cup"], "tea": ["tea bags", "black tea"], "detergent": ["laundry detergent bottle", "liquid laundry detergent"],
- "cleaner": ["cleaning spray bottle", "household cleaner bottle"], "toilet-cleaner": ["toilet cleaner bottle", "toilet bowl cleaner"], "sauce-jar": ["pasta sauce jar", "tomato sauce jar"],
- "noodles": ["noodles bowl", "instant noodles"], "sofa": ["fabric sofa", "sofa"], "bed": ["bed frame", "double bed"], "mattress": ["mattress"], "table": ["coffee table", "dining table"],
- "dining-set": ["dining table and chairs"], "wardrobe": ["wardrobe furniture", "wardrobe"], "chair": ["office chair", "ergonomic office chair"], "monitor": ["computer monitor", "gaming monitor"],
- "serum": ["skincare serum bottle", "serum dropper bottle"], "cream-jar": ["moisturizer jar", "face cream jar"], "shampoo": ["shampoo bottle"], "pills": ["vitamin supplement bottle", "supplement capsules"],
- "softgels": ["fish oil softgels", "omega 3 capsules"], "powder-tub": ["protein powder tub", "milk powder tin"], "chocolate": ["chocolate bar", "milk chocolate bar"], "wafer": ["wafer biscuits", "chocolate wafers"],
- "baby-food": ["baby food puree", "baby food pouch"], "diapers": ["diapers pack", "disposable diapers"], "tissues": ["tissue box", "facial tissues"], "toilet-paper": ["toilet paper rolls"],
- "garbage-bags": ["garbage bags roll", "trash bags"], "air-freshener": ["air freshener spray"], "juice": ["orange juice bottle", "juice carton"], "water": ["bottled water", "water bottles"],
- "soft-drink": ["soft drink cans", "soda cans"], "oil": ["cooking oil bottle", "sunflower oil bottle"], "pasta": ["dry pasta", "penne pasta"], "biscuits": ["biscuits", "digestive biscuits"],
- "chips": ["potato chips", "crisps"], "nuts": ["mixed nuts", "almonds"], "dates": ["dates fruit", "medjool dates"], "yogurt": ["yogurt cup", "plain yogurt"], "basket": ["grocery basket full", "shopping basket groceries"]
+ "tv": [
+  "flat screen television",
+  "LED television set"
+ ],
+ "soundbar": [
+  "soundbar subwoofer",
+  "soundbar"
+ ],
+ "earbuds": [
+  "true wireless earbuds case",
+  "wireless earbuds"
+ ],
+ "headphones": [
+  "over-ear headphones",
+  "wireless headphones"
+ ],
+ "speaker": [
+  "bluetooth speaker portable",
+  "portable speaker"
+ ],
+ "watch": [
+  "smartwatch",
+  "smart watch wrist"
+ ],
+ "laptop": [
+  "laptop computer open",
+  "notebook computer"
+ ],
+ "tablet": [
+  "tablet computer",
+  "android tablet"
+ ],
+ "phone": [
+  "smartphone back cameras",
+  "smartphone"
+ ],
+ "camera": [
+  "action camera",
+  "gimbal camera pocket"
+ ],
+ "microwave": [
+  "microwave oven",
+  "microwave oven kitchen"
+ ],
+ "vacuum": [
+  "cordless stick vacuum cleaner",
+  "vacuum cleaner"
+ ],
+ "dryer": [
+  "hair dryer",
+  "hair styler"
+ ],
+ "cookware-set": [
+  "cookware set pots",
+  "set of pots and pans"
+ ],
+ "pressure-cooker": [
+  "pressure cooker"
+ ],
+ "frying-pan": [
+  "frying pan non-stick",
+  "frying pan"
+ ],
+ "wok": [
+  "wok pan"
+ ],
+ "plates": [
+  "dinner set plates",
+  "dinnerware set"
+ ],
+ "sunglasses": [
+  "aviator sunglasses",
+  "sunglasses"
+ ],
+ "pool": [
+  "inflatable swimming pool",
+  "paddling pool"
+ ],
+ "pool-float": [
+  "inflatable pool float",
+  "flamingo pool float"
+ ],
+ "play-balls": [
+  "ball pit balls colorful",
+  "plastic play balls"
+ ],
+ "pens": [
+  "ballpoint pens",
+  "pens"
+ ],
+ "pencils": [
+  "pencils",
+  "graphite pencils"
+ ],
+ "markers": [
+  "whiteboard markers",
+  "marker pens"
+ ],
+ "milk": [
+  "milk carton",
+  "carton of milk"
+ ],
+ "cheese-wedge": [
+  "cheese wedge",
+  "gouda cheese"
+ ],
+ "cheese-shredded": [
+  "shredded cheese",
+  "grated mozzarella"
+ ],
+ "cheese-spread": [
+  "cream cheese tub",
+  "cream cheese"
+ ],
+ "cheese-sticks": [
+  "mozzarella sticks",
+  "cheese sticks fried"
+ ],
+ "cheese-portions": [
+  "processed cheese portions",
+  "cheese slices"
+ ],
+ "butter": [
+  "block of butter",
+  "butter"
+ ],
+ "cream": [
+  "cooking cream",
+  "heavy cream carton"
+ ],
+ "icecream": [
+  "ice cream tub",
+  "ice cream scoops"
+ ],
+ "dessert": [
+  "chocolate pudding cup",
+  "chocolate dessert cup"
+ ],
+ "egg": [
+  "eggs carton",
+  "chicken eggs"
+ ],
+ "shrimp": [
+  "raw shrimp",
+  "prawns"
+ ],
+ "fish-fillet": [
+  "fish fillet raw",
+  "white fish fillet"
+ ],
+ "fish": [
+  "whole fish fresh market",
+  "fresh fish"
+ ],
+ "chicken-whole": [
+  "whole raw chicken",
+  "whole chicken"
+ ],
+ "nuggets": [
+  "chicken nuggets"
+ ],
+ "chicken-strips": [
+  "chicken strips fried",
+  "chicken tenders"
+ ],
+ "tikka": [
+  "chicken tikka skewers",
+  "chicken tikka"
+ ],
+ "mince": [
+  "minced beef",
+  "ground beef raw"
+ ],
+ "meat-cubes": [
+  "beef cubes raw",
+  "diced lamb"
+ ],
+ "chicken-breast": [
+  "raw chicken breast",
+  "chicken breast fillet"
+ ],
+ "cake": [
+  "black forest cake",
+  "chocolate cake"
+ ],
+ "croissant": [
+  "croissant"
+ ],
+ "cookies": [
+  "chocolate chip cookies",
+  "cookies"
+ ],
+ "maamoul": [
+  "maamoul"
+ ],
+ "swiss-roll": [
+  "swiss roll cake"
+ ],
+ "buns": [
+  "bread rolls",
+  "samoon bread"
+ ],
+ "bread": [
+  "loaf of bread",
+  "white bread loaf"
+ ],
+ "fries": [
+  "french fries"
+ ],
+ "apple": [
+  "red apple",
+  "apples"
+ ],
+ "orange": [
+  "oranges fruit",
+  "orange fruit"
+ ],
+ "grapes": [
+  "green grapes bunch",
+  "grapes"
+ ],
+ "avocado": [
+  "avocado halved",
+  "avocado"
+ ],
+ "lime": [
+  "limes",
+  "lime fruit"
+ ],
+ "lemon": [
+  "lemons",
+  "lemon fruit"
+ ],
+ "coconut": [
+  "coconut",
+  "coconut fruit"
+ ],
+ "guava": [
+  "guava fruit"
+ ],
+ "persimmon": [
+  "persimmon fruit"
+ ],
+ "banana": [
+  "bananas bunch",
+  "banana"
+ ],
+ "tomato": [
+  "tomatoes",
+  "tomato"
+ ],
+ "cherry-tomato": [
+  "cherry tomatoes"
+ ],
+ "onion": [
+  "red onion",
+  "onions"
+ ],
+ "potato": [
+  "potatoes",
+  "potato"
+ ],
+ "sweet-potato": [
+  "sweet potato"
+ ],
+ "pumpkin": [
+  "pumpkin",
+  "pumpkins"
+ ],
+ "gourd": [
+  "bottle gourd",
+  "long gourd"
+ ],
+ "lettuce": [
+  "lettuce head",
+  "lettuce"
+ ],
+ "mushroom": [
+  "white mushrooms",
+  "button mushrooms"
+ ],
+ "enoki": [
+  "enoki mushrooms"
+ ],
+ "corn": [
+  "sweet corn cob",
+  "corn on the cob"
+ ],
+ "capsicum": [
+  "bell peppers",
+  "capsicum"
+ ],
+ "carrot": [
+  "carrots",
+  "carrot"
+ ],
+ "beet": [
+  "beetroot",
+  "beets"
+ ],
+ "ginger": [
+  "ginger root"
+ ],
+ "okra": [
+  "okra"
+ ],
+ "beans": [
+  "green beans"
+ ],
+ "drumstick": [
+  "moringa drumsticks",
+  "drumstick vegetable"
+ ],
+ "chilli": [
+  "green chillies",
+  "green chili peppers"
+ ],
+ "tofu": [
+  "tofu block",
+  "tofu"
+ ],
+ "rice": [
+  "basmati rice",
+  "rice grains"
+ ],
+ "honey": [
+  "jar of honey",
+  "honey jar"
+ ],
+ "coffee-jar": [
+  "instant coffee jar",
+  "instant coffee"
+ ],
+ "coffee": [
+  "cup of coffee",
+  "coffee cup"
+ ],
+ "tea": [
+  "tea bags",
+  "black tea"
+ ],
+ "detergent": [
+  "laundry detergent bottle",
+  "liquid laundry detergent"
+ ],
+ "cleaner": [
+  "cleaning spray bottle",
+  "household cleaner bottle"
+ ],
+ "toilet-cleaner": [
+  "toilet cleaner bottle",
+  "toilet bowl cleaner"
+ ],
+ "sauce-jar": [
+  "pasta sauce jar",
+  "tomato sauce jar"
+ ],
+ "noodles": [
+  "noodles bowl",
+  "instant noodles"
+ ],
+ "sofa": [
+  "fabric sofa",
+  "sofa"
+ ],
+ "bed": [
+  "bed frame",
+  "double bed"
+ ],
+ "mattress": [
+  "mattress"
+ ],
+ "table": [
+  "coffee table",
+  "dining table"
+ ],
+ "dining-set": [
+  "dining table and chairs"
+ ],
+ "wardrobe": [
+  "wardrobe furniture",
+  "wardrobe"
+ ],
+ "chair": [
+  "office chair",
+  "ergonomic office chair"
+ ],
+ "monitor": [
+  "computer monitor",
+  "gaming monitor"
+ ],
+ "serum": [
+  "skincare serum bottle",
+  "serum dropper bottle"
+ ],
+ "cream-jar": [
+  "moisturizer jar",
+  "face cream jar"
+ ],
+ "shampoo": [
+  "shampoo bottle"
+ ],
+ "pills": [
+  "vitamin supplement bottle",
+  "supplement capsules"
+ ],
+ "softgels": [
+  "fish oil softgels",
+  "omega 3 capsules"
+ ],
+ "powder-tub": [
+  "protein powder tub",
+  "milk powder tin"
+ ],
+ "chocolate": [
+  "chocolate bar",
+  "milk chocolate bar"
+ ],
+ "wafer": [
+  "wafer biscuits",
+  "chocolate wafers"
+ ],
+ "baby-food": [
+  "baby food puree",
+  "baby food pouch"
+ ],
+ "diapers": [
+  "diapers pack",
+  "disposable diapers"
+ ],
+ "tissues": [
+  "tissue box",
+  "facial tissues"
+ ],
+ "toilet-paper": [
+  "toilet paper rolls"
+ ],
+ "garbage-bags": [
+  "garbage bags roll",
+  "trash bags"
+ ],
+ "air-freshener": [
+  "air freshener spray"
+ ],
+ "juice": [
+  "orange juice bottle",
+  "juice carton"
+ ],
+ "water": [
+  "bottled water",
+  "water bottles"
+ ],
+ "soft-drink": [
+  "soft drink cans",
+  "soda cans"
+ ],
+ "oil": [
+  "cooking oil bottle",
+  "sunflower oil bottle"
+ ],
+ "pasta": [
+  "dry pasta",
+  "penne pasta"
+ ],
+ "biscuits": [
+  "biscuits",
+  "digestive biscuits"
+ ],
+ "chips": [
+  "potato chips",
+  "crisps"
+ ],
+ "nuts": [
+  "mixed nuts",
+  "almonds"
+ ],
+ "dates": [
+  "dates fruit",
+  "medjool dates"
+ ],
+ "yogurt": [
+  "yogurt cup",
+  "plain yogurt"
+ ],
+ "basket": [
+  "grocery basket full",
+  "shopping basket groceries"
+ ],
+ "svc-salon": [
+  "hair salon interior",
+  "barber shop haircut"
+ ],
+ "svc-nails": [
+  "manicure nail salon",
+  "pedicure spa"
+ ],
+ "svc-spa": [
+  "spa massage room",
+  "massage therapy spa"
+ ],
+ "svc-laundry": [
+  "laundromat washing machines",
+  "dry cleaning shop clothes"
+ ],
+ "svc-carwash": [
+  "car wash foam",
+  "hand car wash"
+ ],
+ "svc-carservice": [
+  "car mechanic garage",
+  "auto repair workshop"
+ ],
+ "svc-gym": [
+  "gym interior equipment",
+  "fitness centre weights"
+ ],
+ "svc-clinic": [
+  "doctor consultation clinic",
+  "medical clinic examination room"
+ ],
+ "svc-dental": [
+  "dental clinic chair",
+  "dentist patient"
+ ],
+ "svc-lab": [
+  "blood test laboratory tubes",
+  "medical laboratory blood sample"
+ ],
+ "svc-vet": [
+  "veterinarian examining dog",
+  "veterinary clinic cat"
+ ],
+ "svc-grooming": [
+  "dog grooming salon",
+  "pet grooming"
+ ],
+ "svc-aesthetic": [
+  "facial treatment beauty clinic",
+  "skin care facial"
+ ],
+ "svc-optical": [
+  "optician eyeglasses shop",
+  "eyeglasses frames display"
+ ],
+ "svc-hotel": [
+  "hotel room bed",
+  "hotel swimming pool resort"
+ ],
+ "svc-travel": [
+  "airplane wing sky",
+  "car rental cars"
+ ],
+ "svc-cinema": [
+  "cinema auditorium seats",
+  "movie theater popcorn"
+ ],
+ "svc-fun": [
+  "amusement park ride",
+  "theme park"
+ ],
+ "svc-tailor": [
+  "tailor sewing machine",
+  "tailor measuring suit"
+ ],
+ "svc-repair": [
+  "smartphone repair",
+  "phone screen repair"
+ ],
+ "svc-jewel": [
+  "gold jewellery display",
+  "jewelry shop window"
+ ],
+ "svc-shop": [
+  "shopping mall interior",
+  "shopping bags"
+ ],
+ "food-cafe": [
+  "cafe latte art",
+  "coffee shop interior"
+ ],
+ "food-burger": [
+  "burger and fries",
+  "cheeseburger"
+ ],
+ "food-pizza": [
+  "pizza margherita",
+  "pizza wood oven"
+ ],
+ "food-sushi": [
+  "sushi platter",
+  "sushi rolls"
+ ],
+ "food-indian": [
+  "biryani dish",
+  "indian curry thali"
+ ],
+ "food-arabic": [
+  "lebanese mezze",
+  "arabic mezze hummus"
+ ],
+ "food-italian": [
+  "pasta dish restaurant",
+  "italian restaurant table"
+ ],
+ "food-asian": [
+  "chinese food dishes",
+  "thai food dishes"
+ ],
+ "food-steak": [
+  "grilled steak plate",
+  "steakhouse steak"
+ ],
+ "food-seafood": [
+  "grilled seafood platter",
+  "seafood restaurant dish"
+ ],
+ "food-bakery": [
+  "bakery pastries display",
+  "patisserie cakes"
+ ],
+ "food-dessert": [
+  "ice cream dessert cafe",
+  "chocolate dessert plate"
+ ],
+ "food-breakfast": [
+  "breakfast plate eggs",
+  "brunch table"
+ ],
+ "food-restaurant": [
+  "restaurant dining table",
+  "fine dining restaurant"
+ ],
+ "food-mexican": [
+  "tacos mexican food",
+  "burrito bowl"
+ ],
+ "food-juice": [
+  "fresh fruit juices",
+  "smoothie glasses"
+ ],
+ "food-chicken": [
+  "fried chicken",
+  "grilled chicken plate"
+ ]
 }
