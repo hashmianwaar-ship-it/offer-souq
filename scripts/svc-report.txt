@@ -1,6 +1,7 @@
-flydubai: list ok, links 0, offers 0
-etihad: list ok, links 1, offers 0
-airarabia: list ok, links 0, offers 0
-emirates-holidays: list FAILED failed, links 0, offers 0
-dnata-travel: list ok, links 0, offers 0
-total 122
+emaar-ent: list ok, links 0, offers 0
+magicplanet: list FAILED failed, links 0, offers 0
+funcity: list ok, links 0, offers 0
+olioli: list FAILED failed, links 0, offers 0
+skidxb: list FAILED failed, links 0, offers 0
+bounce: list ok, links 0, offers 0
+total 86
