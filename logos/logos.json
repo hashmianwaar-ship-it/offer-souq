@@ -186,5 +186,9 @@
  "adil-supermarket": {
   "file": "logos/adil-supermarket.png",
   "from": "shared by owner"
+ },
+ "safeer-market": {
+  "file": "logos/safeer-market.png",
+  "from": "shared by owner"
  }
 }
