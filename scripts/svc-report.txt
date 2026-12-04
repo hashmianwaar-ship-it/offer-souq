@@ -4,11 +4,8 @@ airarabia: list ok, links 0, offers 0
 emirates-holidays: list ok, links 0, offers 0
 dnata-travel: list ok, links 0, offers 0
 musafir: list FAILED failed, links 0, offers 0
-rotana: list ok, links 9, offers 2
-jumeirah: list ok, links 36, offers 11
 atlantis: list FAILED failed, links 0, offers 0
-ja-resorts: list ok, links 0, offers 0
-yas: list ok, links 5, offers 2
+ja-resorts: list ok, links 2, offers 0
 dpr: list FAILED failed, links 0, offers 0
 img: list FAILED failed, links 0, offers 0
 globalvillage: list FAILED failed, links 0, offers 0
