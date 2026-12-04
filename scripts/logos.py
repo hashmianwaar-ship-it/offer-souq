@@ -3,7 +3,15 @@ Writes logos/<storeId>.png (or .svg) and logos/logos.json. scripts/logo-sources.
 import json, os, re, subprocess, urllib.request, urllib.parse, urllib.robotparser
 UA = 'Mozilla/5.0 (compatible; OfferSouqBot/0.1; +https://hashmianwaar-ship-it.github.io/offer-souq/)'
 def get(u, t=30):
-    with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=t) as r: return r.read(), r.headers.get('Content-Type', ''), r.geturl()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=t) as r: return r.read(), r.headers.get('Content-Type', ''), r.geturl()
+    except Exception:
+        tok = os.environ.get('APIFY_TOKEN')
+        if not tok or u.endswith('/robots.txt'): raise
+        # some store sites refuse plain requests from cloud servers: fetch the same file through the Apify fetcher
+        q = urllib.parse.urlencode({'url': u, 'formats': 'raw', 'unwrap': 'true'})
+        req = urllib.request.Request('https://apify--web-fetch.apify.actor/?' + q, headers={'Authorization': 'Bearer ' + tok})
+        with urllib.request.urlopen(req, timeout=90) as r: return r.read(), r.headers.get('Content-Type', ''), u
 _rp = {}
 def allowed(u):
     p = urllib.parse.urlparse(u); b = f'{p.scheme}://{p.netloc}'
