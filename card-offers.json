@@ -1687,6 +1687,1425 @@
 "perm": "not-asked",
 "cardOffer": "FAB"
 },
+"svc-pressman-s": {
+"name": "Pressman's",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-benjarong-dusit-thani-dubai": {
+"name": "Benjarong - Dusit Thani Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-nolo-dusit-thani-dubai": {
+"name": "NoLo - Dusit Thani Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-view-dusit-thani-dubai": {
+"name": "View - Dusit Thani Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-makira-dusit-thani-dubai": {
+"name": "MaKiRa - Dusit Thani Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-frappy-cheerful-blend": {
+"name": "Frappy Cheerful Blend",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-24th-st-world-street-food-restaurant-dusit-thani": {
+"name": "24th St. World Street Food Restaurant - Dusit Thani Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-x-cafe-and-restaurant": {
+"name": "X Cafe and Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-urban-on-4-the-h-hotel-dubai": {
+"name": "Urban on 4 - The H Hotel Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-majlis-cafe-md-hotel-by-gewan": {
+"name": "Majlis Cafe - MD Hotel by Gewan",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-emirati-n-more-md-hotel-by-gewan": {
+"name": "Emirati N More - MD Hotel by Gewan",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-khaimat-jumeirah": {
+"name": "Khaimat Jumeirah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-liwan-swissotel-al-ghurair": {
+"name": "Liwan - Swissotel Al Ghurair",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-the-gallery-the-h-hotel-dubai": {
+"name": "The Gallery - The H Hotel Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-glow-the-h-hotel-dubai": {
+"name": "Glow - The H Hotel Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-eat-meat-the-h-hotel-dubai": {
+"name": "Eat & Meat - The H Hotel Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-tent-jumeirah": {
+"name": "Tent Jumeirah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-kanpai": {
+"name": "Kanpai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-diademas-the-h-hotel-dubai": {
+"name": "Diademas - The H Hotel Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-didon-restaurant-ramada-by-wyndham-dubai-barsha-": {
+"name": "Didon Restaurant - Ramada by Wyndham Dubai Barsha Heights",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-tayba-gourmet": {
+"name": "Tayba Gourmet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-ucci-restaurant-ramada-by-wyndham-dubai-barsha-h": {
+"name": "Ucci Restaurant - Ramada by Wyndham Dubai Barsha Heights",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-bert-s-cafe-restaurant": {
+"name": "Bert's Cafe & Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-le-caf-the-tower-plaza-hotel": {
+"name": "Le Café - The Tower Plaza Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-metro-restaurant-the-tower-plaza-hotel": {
+"name": "Metro Restaurant - The Tower Plaza Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-tanatan-dubai-ramee-dream-hotel": {
+"name": "Tanatan Dubai - Ramee Dream Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-itsu-restaurant": {
+"name": "Itsu Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-headlines-jumeriah": {
+"name": "Headlines Jumeriah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-pizzaexpress-live-four-points-by-sheraton-produc": {
+"name": "PizzaExpress Live - Four Points by Sheraton Production City Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-wagah-border-four-points-by-sheraton-production-": {
+"name": "Wagah Border - Four Points by Sheraton Production City Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-cafe-sushi-fairmont-dubai": {
+"name": "Cafe Sushi - Fairmont Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-pronto-fairmont-dubai": {
+"name": "Pronto - Fairmont Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-trophy-room-fairmont-dubai": {
+"name": "Trophy Room - Fairmont Dubai",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-sexy-fish": {
+"name": "Sexy Fish",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-ripples-juice-bar-the-retreat-palm-m-gallery-by-": {
+"name": "Ripples Juice Bar - The Retreat Palm M Gallery By Sofitel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-deck-se7en-novotel-dubai-al-barsha": {
+"name": "Deck Se7en - Novotel Dubai Al Barsha",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-kudla-house-restaurant": {
+"name": "Kudla House Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-hookin-cafe-restaurant": {
+"name": "Hookin Cafe & Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-caf-java-novotel-dubai-al-barsha": {
+"name": "Café Java - Novotel Dubai Al Barsha",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-vibe-restaurant-the-retreat-palm-m-gallery-by-so": {
+"name": "Vibe Restaurant - The Retreat Palm M Gallery By Sofitel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-solmare-the-retreat-palm-m-gallery-by-sofitel": {
+"name": "Solmare - The Retreat Palm M Gallery By Sofitel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-asha-s": {
+"name": "Asha's",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-chapters-the-retreat-palm-m-gallery-by-sofitel": {
+"name": "Chapters - The Retreat Palm M Gallery By Sofitel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-flying-elephant-mystical-mixology-novotel-dubai-": {
+"name": "Flying Elephant Mystical Mixology - Novotel Dubai Al Barsha",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-practical-meal-plans": {
+"name": "PractiCal Meal Plans",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fisherman-s-hub-royal-ascot-hotel": {
+"name": "Fisherman's Hub - Royal Ascot Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-chicago-pizza-more": {
+"name": "Chicago Pizza & More",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fisherman-s-hub-orchid-vue-hotel": {
+"name": "Fisherman's Hub - Orchid Vue Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fisherman-s-hub-arabian-courtyard-hotel": {
+"name": "Fisherman's Hub - Arabian Courtyard Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fisherman-s-hub-sea-view-hotel": {
+"name": "Fisherman's Hub - Sea View Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fisherman-s-hub-arabian-courtyard-hotel-spa": {
+"name": "Fisherman's Hub - Arabian Courtyard Hotel & Spa",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-moksh-restaurant": {
+"name": "Moksh Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-hard-rock-caf": {
+"name": "Hard Rock Café",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-hemingways-radisson-blu-hotel-resort-abu-dhabi-c": {
+"name": "Hemingways - Radisson Blu Hotel & Resort, Abu Dhabi Corniche",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-riva-ristorante-riva-beach-club": {
+"name": "Riva Ristorante - Riva Beach Club",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-lobby-14-cafe-royal-m-hotel-by-gewan-abu-dhabi": {
+"name": "Lobby 14 Cafe - Royal M Hotel by Gewan Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-la-terrazza-radisson-blu-hotel-resort-abu-dhabi-": {
+"name": "La Terrazza - Radisson Blu Hotel & Resort, Abu Dhabi Corniche",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-nihal-restaurant": {
+"name": "Nihal Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-dna-board-games-cafe": {
+"name": "DNA Board Games Cafe",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-cloud-nine-sheraton-abu-dhabi-resort": {
+"name": "Cloud Nine - Sheraton Abu Dhabi & Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-le-bistrot-sheraton-abu-dhabi-hotel-resort": {
+"name": "Le Bistrot - Sheraton Abu Dhabi Hotel & Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-mizah-restaurant-royal-m-hotel-by-gewan-abu-d": {
+"name": "Al Mizah Restaurant - Royal M Hotel by Gewan Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-calicut-paradise": {
+"name": "Calicut Paradise",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-batroun-al-baher-royal-m-hotel-by-gewan-abu-dhab": {
+"name": "Batroun Al Baher - Royal M Hotel by Gewan Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-great-rasoi": {
+"name": "Great Rasoi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-flavours-restaurant-sheraton-abu-dhabi-hotel-res": {
+"name": "Flavours Restaurant - Sheraton Abu Dhabi Hotel & Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-samurai-japanese": {
+"name": "Samurai Japanese",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-scorpio-sting": {
+"name": "Scorpio Sting",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-hidd-erth-abu-dhabi": {
+"name": "Hidd - Erth Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-asrah-erth-abu-dhabi": {
+"name": "Asrah - Erth Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-rimal-erth-abu-dhabi": {
+"name": "Al Rimal - Erth Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-beetza-erth-abu-dhabi": {
+"name": "Beetza - Erth Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-dusit-gourmet-dusit-thani-abu-dhabi": {
+"name": "Dusit Gourmet - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-urban-kitchen-dusit-thani-abu-dhabi": {
+"name": "Urban Kitchen - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-dusit-breeze-dusit-thani-abu-dhabi": {
+"name": "Dusit Breeze - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-the-snooty-fox-dusit-thani-abu-dhabi": {
+"name": "The Snooty Fox - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-namak-dusit-thani-abu-dhabi": {
+"name": "Namak - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-benjarong-dusit-thani-abu-dhabi": {
+"name": "Benjarong - Dusit Thani Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-ushna-restaurant": {
+"name": "Ushna Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-selections-intercontinental-abu-dhabi": {
+"name": "Selections - Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-porto-gina-intercontinental-abu-dhabi": {
+"name": "Porto Gina - Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-chamas-churrascaria-intercontinental-abu-dhabi": {
+"name": "Chamas Churrascaria - Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-byblos-sur-mer-intercontinental-abu-dhabi": {
+"name": "Byblos Sur Mer- Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-the-bayshore-beachclub-intercontinental-abu-dhab": {
+"name": "The Bayshore BeachClub - Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-bistro-81-intercontinental-residences-abu-dhabi": {
+"name": "Bistro 81- InterContinental Residences Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-fishmarket-intercontinental-abu-dhabi": {
+"name": "Fishmarket - Intercontinental Abu Dhabi",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-valley-view-alberni-jebel-hafeet-hotel-resort": {
+"name": "Valley View - Alberni Jebel Hafeet Hotel & Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-eden-rock-oryx-grand-jebel-hafeet": {
+"name": "Eden Rock - Oryx Grand Jebel Hafeet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-khayma-oryx-grand-jebel-hafeet": {
+"name": "Al Khayma - Oryx Grand Jebel Hafeet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-orient-cafe-oryx-grand-jebel-hafeet": {
+"name": "Orient Cafe - Oryx Grand Jebel Hafeet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-le-beveldre-oryx-grand-jebel-hafeet": {
+"name": "Le Beveldre - Oryx Grand Jebel Hafeet",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-flavours-restaurant-radisson-blu-al-ain": {
+"name": "Flavours Restaurant - Radisson Blu Al Ain",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Abu Dhabi"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-arabesque-bahi-ajman-palace-hotel": {
+"name": "Arabesque - Bahi Ajman Palace Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-dragon-s-place-bahi-ajman-palace-hotel": {
+"name": "Dragon's Place - Bahi Ajman Palace Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-bahi-caf-bahi-ajman-palace-hotel": {
+"name": "Bahi Café - Bahi Ajman Palace Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-cote-jardin-buffet-restaurant-coral-beach-resort": {
+"name": "Cote Jardin Buffet Restaurant - Coral Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-h2o-bahi-ajman-palace-hotel": {
+"name": "H2O - Bahi Ajman Palace Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-dente-italian-restaurant-coral-beach-resort": {
+"name": "Al Dente Italian Restaurant - Coral Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-casa-samak-seafood-restaurant-coral-beach-resort": {
+"name": "Casa Samak Seafood Restaurant - Coral Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-curry-fit-restaurant": {
+"name": "Curry Fit Restaurant",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Sharjah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-riha-all-day-dining-royal-m-hotel-by-gewan-fu": {
+"name": "Al Riha All Day Dining - Royal M Hotel by Gewan Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-shardan-uptown-by-gewan-fujairah": {
+"name": "Shardan - Uptown by Gewan Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-panero-lobby-cafe-royal-m-hotel-by-gewan-fujaira": {
+"name": "Panero Lobby Cafe - Royal M Hotel by Gewan Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-wabi-sabi-asian-restaurant-royal-m-hotel-resort-": {
+"name": "Wabi Sabi Asian Restaurant - Royal M Hotel & Resort By Gewan Al Aqah Beach",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-da-nonna-italian-restaurant-royal-m-hotel-resort": {
+"name": "Da Nonna Italian Restaurant - Royal M Hotel & Resort By Gewan Al Aqah Beach",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-nautilus-restaurant-royal-m-hotel-resort-by-gewa": {
+"name": "Nautilus Restaurant- Royal M Hotel & Resort By Gewan Al Aqah Beach",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-masala-radisson-blu-resort-fujairah": {
+"name": "Masala - Radisson Blu Resort Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-breeze-radisson-blu-resort-fujairah": {
+"name": "Breeze - Radisson Blu Resort Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-cafe-barista-radisson-blu-resort-fujairah": {
+"name": "Cafe Barista - Radisson Blu Resort Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-grand-bleu-radisson-blu-resort-fujairah": {
+"name": "Grand Bleu - Radisson Blu Resort Fujairah",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-sensasia-restaurant-miramar-al-aqah-beach-resort": {
+"name": "Sensasia Restaurant - Miramar Al Aqah Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-moltaqa-miramar-al-aqah-beach-resort": {
+"name": "Al Moltaqa - Miramar Al Aqah Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-bahari-grill-miramar-al-aqah-beach-resort": {
+"name": "Bahari Grill - Miramar Al Aqah Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-al-majlis-restaurant-miramar-al-aqah-beach-resor": {
+"name": "Al Majlis Restaurant - Miramar Al Aqah Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-la-cucina-restaurant-miramar-al-aqah-beach-resor": {
+"name": "La Cucina Restaurant - Miramar Al Aqah Beach Resort",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Fujairah"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-lumi-umm-al-quwain-beach-hotel": {
+"name": "Lumi - Umm Al Quwain Beach Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Umm Al Quwain"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
+"svc-the-beach-restaurant-umm-al-quwain-beach-hotel": {
+"name": "The Beach Restaurant - Umm Al Quwain Beach Hotel",
+"type": "food",
+"cat": "food",
+"emirates": [
+"Umm Al Quwain"
+],
+"branches": [],
+"online": "",
+"perm": "not-asked",
+"cardOffer": "HSBC"
+},
 "svc-novomed": {
 "name": "Novomed",
 "type": "aesthetic",
@@ -2453,6 +3872,27 @@
 ],
 "pages": [],
 "count": 1,
+"card": true
+},
+"card-hsbc-food": {
+"storeId": "svc-pressman-s",
+"storeName": "HSBC",
+"title": "HSBC card offers",
+"sourceUrl": "https://www.hsbc.ae/credit-cards/i-love-dining/",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"pages": [],
+"count": 128,
 "card": true
 },
 "card-hsbc-aesthetic": {
@@ -5176,6 +6616,2442 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/cozmo-travel-cashback",
 "card": "FAB",
 "bank": "fab",
+"auto": true
+},
+"card-hsbc-pressman-s-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-pressman-s",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-benjarong-dusit-thani-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-benjarong-dusit-thani-dubai",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-nolo-dusit-thani-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-nolo-dusit-thani-dubai",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-view-dusit-thani-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-view-dusit-thani-dubai",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-makira-dusit-thani-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-makira-dusit-thani-dubai",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-frappy-cheerful-blend-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-frappy-cheerful-blend",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-24th-st-world-street-food-restaurant-dusit-thani-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-24th-st-world-street-food-restaurant-dusit-thani",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-x-cafe-and-restaurant-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-x-cafe-and-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-urban-on-4-the-h-hotel-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-urban-on-4-the-h-hotel-dubai",
+"title": "25% Off on a minimum F&B spend of AED 500",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-majlis-cafe-md-hotel-by-gewan-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-majlis-cafe-md-hotel-by-gewan",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-emirati-n-more-md-hotel-by-gewan-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-emirati-n-more-md-hotel-by-gewan",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-khaimat-jumeirah-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-khaimat-jumeirah",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-liwan-swissotel-al-ghurair-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-liwan-swissotel-al-ghurair",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-the-gallery-the-h-hotel-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-the-gallery-the-h-hotel-dubai",
+"title": "25% Off on a minimum F&B spend of AED 500",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-glow-the-h-hotel-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-glow-the-h-hotel-dubai",
+"title": "25% Off on a minimum F&B spend of AED 500",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-eat-meat-the-h-hotel-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-eat-meat-the-h-hotel-dubai",
+"title": "25% Off on a minimum F&B spend of AED 500",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-tent-jumeirah-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-tent-jumeirah",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-kanpai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-kanpai",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-diademas-the-h-hotel-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-diademas-the-h-hotel-dubai",
+"title": "25% Off on a minimum F&B spend of AED 500",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-didon-restaurant-ramada-by-wyndham-dubai-barsha--dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-didon-restaurant-ramada-by-wyndham-dubai-barsha-",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-tayba-gourmet-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-tayba-gourmet",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-ucci-restaurant-ramada-by-wyndham-dubai-barsha-h-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-ucci-restaurant-ramada-by-wyndham-dubai-barsha-h",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-bert-s-cafe-restaurant-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-bert-s-cafe-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-le-caf-the-tower-plaza-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-le-caf-the-tower-plaza-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-metro-restaurant-the-tower-plaza-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-metro-restaurant-the-tower-plaza-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-tanatan-dubai-ramee-dream-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-tanatan-dubai-ramee-dream-hotel",
+"title": "10% Discount on total bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-itsu-restaurant-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-itsu-restaurant",
+"title": "15% Discount on A La Carte",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-headlines-jumeriah-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-headlines-jumeriah",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-01-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-pizzaexpress-live-four-points-by-sheraton-produc-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-pizzaexpress-live-four-points-by-sheraton-produc",
+"title": "25% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-02-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-wagah-border-four-points-by-sheraton-production--dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-wagah-border-four-points-by-sheraton-production-",
+"title": "25% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-02-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-cafe-sushi-fairmont-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-cafe-sushi-fairmont-dubai",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-03-12",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-pronto-fairmont-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-pronto-fairmont-dubai",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-03-12",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-trophy-room-fairmont-dubai-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-trophy-room-fairmont-dubai",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-03-12",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-ripples-juice-bar-the-retreat-palm-m-gallery-by--dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-ripples-juice-bar-the-retreat-palm-m-gallery-by-",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-deck-se7en-novotel-dubai-al-barsha-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-deck-se7en-novotel-dubai-al-barsha",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-kudla-house-restaurant-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-kudla-house-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-hookin-cafe-restaurant-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-hookin-cafe-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-caf-java-novotel-dubai-al-barsha-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-caf-java-novotel-dubai-al-barsha",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-vibe-restaurant-the-retreat-palm-m-gallery-by-so-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-vibe-restaurant-the-retreat-palm-m-gallery-by-so",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-solmare-the-retreat-palm-m-gallery-by-sofitel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-solmare-the-retreat-palm-m-gallery-by-sofitel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-asha-s-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-asha-s",
+"title": "30% Discount on total bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "30% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-chapters-the-retreat-palm-m-gallery-by-sofitel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-chapters-the-retreat-palm-m-gallery-by-sofitel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-flying-elephant-mystical-mixology-novotel-dubai--dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-flying-elephant-mystical-mixology-novotel-dubai-",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fisherman-s-hub-royal-ascot-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fisherman-s-hub-royal-ascot-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-chicago-pizza-more-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-chicago-pizza-more",
+"title": "10% Discount on Ala-carte",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fisherman-s-hub-orchid-vue-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fisherman-s-hub-orchid-vue-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fisherman-s-hub-arabian-courtyard-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fisherman-s-hub-arabian-courtyard-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fisherman-s-hub-sea-view-hotel-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fisherman-s-hub-sea-view-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fisherman-s-hub-arabian-courtyard-hotel-spa-dubai": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fisherman-s-hub-arabian-courtyard-hotel-spa",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Dubai",
+"start": "2026-12-04",
+"end": "2027-05-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-moksh-restaurant-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-moksh-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-hard-rock-caf-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-hard-rock-caf",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-hemingways-radisson-blu-hotel-resort-abu-dhabi-c-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-hemingways-radisson-blu-hotel-resort-abu-dhabi-c",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-riva-ristorante-riva-beach-club-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-riva-ristorante-riva-beach-club",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-lobby-14-cafe-royal-m-hotel-by-gewan-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-lobby-14-cafe-royal-m-hotel-by-gewan-abu-dhabi",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-la-terrazza-radisson-blu-hotel-resort-abu-dhabi--abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-la-terrazza-radisson-blu-hotel-resort-abu-dhabi-",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-nihal-restaurant-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-nihal-restaurant",
+"title": "10% Discount on total bill",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-dna-board-games-cafe-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-dna-board-games-cafe",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-cloud-nine-sheraton-abu-dhabi-resort-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-cloud-nine-sheraton-abu-dhabi-resort",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-le-bistrot-sheraton-abu-dhabi-hotel-resort-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-le-bistrot-sheraton-abu-dhabi-hotel-resort",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-mizah-restaurant-royal-m-hotel-by-gewan-abu-d-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-mizah-restaurant-royal-m-hotel-by-gewan-abu-d",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-calicut-paradise-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-calicut-paradise",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-batroun-al-baher-royal-m-hotel-by-gewan-abu-dhab-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-batroun-al-baher-royal-m-hotel-by-gewan-abu-dhab",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-great-rasoi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-great-rasoi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-flavours-restaurant-sheraton-abu-dhabi-hotel-res-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-flavours-restaurant-sheraton-abu-dhabi-hotel-res",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-samurai-japanese-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-samurai-japanese",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-scorpio-sting-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-scorpio-sting",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-hidd-erth-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-hidd-erth-abu-dhabi",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-01-28",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-asrah-erth-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-asrah-erth-abu-dhabi",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-01-28",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-rimal-erth-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-rimal-erth-abu-dhabi",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-01-28",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-beetza-erth-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-beetza-erth-abu-dhabi",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-01-28",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-dusit-gourmet-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-dusit-gourmet-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-urban-kitchen-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-urban-kitchen-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-dusit-breeze-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-dusit-breeze-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-the-snooty-fox-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-the-snooty-fox-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-namak-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-namak-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-benjarong-dusit-thani-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-benjarong-dusit-thani-abu-dhabi",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-03-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-ushna-restaurant-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-ushna-restaurant",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-selections-intercontinental-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-selections-intercontinental-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-porto-gina-intercontinental-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-porto-gina-intercontinental-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-chamas-churrascaria-intercontinental-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-chamas-churrascaria-intercontinental-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-byblos-sur-mer-intercontinental-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-byblos-sur-mer-intercontinental-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-the-bayshore-beachclub-intercontinental-abu-dhab-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-the-bayshore-beachclub-intercontinental-abu-dhab",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-bistro-81-intercontinental-residences-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-bistro-81-intercontinental-residences-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-fishmarket-intercontinental-abu-dhabi-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-fishmarket-intercontinental-abu-dhabi",
+"title": "25% discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "25% off · HSBC card",
+"unit": "Abu Dhabi",
+"start": "2026-12-04",
+"end": "2027-06-14",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-valley-view-alberni-jebel-hafeet-hotel-resort-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-valley-view-alberni-jebel-hafeet-hotel-resort",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-eden-rock-oryx-grand-jebel-hafeet-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-eden-rock-oryx-grand-jebel-hafeet",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-khayma-oryx-grand-jebel-hafeet-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-khayma-oryx-grand-jebel-hafeet",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-orient-cafe-oryx-grand-jebel-hafeet-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-orient-cafe-oryx-grand-jebel-hafeet",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-le-beveldre-oryx-grand-jebel-hafeet-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-le-beveldre-oryx-grand-jebel-hafeet",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-flavours-restaurant-radisson-blu-al-ain-abu-dhabi": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-flavours-restaurant-radisson-blu-al-ain",
+"title": "10% off on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Al Ain, Abu Dhabi",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Abu Dhabi"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-arabesque-bahi-ajman-palace-hotel-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-arabesque-bahi-ajman-palace-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-dragon-s-place-bahi-ajman-palace-hotel-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-dragon-s-place-bahi-ajman-palace-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-bahi-caf-bahi-ajman-palace-hotel-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-bahi-caf-bahi-ajman-palace-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-cote-jardin-buffet-restaurant-coral-beach-resort-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-cote-jardin-buffet-restaurant-coral-beach-resort",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-h2o-bahi-ajman-palace-hotel-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-h2o-bahi-ajman-palace-hotel",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah",
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-dente-italian-restaurant-coral-beach-resort-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-dente-italian-restaurant-coral-beach-resort",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-casa-samak-seafood-restaurant-coral-beach-resort-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-casa-samak-seafood-restaurant-coral-beach-resort",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2026-12-24",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-curry-fit-restaurant-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-curry-fit-restaurant",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2027-01-14",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-sharjah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Sharjah",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Sharjah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-ajman": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Ajman",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.ajman.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-ajman": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Ajman",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Ajman"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.ajman.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-ras-al-khaimah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Ras Al Khaimah",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Ras Al Khaimah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.ras-al-khaimah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-ras-al-khaimah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Ras Al Khaimah",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Ras Al Khaimah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.ras-al-khaimah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-riha-all-day-dining-royal-m-hotel-by-gewan-fu-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-riha-all-day-dining-royal-m-hotel-by-gewan-fu",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-shardan-uptown-by-gewan-fujairah-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-shardan-uptown-by-gewan-fujairah",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-panero-lobby-cafe-royal-m-hotel-by-gewan-fujaira-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-panero-lobby-cafe-royal-m-hotel-by-gewan-fujaira",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-wabi-sabi-asian-restaurant-royal-m-hotel-resort--fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-wabi-sabi-asian-restaurant-royal-m-hotel-resort-",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-da-nonna-italian-restaurant-royal-m-hotel-resort-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-da-nonna-italian-restaurant-royal-m-hotel-resort",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-nautilus-restaurant-royal-m-hotel-resort-by-gewa-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-nautilus-restaurant-royal-m-hotel-resort-by-gewa",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-masala-radisson-blu-resort-fujairah-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-masala-radisson-blu-resort-fujairah",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-breeze-radisson-blu-resort-fujairah-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-breeze-radisson-blu-resort-fujairah",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-cafe-barista-radisson-blu-resort-fujairah-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-cafe-barista-radisson-blu-resort-fujairah",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-grand-bleu-radisson-blu-resort-fujairah-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-grand-bleu-radisson-blu-resort-fujairah",
+"title": "20% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-04-30",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-practical-meal-plans-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-practical-meal-plans",
+"title": "Up to 20% Discount on all meal plans",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "Up to 20% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-05-14",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sensasia-restaurant-miramar-al-aqah-beach-resort-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sensasia-restaurant-miramar-al-aqah-beach-resort",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-moltaqa-miramar-al-aqah-beach-resort-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-moltaqa-miramar-al-aqah-beach-resort",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-bahari-grill-miramar-al-aqah-beach-resort-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-bahari-grill-miramar-al-aqah-beach-resort",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-al-majlis-restaurant-miramar-al-aqah-beach-resor-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-al-majlis-restaurant-miramar-al-aqah-beach-resor",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-la-cucina-restaurant-miramar-al-aqah-beach-resor-fujairah": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-la-cucina-restaurant-miramar-al-aqah-beach-resor",
+"title": "15% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "15% off · HSBC card",
+"unit": "Fujairah",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Fujairah"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-lumi-umm-al-quwain-beach-hotel-umm-al-quwain": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-lumi-umm-al-quwain-beach-hotel",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Umm Al Quwain",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Umm Al Quwain"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-the-beach-restaurant-umm-al-quwain-beach-hotel-umm-al-quwain": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-the-beach-restaurant-umm-al-quwain-beach-hotel",
+"title": "10% Discount on F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "10% off · HSBC card",
+"unit": "Umm Al Quwain",
+"start": "2026-12-04",
+"end": "2026-12-30",
+"emirates": [
+"Umm Al Quwain"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
+"auto": true
+},
+"card-hsbc-sexy-fish-umm-al-quwain": {
+"flyerId": "card-hsbc-food",
+"storeId": "svc-sexy-fish",
+"title": "20% discount F&B",
+"cat": "food",
+"was": null,
+"now": null,
+"promo": "20% off · HSBC card",
+"unit": "Umm Al Quwain",
+"start": "2026-12-04",
+"end": "2027-04-20",
+"emirates": [
+"Umm Al Quwain"
+],
+"url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
+"card": "HSBC",
+"bank": "hsbc",
 "auto": true
 },
 "card-hsbc-novomed-dubai": {
