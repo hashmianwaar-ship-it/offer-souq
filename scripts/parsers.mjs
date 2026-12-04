@@ -219,7 +219,20 @@ function parseShopify(txt, url) {
   }
   return out;
 }
-const PARSERS = { shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa } };
+// Choithrams offer pages (rendered): "[SAVE 25% ![Name](img) … Name … **D** 11.95**D** 15.95 Add](…/product/…)". "D" is the dirham sign.
+function parseChoithrams(md) {
+  const re = /\[SAVE (\d{1,2})% ((?:!\[[^\]]*\]\([^)\s]+\)\s*)+)[^\]]*?\*\*D\*\* ?([\d,]+\.\d{2})\s*(?:\*\*D\*\* ?([\d,]+\.\d{2}))?[^\]]*\]\((https:\/\/www\.choithrams\.com\/product\/[^)\s]+)\)/g;
+  const out = new Map(); let m;
+  while ((m = re.exec(md))) {
+    const imgs = [...m[2].matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)].filter((x) => /cloudfront\.net\/media\/images\/products\//.test(x[2]));
+    if (!imgs.length) continue;
+    const title = imgs[imgs.length - 1][1].trim(), img = imgs[imgs.length - 1][2];
+    const now = n2(m[3]), was = m[4] && n2(m[4]) > now ? n2(m[4]) : null;
+    if (title.length > 2 && now && !out.has(m[5])) out.set(m[5], { title: title.slice(0, 160), url: m[5], now, was, pct: was ? 0 : Number(m[1]), img });
+  }
+  return [...out.values()];
+}
+const PARSERS = { shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa }, choithrams: { fmt: 'markdown', fn: parseChoithrams } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------

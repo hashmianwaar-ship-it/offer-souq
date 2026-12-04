@@ -54569,6 +54569,16 @@
    "parser": "sdg",
    "refurb": true,
    "on": true
+  },
+  "choithrams-deals": {
+   "storeId": "choithrams",
+   "title": "This week's offers",
+   "url": "https://www.choithrams.com/category/special-deals",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "choithrams",
+   "wait": 5000,
+   "on": true
   }
  },
  "meta": {

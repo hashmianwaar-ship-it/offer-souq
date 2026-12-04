@@ -19,7 +19,7 @@ jobs:
             i=$((i+1)); host=$(echo "$u" | awk -F/ '{print $3}')
             [ -f "out/robots-$host.txt" ] || curl -s --max-time 120 -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=https://$host/robots.txt" -d formats=text -d unwrap=true -o "out/robots-$host.txt" || true
             args=(-d "formats=$FMT" -d unwrap=true); [ "$WAIT" != "0" ] && args+=(-d "wait=$WAIT")
-            curl -s --max-time 120 -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=$u" "${args[@]}" -o "out/$i-$host.txt" || echo timeout > "out/$i-$host.txt"
+            curl -s --max-time 240 -G https://apify--web-fetch.apify.actor/ -H "Authorization: Bearer $APIFY_TOKEN" --data-urlencode "url=$u" "${args[@]}" -o "out/$i-$host.txt" || echo timeout > "out/$i-$host.txt"
             echo "$i $u $(wc -c < out/$i-$host.txt) bytes" | tee -a out/index.txt
           done
       - name: Save to the probe branch
