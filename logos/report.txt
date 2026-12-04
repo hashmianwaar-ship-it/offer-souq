@@ -1,15 +1,4 @@
-OK   baniyas-spike: https://www.baniyasspike.com/icon/logo.svg
 FAIL emax: The read operation timed out
-OK   grand-mart-supermarket: https://www.grandmart.ae/site/templates//images/grand_mart_logo.png
-OK   home-box: https://lmg.a.bigcontent.io/v1/static/website_images_logos_homebox_ae_en_logo-homebox?fmt=svg
-OK   kenz-hypermarket: https://kenzhypermarket.com/wp-content/uploads/2024/08/Untitled-1-01-removebg-preview.png
-OK   mango-hypermarket: https://www.mangohypermarket.com/logo_mango.png
-OK   mark-save: https://markandsaveimages.s3.ap-south-1.amazonaws.com/wp-content/uploads/2024/01/20084147/mark-save-logo-1.png
-OK   pasons-hypermarket: https://pasonsme.com/site/img/logo.png
-FAIL renewed-ae: no logo found
-FAIL safari-hypermarket: no logo found
-FAIL safeer-market: no logo found
-OK   talal-market: https://www.talalgroupintl.com/frontend/images/logo.svg
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
