@@ -18790,7 +18790,11 @@
     "lng": 55.4607,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "adnocdistribution",
+   "fb": "adnocdistribution"
+  }
  },
  "booba": {
   "name": "Booba Supermarket",
@@ -18840,7 +18844,6 @@
    }
   ],
   "social": {
-   "ig": "boobame",
    "fb": "Booba.TasteTells"
   }
  },
@@ -18882,7 +18885,11 @@
   "createdAt": 1796427700648,
   "local": false,
   "notes": "Online store delivering across the UAE.",
-  "branches": []
+  "branches": [],
+  "social": {
+   "ig": "noon_uae",
+   "fb": "noon.UnitedArabEmirates"
+  }
  },
  "amazon-ae": {
   "name": "Amazon.ae",
@@ -19074,7 +19081,11 @@
     "lng": 56.32909,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "CentrepointME",
+   "fb": "CentrepointME"
+  }
  },
  "max-fashion": {
   "name": "Max Fashion",
@@ -19269,7 +19280,11 @@
     "lng": 56.3276,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "maxfashionMENA",
+   "fb": "MaxfashionMENA"
+  }
  },
  "babyshop": {
   "name": "Babyshop",
@@ -19354,8 +19369,8 @@
    }
   ],
   "social": {
-   "ig": "babyshoparabia",
-   "fb": "babyshoparabia"
+   "ig": "BabyshopArabia",
+   "fb": "BabyshopArabia"
   }
  },
  "splash": {
@@ -19450,7 +19465,11 @@
     "lng": 55.45082,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "SplashFashions",
+   "fb": "SplashFashions"
+  }
  },
  "lifestyle": {
   "name": "Lifestyle",
@@ -19601,7 +19620,11 @@
     "lng": 55.27905,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "decathlonme",
+   "fb": "DecathlonUAE"
+  }
  },
  "ikea": {
   "name": "IKEA",
@@ -19675,7 +19698,8 @@
   ],
   "social": {
    "ig": "ikeauae",
-   "fb": "IKEAUAE"
+   "fb": "IKEAUAE",
+   "tt": "ikeauae"
   }
  },
  "marina-home": {
@@ -19929,7 +19953,12 @@
     "lng": 55.33276,
     "osm": ""
    }
-  ]
+  ],
+  "social": {
+   "ig": "erosUAE",
+   "fb": "ErosUAE",
+   "tt": "erosuae"
+  }
  },
  "jackys": {
   "name": "Jacky's",
