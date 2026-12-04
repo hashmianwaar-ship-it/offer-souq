@@ -886,7 +886,8 @@ function mergeExtraStores() {
   for (const [id, st] of Object.entries(X)) {
     const cur = S.stores.find((x) => x.id === id);
     if (!cur) { if (!st.patch) S.stores.push(Object.assign({ id }, st)); continue; }
-    for (const k of ['nearExpiry', 'how']) if (st[k] != null) cur[k] = st[k];
+    for (const k of ['nearExpiry', 'how', 'social']) if (st[k] != null) cur[k] = st[k];
+    if (st.online && !cur.online) cur.online = st.online;
     if ((st.branches || []).length) cur.branches = st.branches; // the file holds the fuller branch list with map locations
   }
   if (typeof nearestCache !== 'undefined') nearestCache.clear();
@@ -1820,14 +1821,19 @@ function branchesBox(s) {
   const body = list.length ? `<ul class="list" style="margin-top:8px">${list.map(row).join('')}</ul>` : em ? `<p class="note" style="margin-top:8px">${esc(t('br_none', { s: s.name, e: em }))}</p>` : '';
   return `<details class="panel" style="margin:10px 0"${em || S.loc || (s.local && !liveOffers().some((o) => o.storeId === s.id)) ? ' open' : ''}><summary><b>${esc(head)}</b>${list.length ? ` <span class="note">(${esc(t('br_count', { n: list.length }))})</span>` : ''}</summary>${body}${loc ? `<p style="margin-top:8px"><a href="${esc(loc)}" target="_blank" rel="noopener nofollow">${esc(t('br_find', { s: s.name }))} ↗</a></p>` : ''}${all.some((b) => b.osm) ? `<p class="note">${esc(t('osm_credit'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>` : ''}</details>`;
 }
+// A store's own social pages (Instagram, Facebook, TikTok). Many local stores post their weekly offers only there.
+const SOC = { ig: ['Instagram', 'https://www.instagram.com/'], fb: ['Facebook', 'https://www.facebook.com/'], tt: ['TikTok', 'https://www.tiktok.com/@'] };
+function socLinks(s, cls) {
+  const o = s.social || {}; return Object.keys(SOC).filter((k) => o[k]).map((k) => { const v = String(o[k]).trim(), u = safeUrl(/^https?:/i.test(v) ? v : SOC[k][1] + v.replace(/^@/, '')); return u ? `<a class="btn${cls ? ' ' + cls : ''}" href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(SOC[k][0])} ↗</a>` : ''; }).join('');
+}
 function vStore() {
   const s = storeOf(S.route.id);
   if (!s || s.hidden) return S.ready ? notFound() : '';
   const fl = liveFlyers().filter((f) => f.storeId === s.id), on = safeUrl(s.online);
   return `${storeStrip(s.id)}<div class="pagehead"><div class="crumbs"><a href="#stores">${esc(t('stores'))}</a></div>
-    <div class="actions" style="justify-content:space-between"><h1 class="sth">${window.STORE_LOGOS[s.id] ? `<img class="hlogo" src="${esc(window.STORE_LOGOS[s.id])}" alt="" onerror="this.remove()">` : ''}${esc(s.name)}</h1><div class="actions">${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
+    <div class="actions" style="justify-content:space-between"><h1 class="sth">${window.STORE_LOGOS[s.id] ? `<img class="hlogo" src="${esc(window.STORE_LOGOS[s.id])}" alt="" onerror="this.remove()">` : ''}${esc(s.name)}</h1><div class="actions">${socLinks(s)}${safeUrl(s.flyerUrl) ? `<a class="btn" href="${esc(safeUrl(s.flyerUrl))}" target="_blank" rel="noopener nofollow">${esc(t('orig_flyer'))} ↗</a>` : ''}${on ? `<a class="btn" href="${esc(on)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}<button class="${isFav(s.id) ? 'on' : 'pri'}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div></div>
     <p class="sub">${esc(STYPES[s.type] || '')}${s.type ? ' · ' : ''}${(s.emirates || []).length === EM.length ? esc(t('all_emirates')) : esc((s.emirates || []).join(', '))}</p></div>
-    ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? `<section class="panel" style="margin:10px 0"><b>${esc(t('local_none_t'))}</b><p class="note">${esc(t('local_none'))}</p><div class="actions" style="margin-top:8px">${on ? `<a class="btn small" href="${esc(on)}" target="_blank" rel="noopener nofollow">${esc(t('local_site'))} ↗</a>` : ''}${window.__STATIC ? '' : `<a class="btn small" href="#partner">${esc(t('local_owner'))}</a>`}</div></section>` : ''}
+    ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? `<section class="panel" style="margin:10px 0"><b>${esc(t('local_none_t'))}</b><p class="note">${esc(t('local_none'))}</p><div class="actions" style="margin-top:8px">${on ? `<a class="btn small" href="${esc(on)}" target="_blank" rel="noopener nofollow">${esc(t('local_site'))} ↗</a>` : ''}${socLinks(s, 'small')}${window.__STATIC ? '' : `<a class="btn small" href="#partner">${esc(t('local_owner'))}</a>`}</div></section>` : ''}
     ${branchesBox(s)}
     ${fl.length ? `<section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2></div><div class="hrow">${fl.map(flyerCard).join('')}</div></section>` : ''}
     ${s.local && !liveOffers().some((o) => o.storeId === s.id) ? '' : filters() + results({ store: s.id })}`;
