@@ -56,6 +56,7 @@ for f in out['flyers'].values(): f['count'] = sum(1 for o in out['offers'].value
 # ---- service providers' own offers (no card needed): scripts/svc-offers-*.tsv ----
 # Columns: source|provider|kind|emirates|expires|title|now|was|pct|note|url|img|home
 def short(note):  # first plain sentence of the page summary, without search-engine filler
+    import html as _h; note = _h.unescape(_h.unescape(note))
     parts = [x.strip() for x in re.split(r'(?<=[.!])\s+', note) if x.strip() and not re.search(r'near me|best .* in dubai|book (now|online)|call us', x, re.I)]
     t = parts[0] if parts else ''
     return t if len(t) <= 140 else t[:137].rsplit(' ', 1)[0] + '…'
@@ -81,6 +82,7 @@ for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):
         out['flyers'].setdefault(fid, {'storeId': sid, 'storeName': prov, 'title': f'{prov} offers', 'sourceUrl': home, 'status': 'published', 'start': today, 'end': '2027-12-31', 'emirates': ems, 'pages': [], 'count': 0})
         oid = f'svc-{src}-{slug(title)}'
         promo = (f"Save AED {w - n:,.0f}" if w else f"{pct}% off" if pct else 'Package price' if n is not None else 'Special offer')
+        import html as _h2; title = _h2.unescape(_h2.unescape(title))
         o = {'flyerId': fid, 'storeId': sid, 'title': title[0].upper() + title[1:], 'cat': SCAT.get(kind, kind), 'was': w, 'now': n,
              'promo': promo, 'unit': short(note), 'start': today, 'end': end or soon, 'emirates': ems, 'url': url, 'auto': True, 'svc': kind}
         if img: o['img'] = img
