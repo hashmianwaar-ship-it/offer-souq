@@ -1,97 +1,15 @@
-FAIL adil-supermarket: no website
-FAIL afcoop-hypermarket: no website
-OK   aiko-mall-hypermarket: https://www.aikohyper.com/public/assets/FrondEnd/images/logo.png
-FAIL ainas-al-madina-hypermarket: no website
-OK   ajmancoop: https://ajmancoop.ae/wp-content/uploads/2021/06/ajman_logo.png
-FAIL al-hoot: no website
-FAIL al-nadi-hypermarket: no website
-FAIL al-nahda-gifts-center: no website
-FAIL al-nahdi-pharmacy: no website
-FAIL al-safa: no website
-OK   almadina: https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png
-OK   almaya: https://www.almaya.ae/images/logo.png?v1
-FAIL ansar-gallery: no website
-OK   aswaaq: https://aswaaq.ae/wp-content/uploads/logo-1.png
-FAIL azhar-al-madina-hypermarket: no website
-FAIL baniyas-spike: no website
-OK   big-mart: https://www.bigmart.ae/img/site_logo.png
-FAIL carrefour: HTTP Error 404: Not Found
-OK   choithrams: https://www.choithrams.com/assets/brand/curated/logo_primary.png
-FAIL coops-supermarket: no website
-OK   danube-home: https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg
-FAIL day-star-department-store: no website
-OK   daytoday: https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png
-FAIL delta-centre: no website
-FAIL desert-fresh-market: no website
-FAIL docib-pharmacy: no website
-FAIL dream-land: no website
-FAIL earth-supermarket: no website
-FAIL ecity: no website
-FAIL emax: no website
-FAIL emirates-co-op: no website
-FAIL everyday-center: no website
-FAIL express-al-madeena-hypermarket: no website
-OK   eyewa: https://eyewa.com/images/eyewa_logo_desktop.svg
-FAIL friday-center: no website
-FAIL gala-supermarket: no website
-FAIL gate: no website
-OK   grand: https://ae.grandhyper.com/images/grand-logo.png
-FAIL grand-emirates-market: no website
-FAIL grand-mart-supermarket: no website
-FAIL green-gift-department-store: no website
-FAIL gulf-hypermarket: no website
-FAIL hashim-hypermarket: no website
-FAIL home-box: no website
-FAIL home-style-furniture-homeware: no website
-FAIL istanbul-supermarket: no website
-OK   jumbo: https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png
-FAIL kenz-hypermarket: no website
-FAIL kerala-hypermarket: no website
-FAIL kmtrading: The read operation timed out
-FAIL last-chance: no website
-FAIL leptis-hypermarket: no website
-OK   life-pharmacy: https://www.lifepharmacy.com/_assets/icons/mobile-logo.svg
-FAIL lucky-center: no website
-OK   lulu: https://gcc.luluhypermarket.com/akn-logo-mark.svg
-FAIL madhoor-supermarket: no website
-OK   magrabi: https://cdn.sanity.io/images/miyrzh5r/magrabi-prod/39805c90283f0ad6f91bffebc3b3d4088fca0f0b-312x65.svg
-FAIL mango-hypermarket: no website
-FAIL mark-save: no website
-FAIL metro-discount-center: no website
-FAIL neomart-hypermarket: no website
-OK   nesto: https://nestooffers.com/images/nesto-logo.png
-FAIL night-to-night-department-store: no website
-FAIL parco-hypermarkets: no website
-FAIL pasons-hypermarket: no website
-FAIL plus-mart: no website
-FAIL ramez: no website
-FAIL rawabi-market: no website
-OK   refab: https://www.refab.me/cdn/shop/files/Refab_ME_Logo_200px.webp?v=1710515827&width=110
+OK   baniyas-spike: https://www.baniyasspike.com/icon/logo.svg
+FAIL emax: The read operation timed out
+OK   grand-mart-supermarket: https://www.grandmart.ae/site/templates//images/grand_mart_logo.png
+OK   home-box: https://lmg.a.bigcontent.io/v1/static/website_images_logos_homebox_ae_en_logo-homebox?fmt=svg
+OK   kenz-hypermarket: https://kenzhypermarket.com/wp-content/uploads/2024/08/Untitled-1-01-removebg-preview.png
+OK   mango-hypermarket: https://www.mangohypermarket.com/logo_mango.png
+OK   mark-save: https://markandsaveimages.s3.ap-south-1.amazonaws.com/wp-content/uploads/2024/01/20084147/mark-save-logo-1.png
+OK   pasons-hypermarket: https://pasonsme.com/site/img/logo.png
 FAIL renewed-ae: no logo found
-OK   revibe: https://revibe.me/cdn/shop/files/Full_logo_-_black-cropped_140x.svg?v=1725347493
-FAIL rishees-the-new-gen-hypermarket: no website
-FAIL riviera-supermarket: no website
-FAIL royal-gulf-hypermarket: no website
-FAIL safa-hyper-safa-express: no website
 FAIL safari-hypermarket: no logo found
 FAIL safeer-market: no logo found
-FAIL select-market: no website
-FAIL seven-emirates-supermarket: no website
-FAIL shaklan: no website
-OK   sharaf-dg: https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg
-FAIL smart-baby: no website
-FAIL souk-al-mubarak-hypermarket: no website
-OK   spinneys: https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg
-FAIL sun-and-sand-hypermarket: no website
-FAIL talal-market: no website
-OK   throwmenot: https://throwmenot.ae/logo-throwmenot.svg
-FAIL trolleys-supermarket: no website
-OK   unioncoop: https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg
-FAIL united-hypermarket: no website
-OK   viva: https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg
-OK   waitrose: https://prod-waitrose.azureedge.net/static/spinneys/svg/logo-color.d2e8f78caadf.svg
-OK   westzone: https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png
-FAIL zain-mart-supermarket: no website
+OK   talal-market: https://www.talalgroupintl.com/frontend/images/logo.svg
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd

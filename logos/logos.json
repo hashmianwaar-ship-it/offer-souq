@@ -1,4 +1,36 @@
 {
+ "baniyas-spike": {
+  "file": "logos/baniyas-spike.svg",
+  "from": "https://www.baniyasspike.com/icon/logo.svg"
+ },
+ "grand-mart-supermarket": {
+  "file": "logos/grand-mart-supermarket.png",
+  "from": "https://www.grandmart.ae/site/templates//images/grand_mart_logo.png"
+ },
+ "home-box": {
+  "file": "logos/home-box.svg",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_logos_homebox_ae_en_logo-homebox?fmt=svg"
+ },
+ "kenz-hypermarket": {
+  "file": "logos/kenz-hypermarket.png",
+  "from": "https://kenzhypermarket.com/wp-content/uploads/2024/08/Untitled-1-01-removebg-preview.png"
+ },
+ "mango-hypermarket": {
+  "file": "logos/mango-hypermarket.png",
+  "from": "https://www.mangohypermarket.com/logo_mango.png"
+ },
+ "mark-save": {
+  "file": "logos/mark-save.png",
+  "from": "https://markandsaveimages.s3.ap-south-1.amazonaws.com/wp-content/uploads/2024/01/20084147/mark-save-logo-1.png"
+ },
+ "pasons-hypermarket": {
+  "file": "logos/pasons-hypermarket.png",
+  "from": "https://pasonsme.com/site/img/logo.png"
+ },
+ "talal-market": {
+  "file": "logos/talal-market.svg",
+  "from": "https://www.talalgroupintl.com/frontend/images/logo.svg"
+ },
  "aiko-mall-hypermarket": {
   "file": "logos/aiko-mall-hypermarket.png",
   "from": "https://www.aikohyper.com/public/assets/FrondEnd/images/logo.png"
