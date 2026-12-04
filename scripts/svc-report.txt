@@ -1,6 +1,3 @@
 emh: list ok, links 108, offers 39
-polyclinic: list ok, links 20, offers 20
-aster: list ok, links 56, offers 35
-nmc: list ok, links 4, offers 4
-puregym: list ok, links 0, offers 0
-total 98
+aster: list ok, links 56, offers 40
+total 103
