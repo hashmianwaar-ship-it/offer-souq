@@ -17,6 +17,7 @@ EMS = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaima
 ERX = [('Dubai', r'dubai|mirdif|jumeirah|deira|business bay|jbr|difc|festival city|mina seyahi|barsha|jaddaf|al seef|umm hurair|mankhool|habtoor|sheikh zayed|ibn battuta|wasl|healthcare city|oasis center'),
        ('Abu Dhabi', r'abu dhabi|yas mall|al marina|al maqta|electra|al ain'), ('Sharjah', r'sharjah'), ('Ajman', r'ajman'),
        ('Umm Al Quwain', r'umm al quwain'), ('Ras Al Khaimah', r'ras al khaimah|al hamra|\brak\b'), ('Fujairah', r'fujairah|al aqah')]
+PLAY_RE = re.compile(r'magic planet|fun ?city|fun ?ville|fun works|sparky|kidzania|olioli|\bbounce\b|trampoline|play ?dxb|playnation|ice rink|bowling|arcade|cheeky monkeys|adventure zone|leo ?(&|and) ?loona|toy ?town|kids? ?(zone|play|hq)|little explorers|escape (room|game)|ifly|ski dubai|snow abu dhabi|hub zero|vr park|sky ?zone|jump ?(boxx|street)|clip ?n ?climb|karting|laser ?tag|soft ?play|play ?area|amusement', re.I)
 NOT_FAMILY = re.compile(r'\b(bar|pub|lounge|cellar|tavern|nightclub|brews?|beer)\b', re.I)
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:48]
 today = datetime.date.today().isoformat()
@@ -32,6 +33,7 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
         if line.startswith('#') or not line.strip(): continue
         p, name, area, end, kind, note, url, head, img = (line.rstrip('\n').split('|') + [''] * 9)[:9]
         if not p.strip().isdigit() or kind not in TITLE or (end and end < today): continue
+        if kind in ('fun', 'shop', 'food') and PLAY_RE.search(name): kind = 'play'  # play areas, arcades, trampoline parks, ice rinks
         if kind == 'food' and (NOT_FAMILY.search(name) and not re.search(r'juice', name, re.I)): continue
         hay = name + ' ' + area
         ems = EMS[:] if re.search(r'\buae\b|online', area, re.I) else ([e for e, rx in ERX if re.search(rx, hay, re.I)] or ['Dubai'])
