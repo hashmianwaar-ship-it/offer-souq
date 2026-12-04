@@ -194,5 +194,9 @@
  "daiso": {
   "file": "logos/daiso.png",
   "from": "shared by owner"
+ },
+ "health-first-pharmacy": {
+  "file": "logos/health-first-pharmacy.png",
+  "from": "shared by owner"
  }
 }
