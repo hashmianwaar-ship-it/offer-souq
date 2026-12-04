@@ -15,7 +15,7 @@ await Promise.all(C.map(async (s) => {
       if (hit) hits.push({ url: r.url, title: title.trim().slice(0, 120), uae: /uae|dubai|sharjah|abu dhabi|ajman|emirates|\.ae\b/i.test(h + r.url) });
     } catch {}
   }
-  out[s.name] = hits;
+  out[s.id || s.name] = hits;
 }));
 fs.mkdirSync('out', { recursive: true }); fs.writeFileSync('out/sites.json', JSON.stringify(out, null, 1));
 console.log(Object.values(out).filter((x) => x.length).length, 'of', C.length, 'found');

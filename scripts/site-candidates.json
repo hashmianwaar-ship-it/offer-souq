@@ -1,555 +1,380 @@
 [
 {
-"name": "Abu Dhabi Coop / SPAR",
+"name": "KM Trading",
+"id": "kmtrading",
 "key": [
-"abu",
-"dhabi"
+"trading"
 ],
 "cands": [
-"https://www.abudhabicoop.ae",
-"https://www.abudhabicoop.com",
-"https://www.abudhabicoopuae.com",
-"https://www.abudhabicoopgroup.com",
-"https://www.abudhabicoopgroup.ae",
-"https://www.abudhabi.ae",
-"https://www.abudhabi.com",
-"https://www.abudhabiuae.com",
-"https://www.abudhabigroup.com",
-"https://www.abudhabigroup.ae",
-"https://www.abu-dhabi-coop.ae",
-"https://www.abu-dhabi-coop.com",
-"https://www.abu-dhabi-coopuae.com",
-"https://www.abu-dhabi-coopgroup.com",
-"https://www.abu-dhabi-coopgroup.ae",
-"https://www.abudhabicoopspar.com"
+"https://www.kmtrading.ae",
+"https://kmtradinguae.com",
+"https://www.kmgroup.ae",
+"https://www.kmtrading.com",
+"https://www.km-trading.ae",
+"https://www.km-trading.com",
+"https://km-tradinguae.com"
 ]
 },
 {
-"name": "Ajman Coop",
-"key": [
-"ajman"
-],
-"cands": [
-"https://www.ajmancoop.ae",
-"https://www.ajmancoop.com",
-"https://www.ajmancoopuae.com",
-"https://www.ajmancoopgroup.com",
-"https://www.ajmancoopgroup.ae",
-"https://www.ajman.ae",
-"https://www.ajman.com",
-"https://www.ajmanuae.com",
-"https://www.ajmangroup.com",
-"https://www.ajmangroup.ae",
-"https://www.ajman-coop.ae",
-"https://www.ajman-coop.com",
-"https://www.ajman-coopuae.com",
-"https://www.ajman-coopgroup.com",
-"https://www.ajman-coopgroup.ae"
-]
-},
-{
-"name": "Emirates Co-op",
-"key": [
-"emirates"
-],
-"cands": [
-"https://www.emiratescoop.ae",
-"https://www.emiratescoop.com",
-"https://www.emiratescoopuae.com",
-"https://www.emiratescoopgroup.com",
-"https://www.emiratescoopgroup.ae",
-"https://www.emirates.ae",
-"https://www.emirates.com",
-"https://www.emiratesuae.com",
-"https://www.emiratesgroup.com",
-"https://www.emiratesgroup.ae",
-"https://www.emirates-co-op.ae",
-"https://www.emirates-co-op.com",
-"https://www.emirates-co-opuae.com",
-"https://www.emirates-co-opgroup.com",
-"https://www.emirates-co-opgroup.ae"
-]
-},
-{
-"name": "AFCOOP Hypermarket",
-"key": [
-"afcoop"
-],
-"cands": [
-"https://www.afcoophypermarket.ae",
-"https://www.afcoophypermarket.com",
-"https://www.afcoophypermarketuae.com",
-"https://www.afcoophypermarketgroup.com",
-"https://www.afcoophypermarketgroup.ae",
-"https://www.afcoop.ae",
-"https://www.afcoop.com",
-"https://www.afcoopuae.com",
-"https://www.afcoopgroup.com",
-"https://www.afcoopgroup.ae",
-"https://www.afcoop-hypermarket.ae",
-"https://www.afcoop-hypermarket.com",
-"https://www.afcoop-hypermarketuae.com",
-"https://www.afcoop-hypermarketgroup.com",
-"https://www.afcoop-hypermarketgroup.ae",
-"https://www.afcoophyper.com",
-"https://www.afcoophypermarkets.com"
-]
-},
-{
-"name": "Grand Hypermarket",
-"key": [
-"grand"
-],
-"cands": [
-"https://www.grandhypermarket.ae",
-"https://www.grandhypermarket.com",
-"https://www.grandhypermarketuae.com",
-"https://www.grandhypermarketgroup.com",
-"https://www.grandhypermarketgroup.ae",
-"https://www.grand.ae",
-"https://www.grand.com",
-"https://www.granduae.com",
-"https://www.grandgroup.com",
-"https://www.grandgroup.ae",
-"https://www.grand-hypermarket.ae",
-"https://www.grand-hypermarket.com",
-"https://www.grand-hypermarketuae.com",
-"https://www.grand-hypermarketgroup.com",
-"https://www.grand-hypermarketgroup.ae",
-"https://www.grandhyper.com",
-"https://www.grandhypermarkets.com"
-]
-},
-{
-"name": "Safari Hypermarket",
-"key": [
-"safari"
-],
-"cands": [
-"https://www.safarihypermarket.ae",
-"https://www.safarihypermarket.com",
-"https://www.safarihypermarketuae.com",
-"https://www.safarihypermarketgroup.com",
-"https://www.safarihypermarketgroup.ae",
-"https://www.safari.ae",
-"https://www.safari.com",
-"https://www.safariuae.com",
-"https://www.safarigroup.com",
-"https://www.safarigroup.ae",
-"https://www.safari-hypermarket.ae",
-"https://www.safari-hypermarket.com",
-"https://www.safari-hypermarketuae.com",
-"https://www.safari-hypermarketgroup.com",
-"https://www.safari-hypermarketgroup.ae",
-"https://www.safarihyper.com",
-"https://www.safarihypermarkets.com"
-]
-},
-{
-"name": "Azhar Al Madina Hypermarket",
-"key": [
-"azhar",
-"al",
-"madina"
-],
-"cands": [
-"https://www.azharalmadinahypermarket.ae",
-"https://www.azharalmadinahypermarket.com",
-"https://www.azharalmadinahypermarketuae.com",
-"https://www.azharalmadinahypermarketgroup.com",
-"https://www.azharalmadinahypermarketgroup.ae",
-"https://www.azharalmadina.ae",
-"https://www.azharalmadina.com",
-"https://www.azharalmadinauae.com",
-"https://www.azharalmadinagroup.com",
-"https://www.azharalmadinagroup.ae",
-"https://www.azhar-al-madina-hypermarket.ae",
-"https://www.azhar-al-madina-hypermarket.com",
-"https://www.azhar-al-madina-hypermarketuae.com",
-"https://www.azhar-al-madina-hypermarketgroup.com",
-"https://www.azhar-al-madina-hypermarketgroup.ae",
-"https://www.azharalmadinahyper.com",
-"https://www.azharalmadinahypermarkets.com"
-]
-},
-{
-"name": "Ainas Al Madina Hypermarket",
-"key": [
-"ainas",
-"al",
-"madina"
-],
-"cands": [
-"https://www.ainasalmadinahypermarket.ae",
-"https://www.ainasalmadinahypermarket.com",
-"https://www.ainasalmadinahypermarketuae.com",
-"https://www.ainasalmadinahypermarketgroup.com",
-"https://www.ainasalmadinahypermarketgroup.ae",
-"https://www.ainasalmadina.ae",
-"https://www.ainasalmadina.com",
-"https://www.ainasalmadinauae.com",
-"https://www.ainasalmadinagroup.com",
-"https://www.ainasalmadinagroup.ae",
-"https://www.ainas-al-madina-hypermarket.ae",
-"https://www.ainas-al-madina-hypermarket.com",
-"https://www.ainas-al-madina-hypermarketuae.com",
-"https://www.ainas-al-madina-hypermarketgroup.com",
-"https://www.ainas-al-madina-hypermarketgroup.ae",
-"https://www.ainasalmadinahyper.com",
-"https://www.ainasalmadinahypermarkets.com"
-]
-},
-{
-"name": "Express Al Madeena Hypermarket",
-"key": [
-"al",
-"madeena"
-],
-"cands": [
-"https://www.expressalmadeenahypermarket.ae",
-"https://www.expressalmadeenahypermarket.com",
-"https://www.expressalmadeenahypermarketuae.com",
-"https://www.expressalmadeenahypermarketgroup.com",
-"https://www.expressalmadeenahypermarketgroup.ae",
-"https://www.almadeena.ae",
-"https://www.almadeena.com",
-"https://www.almadeenauae.com",
-"https://www.almadeenagroup.com",
-"https://www.almadeenagroup.ae",
-"https://www.express-al-madeena-hypermarket.ae",
-"https://www.express-al-madeena-hypermarket.com",
-"https://www.express-al-madeena-hypermarketuae.com",
-"https://www.express-al-madeena-hypermarketgroup.com",
-"https://www.express-al-madeena-hypermarketgroup.ae",
-"https://www.almadeenahypermarket.com",
-"https://www.almadeenahyper.com",
-"https://www.almadeenahypermarkets.com"
-]
-},
-{
-"name": "Aswaaq / Al Aswaq",
+"name": "Aswaaq",
+"id": "aswaaq",
 "key": [
 "aswaaq"
 ],
 "cands": [
 "https://www.aswaaq.ae",
 "https://www.aswaaq.com",
-"https://www.aswaaquae.com",
-"https://www.aswaaqgroup.com",
-"https://www.aswaaqgroup.ae",
-"https://www.alaswaq.com"
+"https://aswaaquae.com"
 ]
 },
 {
-"name": "Ramez (Aswaq Ramez)",
+"name": "Emirates Co-op",
+"id": "emirates-co-op",
+"key": [
+"emirates",
+"coop"
+],
+"cands": [
+"https://www.eccoop.ae",
+"https://www.emiratescoop.ae",
+"https://emiratescoop.com",
+"https://www.ecs.ae",
+"https://www.emiratescoop.com",
+"https://emiratescoopuae.com",
+"https://www.emirates-coop.ae",
+"https://www.emirates-coop.com",
+"https://emirates-coopuae.com"
+]
+},
+{
+"name": "AFCOOP Hypermarket",
+"id": "afcoop-hypermarket",
+"key": [
+"afcoop"
+],
+"cands": [
+"https://www.afcoophypermarket.ae",
+"https://www.afcoophypermarket.com",
+"https://afcoophypermarketuae.com",
+"https://www.afcoop-hypermarket.ae",
+"https://www.afcoop-hypermarket.com",
+"https://afcoop-hypermarketuae.com",
+"https://www.afcoop.ae",
+"https://www.afcoop.com",
+"https://afcoopuae.com"
+]
+},
+{
+"name": "Safari Hypermarket",
+"id": "safari-hypermarket",
+"key": [
+"safari"
+],
+"cands": [
+"https://safarihypermarket.ae",
+"https://www.safarihypermarket.com",
+"https://www.safarihypermarket.ae",
+"https://safarihypermarketuae.com",
+"https://www.safari-hypermarket.ae",
+"https://www.safari-hypermarket.com",
+"https://safari-hypermarketuae.com",
+"https://www.safari.ae",
+"https://www.safari.com",
+"https://safariuae.com"
+]
+},
+{
+"name": "Azhar Al Madina Hypermarket",
+"id": "azhar-al-madina-hypermarket",
+"key": [
+"azhar",
+"madina"
+],
+"cands": [
+"https://www.azharalmadinahypermarket.ae",
+"https://www.azharalmadinahypermarket.com",
+"https://azharalmadinahypermarketuae.com",
+"https://www.azhar-al-madina-hypermarket.ae",
+"https://www.azhar-al-madina-hypermarket.com",
+"https://azhar-al-madina-hypermarketuae.com",
+"https://www.azharalmadina.ae",
+"https://www.azharalmadina.com",
+"https://azharalmadinauae.com"
+]
+},
+{
+"name": "Ainas Al Madina Hypermarket",
+"id": "ainas-al-madina-hypermarket",
+"key": [
+"ainas",
+"madina"
+],
+"cands": [
+"https://www.ainasalmadinahypermarket.ae",
+"https://www.ainasalmadinahypermarket.com",
+"https://ainasalmadinahypermarketuae.com",
+"https://www.ainas-al-madina-hypermarket.ae",
+"https://www.ainas-al-madina-hypermarket.com",
+"https://ainas-al-madina-hypermarketuae.com",
+"https://www.ainasalmadina.ae",
+"https://www.ainasalmadina.com",
+"https://ainasalmadinauae.com"
+]
+},
+{
+"name": "Express Al Madeena Hypermarket",
+"id": "express-al-madeena-hypermarket",
+"key": [
+"express",
+"madeena"
+],
+"cands": [
+"https://www.expressalmadeenahypermarket.ae",
+"https://www.expressalmadeenahypermarket.com",
+"https://expressalmadeenahypermarketuae.com",
+"https://www.express-al-madeena-hypermarket.ae",
+"https://www.express-al-madeena-hypermarket.com",
+"https://express-al-madeena-hypermarketuae.com",
+"https://www.expressalmadeena.ae",
+"https://www.expressalmadeena.com",
+"https://expressalmadeenauae.com"
+]
+},
+{
+"name": "Ramez",
+"id": "ramez",
 "key": [
 "ramez"
 ],
 "cands": [
-"https://www.ramez.ae",
-"https://www.ramez.com",
-"https://www.ramezuae.com",
 "https://www.ramezgroup.com",
-"https://www.ramezgroup.ae"
-]
-},
-{
-"name": "KM Trading",
-"key": [
-"km"
-],
-"cands": [
-"https://www.kmtrading.ae",
-"https://www.kmtrading.com",
-"https://www.kmtradinguae.com",
-"https://www.kmtradinggroup.com",
-"https://www.kmtradinggroup.ae",
-"https://www.km.ae",
-"https://www.km.com",
-"https://www.kmuae.com",
-"https://www.kmgroup.com",
-"https://www.kmgroup.ae",
-"https://www.km-trading.ae",
-"https://www.km-trading.com",
-"https://www.km-tradinguae.com",
-"https://www.km-tradinggroup.com",
-"https://www.km-tradinggroup.ae"
+"https://ramezuae.com",
+"https://www.ramez.ae",
+"https://www.ramez.com"
 ]
 },
 {
 "name": "Pasons Hypermarket",
+"id": "pasons-hypermarket",
 "key": [
 "pasons"
 ],
 "cands": [
+"https://pasonsme.com",
+"https://www.pasonsgroup.com",
 "https://www.pasonshypermarket.ae",
 "https://www.pasonshypermarket.com",
-"https://www.pasonshypermarketuae.com",
-"https://www.pasonshypermarketgroup.com",
-"https://www.pasonshypermarketgroup.ae",
-"https://www.pasons.ae",
-"https://www.pasons.com",
-"https://www.pasonsuae.com",
-"https://www.pasonsgroup.com",
-"https://www.pasonsgroup.ae",
+"https://pasonshypermarketuae.com",
 "https://www.pasons-hypermarket.ae",
 "https://www.pasons-hypermarket.com",
-"https://www.pasons-hypermarketuae.com",
-"https://www.pasons-hypermarketgroup.com",
-"https://www.pasons-hypermarketgroup.ae",
-"https://www.pasonshyper.com",
-"https://www.pasonshypermarkets.com"
+"https://pasons-hypermarketuae.com",
+"https://www.pasons.ae",
+"https://www.pasons.com",
+"https://pasonsuae.com"
 ]
 },
 {
 "name": "Talal Market",
+"id": "talal-market",
 "key": [
 "talal"
 ],
 "cands": [
+"https://www.talalgroupintl.com",
+"https://talalmarket.com",
 "https://www.talalmarket.ae",
 "https://www.talalmarket.com",
-"https://www.talalmarketuae.com",
-"https://www.talalmarketgroup.com",
-"https://www.talalmarketgroup.ae",
-"https://www.talal.ae",
-"https://www.talal.com",
-"https://www.talaluae.com",
-"https://www.talalgroup.com",
-"https://www.talalgroup.ae",
+"https://talalmarketuae.com",
 "https://www.talal-market.ae",
 "https://www.talal-market.com",
-"https://www.talal-marketuae.com",
-"https://www.talal-marketgroup.com",
-"https://www.talal-marketgroup.ae"
+"https://talal-marketuae.com",
+"https://www.talal.ae",
+"https://www.talal.com",
+"https://talaluae.com"
 ]
 },
 {
 "name": "Safeer Market",
+"id": "safeer-market",
 "key": [
 "safeer"
 ],
 "cands": [
 "https://www.safeermarket.ae",
-"https://www.safeermarket.com",
-"https://www.safeermarketuae.com",
-"https://www.safeermarketgroup.com",
-"https://www.safeermarketgroup.ae",
-"https://www.safeer.ae",
-"https://www.safeer.com",
-"https://www.safeeruae.com",
 "https://www.safeergroup.com",
-"https://www.safeergroup.ae",
+"https://www.safeermarket.com",
+"https://safeermarketuae.com",
 "https://www.safeer-market.ae",
 "https://www.safeer-market.com",
-"https://www.safeer-marketuae.com",
-"https://www.safeer-marketgroup.com",
-"https://www.safeer-marketgroup.ae"
+"https://safeer-marketuae.com",
+"https://www.safeer.ae",
+"https://www.safeer.com",
+"https://safeeruae.com"
 ]
 },
 {
 "name": "Mark & Save",
+"id": "mark-save",
 "key": [
 "mark",
 "save"
 ],
 "cands": [
+"https://www.markandsave.com",
+"https://markandsave.ae",
+"https://www.markandsave.ae",
+"https://markandsaveuae.com",
+"https://www.mark-and-save.ae",
+"https://www.mark-and-save.com",
+"https://mark-and-saveuae.com",
 "https://www.marksave.ae",
 "https://www.marksave.com",
-"https://www.marksaveuae.com",
-"https://www.marksavegroup.com",
-"https://www.marksavegroup.ae",
-"https://www.mark-save.ae",
-"https://www.mark-save.com",
-"https://www.mark-saveuae.com",
-"https://www.mark-savegroup.com",
-"https://www.mark-savegroup.ae"
+"https://marksaveuae.com"
 ]
 },
 {
 "name": "Shaklan",
+"id": "shaklan",
 "key": [
 "shaklan"
 ],
 "cands": [
+"https://www.shaklangroup.com",
+"https://shaklan.ae",
 "https://www.shaklan.ae",
 "https://www.shaklan.com",
-"https://www.shaklanuae.com",
-"https://www.shaklangroup.com",
-"https://www.shaklangroup.ae"
+"https://shaklanuae.com"
 ]
 },
 {
 "name": "Mango Hypermarket",
+"id": "mango-hypermarket",
 "key": [
 "mango"
 ],
 "cands": [
-"https://www.mangohypermarket.ae",
 "https://www.mangohypermarket.com",
-"https://www.mangohypermarketuae.com",
-"https://www.mangohypermarketgroup.com",
-"https://www.mangohypermarketgroup.ae",
-"https://www.mango.ae",
-"https://www.mango.com",
-"https://www.mangouae.com",
-"https://www.mangogroup.com",
-"https://www.mangogroup.ae",
+"https://mangohyper.com",
+"https://www.mangohypermarket.ae",
+"https://mangohypermarketuae.com",
 "https://www.mango-hypermarket.ae",
 "https://www.mango-hypermarket.com",
-"https://www.mango-hypermarketuae.com",
-"https://www.mango-hypermarketgroup.com",
-"https://www.mango-hypermarketgroup.ae",
-"https://www.mangohyper.com",
-"https://www.mangohypermarkets.com"
+"https://mango-hypermarketuae.com",
+"https://www.mango.ae",
+"https://www.mango.com",
+"https://mangouae.com"
 ]
 },
 {
 "name": "Kenz Hypermarket",
+"id": "kenz-hypermarket",
 "key": [
 "kenz"
 ],
 "cands": [
+"https://kenzhypermarket.com",
 "https://www.kenzhypermarket.ae",
 "https://www.kenzhypermarket.com",
-"https://www.kenzhypermarketuae.com",
-"https://www.kenzhypermarketgroup.com",
-"https://www.kenzhypermarketgroup.ae",
-"https://www.kenz.ae",
-"https://www.kenz.com",
-"https://www.kenzuae.com",
-"https://www.kenzgroup.com",
-"https://www.kenzgroup.ae",
+"https://kenzhypermarketuae.com",
 "https://www.kenz-hypermarket.ae",
 "https://www.kenz-hypermarket.com",
-"https://www.kenz-hypermarketuae.com",
-"https://www.kenz-hypermarketgroup.com",
-"https://www.kenz-hypermarketgroup.ae",
-"https://www.kenzhyper.com",
-"https://www.kenzhypermarkets.com"
+"https://kenz-hypermarketuae.com",
+"https://www.kenz.ae",
+"https://www.kenz.com",
+"https://kenzuae.com"
 ]
 },
 {
 "name": "Kerala Hypermarket",
+"id": "kerala-hypermarket",
 "key": [
 "kerala"
 ],
 "cands": [
 "https://www.keralahypermarket.ae",
 "https://www.keralahypermarket.com",
-"https://www.keralahypermarketuae.com",
-"https://www.keralahypermarketgroup.com",
-"https://www.keralahypermarketgroup.ae",
-"https://www.kerala.ae",
-"https://www.kerala.com",
-"https://www.keralauae.com",
-"https://www.keralagroup.com",
-"https://www.keralagroup.ae",
+"https://keralahypermarketuae.com",
 "https://www.kerala-hypermarket.ae",
 "https://www.kerala-hypermarket.com",
-"https://www.kerala-hypermarketuae.com",
-"https://www.kerala-hypermarketgroup.com",
-"https://www.kerala-hypermarketgroup.ae",
-"https://www.keralahyper.com",
-"https://www.keralahypermarkets.com"
+"https://kerala-hypermarketuae.com",
+"https://www.kerala.ae",
+"https://www.kerala.com",
+"https://keralauae.com"
 ]
 },
 {
 "name": "Hashim Hypermarket",
+"id": "hashim-hypermarket",
 "key": [
 "hashim"
 ],
 "cands": [
 "https://www.hashimhypermarket.ae",
 "https://www.hashimhypermarket.com",
-"https://www.hashimhypermarketuae.com",
-"https://www.hashimhypermarketgroup.com",
-"https://www.hashimhypermarketgroup.ae",
-"https://www.hashim.ae",
-"https://www.hashim.com",
-"https://www.hashimuae.com",
-"https://www.hashimgroup.com",
-"https://www.hashimgroup.ae",
+"https://hashimhypermarketuae.com",
 "https://www.hashim-hypermarket.ae",
 "https://www.hashim-hypermarket.com",
-"https://www.hashim-hypermarketuae.com",
-"https://www.hashim-hypermarketgroup.com",
-"https://www.hashim-hypermarketgroup.ae",
-"https://www.hashimhyper.com",
-"https://www.hashimhypermarkets.com",
-"https://www.hashimhypermarketllc.com"
+"https://hashim-hypermarketuae.com",
+"https://www.hashim.ae",
+"https://www.hashim.com",
+"https://hashimuae.com"
 ]
 },
 {
 "name": "Leptis Hypermarket",
+"id": "leptis-hypermarket",
 "key": [
 "leptis"
 ],
 "cands": [
 "https://www.leptishypermarket.ae",
 "https://www.leptishypermarket.com",
-"https://www.leptishypermarketuae.com",
-"https://www.leptishypermarketgroup.com",
-"https://www.leptishypermarketgroup.ae",
-"https://www.leptis.ae",
-"https://www.leptis.com",
-"https://www.leptisuae.com",
-"https://www.leptisgroup.com",
-"https://www.leptisgroup.ae",
+"https://leptishypermarketuae.com",
 "https://www.leptis-hypermarket.ae",
 "https://www.leptis-hypermarket.com",
-"https://www.leptis-hypermarketuae.com",
-"https://www.leptis-hypermarketgroup.com",
-"https://www.leptis-hypermarketgroup.ae",
-"https://www.leptishyper.com",
-"https://www.leptishypermarkets.com"
+"https://leptis-hypermarketuae.com",
+"https://www.leptis.ae",
+"https://www.leptis.com",
+"https://leptisuae.com"
 ]
 },
 {
 "name": "Lucky Center",
+"id": "lucky-center",
 "key": [
 "lucky"
 ],
 "cands": [
 "https://www.luckycenter.ae",
 "https://www.luckycenter.com",
-"https://www.luckycenteruae.com",
-"https://www.luckycentergroup.com",
-"https://www.luckycentergroup.ae",
-"https://www.lucky.ae",
-"https://www.lucky.com",
-"https://www.luckyuae.com",
-"https://www.luckygroup.com",
-"https://www.luckygroup.ae",
+"https://luckycenteruae.com",
 "https://www.lucky-center.ae",
 "https://www.lucky-center.com",
-"https://www.lucky-centeruae.com",
-"https://www.lucky-centergroup.com",
-"https://www.lucky-centergroup.ae"
+"https://lucky-centeruae.com",
+"https://www.lucky.ae",
+"https://www.lucky.com",
+"https://luckyuae.com"
 ]
 },
 {
 "name": "Last Chance",
+"id": "last-chance",
 "key": [
 "last",
 "chance"
 ],
 "cands": [
 "https://www.lastchance.ae",
+"https://lastchanceuae.com",
 "https://www.lastchance.com",
-"https://www.lastchanceuae.com",
-"https://www.lastchancegroup.com",
-"https://www.lastchancegroup.ae",
 "https://www.last-chance.ae",
 "https://www.last-chance.com",
-"https://www.last-chanceuae.com",
-"https://www.last-chancegroup.com",
-"https://www.last-chancegroup.ae",
-"https://www.lastchancewholesalemarket.com"
+"https://last-chanceuae.com"
 ]
 },
 {
 "name": "Grand Emirates Market",
+"id": "grand-emirates-market",
 "key": [
 "grand",
 "emirates"
@@ -557,47 +382,36 @@
 "cands": [
 "https://www.grandemiratesmarket.ae",
 "https://www.grandemiratesmarket.com",
-"https://www.grandemiratesmarketuae.com",
-"https://www.grandemiratesmarketgroup.com",
-"https://www.grandemiratesmarketgroup.ae",
-"https://www.grandemirates.ae",
-"https://www.grandemirates.com",
-"https://www.grandemiratesuae.com",
-"https://www.grandemiratesgroup.com",
-"https://www.grandemiratesgroup.ae",
+"https://grandemiratesmarketuae.com",
 "https://www.grand-emirates-market.ae",
 "https://www.grand-emirates-market.com",
-"https://www.grand-emirates-marketuae.com",
-"https://www.grand-emirates-marketgroup.com",
-"https://www.grand-emirates-marketgroup.ae"
+"https://grand-emirates-marketuae.com",
+"https://www.grandemirates.ae",
+"https://www.grandemirates.com",
+"https://grandemiratesuae.com"
 ]
 },
 {
 "name": "Istanbul Supermarket",
+"id": "istanbul-supermarket",
 "key": [
 "istanbul"
 ],
 "cands": [
 "https://www.istanbulsupermarket.ae",
 "https://www.istanbulsupermarket.com",
-"https://www.istanbulsupermarketuae.com",
-"https://www.istanbulsupermarketgroup.com",
-"https://www.istanbulsupermarketgroup.ae",
-"https://www.istanbul.ae",
-"https://www.istanbul.com",
-"https://www.istanbuluae.com",
-"https://www.istanbulgroup.com",
-"https://www.istanbulgroup.ae",
+"https://istanbulsupermarketuae.com",
 "https://www.istanbul-supermarket.ae",
 "https://www.istanbul-supermarket.com",
-"https://www.istanbul-supermarketuae.com",
-"https://www.istanbul-supermarketgroup.com",
-"https://www.istanbul-supermarketgroup.ae",
-"https://www.istanbulsupermarkets.com"
+"https://istanbul-supermarketuae.com",
+"https://www.istanbul.ae",
+"https://www.istanbul.com",
+"https://istanbuluae.com"
 ]
 },
 {
 "name": "Seven Emirates Supermarket",
+"id": "seven-emirates-supermarket",
 "key": [
 "seven",
 "emirates"
@@ -605,87 +419,53 @@
 "cands": [
 "https://www.sevenemiratessupermarket.ae",
 "https://www.sevenemiratessupermarket.com",
-"https://www.sevenemiratessupermarketuae.com",
-"https://www.sevenemiratessupermarketgroup.com",
-"https://www.sevenemiratessupermarketgroup.ae",
-"https://www.sevenemirates.ae",
-"https://www.sevenemirates.com",
-"https://www.sevenemiratesuae.com",
-"https://www.sevenemiratesgroup.com",
-"https://www.sevenemiratesgroup.ae",
+"https://sevenemiratessupermarketuae.com",
 "https://www.seven-emirates-supermarket.ae",
 "https://www.seven-emirates-supermarket.com",
-"https://www.seven-emirates-supermarketuae.com",
-"https://www.seven-emirates-supermarketgroup.com",
-"https://www.seven-emirates-supermarketgroup.ae",
-"https://www.sevenemiratessupermarkets.com"
+"https://seven-emirates-supermarketuae.com",
+"https://www.sevenemirates.ae",
+"https://www.sevenemirates.com",
+"https://sevenemiratesuae.com"
 ]
 },
 {
 "name": "Baniyas Spike",
+"id": "baniyas-spike",
 "key": [
 "baniyas",
 "spike"
 ],
 "cands": [
-"https://www.baniyasspike.ae",
 "https://www.baniyasspike.com",
-"https://www.baniyasspikeuae.com",
-"https://www.baniyasspikegroup.com",
-"https://www.baniyasspikegroup.ae",
+"https://baniyasspike.ae",
+"https://www.baniyasspike.ae",
+"https://baniyasspikeuae.com",
 "https://www.baniyas-spike.ae",
 "https://www.baniyas-spike.com",
-"https://www.baniyas-spikeuae.com",
-"https://www.baniyas-spikegroup.com",
-"https://www.baniyas-spikegroup.ae"
-]
-},
-{
-"name": "Big Mart",
-"key": [
-"big",
-"mart"
-],
-"cands": [
-"https://www.bigmart.ae",
-"https://www.bigmart.com",
-"https://www.bigmartuae.com",
-"https://www.bigmartgroup.com",
-"https://www.bigmartgroup.ae",
-"https://www.big-mart.ae",
-"https://www.big-mart.com",
-"https://www.big-martuae.com",
-"https://www.big-martgroup.com",
-"https://www.big-martgroup.ae"
+"https://baniyas-spikeuae.com"
 ]
 },
 {
 "name": "Adil Supermarket",
+"id": "adil-supermarket",
 "key": [
 "adil"
 ],
 "cands": [
 "https://www.adilsupermarket.ae",
 "https://www.adilsupermarket.com",
-"https://www.adilsupermarketuae.com",
-"https://www.adilsupermarketgroup.com",
-"https://www.adilsupermarketgroup.ae",
-"https://www.adil.ae",
-"https://www.adil.com",
-"https://www.adiluae.com",
-"https://www.adilgroup.com",
-"https://www.adilgroup.ae",
+"https://adilsupermarketuae.com",
 "https://www.adil-supermarket.ae",
 "https://www.adil-supermarket.com",
-"https://www.adil-supermarketuae.com",
-"https://www.adil-supermarketgroup.com",
-"https://www.adil-supermarketgroup.ae",
-"https://www.adilsupermarkets.com",
-"https://www.aladiltrading.com"
+"https://adil-supermarketuae.com",
+"https://www.adil.ae",
+"https://www.adil.com",
+"https://adiluae.com"
 ]
 },
 {
 "name": "Dream Land",
+"id": "dream-land",
 "key": [
 "dream",
 "land"
@@ -693,139 +473,87 @@
 "cands": [
 "https://www.dreamland.ae",
 "https://www.dreamland.com",
-"https://www.dreamlanduae.com",
-"https://www.dreamlandgroup.com",
-"https://www.dreamlandgroup.ae",
+"https://dreamlanduae.com",
 "https://www.dream-land.ae",
 "https://www.dream-land.com",
-"https://www.dream-landuae.com",
-"https://www.dream-landgroup.com",
-"https://www.dream-landgroup.ae"
+"https://dream-landuae.com"
 ]
 },
 {
 "name": "Night to Night Department Store",
+"id": "night-to-night-department-store",
 "key": [
 "night",
-"to",
 "night"
 ],
 "cands": [
 "https://www.nighttonightdepartmentstore.ae",
 "https://www.nighttonightdepartmentstore.com",
-"https://www.nighttonightdepartmentstoreuae.com",
-"https://www.nighttonightdepartmentstoregroup.com",
-"https://www.nighttonightdepartmentstoregroup.ae",
-"https://www.nighttonight.ae",
-"https://www.nighttonight.com",
-"https://www.nighttonightuae.com",
-"https://www.nighttonightgroup.com",
-"https://www.nighttonightgroup.ae",
+"https://nighttonightdepartmentstoreuae.com",
 "https://www.night-to-night-department-store.ae",
 "https://www.night-to-night-department-store.com",
-"https://www.night-to-night-department-storeuae.com",
-"https://www.night-to-night-department-storegroup.com",
-"https://www.night-to-night-department-storegroup.ae"
-]
-},
-{
-"name": "AIKO Mall & Hypermarket",
-"key": [
-"aiko"
-],
-"cands": [
-"https://www.aikomallhypermarket.ae",
-"https://www.aikomallhypermarket.com",
-"https://www.aikomallhypermarketuae.com",
-"https://www.aikomallhypermarketgroup.com",
-"https://www.aikomallhypermarketgroup.ae",
-"https://www.aiko.ae",
-"https://www.aiko.com",
-"https://www.aikouae.com",
-"https://www.aikogroup.com",
-"https://www.aikogroup.ae",
-"https://www.aiko-mall-hypermarket.ae",
-"https://www.aiko-mall-hypermarket.com",
-"https://www.aiko-mall-hypermarketuae.com",
-"https://www.aiko-mall-hypermarketgroup.com",
-"https://www.aiko-mall-hypermarketgroup.ae",
-"https://www.aikohypermarket.com",
-"https://www.aikohyper.com",
-"https://www.aikohypermarkets.com"
+"https://night-to-night-department-storeuae.com",
+"https://www.nighttonight.ae",
+"https://www.nighttonight.com",
+"https://nighttonightuae.com"
 ]
 },
 {
 "name": "Al Nadi Hypermarket",
+"id": "al-nadi-hypermarket",
 "key": [
-"al",
 "nadi"
 ],
 "cands": [
 "https://www.alnadihypermarket.ae",
 "https://www.alnadihypermarket.com",
-"https://www.alnadihypermarketuae.com",
-"https://www.alnadihypermarketgroup.com",
-"https://www.alnadihypermarketgroup.ae",
-"https://www.alnadi.ae",
-"https://www.alnadi.com",
-"https://www.alnadiuae.com",
-"https://www.alnadigroup.com",
-"https://www.alnadigroup.ae",
+"https://alnadihypermarketuae.com",
 "https://www.al-nadi-hypermarket.ae",
 "https://www.al-nadi-hypermarket.com",
-"https://www.al-nadi-hypermarketuae.com",
-"https://www.al-nadi-hypermarketgroup.com",
-"https://www.al-nadi-hypermarketgroup.ae",
-"https://www.alnadihyper.com",
-"https://www.alnadihypermarkets.com"
+"https://al-nadi-hypermarketuae.com",
+"https://www.alnadi.ae",
+"https://www.alnadi.com",
+"https://alnadiuae.com"
 ]
 },
 {
 "name": "Al Nahda Gifts Center",
+"id": "al-nahda-gifts-center",
 "key": [
-"al",
 "nahda",
 "gifts"
 ],
 "cands": [
 "https://www.alnahdagiftscenter.ae",
 "https://www.alnahdagiftscenter.com",
-"https://www.alnahdagiftscenteruae.com",
-"https://www.alnahdagiftscentergroup.com",
-"https://www.alnahdagiftscentergroup.ae",
-"https://www.alnahdagifts.ae",
-"https://www.alnahdagifts.com",
-"https://www.alnahdagiftsuae.com",
-"https://www.alnahdagiftsgroup.com",
-"https://www.alnahdagiftsgroup.ae",
+"https://alnahdagiftscenteruae.com",
 "https://www.al-nahda-gifts-center.ae",
 "https://www.al-nahda-gifts-center.com",
-"https://www.al-nahda-gifts-centeruae.com",
-"https://www.al-nahda-gifts-centergroup.com",
-"https://www.al-nahda-gifts-centergroup.ae"
+"https://al-nahda-gifts-centeruae.com",
+"https://www.alnahdagifts.ae",
+"https://www.alnahdagifts.com",
+"https://alnahdagiftsuae.com"
 ]
 },
 {
 "name": "Al Safa",
+"id": "al-safa",
 "key": [
-"al",
 "safa"
 ],
 "cands": [
+"https://www.alsafahypermarket.com",
 "https://www.alsafa.ae",
 "https://www.alsafa.com",
-"https://www.alsafauae.com",
-"https://www.alsafagroup.com",
-"https://www.alsafagroup.ae",
+"https://alsafauae.com",
 "https://www.al-safa.ae",
 "https://www.al-safa.com",
-"https://www.al-safauae.com",
-"https://www.al-safagroup.com",
-"https://www.al-safagroup.ae"
+"https://al-safauae.com"
 ]
 },
 {
 "name": "Day Star Department Store",
+"id": "day-star-department-store",
 "key": [
 "day",
 "star"
@@ -833,23 +561,18 @@
 "cands": [
 "https://www.daystardepartmentstore.ae",
 "https://www.daystardepartmentstore.com",
-"https://www.daystardepartmentstoreuae.com",
-"https://www.daystardepartmentstoregroup.com",
-"https://www.daystardepartmentstoregroup.ae",
-"https://www.daystar.ae",
-"https://www.daystar.com",
-"https://www.daystaruae.com",
-"https://www.daystargroup.com",
-"https://www.daystargroup.ae",
+"https://daystardepartmentstoreuae.com",
 "https://www.day-star-department-store.ae",
 "https://www.day-star-department-store.com",
-"https://www.day-star-department-storeuae.com",
-"https://www.day-star-department-storegroup.com",
-"https://www.day-star-department-storegroup.ae"
+"https://day-star-department-storeuae.com",
+"https://www.daystar.ae",
+"https://www.daystar.com",
+"https://daystaruae.com"
 ]
 },
 {
 "name": "Desert Fresh Market",
+"id": "desert-fresh-market",
 "key": [
 "desert",
 "fresh"
@@ -857,92 +580,72 @@
 "cands": [
 "https://www.desertfreshmarket.ae",
 "https://www.desertfreshmarket.com",
-"https://www.desertfreshmarketuae.com",
-"https://www.desertfreshmarketgroup.com",
-"https://www.desertfreshmarketgroup.ae",
-"https://www.desertfresh.ae",
-"https://www.desertfresh.com",
-"https://www.desertfreshuae.com",
-"https://www.desertfreshgroup.com",
-"https://www.desertfreshgroup.ae",
+"https://desertfreshmarketuae.com",
 "https://www.desert-fresh-market.ae",
 "https://www.desert-fresh-market.com",
-"https://www.desert-fresh-marketuae.com",
-"https://www.desert-fresh-marketgroup.com",
-"https://www.desert-fresh-marketgroup.ae"
+"https://desert-fresh-marketuae.com",
+"https://www.desertfresh.ae",
+"https://www.desertfresh.com",
+"https://desertfreshuae.com"
 ]
 },
 {
 "name": "Delta Centre",
+"id": "delta-centre",
 "key": [
 "delta"
 ],
 "cands": [
 "https://www.deltacentre.ae",
 "https://www.deltacentre.com",
-"https://www.deltacentreuae.com",
-"https://www.deltacentregroup.com",
-"https://www.deltacentregroup.ae",
-"https://www.delta.ae",
-"https://www.delta.com",
-"https://www.deltauae.com",
-"https://www.deltagroup.com",
-"https://www.deltagroup.ae",
+"https://deltacentreuae.com",
 "https://www.delta-centre.ae",
 "https://www.delta-centre.com",
-"https://www.delta-centreuae.com",
-"https://www.delta-centregroup.com",
-"https://www.delta-centregroup.ae"
+"https://delta-centreuae.com",
+"https://www.delta.ae",
+"https://www.delta.com",
+"https://deltauae.com"
 ]
 },
 {
 "name": "Everyday Center",
+"id": "everyday-center",
 "key": [
 "everyday"
 ],
 "cands": [
 "https://www.everydaycenter.ae",
 "https://www.everydaycenter.com",
-"https://www.everydaycenteruae.com",
-"https://www.everydaycentergroup.com",
-"https://www.everydaycentergroup.ae",
-"https://www.everyday.ae",
-"https://www.everyday.com",
-"https://www.everydayuae.com",
-"https://www.everydaygroup.com",
-"https://www.everydaygroup.ae",
+"https://everydaycenteruae.com",
 "https://www.everyday-center.ae",
 "https://www.everyday-center.com",
-"https://www.everyday-centeruae.com",
-"https://www.everyday-centergroup.com",
-"https://www.everyday-centergroup.ae"
+"https://everyday-centeruae.com",
+"https://www.everyday.ae",
+"https://www.everyday.com",
+"https://everydayuae.com"
 ]
 },
 {
 "name": "Friday Center",
+"id": "friday-center",
 "key": [
 "friday"
 ],
 "cands": [
 "https://www.fridaycenter.ae",
 "https://www.fridaycenter.com",
-"https://www.fridaycenteruae.com",
-"https://www.fridaycentergroup.com",
-"https://www.fridaycentergroup.ae",
-"https://www.friday.ae",
-"https://www.friday.com",
-"https://www.fridayuae.com",
-"https://www.fridaygroup.com",
-"https://www.fridaygroup.ae",
+"https://fridaycenteruae.com",
 "https://www.friday-center.ae",
 "https://www.friday-center.com",
-"https://www.friday-centeruae.com",
-"https://www.friday-centergroup.com",
-"https://www.friday-centergroup.ae"
+"https://friday-centeruae.com",
+"https://www.friday.ae",
+"https://www.friday.com",
+"https://fridayuae.com"
 ]
 },
 {
 "name": "Green Gift Department Store",
+"id": "green-gift-department-store",
 "key": [
 "green",
 "gift"
@@ -950,120 +653,91 @@
 "cands": [
 "https://www.greengiftdepartmentstore.ae",
 "https://www.greengiftdepartmentstore.com",
-"https://www.greengiftdepartmentstoreuae.com",
-"https://www.greengiftdepartmentstoregroup.com",
-"https://www.greengiftdepartmentstoregroup.ae",
-"https://www.greengift.ae",
-"https://www.greengift.com",
-"https://www.greengiftuae.com",
-"https://www.greengiftgroup.com",
-"https://www.greengiftgroup.ae",
+"https://greengiftdepartmentstoreuae.com",
 "https://www.green-gift-department-store.ae",
 "https://www.green-gift-department-store.com",
-"https://www.green-gift-department-storeuae.com",
-"https://www.green-gift-department-storegroup.com",
-"https://www.green-gift-department-storegroup.ae"
+"https://green-gift-department-storeuae.com",
+"https://www.greengift.ae",
+"https://www.greengift.com",
+"https://greengiftuae.com"
 ]
 },
 {
 "name": "Gulf Hypermarket",
+"id": "gulf-hypermarket",
 "key": [
 "gulf"
 ],
 "cands": [
 "https://www.gulfhypermarket.ae",
 "https://www.gulfhypermarket.com",
-"https://www.gulfhypermarketuae.com",
-"https://www.gulfhypermarketgroup.com",
-"https://www.gulfhypermarketgroup.ae",
-"https://www.gulf.ae",
-"https://www.gulf.com",
-"https://www.gulfuae.com",
-"https://www.gulfgroup.com",
-"https://www.gulfgroup.ae",
+"https://gulfhypermarketuae.com",
 "https://www.gulf-hypermarket.ae",
 "https://www.gulf-hypermarket.com",
-"https://www.gulf-hypermarketuae.com",
-"https://www.gulf-hypermarketgroup.com",
-"https://www.gulf-hypermarketgroup.ae",
-"https://www.gulfhyper.com",
-"https://www.gulfhypermarkets.com"
+"https://gulf-hypermarketuae.com",
+"https://www.gulf.ae",
+"https://www.gulf.com",
+"https://gulfuae.com"
 ]
 },
 {
 "name": "Madhoor Supermarket",
+"id": "madhoor-supermarket",
 "key": [
 "madhoor"
 ],
 "cands": [
 "https://www.madhoorsupermarket.ae",
 "https://www.madhoorsupermarket.com",
-"https://www.madhoorsupermarketuae.com",
-"https://www.madhoorsupermarketgroup.com",
-"https://www.madhoorsupermarketgroup.ae",
-"https://www.madhoor.ae",
-"https://www.madhoor.com",
-"https://www.madhooruae.com",
-"https://www.madhoorgroup.com",
-"https://www.madhoorgroup.ae",
+"https://madhoorsupermarketuae.com",
 "https://www.madhoor-supermarket.ae",
 "https://www.madhoor-supermarket.com",
-"https://www.madhoor-supermarketuae.com",
-"https://www.madhoor-supermarketgroup.com",
-"https://www.madhoor-supermarketgroup.ae",
-"https://www.madhoorsupermarkets.com"
+"https://madhoor-supermarketuae.com",
+"https://www.madhoor.ae",
+"https://www.madhoor.com",
+"https://madhooruae.com"
 ]
 },
 {
 "name": "Metro Discount Center",
+"id": "metro-discount-center",
 "key": [
-"metro"
+"metro",
+"discount"
 ],
 "cands": [
 "https://www.metrodiscountcenter.ae",
 "https://www.metrodiscountcenter.com",
-"https://www.metrodiscountcenteruae.com",
-"https://www.metrodiscountcentergroup.com",
-"https://www.metrodiscountcentergroup.ae",
-"https://www.metro.ae",
-"https://www.metro.com",
-"https://www.metrouae.com",
-"https://www.metrogroup.com",
-"https://www.metrogroup.ae",
+"https://metrodiscountcenteruae.com",
 "https://www.metro-discount-center.ae",
 "https://www.metro-discount-center.com",
-"https://www.metro-discount-centeruae.com",
-"https://www.metro-discount-centergroup.com",
-"https://www.metro-discount-centergroup.ae"
+"https://metro-discount-centeruae.com",
+"https://www.metrodiscount.ae",
+"https://www.metrodiscount.com",
+"https://metrodiscountuae.com"
 ]
 },
 {
 "name": "Neomart Hypermarket",
+"id": "neomart-hypermarket",
 "key": [
 "neomart"
 ],
 "cands": [
 "https://www.neomarthypermarket.ae",
 "https://www.neomarthypermarket.com",
-"https://www.neomarthypermarketuae.com",
-"https://www.neomarthypermarketgroup.com",
-"https://www.neomarthypermarketgroup.ae",
-"https://www.neomart.ae",
-"https://www.neomart.com",
-"https://www.neomartuae.com",
-"https://www.neomartgroup.com",
-"https://www.neomartgroup.ae",
+"https://neomarthypermarketuae.com",
 "https://www.neomart-hypermarket.ae",
 "https://www.neomart-hypermarket.com",
-"https://www.neomart-hypermarketuae.com",
-"https://www.neomart-hypermarketgroup.com",
-"https://www.neomart-hypermarketgroup.ae",
-"https://www.neomarthyper.com",
-"https://www.neomarthypermarkets.com"
+"https://neomart-hypermarketuae.com",
+"https://www.neomart.ae",
+"https://www.neomart.com",
+"https://neomartuae.com"
 ]
 },
 {
 "name": "Plus Mart",
+"id": "plus-mart",
 "key": [
 "plus",
 "mart"
@@ -1071,134 +745,106 @@
 "cands": [
 "https://www.plusmart.ae",
 "https://www.plusmart.com",
-"https://www.plusmartuae.com",
-"https://www.plusmartgroup.com",
-"https://www.plusmartgroup.ae",
+"https://plusmartuae.com",
 "https://www.plus-mart.ae",
 "https://www.plus-mart.com",
-"https://www.plus-martuae.com",
-"https://www.plus-martgroup.com",
-"https://www.plus-martgroup.ae"
+"https://plus-martuae.com"
 ]
 },
 {
 "name": "Riviera Supermarket",
+"id": "riviera-supermarket",
 "key": [
 "riviera"
 ],
 "cands": [
 "https://www.rivierasupermarket.ae",
 "https://www.rivierasupermarket.com",
-"https://www.rivierasupermarketuae.com",
-"https://www.rivierasupermarketgroup.com",
-"https://www.rivierasupermarketgroup.ae",
-"https://www.riviera.ae",
-"https://www.riviera.com",
-"https://www.rivierauae.com",
-"https://www.rivieragroup.com",
-"https://www.rivieragroup.ae",
+"https://rivierasupermarketuae.com",
 "https://www.riviera-supermarket.ae",
 "https://www.riviera-supermarket.com",
-"https://www.riviera-supermarketuae.com",
-"https://www.riviera-supermarketgroup.com",
-"https://www.riviera-supermarketgroup.ae",
-"https://www.rivierasupermarkets.com"
+"https://riviera-supermarketuae.com",
+"https://www.riviera.ae",
+"https://www.riviera.com",
+"https://rivierauae.com"
 ]
 },
 {
 "name": "Rawabi Market",
+"id": "rawabi-market",
 "key": [
 "rawabi"
 ],
 "cands": [
-"https://www.rawabimarket.ae",
 "https://www.rawabimarket.com",
-"https://www.rawabimarketuae.com",
-"https://www.rawabimarketgroup.com",
-"https://www.rawabimarketgroup.ae",
-"https://www.rawabi.ae",
-"https://www.rawabi.com",
-"https://www.rawabiuae.com",
-"https://www.rawabigroup.com",
-"https://www.rawabigroup.ae",
+"https://www.rawabimarket.ae",
+"https://rawabimarketuae.com",
 "https://www.rawabi-market.ae",
 "https://www.rawabi-market.com",
-"https://www.rawabi-marketuae.com",
-"https://www.rawabi-marketgroup.com",
-"https://www.rawabi-marketgroup.ae"
+"https://rawabi-marketuae.com",
+"https://www.rawabi.ae",
+"https://www.rawabi.com",
+"https://rawabiuae.com"
 ]
 },
 {
 "name": "Safa Hyper / Safa Express",
+"id": "safa-hyper-safa-express",
 "key": [
 "safa",
-"hyper"
+"hyper",
+"safa",
+"express"
 ],
 "cands": [
-"https://www.safahyper.ae",
-"https://www.safahyper.com",
-"https://www.safahyperuae.com",
-"https://www.safahypergroup.com",
-"https://www.safahypergroup.ae",
-"https://www.safa-hyper.ae",
-"https://www.safa-hyper.com",
-"https://www.safa-hyperuae.com",
-"https://www.safa-hypergroup.com",
-"https://www.safa-hypergroup.ae"
+"https://www.safahypersafaexpress.ae",
+"https://www.safahypersafaexpress.com",
+"https://safahypersafaexpressuae.com",
+"https://www.safa-hyper-safa-express.ae",
+"https://www.safa-hyper-safa-express.com",
+"https://safa-hyper-safa-expressuae.com"
 ]
 },
 {
 "name": "Select Market",
+"id": "select-market",
 "key": [
 "select"
 ],
 "cands": [
 "https://www.selectmarket.ae",
 "https://www.selectmarket.com",
-"https://www.selectmarketuae.com",
-"https://www.selectmarketgroup.com",
-"https://www.selectmarketgroup.ae",
-"https://www.select.ae",
-"https://www.select.com",
-"https://www.selectuae.com",
-"https://www.selectgroup.com",
-"https://www.selectgroup.ae",
+"https://selectmarketuae.com",
 "https://www.select-market.ae",
 "https://www.select-market.com",
-"https://www.select-marketuae.com",
-"https://www.select-marketgroup.com",
-"https://www.select-marketgroup.ae"
+"https://select-marketuae.com",
+"https://www.select.ae",
+"https://www.select.com",
+"https://selectuae.com"
 ]
 },
 {
 "name": "Souk Al Mubarak Hypermarket",
+"id": "souk-al-mubarak-hypermarket",
 "key": [
 "souk",
-"al",
 "mubarak"
 ],
 "cands": [
 "https://www.soukalmubarakhypermarket.ae",
 "https://www.soukalmubarakhypermarket.com",
-"https://www.soukalmubarakhypermarketuae.com",
-"https://www.soukalmubarakhypermarketgroup.com",
-"https://www.soukalmubarakhypermarketgroup.ae",
-"https://www.soukalmubarak.ae",
-"https://www.soukalmubarak.com",
-"https://www.soukalmubarakuae.com",
-"https://www.soukalmubarakgroup.com",
-"https://www.soukalmubarakgroup.ae",
+"https://soukalmubarakhypermarketuae.com",
 "https://www.souk-al-mubarak-hypermarket.ae",
 "https://www.souk-al-mubarak-hypermarket.com",
-"https://www.souk-al-mubarak-hypermarketuae.com",
-"https://www.souk-al-mubarak-hypermarketgroup.com",
-"https://www.souk-al-mubarak-hypermarketgroup.ae",
-"https://www.soukalmubarakhyper.com",
-"https://www.soukalmubarakhypermarkets.com"
+"https://souk-al-mubarak-hypermarketuae.com",
+"https://www.soukalmubarak.ae",
+"https://www.soukalmubarak.com",
+"https://soukalmubarakuae.com"
 ]
 },
 {
 "name": "Sun and Sand Hypermarket",
+"id": "sun-and-sand-hypermarket",
 "key": [
 "sun",
 "sand"
@@ -1206,75 +852,54 @@
 "cands": [
 "https://www.sunandsandhypermarket.ae",
 "https://www.sunandsandhypermarket.com",
-"https://www.sunandsandhypermarketuae.com",
-"https://www.sunandsandhypermarketgroup.com",
-"https://www.sunandsandhypermarketgroup.ae",
-"https://www.sunsand.ae",
-"https://www.sunsand.com",
-"https://www.sunsanduae.com",
-"https://www.sunsandgroup.com",
-"https://www.sunsandgroup.ae",
+"https://sunandsandhypermarketuae.com",
 "https://www.sun-and-sand-hypermarket.ae",
 "https://www.sun-and-sand-hypermarket.com",
-"https://www.sun-and-sand-hypermarketuae.com",
-"https://www.sun-and-sand-hypermarketgroup.com",
-"https://www.sun-and-sand-hypermarketgroup.ae",
-"https://www.sunsandhypermarket.com",
-"https://www.sunsandhyper.com",
-"https://www.sunsandhypermarkets.com"
+"https://sun-and-sand-hypermarketuae.com",
+"https://www.sunsand.ae",
+"https://www.sunsand.com",
+"https://sunsanduae.com"
 ]
 },
 {
 "name": "Trolleys Supermarket",
+"id": "trolleys-supermarket",
 "key": [
 "trolleys"
 ],
 "cands": [
+"https://www.trolleys.ae",
 "https://www.trolleyssupermarket.ae",
 "https://www.trolleyssupermarket.com",
-"https://www.trolleyssupermarketuae.com",
-"https://www.trolleyssupermarketgroup.com",
-"https://www.trolleyssupermarketgroup.ae",
-"https://www.trolleys.ae",
-"https://www.trolleys.com",
-"https://www.trolleysuae.com",
-"https://www.trolleysgroup.com",
-"https://www.trolleysgroup.ae",
+"https://trolleyssupermarketuae.com",
 "https://www.trolleys-supermarket.ae",
 "https://www.trolleys-supermarket.com",
-"https://www.trolleys-supermarketuae.com",
-"https://www.trolleys-supermarketgroup.com",
-"https://www.trolleys-supermarketgroup.ae",
-"https://www.trolleyssupermarkets.com"
+"https://trolleys-supermarketuae.com",
+"https://www.trolleys.com",
+"https://trolleysuae.com"
 ]
 },
 {
 "name": "United Hypermarket",
+"id": "united-hypermarket",
 "key": [
 "united"
 ],
 "cands": [
 "https://www.unitedhypermarket.ae",
 "https://www.unitedhypermarket.com",
-"https://www.unitedhypermarketuae.com",
-"https://www.unitedhypermarketgroup.com",
-"https://www.unitedhypermarketgroup.ae",
-"https://www.united.ae",
-"https://www.united.com",
-"https://www.uniteduae.com",
-"https://www.unitedgroup.com",
-"https://www.unitedgroup.ae",
+"https://unitedhypermarketuae.com",
 "https://www.united-hypermarket.ae",
 "https://www.united-hypermarket.com",
-"https://www.united-hypermarketuae.com",
-"https://www.united-hypermarketgroup.com",
-"https://www.united-hypermarketgroup.ae",
-"https://www.unitedhyper.com",
-"https://www.unitedhypermarkets.com"
+"https://united-hypermarketuae.com",
+"https://www.united.ae",
+"https://www.united.com",
+"https://uniteduae.com"
 ]
 },
 {
 "name": "Zain Mart Supermarket",
+"id": "zain-mart-supermarket",
 "key": [
 "zain",
 "mart"
@@ -1282,217 +907,176 @@
 "cands": [
 "https://www.zainmartsupermarket.ae",
 "https://www.zainmartsupermarket.com",
-"https://www.zainmartsupermarketuae.com",
-"https://www.zainmartsupermarketgroup.com",
-"https://www.zainmartsupermarketgroup.ae",
-"https://www.zainmart.ae",
-"https://www.zainmart.com",
-"https://www.zainmartuae.com",
-"https://www.zainmartgroup.com",
-"https://www.zainmartgroup.ae",
+"https://zainmartsupermarketuae.com",
 "https://www.zain-mart-supermarket.ae",
 "https://www.zain-mart-supermarket.com",
-"https://www.zain-mart-supermarketuae.com",
-"https://www.zain-mart-supermarketgroup.com",
-"https://www.zain-mart-supermarketgroup.ae",
-"https://www.zainmartsupermarkets.com"
+"https://zain-mart-supermarketuae.com",
+"https://www.zainmart.ae",
+"https://www.zainmart.com",
+"https://zainmartuae.com"
 ]
 },
 {
 "name": "Al Hoot",
+"id": "al-hoot",
 "key": [
-"al",
 "hoot"
 ],
 "cands": [
 "https://www.alhoot.ae",
 "https://www.alhoot.com",
-"https://www.alhootuae.com",
-"https://www.alhootgroup.com",
-"https://www.alhootgroup.ae",
+"https://alhootuae.com",
 "https://www.al-hoot.ae",
 "https://www.al-hoot.com",
-"https://www.al-hootuae.com",
-"https://www.al-hootgroup.com",
-"https://www.al-hootgroup.ae"
+"https://al-hootuae.com"
 ]
 },
 {
 "name": "Ansar Gallery",
+"id": "ansar-gallery",
 "key": [
 "ansar",
 "gallery"
 ],
 "cands": [
 "https://www.ansargallery.ae",
+"https://ansargallery.com",
+"https://www.ansargroup.com",
 "https://www.ansargallery.com",
-"https://www.ansargalleryuae.com",
-"https://www.ansargallerygroup.com",
-"https://www.ansargallerygroup.ae",
+"https://ansargalleryuae.com",
 "https://www.ansar-gallery.ae",
 "https://www.ansar-gallery.com",
-"https://www.ansar-galleryuae.com",
-"https://www.ansar-gallerygroup.com",
-"https://www.ansar-gallerygroup.ae"
+"https://ansar-galleryuae.com"
 ]
 },
 {
 "name": "Coops Supermarket",
+"id": "coops-supermarket",
 "key": [
 "coops"
 ],
 "cands": [
 "https://www.coopssupermarket.ae",
 "https://www.coopssupermarket.com",
-"https://www.coopssupermarketuae.com",
-"https://www.coopssupermarketgroup.com",
-"https://www.coopssupermarketgroup.ae",
-"https://www.coops.ae",
-"https://www.coops.com",
-"https://www.coopsuae.com",
-"https://www.coopsgroup.com",
-"https://www.coopsgroup.ae",
+"https://coopssupermarketuae.com",
 "https://www.coops-supermarket.ae",
 "https://www.coops-supermarket.com",
-"https://www.coops-supermarketuae.com",
-"https://www.coops-supermarketgroup.com",
-"https://www.coops-supermarketgroup.ae",
-"https://www.coopssupermarkets.com"
+"https://coops-supermarketuae.com",
+"https://www.coops.ae",
+"https://www.coops.com",
+"https://coopsuae.com"
 ]
 },
 {
 "name": "Earth Supermarket",
+"id": "earth-supermarket",
 "key": [
 "earth"
 ],
 "cands": [
+"https://earthsupermarket.ae",
 "https://www.earthsupermarket.ae",
 "https://www.earthsupermarket.com",
-"https://www.earthsupermarketuae.com",
-"https://www.earthsupermarketgroup.com",
-"https://www.earthsupermarketgroup.ae",
-"https://www.earth.ae",
-"https://www.earth.com",
-"https://www.earthuae.com",
-"https://www.earthgroup.com",
-"https://www.earthgroup.ae",
+"https://earthsupermarketuae.com",
 "https://www.earth-supermarket.ae",
 "https://www.earth-supermarket.com",
-"https://www.earth-supermarketuae.com",
-"https://www.earth-supermarketgroup.com",
-"https://www.earth-supermarketgroup.ae",
-"https://www.earthsupermarkets.com"
+"https://earth-supermarketuae.com",
+"https://www.earth.ae",
+"https://www.earth.com",
+"https://earthuae.com"
 ]
 },
 {
 "name": "Gala Supermarket",
+"id": "gala-supermarket",
 "key": [
 "gala"
 ],
 "cands": [
 "https://www.galasupermarket.ae",
 "https://www.galasupermarket.com",
-"https://www.galasupermarketuae.com",
-"https://www.galasupermarketgroup.com",
-"https://www.galasupermarketgroup.ae",
-"https://www.gala.ae",
-"https://www.gala.com",
-"https://www.galauae.com",
-"https://www.galagroup.com",
-"https://www.galagroup.ae",
+"https://galasupermarketuae.com",
 "https://www.gala-supermarket.ae",
 "https://www.gala-supermarket.com",
-"https://www.gala-supermarketuae.com",
-"https://www.gala-supermarketgroup.com",
-"https://www.gala-supermarketgroup.ae",
-"https://www.galasupermarkets.com"
+"https://gala-supermarketuae.com",
+"https://www.gala.ae",
+"https://www.gala.com",
+"https://galauae.com"
 ]
 },
 {
 "name": "Gate",
+"id": "gate",
 "key": [
 "gate"
 ],
 "cands": [
 "https://www.gate.ae",
 "https://www.gate.com",
-"https://www.gateuae.com",
-"https://www.gategroup.com",
-"https://www.gategroup.ae"
+"https://gateuae.com"
 ]
 },
 {
 "name": "Grand Mart Supermarket",
+"id": "grand-mart-supermarket",
 "key": [
 "grand",
 "mart"
 ],
 "cands": [
+"https://grandmart.ae",
 "https://www.grandmartsupermarket.ae",
 "https://www.grandmartsupermarket.com",
-"https://www.grandmartsupermarketuae.com",
-"https://www.grandmartsupermarketgroup.com",
-"https://www.grandmartsupermarketgroup.ae",
-"https://www.grandmart.ae",
-"https://www.grandmart.com",
-"https://www.grandmartuae.com",
-"https://www.grandmartgroup.com",
-"https://www.grandmartgroup.ae",
+"https://grandmartsupermarketuae.com",
 "https://www.grand-mart-supermarket.ae",
 "https://www.grand-mart-supermarket.com",
-"https://www.grand-mart-supermarketuae.com",
-"https://www.grand-mart-supermarketgroup.com",
-"https://www.grand-mart-supermarketgroup.ae",
-"https://www.grandmartsupermarkets.com"
+"https://grand-mart-supermarketuae.com",
+"https://www.grandmart.ae",
+"https://www.grandmart.com",
+"https://grandmartuae.com"
 ]
 },
 {
 "name": "Parco Hypermarkets",
+"id": "parco-hypermarkets",
 "key": [
 "parco",
 "hypermarkets"
 ],
 "cands": [
+"https://www.parcohypermarket.com",
+"https://parco.ae",
 "https://www.parcohypermarkets.ae",
 "https://www.parcohypermarkets.com",
-"https://www.parcohypermarketsuae.com",
-"https://www.parcohypermarketsgroup.com",
-"https://www.parcohypermarketsgroup.ae",
+"https://parcohypermarketsuae.com",
 "https://www.parco-hypermarkets.ae",
 "https://www.parco-hypermarkets.com",
-"https://www.parco-hypermarketsuae.com",
-"https://www.parco-hypermarketsgroup.com",
-"https://www.parco-hypermarketsgroup.ae"
+"https://parco-hypermarketsuae.com"
 ]
 },
 {
 "name": "Rishees The New Gen Hypermarket",
+"id": "rishees-the-new-gen-hypermarket",
 "key": [
-"rishees"
+"rishees",
+"new",
+"gen"
 ],
 "cands": [
 "https://www.risheesthenewgenhypermarket.ae",
 "https://www.risheesthenewgenhypermarket.com",
-"https://www.risheesthenewgenhypermarketuae.com",
-"https://www.risheesthenewgenhypermarketgroup.com",
-"https://www.risheesthenewgenhypermarketgroup.ae",
-"https://www.rishees.ae",
-"https://www.rishees.com",
-"https://www.risheesuae.com",
-"https://www.risheesgroup.com",
-"https://www.risheesgroup.ae",
+"https://risheesthenewgenhypermarketuae.com",
 "https://www.rishees-the-new-gen-hypermarket.ae",
 "https://www.rishees-the-new-gen-hypermarket.com",
-"https://www.rishees-the-new-gen-hypermarketuae.com",
-"https://www.rishees-the-new-gen-hypermarketgroup.com",
-"https://www.rishees-the-new-gen-hypermarketgroup.ae",
-"https://www.risheeshypermarket.com",
-"https://www.risheeshyper.com",
-"https://www.risheeshypermarkets.com"
+"https://rishees-the-new-gen-hypermarketuae.com",
+"https://www.risheesnewgen.ae",
+"https://www.risheesnewgen.com",
+"https://risheesnewgenuae.com"
 ]
 },
 {
 "name": "Royal Gulf Hypermarket",
+"id": "royal-gulf-hypermarket",
 "key": [
 "royal",
 "gulf"
@@ -1500,156 +1084,146 @@
 "cands": [
 "https://www.royalgulfhypermarket.ae",
 "https://www.royalgulfhypermarket.com",
-"https://www.royalgulfhypermarketuae.com",
-"https://www.royalgulfhypermarketgroup.com",
-"https://www.royalgulfhypermarketgroup.ae",
-"https://www.royalgulf.ae",
-"https://www.royalgulf.com",
-"https://www.royalgulfuae.com",
-"https://www.royalgulfgroup.com",
-"https://www.royalgulfgroup.ae",
+"https://royalgulfhypermarketuae.com",
 "https://www.royal-gulf-hypermarket.ae",
 "https://www.royal-gulf-hypermarket.com",
-"https://www.royal-gulf-hypermarketuae.com",
-"https://www.royal-gulf-hypermarketgroup.com",
-"https://www.royal-gulf-hypermarketgroup.ae",
-"https://www.royalgulfhyper.com",
-"https://www.royalgulfhypermarkets.com"
+"https://royal-gulf-hypermarketuae.com",
+"https://www.royalgulf.ae",
+"https://www.royalgulf.com",
+"https://royalgulfuae.com"
 ]
 },
 {
 "name": "Emax",
+"id": "emax",
 "key": [
 "emax"
 ],
 "cands": [
+"https://uae.emaxme.com",
+"https://www.emaxme.com",
 "https://www.emax.ae",
 "https://www.emax.com",
-"https://www.emaxuae.com",
-"https://www.emaxgroup.com",
-"https://www.emaxgroup.ae"
+"https://emaxuae.com"
 ]
 },
 {
 "name": "eCity",
+"id": "ecity",
 "key": [
 "ecity"
 ],
 "cands": [
+"https://www.ecityonline.com",
+"https://ecity.ae",
 "https://www.ecity.ae",
 "https://www.ecity.com",
-"https://www.ecityuae.com",
-"https://www.ecitygroup.com",
-"https://www.ecitygroup.ae"
+"https://ecityuae.com"
 ]
 },
 {
 "name": "Home Box",
+"id": "home-box",
 "key": [
 "home",
 "box"
 ],
 "cands": [
+"https://www.homeboxstores.com/ae/en",
 "https://www.homebox.ae",
 "https://www.homebox.com",
-"https://www.homeboxuae.com",
-"https://www.homeboxgroup.com",
-"https://www.homeboxgroup.ae",
+"https://homeboxuae.com",
 "https://www.home-box.ae",
 "https://www.home-box.com",
-"https://www.home-boxuae.com",
-"https://www.home-boxgroup.com",
-"https://www.home-boxgroup.ae"
+"https://home-boxuae.com"
 ]
 },
 {
 "name": "Home Style Furniture & Homeware",
+"id": "home-style-furniture-homeware",
 "key": [
 "home",
-"style"
+"style",
+"furniture",
+"homeware"
 ],
 "cands": [
+"https://www.homestyle.ae",
+"https://homestyleuae.com",
+"https://www.homestylefurnitureandhomeware.ae",
+"https://www.homestylefurnitureandhomeware.com",
+"https://homestylefurnitureandhomewareuae.com",
+"https://www.home-style-furniture-and-homeware.ae",
+"https://www.home-style-furniture-and-homeware.com",
+"https://home-style-furniture-and-homewareuae.com",
 "https://www.homestylefurniturehomeware.ae",
 "https://www.homestylefurniturehomeware.com",
-"https://www.homestylefurniturehomewareuae.com",
-"https://www.homestylefurniturehomewaregroup.com",
-"https://www.homestylefurniturehomewaregroup.ae",
-"https://www.homestyle.ae",
-"https://www.homestyle.com",
-"https://www.homestyleuae.com",
-"https://www.homestylegroup.com",
-"https://www.homestylegroup.ae",
-"https://www.home-style-furniture-homeware.ae",
-"https://www.home-style-furniture-homeware.com",
-"https://www.home-style-furniture-homewareuae.com",
-"https://www.home-style-furniture-homewaregroup.com",
-"https://www.home-style-furniture-homewaregroup.ae"
+"https://homestylefurniturehomewareuae.com"
 ]
 },
 {
 "name": "Al Nahdi Pharmacy",
+"id": "al-nahdi-pharmacy",
 "key": [
-"al",
-"nahdi"
+"nahdi",
+"pharmacy"
 ],
 "cands": [
+"https://www.nahdionline.com/ae",
+"https://www.nahdi.ae",
 "https://www.alnahdipharmacy.ae",
 "https://www.alnahdipharmacy.com",
-"https://www.alnahdipharmacyuae.com",
-"https://www.alnahdipharmacygroup.com",
-"https://www.alnahdipharmacygroup.ae",
-"https://www.alnahdi.ae",
-"https://www.alnahdi.com",
-"https://www.alnahdiuae.com",
-"https://www.alnahdigroup.com",
-"https://www.alnahdigroup.ae",
+"https://alnahdipharmacyuae.com",
 "https://www.al-nahdi-pharmacy.ae",
 "https://www.al-nahdi-pharmacy.com",
-"https://www.al-nahdi-pharmacyuae.com",
-"https://www.al-nahdi-pharmacygroup.com",
-"https://www.al-nahdi-pharmacygroup.ae"
+"https://al-nahdi-pharmacyuae.com"
 ]
 },
 {
 "name": "Docib Pharmacy",
+"id": "docib-pharmacy",
 "key": [
-"docib"
+"docib",
+"pharmacy"
 ],
 "cands": [
-"https://www.docibpharmacy.ae",
+"https://docib.ae",
 "https://www.docibpharmacy.com",
-"https://www.docibpharmacyuae.com",
-"https://www.docibpharmacygroup.com",
-"https://www.docibpharmacygroup.ae",
-"https://www.docib.ae",
-"https://www.docib.com",
-"https://www.docibuae.com",
-"https://www.docibgroup.com",
-"https://www.docibgroup.ae",
+"https://www.docibpharmacy.ae",
+"https://docibpharmacyuae.com",
 "https://www.docib-pharmacy.ae",
 "https://www.docib-pharmacy.com",
-"https://www.docib-pharmacyuae.com",
-"https://www.docib-pharmacygroup.com",
-"https://www.docib-pharmacygroup.ae"
+"https://docib-pharmacyuae.com"
 ]
 },
 {
 "name": "Smart Baby",
+"id": "smart-baby",
 "key": [
 "smart",
 "baby"
 ],
 "cands": [
 "https://www.smartbaby.ae",
+"https://smartbaby.com",
 "https://www.smartbaby.com",
-"https://www.smartbabyuae.com",
-"https://www.smartbabygroup.com",
-"https://www.smartbabygroup.ae",
+"https://smartbabyuae.com",
 "https://www.smart-baby.ae",
 "https://www.smart-baby.com",
-"https://www.smart-babyuae.com",
-"https://www.smart-babygroup.com",
-"https://www.smart-babygroup.ae"
+"https://smart-babyuae.com"
+]
+},
+{
+"name": "Renewed.ae",
+"id": "renewed-ae",
+"key": [
+"renewedae"
+],
+"cands": [
+"https://renewed.ae",
+"https://www.renewedae.ae",
+"https://www.renewedae.com",
+"https://renewedaeuae.com"
 ]
 }
 ]

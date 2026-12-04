@@ -11,6 +11,6 @@ jobs:
         with: { node-version: 20 }
       - run: node scripts/site-check.mjs
       - run: |
-          cd out && git init -q -b probe && git add -A
+          cd out && git init -q -b sites && git add -A
           git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "sites ${{ github.run_id }}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sites
