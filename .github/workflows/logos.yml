@@ -1,8 +1,9 @@
 name: Store logos
 # Manual helper: takes each store's logo from its own website and saves it under logos/.
-on: { workflow_dispatch:
+on:
+  workflow_dispatch:
     inputs:
-      only: { description: 'Comma-separated store ids (blank = all)', required: false, default: '' } {} }
+      only: { description: 'Comma-separated store ids (blank = all)', required: false, default: '' }
 permissions: { contents: write }
 jobs:
   logos:
