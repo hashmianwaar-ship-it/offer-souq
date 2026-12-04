@@ -1,8 +1,4 @@
 {
- "adnoc-oasis": {
-  "file": "logos/adnoc-oasis.svg",
-  "from": "https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786"
- },
  "babyshop": {
   "file": "logos/babyshop.svg",
   "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_babyshop_ae_en_logo-babyshop?fmt=svg"
@@ -38,10 +34,6 @@
  "noon": {
   "file": "logos/noon.svg",
   "from": "https://f.nooncdn.com/s/app/com/noon/design-system/logos/revamp-logo-en-smaller.svg"
- },
- "splash": {
-  "file": "logos/splash.svg",
-  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_logos_splash_ae_en_logo-splash?fmt=svg"
  },
  "sun-and-sand-sports": {
   "file": "logos/sun-and-sand-sports.svg",

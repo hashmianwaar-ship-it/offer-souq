@@ -35,7 +35,10 @@
   "almadina": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png",
   "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
  },
- "skip": [],
+ "skip": [
+  "adnoc-oasis",
+  "splash"
+ ],
  "keep": [
   "abudhabicoop",
   "sharjahcoop",
