@@ -383,6 +383,30 @@
     "Dubai"
    ],
    "fetched": "2026-12-04"
+  },
+  {
+   "id": "demo-almadina-front-back",
+   "storeId": "almadina",
+   "title": "Front & back page offers",
+   "start": "2026-12-04",
+   "end": "2026-12-10",
+   "pages": [
+    "flyers/almadina-front-back/p1.jpg"
+   ],
+   "sourceUrl": "https://almadinahypermarket.com/",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": "demo-almadina-winter",
+   "storeId": "almadina",
+   "title": "Winter Dreams shopping spectacular",
+   "start": "2026-12-04",
+   "end": "2026-12-10",
+   "pages": [
+    "flyers/almadina-winter/p1.jpg"
+   ],
+   "sourceUrl": "https://almadinahypermarket.com/",
+   "fetched": "2026-12-04"
   }
  ]
 }
