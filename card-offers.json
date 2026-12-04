@@ -3840,6 +3840,28 @@
 "branches": [],
 "online": "https://entertainment.emaar.com",
 "perm": "not-asked"
+},
+"svc-bounce": {
+"name": "BOUNCE",
+"type": "play",
+"cat": "toys",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "https://bounce.ae",
+"perm": "not-asked"
+},
+"svc-minibounce": {
+"name": "miniBOUNCE",
+"type": "play",
+"cat": "toys",
+"emirates": [
+"Dubai"
+],
+"branches": [],
+"online": "https://bounce.ae",
+"perm": "not-asked"
 }
 },
 "flyers": {
@@ -4626,7 +4648,21 @@
 "Dubai"
 ],
 "pages": [],
-"count": 5
+"count": 6
+},
+"svc-bounce": {
+"storeId": "svc-bounce",
+"storeName": "BOUNCE",
+"title": "BOUNCE offers",
+"sourceUrl": "https://bounce.ae",
+"status": "published",
+"start": "2026-12-04",
+"end": "2027-12-31",
+"emirates": [
+"Dubai"
+],
+"pages": [],
+"count": 4
 }
 },
 "offers": {
@@ -12753,6 +12789,101 @@
 "url": "https://entertainment.emaar.com/en-ae/products",
 "auto": true,
 "svc": "play"
+},
+"svc-emaar-ent-gamify-wednesdays-50-off-per-play-at-play-dxb": {
+"flyerId": "svc-emaar-ent",
+"storeId": "svc-emaar-entertainment",
+"title": "Gamify Wednesdays: 50% off per play at Play DXB",
+"cat": "toys",
+"was": null,
+"now": null,
+"promo": "50% off",
+"unit": "Half price per play on selected games and rides every Wednesday at Play DXB, The Dubai Mall.",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://entertainment.emaar.com/en-ae/whats-hot/gamify-wednesdays",
+"auto": true,
+"svc": "play",
+"img": "https://cdnentcms.emaar.com/wp-content/uploads/2026/10/EEG-PD-26-001-Play-DXB-Wednesday-Offer_Banners_Website_Homepage-Attraction-Page_1920x820.jpg"
+},
+"svc-bounce-national-day-2-hours-of-jumping-for-2-people": {
+"flyerId": "svc-bounce",
+"storeId": "svc-bounce",
+"title": "National Day: 2 hours of jumping for 2 people",
+"cat": "toys",
+"was": null,
+"now": 250.0,
+"promo": "Package price",
+"unit": "Two people, two hours of jump time each.",
+"start": "2026-12-04",
+"end": "2026-12-07",
+"emirates": [
+"Dubai"
+],
+"url": "https://bounce.ae/offers-and-pricing/",
+"auto": true,
+"svc": "play",
+"img": "https://bounce.ae/wp-content/uploads/2025/07/NATIONAL-DAY_OFFER-PAGE_BANNER.jpg"
+},
+"svc-bounce-2-hours-of-jumping-icee-slushy": {
+"flyerId": "svc-bounce",
+"storeId": "svc-bounce",
+"title": "2 hours of jumping + ICEE slushy",
+"cat": "toys",
+"was": null,
+"now": 150.0,
+"promo": "Package price",
+"unit": "Two hours of jump time with an ICEE slushy.",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://bounce.ae/offers-and-pricing/",
+"auto": true,
+"svc": "play",
+"img": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_2HOURSICEE.jpg"
+},
+"svc-bounce-little-ones-2-hour-minibounce-combo-with-popcorn": {
+"flyerId": "svc-bounce",
+"storeId": "svc-minibounce",
+"title": "Little ones: 2-hour miniBOUNCE combo with popcorn and a drink",
+"cat": "toys",
+"was": null,
+"now": 120.0,
+"promo": "Package price",
+"unit": "Two hours of play for little ones, with popcorn and a drink.",
+"start": "2026-12-04",
+"end": "2026-12-13",
+"emirates": [
+"Dubai"
+],
+"url": "https://bounce.ae/offers-and-pricing/",
+"auto": true,
+"svc": "play",
+"img": "https://bounce.ae/wp-content/uploads/2025/07/miniB_NATIONAL-DAY_OFFER-PAGE_BANNER.jpg"
+},
+"svc-bounce-little-ones-1-hour-minibounce-pass-with-popcorn": {
+"flyerId": "svc-bounce",
+"storeId": "svc-minibounce",
+"title": "Little ones: 1-hour miniBOUNCE pass with popcorn",
+"cat": "toys",
+"was": null,
+"now": 85.0,
+"promo": "Package price",
+"unit": "One-hour play pass with popcorn.",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"emirates": [
+"Dubai"
+],
+"url": "https://bounce.ae/offers-and-pricing/",
+"auto": true,
+"svc": "play",
+"img": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_1HOUR-POPCORN.jpg"
 }
 }
 }
