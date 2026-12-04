@@ -198,5 +198,9 @@
  "health-first-pharmacy": {
   "file": "logos/health-first-pharmacy.png",
   "from": "shared by owner"
+ },
+ "medicina-pharmacy": {
+  "file": "logos/medicina-pharmacy.png",
+  "from": "shared by owner"
  }
 }
