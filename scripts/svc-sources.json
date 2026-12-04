@@ -419,22 +419,5 @@
   ],
   "link": "/offers/[a-z0-9-]+/?$",
   "max": 15
- },
- {
-  "id": "puregym",
-  "name": "PureGym",
-  "kind": "gym",
-  "emirates": [
-   "Dubai",
-   "Abu Dhabi",
-   "Sharjah"
-  ],
-  "home": "https://uae.puregymarabia.com",
-  "list": [
-   "https://uae.puregymarabia.com/gyms/"
-  ],
-  "link": "^/gyms/[a-z0-9-]+/?$",
-  "max": 25,
-  "titleFmt": "PureGym {t}: membership"
  }
 ]
