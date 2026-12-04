@@ -2706,8 +2706,8 @@
 "perm": "not-asked",
 "cardOffer": "HSBC"
 },
-"svc-bistro-81-intercontinental-residences-abu-dhabi": {
-"name": "Bistro 81- InterContinental Residences Abu Dhabi",
+"svc-fishmarket-intercontinental-abu-dhabi": {
+"name": "Fishmarket - Intercontinental Abu Dhabi",
 "type": "food",
 "cat": "food",
 "emirates": [
@@ -2718,8 +2718,8 @@
 "perm": "not-asked",
 "cardOffer": "HSBC"
 },
-"svc-fishmarket-intercontinental-abu-dhabi": {
-"name": "Fishmarket - Intercontinental Abu Dhabi",
+"svc-bistro-81-intercontinental-residences-abu-dhabi": {
+"name": "Bistro 81- InterContinental Residences Abu Dhabi",
 "type": "food",
 "cat": "food",
 "emirates": [
@@ -8252,9 +8252,9 @@
 "bank": "hsbc",
 "auto": true
 },
-"card-hsbc-bistro-81-intercontinental-residences-abu-dhabi-abu-dhabi": {
+"card-hsbc-fishmarket-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
-"storeId": "svc-bistro-81-intercontinental-residences-abu-dhabi",
+"storeId": "svc-fishmarket-intercontinental-abu-dhabi",
 "title": "25% discount on F&B",
 "cat": "food",
 "was": null,
@@ -8271,9 +8271,9 @@
 "bank": "hsbc",
 "auto": true
 },
-"card-hsbc-fishmarket-intercontinental-abu-dhabi-abu-dhabi": {
+"card-hsbc-bistro-81-intercontinental-residences-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
-"storeId": "svc-fishmarket-intercontinental-abu-dhabi",
+"storeId": "svc-bistro-81-intercontinental-residences-abu-dhabi",
 "title": "25% discount on F&B",
 "cat": "food",
 "was": null,
