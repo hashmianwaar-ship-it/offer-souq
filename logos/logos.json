@@ -238,5 +238,13 @@
  "al-manara-pharmacy": {
   "file": "logos/al-manara-pharmacy.png",
   "from": "shared by owner"
+ },
+ "parco-hypermarkets": {
+  "file": "logos/parco-hypermarkets.png",
+  "from": "shared by owner"
+ },
+ "baqer-mohebi": {
+  "file": "logos/baqer-mohebi.png",
+  "from": "shared by owner"
  }
 }

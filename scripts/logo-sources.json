@@ -35,9 +35,7 @@
   "almadina": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png",
   "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
  },
- "skip": [
-  "baqer-mohebi"
- ],
+ "skip": [],
  "keep": [
   "abudhabicoop",
   "sharjahcoop",
@@ -56,7 +54,9 @@
   "freshplus",
   "emax",
   "bluemart",
-  "al-manara-pharmacy"
+  "al-manara-pharmacy",
+  "parco-hypermarkets",
+  "baqer-mohebi"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
