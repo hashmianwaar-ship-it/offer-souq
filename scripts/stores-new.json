@@ -1197,5 +1197,508 @@
    "ClicFlyer"
   ],
   "createdAt": 1796400000000
- }
+ },
+ "freshplus": {
+  "name": "Freshplus Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "fresh ?plus"
+ },
+ "alam-supermarket": {
+  "name": "Alam Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\balam (super|hyper)"
+ },
+ "geant": {
+  "name": "Géant",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://geantuae.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "g[eé]ant\\b"
+ },
+ "megamart": {
+  "name": "Megamart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bmega ?mart\\b"
+ },
+ "bluemart": {
+  "name": "BlueMart Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bblue ?mart\\b"
+ },
+ "kp-mart": {
+  "name": "KP Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bk\\.? ?p\\.? mart\\b"
+ },
+ "new-era-supermarket": {
+  "name": "New Era Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bnew era (super|hyper)"
+ },
+ "baqer-mohebi": {
+  "name": "Baqer Mohebi Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://mohebi.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "baqer mohebi"
+ },
+ "coppins": {
+  "name": "Coppins Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bcoppins\\b"
+ },
+ "wmart": {
+  "name": "Wmart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "^w ?mart\\b"
+ },
+ "al-douri-mart": {
+  "name": "Al Douri Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bal ?douri\\b"
+ },
+ "al-manama-supermarket": {
+  "name": "Al Manama Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bal manama (super|hyper)"
+ },
+ "aster-pharmacy": {
+  "name": "Aster Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://www.asterpharmacy.ae",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\baster (pharmacy|pharmacies)|^aster$"
+ },
+ "health-first-pharmacy": {
+  "name": "Health First Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bhealth ?first\\b"
+ },
+ "medicina-pharmacy": {
+  "name": "Medicina Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.medicina.ae",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bmedicina\\b"
+ },
+ "binsina-pharmacy": {
+  "name": "BinSina Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bbin ?sina\\b"
+ },
+ "boots": {
+  "name": "Boots Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://me.boots.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "^boots\\b"
+ },
+ "supercare-pharmacy": {
+  "name": "Supercare Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.super-care.ae/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bsuper ?care\\b"
+ },
+ "al-manara-pharmacy": {
+  "name": "Al Manara Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://almanarapharmacy.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bal manara pharmacy"
+ },
+ "thumbay-pharmacy": {
+  "name": "Thumbay Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bthumbay pharmacy"
+ },
+ "daiso": {
+  "name": "Daiso Japan",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://daisome.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "daiso_japan_me",
+   "fb": "daisojapanme"
+  },
+  "branches": [],
+  "re": "\\bdaiso\\b"
+ },
+ "brands-for-less": {
+  "name": "Brands For Less",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.brandsforless.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "brands for less"
+ },
+ "home-centre": {
+  "name": "Home Centre",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.homecentre.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "^home ?centre\\b"
+ },
+ "pan-home": {
+  "name": "Pan Home",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.panhomestores.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "panhomeuae",
+   "fb": "PanHome.uae"
+  },
+  "branches": [],
+  "re": "\\bpan ?home\\b"
+ },
+ "ace-hardware": {
+  "name": "ACE",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.aceuae.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "alfuttaimace",
+   "fb": "ACEHardwareUAE"
+  },
+  "branches": [],
+  "re": "^ace\\b|ace hardware"
+ },
+ "homes-r-us": {
+  "name": "Homes R Us",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "homes ?r ?us"
+ },
+ "miniso": {
+  "name": "Miniso",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bminiso\\b"
+ },
+ "mumuso": {
+  "name": "Mumuso",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://www.mumuso.ae/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "\\bmumuso\\b"
+ },
+ "toys-r-us": {
+  "name": "Toys R Us",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [],
+  "re": "toys ?r ?us"
+ },
+ "kmtrading": {}
 }

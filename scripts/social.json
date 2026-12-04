@@ -120,16 +120,23 @@
   "from": "site",
   "at": "2026-12-04"
  },
- "peekabox": {
-  "ig": "appstore",
-  "fb": "appstore",
-  "from": "site",
-  "at": "2026-12-04"
+ "emirates-co-op": {
+  "ig": "emirates_coop",
+  "fb": "EmiratesCoop",
+  "from": "osm"
  },
- "yabalash": {
-  "ig": "appstore",
-  "fb": "appstore",
-  "from": "site",
-  "at": "2026-12-04"
+ "shaklan": {
+  "ig": "shaklanmarketuae",
+  "fb": "shaklaanuae",
+  "from": "osm"
+ },
+ "unioncoop": {
+  "ig": "union.coop",
+  "fb": "union.cooperative",
+  "from": "osm"
+ },
+ "spinneys": {
+  "ig": "spinneysuae",
+  "from": "osm"
  }
 }

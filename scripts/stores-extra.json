@@ -1383,7 +1383,12 @@
     "lng": 56.32809,
     "osm": "node/5270842854"
    }
-  ]
+  ],
+  "social": {
+   "ig": "luluhypermarkets",
+   "fb": "LuLuHypermarketAE",
+   "tt": "LuLuHyperAE"
+  }
  },
  "danube-home": {
   "branches": [
@@ -1454,7 +1459,11 @@
     "osm": "way/540412292",
     "nearOnly": true
    }
-  ]
+  ],
+  "social": {
+   "ig": "danubehome",
+   "fb": "Danubehome"
+  }
  },
  "life-pharmacy": {
   "branches": [
@@ -2079,7 +2088,11 @@
     "lng": 55.45853,
     "osm": "node/10102935312"
    }
-  ]
+  ],
+  "social": {
+   "ig": "lifepharmacyme",
+   "fb": "lifepharmacyme"
+  }
  },
  "jumbo": {
   "branches": [
@@ -2162,7 +2175,11 @@
     "osm": "node/4173773637",
     "nearOnly": true
    }
-  ]
+  ],
+  "social": {
+   "ig": "jumboworld",
+   "fb": "JumboWorld"
+  }
  },
  "virgin": {
   "branches": [
@@ -2206,7 +2223,11 @@
     "lng": 55.25238,
     "osm": "node/8643885943"
    }
-  ]
+  ],
+  "social": {
+   "ig": "virginmena",
+   "fb": "virginmena"
+  }
  },
  "nesto": {
   "name": "Nesto Hypermarket",
@@ -2777,7 +2798,10 @@
     "osm": "way/504114999"
    }
   ],
-  "createdAt": 1796305026857
+  "createdAt": 1796305026857,
+  "social": {
+   "ig": "westzonesupermarkets"
+  }
  },
  "almadina": {
   "name": "Al Madina Hypermarket",
@@ -3294,7 +3318,11 @@
     "osm": "node/8106047717"
    }
   ],
-  "createdAt": 1796305026858
+  "createdAt": 1796305026858,
+  "social": {
+   "ig": "almadinauae",
+   "fb": "AlMadinaUAE"
+  }
  },
  "kmtrading": {
   "name": "KM Trading",
@@ -3672,7 +3700,12 @@
     "osm": "way/1332870939"
    }
   ],
-  "createdAt": 1796305026861
+  "createdAt": 1796305026861,
+  "social": {
+   "ig": "vivastores_uae",
+   "fb": "myvivauaeofficial",
+   "tt": "myvivauae"
+  }
  },
  "unioncoop": {
   "name": "Union Coop",
@@ -3803,7 +3836,11 @@
     "osm": "node/4950760224"
    }
   ],
-  "createdAt": 1796305026862
+  "createdAt": 1796305026862,
+  "social": {
+   "ig": "union.coop",
+   "fb": "union.cooperative"
+  }
  },
  "sharjahcoop": {
   "name": "Sharjah Coop",
@@ -4103,7 +4140,11 @@
     "osm": "way/576880957"
    }
   ],
-  "createdAt": 1796305026863
+  "createdAt": 1796305026863,
+  "social": {
+   "ig": "shjcoop",
+   "fb": "shjcoop"
+  }
  },
  "abudhabicoop": {
   "name": "Abu Dhabi Coop",
@@ -4833,7 +4874,10 @@
     "osm": "node/3456903831"
    }
   ],
-  "createdAt": 1796305026866
+  "createdAt": 1796305026866,
+  "social": {
+   "ig": "spinneysuae"
+  }
  },
  "waitrose": {
   "name": "Waitrose",
@@ -4932,7 +4976,11 @@
     "osm": "node/14079426237"
    }
   ],
-  "createdAt": 1796305026867
+  "createdAt": 1796305026867,
+  "social": {
+   "ig": "waitroseuae",
+   "fb": "waitroseuae"
+  }
  },
  "choithrams": {
   "name": "Choithrams",
@@ -5307,7 +5355,11 @@
     "osm": "node/10716421693"
    }
   ],
-  "createdAt": 1796305026869
+  "createdAt": 1796305026869,
+  "social": {
+   "ig": "almaya_me",
+   "fb": "almayaworldwide"
+  }
  },
  "aswaaq": {
   "name": "Aswaaq",
@@ -5511,7 +5563,7 @@
   "emirates": [
    "Dubai"
   ],
-  "online": "",
+  "online": "http://www.emiratescoop.ae",
   "perm": "not-asked",
   "branches": [
    {
@@ -5553,7 +5605,11 @@
    "ClicFlyer"
   ],
   "createdAt": 1796400000000,
-  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website."
+  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "emirates_coop",
+   "fb": "EmiratesCoop"
+  }
  },
  "afcoop-hypermarket": {
   "name": "AFCOOP Hypermarket",
@@ -6336,7 +6392,7 @@
   "emirates": [
    "Dubai"
   ],
-  "online": "",
+  "online": "https://shaklangroup.com",
   "perm": "not-asked",
   "branches": [
    {
@@ -6466,7 +6522,11 @@
    "ClicFlyer"
   ],
   "createdAt": 1796400000000,
-  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website."
+  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "shaklanmarketuae",
+   "fb": "shaklaanuae"
+  }
  },
  "mango-hypermarket": {
   "name": "Mango Hypermarket",
@@ -6925,7 +6985,11 @@
    "ClicFlyer"
   ],
   "createdAt": 1796400000000,
-  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website."
+  "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "bigmartofficial",
+   "fb": "bigmartUAE"
+  }
  },
  "adil-supermarket": {
   "name": "Adil Supermarket",
@@ -7231,7 +7295,11 @@
    "D4D"
   ],
   "createdAt": 1796400000000,
-  "notes": "Listed on D4D. Offers appear here once the store shares them or publishes them on its own website."
+  "notes": "Listed on D4D. Offers appear here once the store shares them or publishes them on its own website.",
+  "social": {
+   "ig": "aikohypermarket",
+   "fb": "aikohypermarket"
+  }
  },
  "al-nadi-hypermarket": {
   "name": "Al Nadi Hypermarket",
@@ -8567,7 +8635,11 @@
    }
   ],
   "createdAt": 1796403045925,
-  "branches": []
+  "branches": [],
+  "social": {
+   "ig": "hylo_mart",
+   "fb": "hylomartonlineshop"
+  }
  },
  "peekabox": {
   "name": "Peekabox",
@@ -8638,6 +8710,4331 @@
  "throwmenot": {
   "patch": true,
   "nearExpiry": true,
-  "how": "Online shop, prices with best-before dates"
+  "how": "Online shop, prices with best-before dates",
+  "social": {
+   "ig": "throwmenot.ae"
+  }
+ },
+ "tradeling": {
+  "patch": true,
+  "social": {
+   "ig": "tradeling",
+   "fb": "Tradeling-107554627574491"
+  }
+ },
+ "eyewa": {
+  "patch": true,
+  "social": {
+   "ig": "eyewa",
+   "fb": "eyewaME",
+   "tt": "eyewame"
+  }
+ },
+ "revibe": {
+  "patch": true,
+  "social": {
+   "ig": "revibe_me",
+   "fb": "RevibeUAE"
+  }
+ },
+ "refab": {
+  "patch": true,
+  "social": {
+   "ig": "refab.me",
+   "fb": "refab.me"
+  }
+ },
+ "renewed-ae": {
+  "patch": true,
+  "social": {
+   "ig": "renewed.ae",
+   "fb": "renewed.ae"
+  }
+ },
+ "freshplus": {
+  "name": "Freshplus Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18475,
+    "lng": 55.52844,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Fresh Plus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.20426,
+    "lng": 55.54574,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.89739,
+    "lng": 55.53532,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.73049,
+    "lng": 55.62019,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.17703,
+    "lng": 55.46319,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28004,
+    "lng": 55.38159,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1057,
+    "lng": 55.20254,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Freshplus",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.257,
+    "lng": 55.38681,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Freshplus",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12284,
+    "lng": 55.93863,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Freshplus",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.41449,
+    "lng": 55.48473,
+    "osm": ""
+   }
+  ]
+ },
+ "alam-supermarket": {
+  "name": "Alam Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43413,
+    "lng": 54.43447,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.45236,
+    "lng": 54.38647,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "شارع الجِنان",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48594,
+    "lng": 54.3617,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "ALAM Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48025,
+    "lng": 54.36579,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Alam supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.37385,
+    "lng": 54.51002,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.32716,
+    "lng": 54.53639,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22261,
+    "lng": 55.77436,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.37242,
+    "lng": 54.50661,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Alam Supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.36011,
+    "lng": 55.38909,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Alam Supermarket",
+    "emirate": "Sharjah",
+    "address": "Al Zahra'a Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.35882,
+    "lng": 55.39453,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Alam Supermarket",
+    "emirate": "Ajman",
+    "address": "Street 47",
+    "hours": "",
+    "phone": "",
+    "lat": 25.40579,
+    "lng": 55.43736,
+    "osm": ""
+   }
+  ]
+ },
+ "geant": {
+  "name": "Géant",
+  "type": "hyper",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://geantuae.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Géant",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1979,
+    "lng": 55.27052,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Géant",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04258,
+    "lng": 55.23046,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Géant",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1786,
+    "lng": 55.30933,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Géant",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28229,
+    "lng": 55.39497,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Géant",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29741,
+    "lng": 55.37237,
+    "osm": ""
+   }
+  ]
+ },
+ "megamart": {
+  "name": "Megamart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Megamart",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22191,
+    "lng": 55.78044,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Mega Mart",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34213,
+    "lng": 55.39052,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Megamart",
+    "emirate": "Sharjah",
+    "address": "Abdul Salam Arif",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31761,
+    "lng": 55.38145,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Megamart",
+    "emirate": "Sharjah",
+    "address": "Zayd Bin Wadi'ah Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34019,
+    "lng": 55.39057,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Mega Mart",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34462,
+    "lng": 55.39848,
+    "osm": ""
+   }
+  ]
+ },
+ "bluemart": {
+  "name": "BlueMart Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "BlueMart",
+    "emirate": "Dubai",
+    "address": "Al Tarres Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08239,
+    "lng": 55.14669,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Blue Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09732,
+    "lng": 55.17044,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Bluemart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11557,
+    "lng": 55.36481,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Bluemart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0611,
+    "lng": 55.23847,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Bluemart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14287,
+    "lng": 55.24972,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Bluemart",
+    "emirate": "Dubai",
+    "address": "Street 49b",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14634,
+    "lng": 55.25204,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Bluemart Supermarket",
+    "emirate": "Dubai",
+    "address": "11 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1105,
+    "lng": 55.20297,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Bluemart Supermarket",
+    "emirate": "Dubai",
+    "address": "T- com",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09505,
+    "lng": 55.17284,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Blue Mart Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09964,
+    "lng": 55.17857,
+    "osm": ""
+   }
+  ]
+ },
+ "kp-mart": {
+  "name": "KP Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0894,
+    "lng": 55.37965,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "Ras Al Khor Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18501,
+    "lng": 55.35276,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.02406,
+    "lng": 55.15792,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0395,
+    "lng": 55.13962,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07162,
+    "lng": 55.14345,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "KP Mart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07185,
+    "lng": 55.13718,
+    "osm": ""
+   }
+  ]
+ },
+ "new-era-supermarket": {
+  "name": "New Era Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "New Era Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24915,
+    "lng": 55.30345,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "New Era Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27062,
+    "lng": 55.32324,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "New Era Supermarket",
+    "emirate": "Dubai",
+    "address": "37 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26163,
+    "lng": 55.32451,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "New Era Supermarket",
+    "emirate": "Dubai",
+    "address": "Street 27b",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22739,
+    "lng": 55.27283,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "New Era Supermarket",
+    "emirate": "Dubai",
+    "address": "42a Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26032,
+    "lng": 55.32317,
+    "osm": ""
+   }
+  ]
+ },
+ "baqer-mohebi": {
+  "name": "Baqer Mohebi Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://mohebi.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Baqer Mohebi",
+    "emirate": "Dubai",
+    "address": "Mankhool Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23844,
+    "lng": 55.27991,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Baqer Mohebi",
+    "emirate": "Dubai",
+    "address": "Satwa Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23845,
+    "lng": 55.2799,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Baqer Mohebi",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25724,
+    "lng": 55.28988,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Baqer Mohebi",
+    "emirate": "Sharjah",
+    "address": "Bukhara Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3026,
+    "lng": 55.383,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Baqer Mohebi Supermarket",
+    "emirate": "Dubai",
+    "address": "AL Rolla Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25718,
+    "lng": 55.29028,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Baqer Mohebi Supermarket - Abu Hail",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2778,
+    "lng": 55.35071,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Baqer Mohebi Supermarket - Abu Hail",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27743,
+    "lng": 55.35107,
+    "osm": ""
+   }
+  ]
+ },
+ "coppins": {
+  "name": "Coppins Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Coppins Supermarket",
+    "emirate": "Dubai",
+    "address": "Street 8a",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2565,
+    "lng": 55.29706,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Coppins Supermarket",
+    "emirate": "Sharjah",
+    "address": "Al Majaz Southern Part Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.32326,
+    "lng": 55.38628,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "coppins supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.32289,
+    "lng": 55.38588,
+    "osm": ""
+   }
+  ]
+ },
+ "wmart": {
+  "name": "Wmart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Wmart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08388,
+    "lng": 55.14259,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Wmart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08062,
+    "lng": 55.14046,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Wmart",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18772,
+    "lng": 55.26136,
+    "osm": ""
+   }
+  ]
+ },
+ "al-douri-mart": {
+  "name": "Al Douri Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Al Douri Mart",
+    "emirate": "Dubai",
+    "address": "Abu Baker Al Siddique Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27717,
+    "lng": 55.3284,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Al Douri mart",
+    "emirate": "Dubai",
+    "address": "15 C",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28302,
+    "lng": 55.35172,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Al Douri Mart",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31681,
+    "lng": 55.38396,
+    "osm": ""
+   }
+  ]
+ },
+ "al-manama-supermarket": {
+  "name": "Al Manama Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Al Manama Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28157,
+    "lng": 55.38707,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Al Manama Supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.35494,
+    "lng": 55.38629,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Al Manama Supermarket",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.39432,
+    "lng": 55.42763,
+    "osm": ""
+   }
+  ]
+ },
+ "aster-pharmacy": {
+  "name": "Aster Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://www.asterpharmacy.ae",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "30b Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27642,
+    "lng": 55.33701,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Beirut Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26325,
+    "lng": 55.39187,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29238,
+    "lng": 55.36947,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04724,
+    "lng": 55.13043,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26915,
+    "lng": 55.37679,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22168,
+    "lng": 55.43434,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2313,
+    "lng": 55.41834,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22188,
+    "lng": 55.43384,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1484,
+    "lng": 55.24769,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.99811,
+    "lng": 55.1757,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.19071,
+    "lng": 55.23183,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Khalid Bin Waleed Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25892,
+    "lng": 55.29668,
+    "osm": ""
+   },
+   {
+    "id": "o12",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Khalid Bin Waleed Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25648,
+    "lng": 55.30039,
+    "osm": ""
+   },
+   {
+    "id": "o13",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Fosool Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09802,
+    "lng": 55.17393,
+    "osm": ""
+   },
+   {
+    "id": "o14",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24775,
+    "lng": 55.30265,
+    "osm": ""
+   },
+   {
+    "id": "o15",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "6A Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24776,
+    "lng": 55.30308,
+    "osm": ""
+   },
+   {
+    "id": "o16",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Kuwait Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24579,
+    "lng": 55.30259,
+    "osm": ""
+   },
+   {
+    "id": "o17",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "43a Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24049,
+    "lng": 55.29944,
+    "osm": ""
+   },
+   {
+    "id": "o18",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "8 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.17261,
+    "lng": 55.25402,
+    "osm": ""
+   },
+   {
+    "id": "o19",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Ras Al Khor Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18494,
+    "lng": 55.34312,
+    "osm": ""
+   },
+   {
+    "id": "o20",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Asayel Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14857,
+    "lng": 55.24786,
+    "osm": ""
+   },
+   {
+    "id": "o21",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Wasl Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14671,
+    "lng": 55.20912,
+    "osm": ""
+   },
+   {
+    "id": "o22",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Amman Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29731,
+    "lng": 55.38397,
+    "osm": ""
+   },
+   {
+    "id": "o23",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27688,
+    "lng": 55.3854,
+    "osm": ""
+   },
+   {
+    "id": "o24",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28938,
+    "lng": 55.36866,
+    "osm": ""
+   },
+   {
+    "id": "o25",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "شارع دمشق",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27147,
+    "lng": 55.38005,
+    "osm": ""
+   },
+   {
+    "id": "o26",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "30b Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27669,
+    "lng": 55.33697,
+    "osm": ""
+   },
+   {
+    "id": "o27",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Muteena Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.27347,
+    "lng": 55.32151,
+    "osm": ""
+   },
+   {
+    "id": "o28",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.03926,
+    "lng": 55.11505,
+    "osm": ""
+   },
+   {
+    "id": "o29",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.03493,
+    "lng": 55.147,
+    "osm": ""
+   },
+   {
+    "id": "o30",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06242,
+    "lng": 55.23791,
+    "osm": ""
+   },
+   {
+    "id": "o31",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07547,
+    "lng": 55.14558,
+    "osm": ""
+   },
+   {
+    "id": "o32",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11674,
+    "lng": 55.39117,
+    "osm": ""
+   },
+   {
+    "id": "o33",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.03895,
+    "lng": 55.16607,
+    "osm": ""
+   },
+   {
+    "id": "o34",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28046,
+    "lng": 55.35175,
+    "osm": ""
+   },
+   {
+    "id": "o35",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2976,
+    "lng": 55.37922,
+    "osm": ""
+   },
+   {
+    "id": "o36",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12206,
+    "lng": 55.37547,
+    "osm": ""
+   },
+   {
+    "id": "o37",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21586,
+    "lng": 55.25275,
+    "osm": ""
+   },
+   {
+    "id": "o38",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0773,
+    "lng": 55.15497,
+    "osm": ""
+   },
+   {
+    "id": "o39",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25551,
+    "lng": 55.39711,
+    "osm": ""
+   },
+   {
+    "id": "o40",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.17631,
+    "lng": 55.30998,
+    "osm": ""
+   },
+   {
+    "id": "o41",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1645,
+    "lng": 55.21215,
+    "osm": ""
+   },
+   {
+    "id": "o42",
+    "name": "Aster Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07293,
+    "lng": 55.40064,
+    "osm": ""
+   },
+   {
+    "id": "o43",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.49662,
+    "lng": 54.37928,
+    "osm": ""
+   },
+   {
+    "id": "o44",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4787,
+    "lng": 54.35705,
+    "osm": ""
+   },
+   {
+    "id": "o45",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22566,
+    "lng": 55.7609,
+    "osm": ""
+   },
+   {
+    "id": "o46",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.32999,
+    "lng": 54.53536,
+    "osm": ""
+   },
+   {
+    "id": "o47",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "15th Street",
+    "hours": "",
+    "phone": "",
+    "lat": 24.37398,
+    "lng": 54.51046,
+    "osm": ""
+   },
+   {
+    "id": "o48",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22532,
+    "lng": 55.76088,
+    "osm": ""
+   },
+   {
+    "id": "o49",
+    "name": "Aster Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48877,
+    "lng": 54.3613,
+    "osm": ""
+   },
+   {
+    "id": "o50",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "King Faisal Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33967,
+    "lng": 55.38833,
+    "osm": ""
+   },
+   {
+    "id": "o51",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Sharq Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.37514,
+    "lng": 55.4013,
+    "osm": ""
+   },
+   {
+    "id": "o52",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.30923,
+    "lng": 55.37166,
+    "osm": ""
+   },
+   {
+    "id": "o53",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31111,
+    "lng": 55.37406,
+    "osm": ""
+   },
+   {
+    "id": "o54",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.37201,
+    "lng": 55.4065,
+    "osm": ""
+   },
+   {
+    "id": "o55",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.35222,
+    "lng": 55.38637,
+    "osm": ""
+   },
+   {
+    "id": "o56",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.30666,
+    "lng": 55.36614,
+    "osm": ""
+   },
+   {
+    "id": "o57",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.30285,
+    "lng": 55.36909,
+    "osm": ""
+   },
+   {
+    "id": "o58",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.30816,
+    "lng": 55.37711,
+    "osm": ""
+   },
+   {
+    "id": "o59",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31245,
+    "lng": 55.37648,
+    "osm": ""
+   },
+   {
+    "id": "o60",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31416,
+    "lng": 55.37542,
+    "osm": ""
+   },
+   {
+    "id": "o61",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Jamal Abdul Naser Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.32919,
+    "lng": 55.39275,
+    "osm": ""
+   },
+   {
+    "id": "o62",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "35 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33576,
+    "lng": 55.38807,
+    "osm": ""
+   },
+   {
+    "id": "o63",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "25 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33824,
+    "lng": 55.38882,
+    "osm": ""
+   },
+   {
+    "id": "o64",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "King Faisal Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33748,
+    "lng": 55.38917,
+    "osm": ""
+   },
+   {
+    "id": "o65",
+    "name": "Aster Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34164,
+    "lng": 55.42932,
+    "osm": ""
+   },
+   {
+    "id": "o66",
+    "name": "Aster Pharmacy",
+    "emirate": "Ajman",
+    "address": "2 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.39461,
+    "lng": 55.42791,
+    "osm": ""
+   },
+   {
+    "id": "o67",
+    "name": "Aster Pharmacy",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12167,
+    "lng": 56.3437,
+    "osm": ""
+   },
+   {
+    "id": "o68",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "Al Marsa Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07916,
+    "lng": 55.14392,
+    "osm": ""
+   },
+   {
+    "id": "o69",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "Kuwait Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25188,
+    "lng": 55.28833,
+    "osm": ""
+   },
+   {
+    "id": "o70",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "12 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23247,
+    "lng": 55.38391,
+    "osm": ""
+   },
+   {
+    "id": "o71",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "Al Marsa Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08195,
+    "lng": 55.14732,
+    "osm": ""
+   },
+   {
+    "id": "o72",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "Street 8a",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2564,
+    "lng": 55.29694,
+    "osm": ""
+   },
+   {
+    "id": "o73",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.28227,
+    "lng": 55.40401,
+    "osm": ""
+   },
+   {
+    "id": "o74",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24592,
+    "lng": 55.45302,
+    "osm": ""
+   },
+   {
+    "id": "o75",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08419,
+    "lng": 55.14154,
+    "osm": ""
+   },
+   {
+    "id": "o76",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.00197,
+    "lng": 55.25293,
+    "osm": ""
+   },
+   {
+    "id": "o77",
+    "name": "Aster",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0744,
+    "lng": 55.13861,
+    "osm": ""
+   },
+   {
+    "id": "o78",
+    "name": "Aster",
+    "emirate": "Abu Dhabi",
+    "address": "Tawi Shouf Street",
+    "hours": "",
+    "phone": "",
+    "lat": 24.47386,
+    "lng": 54.37812,
+    "osm": ""
+   },
+   {
+    "id": "o79",
+    "name": "Aster",
+    "emirate": "Sharjah",
+    "address": "Malaka Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.30122,
+    "lng": 55.37302,
+    "osm": ""
+   },
+   {
+    "id": "o80",
+    "name": "Aster",
+    "emirate": "Sharjah",
+    "address": "King Abdul Aziz Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34687,
+    "lng": 55.38955,
+    "osm": ""
+   },
+   {
+    "id": "o81",
+    "name": "Aster",
+    "emirate": "Sharjah",
+    "address": "Othman Bin Madh'oon Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33801,
+    "lng": 55.39448,
+    "osm": ""
+   },
+   {
+    "id": "o82",
+    "name": "Aster",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.38858,
+    "lng": 55.46072,
+    "osm": ""
+   },
+   {
+    "id": "o83",
+    "name": "Aster",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Abdul Aziz Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.39459,
+    "lng": 55.45421,
+    "osm": ""
+   }
+  ]
+ },
+ "health-first-pharmacy": {
+  "name": "Health First Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "18 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11062,
+    "lng": 55.20242,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2314,
+    "lng": 55.26272,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Seedaf Road 1",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11607,
+    "lng": 55.20644,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "6 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1148,
+    "lng": 55.20379,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.15802,
+    "lng": 55.24955,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Health First Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09969,
+    "lng": 55.17738,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Health First Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.29652,
+    "lng": 54.62923,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Health First Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.28675,
+    "lng": 54.6418,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Health First Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31209,
+    "lng": 55.37485,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Health First Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Wahda Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31745,
+    "lng": 55.38545,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Health First Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.37353,
+    "lng": 55.39945,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "Health First Pharmacy",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.58666,
+    "lng": 55.57155,
+    "osm": ""
+   },
+   {
+    "id": "o12",
+    "name": "Health First Pharmacy",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.56326,
+    "lng": 55.55177,
+    "osm": ""
+   },
+   {
+    "id": "o13",
+    "name": "Health First",
+    "emirate": "Dubai",
+    "address": "Qmasha",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06058,
+    "lng": 55.20168,
+    "osm": ""
+   },
+   {
+    "id": "o14",
+    "name": "Health First",
+    "emirate": "Dubai",
+    "address": "Abu Baker Al Siddique Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26813,
+    "lng": 55.33019,
+    "osm": ""
+   },
+   {
+    "id": "o15",
+    "name": "Health first",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0371,
+    "lng": 55.22247,
+    "osm": ""
+   },
+   {
+    "id": "o16",
+    "name": "Health First",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18869,
+    "lng": 55.26452,
+    "osm": ""
+   },
+   {
+    "id": "o17",
+    "name": "Health First",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.66379,
+    "lng": 55.74714,
+    "osm": ""
+   },
+   {
+    "id": "o18",
+    "name": "Health First",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12223,
+    "lng": 56.35585,
+    "osm": ""
+   },
+   {
+    "id": "o19",
+    "name": "Health First",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.15714,
+    "lng": 56.3467,
+    "osm": ""
+   }
+  ]
+ },
+ "medicina-pharmacy": {
+  "name": "Medicina Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.medicina.ae",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Medicina Pharmacy",
+    "emirate": "Dubai",
+    "address": "Street 46",
+    "hours": "",
+    "phone": "",
+    "lat": 25.10851,
+    "lng": 55.18394,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Medicina Pharmacy",
+    "emirate": "Dubai",
+    "address": "9 Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18921,
+    "lng": 55.38298,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Medicina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11121,
+    "lng": 55.37663,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Medicina pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11843,
+    "lng": 55.39352,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Medicina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11167,
+    "lng": 55.37444,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Medicina Pharmacy",
+    "emirate": "Dubai",
+    "address": "Hessa street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08867,
+    "lng": 55.1918,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Medicina Pharmacy - Meadows",
+    "emirate": "Dubai",
+    "address": "Meadows Souk",
+    "hours": "",
+    "phone": "",
+    "lat": 25.05443,
+    "lng": 55.17056,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Medicina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43207,
+    "lng": 54.43424,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Medicina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4207,
+    "lng": 54.44199,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Medicina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.47687,
+    "lng": 54.35156,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Medicina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.84209,
+    "lng": 55.02796,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "Medicina Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Wasit Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33736,
+    "lng": 55.42714,
+    "osm": ""
+   },
+   {
+    "id": "o12",
+    "name": "Medicina Pharmacy",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1225,
+    "lng": 56.32074,
+    "osm": ""
+   },
+   {
+    "id": "o13",
+    "name": "Medicina",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.17851,
+    "lng": 55.22247,
+    "osm": ""
+   },
+   {
+    "id": "o14",
+    "name": "Medicina",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18707,
+    "lng": 55.26073,
+    "osm": ""
+   },
+   {
+    "id": "o15",
+    "name": "Medicina",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.45214,
+    "lng": 54.60405,
+    "osm": ""
+   },
+   {
+    "id": "o16",
+    "name": "Medicina",
+    "emirate": "Sharjah",
+    "address": "Abdullah Bin Omair Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34493,
+    "lng": 55.38882,
+    "osm": ""
+   }
+  ]
+ },
+ "binsina-pharmacy": {
+  "name": "BinSina Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Bin Sina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.00848,
+    "lng": 55.16445,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Bin Sina Pharmacy",
+    "emirate": "Dubai",
+    "address": "شارع الوصل",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14339,
+    "lng": 55.20661,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "BinSina Pharmacy",
+    "emirate": "Dubai",
+    "address": "Al Rigga Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26457,
+    "lng": 55.32075,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Bin Sina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23141,
+    "lng": 55.32097,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Bin Sina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09658,
+    "lng": 55.18093,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "BinSina Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.0347,
+    "lng": 55.14731,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "BinSina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.47534,
+    "lng": 54.32182,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "BinSina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "Paragon Mall, Reem Island",
+    "hours": "",
+    "phone": "",
+    "lat": 24.49121,
+    "lng": 54.39407,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Binsina Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43342,
+    "lng": 54.43928,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Binsina Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31022,
+    "lng": 55.37292,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "BinSina Pharmacy",
+    "emirate": "Sharjah",
+    "address": "King Faisal Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34266,
+    "lng": 55.38739,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "BinSina Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Corniche Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34091,
+    "lng": 55.38584,
+    "osm": ""
+   },
+   {
+    "id": "o12",
+    "name": "BinSina",
+    "emirate": "Dubai",
+    "address": "8th Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25535,
+    "lng": 55.3299,
+    "osm": ""
+   },
+   {
+    "id": "o13",
+    "name": "binsina",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.10754,
+    "lng": 55.19767,
+    "osm": ""
+   },
+   {
+    "id": "o14",
+    "name": "Binsina",
+    "emirate": "Dubai",
+    "address": "2nd December Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23742,
+    "lng": 55.27582,
+    "osm": ""
+   },
+   {
+    "id": "o15",
+    "name": "Binsina",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08647,
+    "lng": 55.14711,
+    "osm": ""
+   },
+   {
+    "id": "o16",
+    "name": "Binsina",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23066,
+    "lng": 55.25991,
+    "osm": ""
+   }
+  ]
+ },
+ "boots": {
+  "name": "Boots Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://me.boots.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04621,
+    "lng": 55.2428,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23029,
+    "lng": 55.26196,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "Al Mamsha Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07494,
+    "lng": 55.1317,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "Al Safa Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21114,
+    "lng": 55.25782,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06624,
+    "lng": 55.19251,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.08099,
+    "lng": 55.13743,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Boots",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25459,
+    "lng": 55.30334,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Boots",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43228,
+    "lng": 54.56665,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Boots Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4891,
+    "lng": 54.61004,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Boots Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.18643,
+    "lng": 55.23882,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Boots Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24948,
+    "lng": 55.35982,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "Boots Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29722,
+    "lng": 55.37223,
+    "osm": ""
+   }
+  ]
+ },
+ "supercare-pharmacy": {
+  "name": "Supercare Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.super-care.ae/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Supercare Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22271,
+    "lng": 55.43537,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Super Care Pharmacy",
+    "emirate": "Dubai",
+    "address": "Sheikh Zayed Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21142,
+    "lng": 55.27636,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Super Care Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1131,
+    "lng": 55.37237,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Supercare Pharmacy",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.19119,
+    "lng": 55.28174,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Super Care Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29742,
+    "lng": 55.37272,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Supercare",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1079,
+    "lng": 55.3717,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "supercare",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04638,
+    "lng": 55.24342,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Super Care",
+    "emirate": "Abu Dhabi",
+    "address": "Al Adaed Street",
+    "hours": "",
+    "phone": "",
+    "lat": 24.45713,
+    "lng": 54.67422,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Supercare",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.489,
+    "lng": 54.61045,
+    "osm": ""
+   }
+  ]
+ },
+ "al-manara-pharmacy": {
+  "name": "Al Manara Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://almanarapharmacy.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43014,
+    "lng": 54.43749,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4197,
+    "lng": 54.4432,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "Ibn Sina Medical Centre",
+    "hours": "",
+    "phone": "",
+    "lat": 24.46966,
+    "lng": 54.34272,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "Al Tuweel'ah Street",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4339,
+    "lng": 54.43907,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.52289,
+    "lng": 54.43427,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 23.62382,
+    "lng": 53.71578,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.54941,
+    "lng": 54.45086,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.36582,
+    "lng": 55.40271,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Al Manara Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Corniche Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33883,
+    "lng": 55.3864,
+    "osm": ""
+   }
+  ]
+ },
+ "thumbay-pharmacy": {
+  "name": "Thumbay Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": true,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.37698,
+    "lng": 55.40121,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Tariq Bin Zeyad Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.35991,
+    "lng": 55.39022,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Al Ezz Bin Abdulsalam Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33317,
+    "lng": 55.39106,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Sharjah",
+    "address": "Sheikh Zayed Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.35475,
+    "lng": 55.40716,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.39844,
+    "lng": 55.43195,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Thumbay Pharmacy",
+    "emirate": "Ajman",
+    "address": "Omar Bin Al Khattab Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.41571,
+    "lng": 55.44004,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Thumbay pharmacy-15 Ajman",
+    "emirate": "Ajman",
+    "address": "شارع الشيخ مكتوم بن راشد المكتوم",
+    "hours": "",
+    "phone": "",
+    "lat": 25.39784,
+    "lng": 55.51963,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Thumbay pharmacy-2 Ajman",
+    "emirate": "Ajman",
+    "address": "شارع الإتحاد",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3856,
+    "lng": 55.4662,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Thumbay pharmacy-4 Ajman",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.38209,
+    "lng": 55.46272,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Thumbay pharmacy",
+    "emirate": "Ras Al Khaimah",
+    "address": "طريق الجزا",
+    "hours": "",
+    "phone": "",
+    "lat": 25.79588,
+    "lng": 55.96935,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Thumbay pharmacy-10 Rak",
+    "emirate": "Ras Al Khaimah",
+    "address": "شارع المنتصر",
+    "hours": "",
+    "phone": "",
+    "lat": 25.79158,
+    "lng": 55.96995,
+    "osm": ""
+   }
+  ]
+ },
+ "daiso": {
+  "name": "Daiso Japan",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://daisome.com/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.1977,
+    "lng": 55.27856,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04681,
+    "lng": 55.24093,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.2176,
+    "lng": 55.40771,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11387,
+    "lng": 55.13849,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.09847,
+    "lng": 55.20472,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06653,
+    "lng": 55.21586,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.24485,
+    "lng": 55.31213,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.02878,
+    "lng": 55.10729,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04037,
+    "lng": 55.19799,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07628,
+    "lng": 55.13989,
+    "osm": ""
+   },
+   {
+    "id": "o10",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.10017,
+    "lng": 55.23995,
+    "osm": ""
+   },
+   {
+    "id": "o11",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.15866,
+    "lng": 55.40459,
+    "osm": ""
+   },
+   {
+    "id": "o12",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.16937,
+    "lng": 55.24224,
+    "osm": ""
+   },
+   {
+    "id": "o13",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26964,
+    "lng": 55.32186,
+    "osm": ""
+   },
+   {
+    "id": "o14",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23477,
+    "lng": 55.43565,
+    "osm": ""
+   },
+   {
+    "id": "o15",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26392,
+    "lng": 55.28708,
+    "osm": ""
+   },
+   {
+    "id": "o16",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22245,
+    "lng": 55.35425,
+    "osm": ""
+   },
+   {
+    "id": "o17",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25054,
+    "lng": 55.33341,
+    "osm": ""
+   },
+   {
+    "id": "o18",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07336,
+    "lng": 55.39924,
+    "osm": ""
+   },
+   {
+    "id": "o19",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06637,
+    "lng": 55.19238,
+    "osm": ""
+   },
+   {
+    "id": "o20",
+    "name": "Daiso Japan",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26823,
+    "lng": 55.31736,
+    "osm": ""
+   },
+   {
+    "id": "o21",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.52365,
+    "lng": 54.67148,
+    "osm": ""
+   },
+   {
+    "id": "o22",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.24426,
+    "lng": 55.72565,
+    "osm": ""
+   },
+   {
+    "id": "o23",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.16194,
+    "lng": 55.80642,
+    "osm": ""
+   },
+   {
+    "id": "o24",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.07571,
+    "lng": 52.67212,
+    "osm": ""
+   },
+   {
+    "id": "o25",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22212,
+    "lng": 55.78217,
+    "osm": ""
+   },
+   {
+    "id": "o26",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.49587,
+    "lng": 54.38293,
+    "osm": ""
+   },
+   {
+    "id": "o27",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.34375,
+    "lng": 55.79309,
+    "osm": ""
+   },
+   {
+    "id": "o28",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.47035,
+    "lng": 54.37355,
+    "osm": ""
+   },
+   {
+    "id": "o29",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.33098,
+    "lng": 54.52414,
+    "osm": ""
+   },
+   {
+    "id": "o30",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.46973,
+    "lng": 54.35239,
+    "osm": ""
+   },
+   {
+    "id": "o31",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.3116,
+    "lng": 54.6209,
+    "osm": ""
+   },
+   {
+    "id": "o32",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48229,
+    "lng": 54.36689,
+    "osm": ""
+   },
+   {
+    "id": "o33",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.43476,
+    "lng": 54.41294,
+    "osm": ""
+   },
+   {
+    "id": "o34",
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48864,
+    "lng": 54.61035,
+    "osm": ""
+   },
+   {
+    "id": "o35",
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.32514,
+    "lng": 55.39394,
+    "osm": ""
+   },
+   {
+    "id": "o36",
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29781,
+    "lng": 55.37565,
+    "osm": ""
+   },
+   {
+    "id": "o37",
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31723,
+    "lng": 55.45471,
+    "osm": ""
+   },
+   {
+    "id": "o38",
+    "name": "Daiso Japan",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3847,
+    "lng": 55.47633,
+    "osm": ""
+   },
+   {
+    "id": "o39",
+    "name": "Daiso Japan",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.40075,
+    "lng": 55.47964,
+    "osm": ""
+   },
+   {
+    "id": "o40",
+    "name": "Daiso Japan",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.78569,
+    "lng": 55.96494,
+    "osm": ""
+   },
+   {
+    "id": "o41",
+    "name": "Daiso Japan",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.72854,
+    "lng": 55.91988,
+    "osm": ""
+   },
+   {
+    "id": "o42",
+    "name": "Daiso Japan",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11954,
+    "lng": 56.32895,
+    "osm": ""
+   },
+   {
+    "id": "o43",
+    "name": "DAISO",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.04216,
+    "lng": 55.11775,
+    "osm": ""
+   },
+   {
+    "id": "o44",
+    "name": "Daiso",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06577,
+    "lng": 55.21619,
+    "osm": ""
+   },
+   {
+    "id": "o45",
+    "name": "Daiso",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34483,
+    "lng": 55.3984,
+    "osm": ""
+   },
+   {
+    "id": "o46",
+    "name": "Daiso",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.78896,
+    "lng": 55.96868,
+    "osm": ""
+   },
+   {
+    "id": "o47",
+    "name": "Daiso",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12828,
+    "lng": 56.32423,
+    "osm": ""
+   }
+  ],
+  "social": {
+   "ig": "daiso_japan_me",
+   "fb": "daisojapanme"
+  }
+ },
+ "brands-for-less": {
+  "name": "Brands For Less",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.brandsforless.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "Al Safa Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21125,
+    "lng": 55.25765,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "2nd December Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23799,
+    "lng": 55.27334,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.07663,
+    "lng": 55.13977,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12005,
+    "lng": 55.20734,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11165,
+    "lng": 55.18712,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Brands For Less",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25377,
+    "lng": 55.30269,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Brands For Less",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29812,
+    "lng": 55.37598,
+    "osm": ""
+   }
+  ]
+ },
+ "home-centre": {
+  "name": "Home Centre",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.homecentre.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Home Centre",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.26966,
+    "lng": 55.32239,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Home Centre",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.16972,
+    "lng": 55.24176,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Homecentre",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21858,
+    "lng": 55.40771,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Home Centre",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.48795,
+    "lng": 54.36123,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Home Centre",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.24696,
+    "lng": 55.72619,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Home Centre",
+    "emirate": "Sharjah",
+    "address": "Third Industrial Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.31993,
+    "lng": 55.4297,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "homecentre",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34871,
+    "lng": 55.40981,
+    "osm": ""
+   },
+   {
+    "id": "o7",
+    "name": "Home Centre",
+    "emirate": "Sharjah",
+    "address": "University City Road",
+    "hours": "",
+    "phone": "",
+    "lat": 25.34065,
+    "lng": 55.41076,
+    "osm": ""
+   },
+   {
+    "id": "o8",
+    "name": "Homecentre",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.40088,
+    "lng": 55.47973,
+    "osm": ""
+   },
+   {
+    "id": "o9",
+    "name": "Home Centre",
+    "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.38608,
+    "lng": 55.4661,
+    "osm": ""
+   }
+  ]
+ },
+ "pan-home": {
+  "name": "Pan Home",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.panhomestores.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Pan Home",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22264,
+    "lng": 55.35674,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Pan Home",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.52411,
+    "lng": 54.67167,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "PAN Home",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.4781,
+    "lng": 54.32184,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Pan Home",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3319,
+    "lng": 55.4026,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Pan Home",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3216,
+    "lng": 55.45754,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Pan Home",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12667,
+    "lng": 56.29624,
+    "osm": ""
+   }
+  ],
+  "social": {
+   "ig": "panhomeuae",
+   "fb": "PanHome.uae"
+  }
+ },
+ "ace-hardware": {
+  "name": "ACE",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.aceuae.com",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Ace Hardware",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.02822,
+    "lng": 55.10832,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Ace Hardware",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.21496,
+    "lng": 55.25093,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "ACE Hardware",
+    "emirate": "Dubai",
+    "address": "15A Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14532,
+    "lng": 55.22267,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "ACE Hardware",
+    "emirate": "Dubai",
+    "address": "Festival Boulevard",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22379,
+    "lng": 55.35999,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "Ace Hardware",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.52065,
+    "lng": 54.37359,
+    "osm": ""
+   },
+   {
+    "id": "o5",
+    "name": "Ace Hardware",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.49199,
+    "lng": 54.61257,
+    "osm": ""
+   },
+   {
+    "id": "o6",
+    "name": "Ace Hardware",
+    "emirate": "Sharjah",
+    "address": "Wahda St.",
+    "hours": "",
+    "phone": "",
+    "lat": 25.33153,
+    "lng": 55.39776,
+    "osm": ""
+   }
+  ],
+  "social": {
+   "ig": "alfuttaimace",
+   "fb": "ACEHardwareUAE"
+  }
+ },
+ "homes-r-us": {
+  "name": "Homes R Us",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Homes R Us",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.23615,
+    "lng": 55.43571,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Homes R Us",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.5244,
+    "lng": 54.67206,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Homes R Us",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.22524,
+    "lng": 55.7386,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Homes r Us",
+    "emirate": "Ajman",
+    "address": "Sheikh Khalifa Bin Zayed Street",
+    "hours": "",
+    "phone": "",
+    "lat": 25.3908,
+    "lng": 55.4685,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "homes r us",
+    "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.12641,
+    "lng": 56.32188,
+    "osm": ""
+   }
+  ]
+ },
+ "miniso": {
+  "name": "Miniso",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Miniso",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25391,
+    "lng": 55.30277,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Miniso",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.06593,
+    "lng": 55.19238,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Miniso",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29733,
+    "lng": 55.37148,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Miniso",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.68247,
+    "lng": 55.78096,
+    "osm": ""
+   }
+  ]
+ },
+ "mumuso": {
+  "name": "Mumuso",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://www.mumuso.ae/",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "MUMUSO",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.11117,
+    "lng": 55.37518,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Mumuso",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.25349,
+    "lng": 55.33057,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Mumuso",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.22117,
+    "lng": 55.35246,
+    "osm": ""
+   },
+   {
+    "id": "o3",
+    "name": "Mumuso",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29781,
+    "lng": 55.37077,
+    "osm": ""
+   },
+   {
+    "id": "o4",
+    "name": "MUMUSO",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.6837,
+    "lng": 55.78282,
+    "osm": ""
+   }
+  ]
+ },
+ "toys-r-us": {
+  "name": "Toys R Us",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796415115423,
+  "local": false,
+  "notes": "Found on OpenStreetMap with branches in several emirates. Offers appear here once the store shares them or publishes them on its own website.",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Toys R Us",
+    "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.14007,
+    "lng": 55.21992,
+    "osm": ""
+   },
+   {
+    "id": "o1",
+    "name": "Toys 'R' Us",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 24.52085,
+    "lng": 54.3734,
+    "osm": ""
+   },
+   {
+    "id": "o2",
+    "name": "Toys R Us",
+    "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "lat": 25.29719,
+    "lng": 55.37234,
+    "osm": ""
+   }
+  ]
  }
 }
