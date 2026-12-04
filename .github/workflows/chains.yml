@@ -1,6 +1,9 @@
 name: Shop chains (OpenStreetMap)
 # Manual helper: shop chains with 3+ places in the UAE, with mapped websites and social links; saved to the chains branch.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      brands: { description: 'Path of a brands list (blank = all chains)', required: false, default: '' }
 permissions: { contents: write }
 jobs:
   chains:
@@ -11,7 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node scripts/chains.mjs
+        env: { BRANDS: '${{ inputs.brands }}' }
       - name: Save
         run: |
-          cd out && git init -q -b chains && git add chains.json && git -c user.name=offer-souq-bot -c user.email=actions@users.noreply.github.com commit -qm chains
-          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" chains
+          cd out && git init -q -b ${{ inputs.brands && 'brands' || 'chains' }} && git add chains.json && git -c user.name=offer-souq-bot -c user.email=actions@users.noreply.github.com commit -qm chains
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ${{ inputs.brands && 'brands' || 'chains' }}
