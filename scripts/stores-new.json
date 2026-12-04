@@ -1700,5 +1700,461 @@
   "branches": [],
   "re": "toys ?r ?us"
  },
- "kmtrading": {}
+ "kmtrading": {},
+ "zoom": {
+  "name": "ENOC Zoom",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.enoc.com",
+  "perm": "not-asked",
+  "createdAt": 1796427700647,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^(enoc )?zoom( market| supermarket)?$"
+ },
+ "adnoc-oasis": {
+  "name": "ADNOC Oasis",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.adnocdistribution.ae",
+  "perm": "not-asked",
+  "createdAt": 1796427700647,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "adnoc oasis|واحة أدنوك|^adnoc$|^أدنوك$"
+ },
+ "booba": {
+  "name": "Booba Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.booba.ae",
+  "perm": "not-asked",
+  "createdAt": 1796427700647,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "social": {
+   "ig": "boobame",
+   "fb": "Booba.TasteTells"
+  },
+  "branches": [],
+  "re": "^booba"
+ },
+ "kibsons": {
+  "name": "Kibsons",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.kibsons.com",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "branches": [],
+  "re": ""
+ },
+ "noon": {
+  "name": "noon",
+  "type": "other",
+  "cat": "elec",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.noon.com/uae-en/",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "branches": [],
+  "re": ""
+ },
+ "amazon-ae": {
+  "name": "Amazon.ae",
+  "type": "other",
+  "cat": "elec",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.amazon.ae",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "branches": [],
+  "re": ""
+ },
+ "namshi": {
+  "name": "Namshi",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.namshi.com",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "branches": [],
+  "re": ""
+ },
+ "centrepoint": {
+  "name": "Centrepoint",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.centrepointstores.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^cent(re|er) ?point"
+ },
+ "max-fashion": {
+  "name": "Max Fashion",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://www.maxfashion.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^max( fashion)?$"
+ },
+ "babyshop": {
+  "name": "Babyshop",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Umm Al Quwain"
+  ],
+  "online": "https://www.babyshopstores.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "social": {
+   "ig": "babyshoparabia",
+   "fb": "babyshoparabia"
+  },
+  "branches": [],
+  "re": "^baby ?shop"
+ },
+ "splash": {
+  "name": "Splash",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ajman"
+  ],
+  "online": "https://www.splashfashions.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^splash$"
+ },
+ "lifestyle": {
+  "name": "Lifestyle",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.lifestyleshops.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^lifestyle$"
+ },
+ "sun-and-sand-sports": {
+  "name": "Sun & Sand Sports",
+  "type": "other",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://en-ae.sssports.com",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "sun ?(&|and) ?sand sports"
+ },
+ "decathlon": {
+  "name": "Decathlon",
+  "type": "other",
+  "cat": "sports",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.decathlon.ae",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^decathlon"
+ },
+ "ikea": {
+  "name": "IKEA",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.ikea.com/ae/en/",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "social": {
+   "ig": "ikeauae",
+   "fb": "IKEAUAE"
+  },
+  "branches": [],
+  "re": "^ikea"
+ },
+ "marina-home": {
+  "name": "Marina Home",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.marinahomeinteriors.com",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^marina home"
+ },
+ "royal-furniture": {
+  "name": "Royal Furniture",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^royal furniture"
+ },
+ "mothercare": {
+  "name": "Mothercare",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.mothercarestores.com/ae/en",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^mothercare"
+ },
+ "early-learning-centre": {
+  "name": "Early Learning Centre",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "early learning cent"
+ },
+ "the-toy-store": {
+  "name": "The Toy Store",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^the toy store"
+ },
+ "eros-digital-home": {
+  "name": "EROS",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.eros.ae",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^eros"
+ },
+ "jackys": {
+  "name": "Jacky's",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": false,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^jacky'?s"
+ },
+ "healthhub-pharmacy": {
+  "name": "HealthHub Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "health ?hub"
+ },
+ "community-pharmacy": {
+  "name": "Community Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^community pharmacy"
+ },
+ "medon-pharmacy": {
+  "name": "Medon Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796427700648,
+  "local": true,
+  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^medon"
+ }
 }
