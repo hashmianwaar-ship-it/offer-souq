@@ -1,0 +1,19 @@
+name: Areas (OpenStreetMap)
+# Manual helper: area names in each emirate for the location picker; saves areas.json on main.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  areas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/areas.mjs
+      - name: Save
+        run: |
+          git config user.name "offer-souq-bot"; git config user.email "actions@users.noreply.github.com"
+          git add areas.json; git diff --cached --quiet && exit 0
+          git commit -m "Areas $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
