@@ -491,6 +491,9 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .sth{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .hlogo{height:56px;max-width:170px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 10px}
 .vlogo{height:26px;max-width:80px;object-fit:contain;background:#fff;border-radius:6px;padding:2px 4px;margin-inline-end:8px;vertical-align:middle}
+.clogo{height:16px;max-width:52px;object-fit:contain;margin-inline-end:6px;vertical-align:-3px}
+.blogo{height:14px;max-width:44px;object-fit:contain;margin-inline-end:5px;vertical-align:-2px}
+.b-ei{background:#1f2a44;border-radius:3px;padding:1px 3px}
 </style>
 </head>
 <body>
@@ -550,7 +553,7 @@ const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
     ext_fly: 'Flyers on store websites', ext_fly_sub: 'These stores publish their printed flyer on their own site. Their prices also appear in our deals once we have read them.', ext_fly_note: "This week's flyer and branch offers", ext_fly_open: 'Open flyer on {s}',
-    card_offers: 'Card offers', card_sub: '{n} discounts that {b} UAE banks give their cardholders at restaurants, spas, clinics and shops.', card_bank: 'Bank', all_banks: 'All banks', card_terms: 'Pay with the named bank\'s card to get the discount. Each bank\'s terms apply; check the offer page before you go.', cat_eye_short: 'Eyewear',
+    ck_food: 'Restaurants & cafés', ck_shop: 'Shopping', ck_salon: 'Spas & salons', ck_clinic: 'Clinics & hospitals', ck_aesthetic: 'Aesthetics', ck_gym: 'Gyms', ck_laundry: 'Laundry', ck_vet: 'Pet care', ck_optical: 'Eyewear', ck_fun: 'Fun & attractions', ck_hotel: 'Hotels & staycations', ck_travel: 'Travel', card_offers: 'Card offers', card_sub: '{n} discounts and cashback offers that {b} UAE banks give their cardholders at restaurants, shops, spas, clinics and more.', card_bank: 'Bank', all_banks: 'All banks', card_terms: 'Pay with the named bank\'s card to get the discount. Each bank\'s terms apply; check the offer page before you go.', cat_eye_short: 'Eyewear',
     card_where: '{b} card offer · {e}', card_note: 'At the venue in {e}. Pay with an {b} card to get the discount; the bank\'s terms apply.', card_src: 'Offer on {b} site',
     photo_store: 'Photo © {s}.', view_product: 'View on store site', visit_store: 'Visit {s}', fly_credit: 'Flyer © {s}, from the store\'s own website. Shown as a preview; prices and stock as per the store.',
     near_stores: 'Nearest stores', near_deals: 'Deals at stores near you', near_branches: 'All nearby branches',
@@ -589,7 +592,7 @@ const STR = {
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
     ext_fly: 'نشرات على مواقع المتاجر', ext_fly_sub: 'تنشر هذه المتاجر نشرتها المطبوعة على موقعها. تظهر أسعارها أيضاً في عروضنا بعد قراءتها.', ext_fly_note: 'نشرة هذا الأسبوع وعروض الفروع', ext_fly_open: 'افتح النشرة على موقع {s}',
-    card_offers: 'عروض البطاقات', card_sub: '{n} خصماً تقدمها {b} بنوك إماراتية لحاملي بطاقاتها في المطاعم والسبا والعيادات والمتاجر.', card_bank: 'البنك', all_banks: 'كل البنوك', card_terms: 'ادفع ببطاقة البنك المذكور لتحصل على الخصم. تطبق شروط كل بنك؛ راجع صفحة العرض قبل الذهاب.', cat_eye_short: 'نظارات',
+    ck_food: 'مطاعم ومقاهٍ', ck_shop: 'تسوق', ck_salon: 'سبا وصالونات', ck_clinic: 'عيادات ومستشفيات', ck_aesthetic: 'تجميل', ck_gym: 'نوادٍ رياضية', ck_laundry: 'مغاسل', ck_vet: 'رعاية الحيوانات', ck_optical: 'نظارات', ck_fun: 'ترفيه', ck_hotel: 'فنادق وإقامات', ck_travel: 'سفر', card_offers: 'عروض البطاقات', card_sub: '{n} خصماً تقدمها {b} بنوك إماراتية لحاملي بطاقاتها في المطاعم والسبا والعيادات والمتاجر.', card_bank: 'البنك', all_banks: 'كل البنوك', card_terms: 'ادفع ببطاقة البنك المذكور لتحصل على الخصم. تطبق شروط كل بنك؛ راجع صفحة العرض قبل الذهاب.', cat_eye_short: 'نظارات',
     card_where: 'عرض بطاقة {b} · {e}', card_note: 'في المكان في {e}. ادفع ببطاقة {b} لتحصل على الخصم؛ تطبق شروط البنك.', card_src: 'العرض على موقع {b}',
     photo_store: 'الصورة © {s}.', view_product: 'عرض على موقع المتجر', visit_store: 'زيارة {s}', fly_credit: 'النشرة © {s} من موقع المتجر الرسمي. معروضة كمعاينة؛ الأسعار والتوفر حسب المتجر.',
     near_stores: 'أقرب المتاجر', near_deals: 'عروض المتاجر القريبة منك', near_branches: 'كل الفروع القريبة',
@@ -814,7 +817,9 @@ let _liveSvc = [], _liveCard = [];
 function liveServiceOffers() { liveOffers(); return _liveSvc; }
 // bank-card discounts (pay with that bank's card) — their own section, kept out of the shop and service lists
 function liveCardOffers() { liveOffers(); return _liveCard; }
-const CARD_KINDS = [['food', '🍽️'], ['salon', '💆'], ['clinic', '🩺'], ['aesthetic', '💉'], ['gym', '🏋️'], ['optical', '👓']];
+const CARD_KINDS = [['food', '🍽️'], ['shop', '🛍️'], ['salon', '💆'], ['clinic', '🩺'], ['aesthetic', '💉'], ['gym', '🏋️'], ['laundry', '🧺'], ['vet', '🐾'], ['optical', '👓'], ['fun', '🎢'], ['hotel', '🏨'], ['travel', '✈️']];
+window.BANK_LOGOS = window.BANK_LOGOS || {};
+const bankLogo = (o, cls = 'blogo') => { const f = window.BANK_LOGOS[o.bank]; return f ? `<img class="${cls} b-${esc(o.bank)}" src="${esc(f)}" alt="${esc(o.card)}" loading="lazy" onerror="this.remove()">` : ''; };
 const cardKind = (o) => { const st = storeOf(o.storeId); return st?.type || o.cat; };
 // nearby service businesses: one file per emirate, loaded when needed
 const SVC_ISO = { 'Abu Dhabi': 'AE-AZ', Dubai: 'AE-DU', Sharjah: 'AE-SH', Ajman: 'AE-AJ', 'Umm Al Quwain': 'AE-UQ', 'Ras Al Khaimah': 'AE-RK', Fujairah: 'AE-FU' };
@@ -1314,7 +1319,7 @@ function closeViewer() { VW.el.hidden = true; document.body.style.overflow = '';
     ['chilli', /chill?i/i], ['tofu', /tofu/i],
     ['rice', /\brice\b/i], ['honey', /honey/i], ['coffee', /coffee/i], ['tea', /\btea\b|teabag/i],
   ];
-  const BY_CAT = { eye: 'sunglasses', aesthetic: 'serum', vet: 'vet', salon: 'salon', laundry: 'laundry', carwash: 'carwash', food: 'food', gym: 'gym', clinic: 'clinic', tailor: 'tailor', repair: 'repair', health: 'pills', elec: 'tv', mobile: 'phone', appl: 'microwave', home: 'sofa', fresh: 'basket', bev: 'tea', house: 'cleaner', beau: 'dryer', stat: 'pen', kids: 'pool', sports: 'pool', fash: 'sunglasses', groc: 'basket' };
+  const BY_CAT = { jewel: 'watch', hotel: 'bed', optical: 'sunglasses', eye: 'sunglasses', aesthetic: 'serum', vet: 'vet', salon: 'salon', laundry: 'laundry', carwash: 'carwash', food: 'food', gym: 'gym', clinic: 'clinic', tailor: 'tailor', repair: 'repair', health: 'pills', elec: 'tv', mobile: 'phone', appl: 'microwave', home: 'sofa', fresh: 'basket', bev: 'tea', house: 'cleaner', beau: 'dryer', stat: 'pen', kids: 'pool', sports: 'pool', fash: 'sunglasses', groc: 'basket' };
   function artKind(o) { if (o.svc && BY_CAT[o.svc]) return BY_CAT[o.svc]; const t0 = String(o.title || ''); for (const [k, re] of RULES) if (re.test(t0)) return k; return BY_CAT[o.cat] || 'basket'; }
   const cache = new Map();
   function art(o) {
@@ -1517,7 +1522,7 @@ function card(o) {
   return `<article class="card"><a class="cl" href="#offer-${esc(o.id)}"><div class="tile" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}${photo(o, st)}${p ? `<span class="disc">-${p}%</span>` : ''}${dropped(o) ? `<span class="dropb">↓ ${esc(t('price_drop'))}</span>` : ''}</div>
   <div class="cb"><span class="st"><i style="--k:${CATCOLOR[catKey(st?.cat)]}">${mark(st)}</i>${esc(st?.name || '')}</span><h3>${esc(o.title)}</h3>${promo ? `<span class="promo">${esc(promo)}</span>` : ''}
   <div class="price">${o.now != null ? `<b class="shelf"><small>AED</small>${esc(money(o.now))}</b>` : ''}${pct(o) ? `<s>${esc(money(o.was))}</s>` : ''}</div>${o.unit ? `<span class="unit">${esc(o.unit)}</span>` : ''}${o.per ? `<span class="unit">${esc(o.per)}</span>` : ''}${o.bb ? `<span class="bbx">${esc(t('best_before', { d: bbTxt(o) }))}</span>` : isBulk(o) ? `<span class="bulkx">${esc(t('bulk_tag'))}</span>` : ''}
-  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.card ? `<span class="onl loc">${esc(t('card_where', { b: o.card, e: (o.emirates || []).join(', ') }))}</span>` : (() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
+  <div class="meta"><span class="${d <= 1 ? 'hot' : ''}">${endsTxt(o.end)}</span></div>${o.card ? `<span class="onl loc">${bankLogo(o)}${esc(t('card_where', { b: o.card, e: (o.emirates || []).length >= 7 ? t('all_uae') : (o.emirates || []).join(', ') }))}</span>` : (() => { const nr = nearestBranch(st); if (nr && nr.km <= 25) return `<span class="onl loc">${esc(t('near_card', { d: kmTxt(nr.km), b: nr.b.name || st.name }))}</span>`; const em = S.pf.em, nb = branchesIn(st, em); return nb ? `<span class="onl loc">${esc(t(nb === 1 ? 'br_near1' : 'br_near', { n: nb, e: em }))}</span>` : o.auto ? `<span class="onl">${esc(t('online_uae'))}</span>` : ''; })()}</div></a>
   <button class="heart" data-act="save" data-o="${esc(o.id)}" aria-pressed="${sv}" aria-label="${esc(sv ? t('saved') : t('save'))}">${sv ? '♥' : '♡'}</button></article>`;
 }
 function grid(list, empty) {
@@ -1599,9 +1604,9 @@ function vCards() {
   const kind = kinds.some(([k]) => k === S.cardKind) ? S.cardKind : '';
   const list = byBank.filter((o) => !kind || cardKind(o) === kind).sort((a, b) => promoPct(b) - promoPct(a) || String(a.end).localeCompare(String(b.end)));
   const chip = (act, v, label, n, on) => `<button class="chip${on ? ' on' : ''}" data-act="${act}" data-v="${esc(v)}" aria-pressed="${on}">${label}${n != null ? ` <span>${n}</span>` : ''}</button>`;
-  const kname = (k) => k === 'optical' ? t('cat_eye_short') : svcName(k);
+  const kname = (k) => t('ck_' + k);
   return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>💳 ${esc(t('card_offers'))}</h1><p class="sub">${esc(t('card_sub', { n: all.length, b: banks.length }))}</p></div>
-    <div class="chips" role="group" aria-label="${esc(t('card_bank'))}">${chip('cbank', '', esc(t('all_banks')), all.length, !bank)}${banks.map((b) => chip('cbank', b, esc(b), all.filter((o) => o.card === b).length, bank === b)).join('')}</div>
+    <div class="chips" role="group" aria-label="${esc(t('card_bank'))}">${chip('cbank', '', esc(t('all_banks')), all.length, !bank)}${banks.map((b) => { const o1 = all.find((o) => o.card === b); return chip('cbank', b, (bankLogo(o1, 'clogo') || '') + esc(b), all.filter((o) => o.card === b).length, bank === b); }).join('')}</div>
     <div class="chips" role="group" aria-label="${esc(t('category'))}">${chip('ckind', '', esc(t('all_cat')), null, !kind)}${kinds.map(([k, ic]) => chip('ckind', k, `${ic} ${esc(kname(k))}`, byBank.filter((o) => cardKind(o) === k).length, kind === k)).join('')}</div>
     ${grid(list, t('no_match'))}
     <p class="note" style="margin-top:14px">${esc(t('card_terms'))}</p>`;
@@ -2939,6 +2944,7 @@ route();
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
   fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
   fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = v.file; render(true); } }).catch(() => {});
+  fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
   fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});

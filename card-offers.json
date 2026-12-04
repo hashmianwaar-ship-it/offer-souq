@@ -4104,7 +4104,8 @@
 "url": "https://www.emiratesislamic.ae/en/deals/shopping/poco-optics",
 "card": "Emirates Islamic",
 "bank": "ei",
-"auto": true
+"auto": true,
+"svc": "optical"
 },
 "card-enbd-soul-senses-spa-wellness-dubai": {
 "flyerId": "card-enbd-salon",
@@ -4123,7 +4124,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "salon"
 },
 "card-enbd-shookra-inner-circle-dubai": {
 "flyerId": "card-enbd-clinic",
@@ -4142,7 +4144,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-enbd-aesthetics-international-dubai": {
 "flyerId": "card-enbd-aesthetic",
@@ -4161,7 +4164,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "aesthetic"
 },
 "card-enbd-elite-style-polyclinic-dubai": {
 "flyerId": "card-enbd-clinic",
@@ -4180,7 +4184,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-enbd-verv-wellness-dubai": {
 "flyerId": "card-enbd-clinic",
@@ -4199,7 +4204,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-enbd-valeo-health-dubai": {
 "flyerId": "card-enbd-clinic",
@@ -4218,7 +4224,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-enbd-orderlywell-dubai": {
 "flyerId": "card-enbd-clinic",
@@ -4237,7 +4244,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-enbd-iv-wellness-lounge-clinic-dubai": {
 "flyerId": "card-enbd-aesthetic",
@@ -4256,7 +4264,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/live-well",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "aesthetic"
 },
 "card-enbd-enigma-palazzo-versace-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4275,7 +4284,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-amalfi-palazzo-versace-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4294,7 +4304,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-aqua-pool-terrace-dubai": {
 "flyerId": "card-enbd-food",
@@ -4313,7 +4324,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-fish-market-dubai": {
 "flyerId": "card-enbd-food",
@@ -4332,7 +4344,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-zoco-dubai": {
 "flyerId": "card-enbd-food",
@@ -4351,7 +4364,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-v-deck-dubai": {
 "flyerId": "card-enbd-food",
@@ -4370,7 +4384,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-bombay-brasserie-dubai": {
 "flyerId": "card-enbd-food",
@@ -4389,7 +4404,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-sabaa-dubai": {
 "flyerId": "card-enbd-food",
@@ -4408,7 +4424,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-market-24-hyatt-regency-dubai-creek-heights-dubai": {
 "flyerId": "card-enbd-food",
@@ -4427,7 +4444,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-l-olivo-restaurant-rixos-the-palm-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4446,7 +4464,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-bijou-patisserie-sofitel-dubai-the-obelisk-dubai": {
 "flyerId": "card-enbd-food",
@@ -4465,7 +4484,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-brasserie-boulud-sofitel-dubai-the-obelisk-dubai": {
 "flyerId": "card-enbd-food",
@@ -4484,7 +4504,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-estrellas-canvas-hotel-mgallery-dubai": {
 "flyerId": "card-enbd-food",
@@ -4503,7 +4524,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-harvesters-dubai": {
 "flyerId": "card-enbd-food",
@@ -4522,7 +4544,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-mowsem-dubai": {
 "flyerId": "card-enbd-food",
@@ -4541,7 +4564,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-godiva-caf-rixos-premium-dubai-jbr-dubai": {
 "flyerId": "card-enbd-food",
@@ -4560,7 +4584,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-a-la-turca-rixos-the-palm-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4579,7 +4604,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-al-fresco-dubai": {
 "flyerId": "card-enbd-food",
@@ -4598,7 +4624,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-shamiana-dubai": {
 "flyerId": "card-enbd-food",
@@ -4617,7 +4644,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-turquoise-restaurant-rixos-premium-dubai-jbr-dubai": {
 "flyerId": "card-enbd-food",
@@ -4636,7 +4664,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-boulevard-gourmet-dubai": {
 "flyerId": "card-enbd-food",
@@ -4655,7 +4684,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-boulvar-dubai": {
 "flyerId": "card-enbd-food",
@@ -4674,7 +4704,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-mosaico-palazzo-versace-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4693,7 +4724,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-tj-s-dubai": {
 "flyerId": "card-enbd-food",
@@ -4712,7 +4744,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-sidra-dubai": {
 "flyerId": "card-enbd-food",
@@ -4731,7 +4764,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-the-eloquent-elephant-dubai": {
 "flyerId": "card-enbd-food",
@@ -4750,7 +4784,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-world-cut-steakhouse-dubai": {
 "flyerId": "card-enbd-food",
@@ -4769,7 +4804,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-giardino-palazzo-versace-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4788,7 +4824,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-level-7-dubai": {
 "flyerId": "card-enbd-food",
@@ -4807,7 +4844,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-skafos-dubai": {
 "flyerId": "card-enbd-food",
@@ -4826,7 +4864,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-eat-meat-dubai": {
 "flyerId": "card-enbd-food",
@@ -4845,7 +4884,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-aloft-aloha-beach-dubai": {
 "flyerId": "card-enbd-food",
@@ -4864,7 +4904,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-new-season-restaurant-city-seasons-towers-dubai": {
 "flyerId": "card-enbd-food",
@@ -4883,7 +4924,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-new-season-restaurant-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -4902,7 +4944,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-meda-dubai": {
 "flyerId": "card-enbd-food",
@@ -4921,7 +4964,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-ku-bu-dubai": {
 "flyerId": "card-enbd-food",
@@ -4940,7 +4984,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-aqua-more-rixos-the-palm-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -4959,7 +5004,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-nonya-dubai": {
 "flyerId": "card-enbd-food",
@@ -4978,7 +5024,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-pizzaexpress-dubai": {
 "flyerId": "card-enbd-food",
@@ -4997,7 +5044,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-aseelah-dubai": {
 "flyerId": "card-enbd-food",
@@ -5016,7 +5064,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-turquoise-restaurant-rixos-marina-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5035,7 +5084,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-jones-the-grocer-dubai": {
 "flyerId": "card-enbd-food",
@@ -5054,7 +5104,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-socialbee-dubai": {
 "flyerId": "card-enbd-food",
@@ -5073,7 +5124,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-minato-dubai": {
 "flyerId": "card-enbd-food",
@@ -5092,7 +5144,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-st-trop-waldorf-astoria-difc-dubai": {
 "flyerId": "card-enbd-food",
@@ -5111,7 +5164,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-gazebo-palazzo-versace-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -5130,7 +5184,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-punjab-grill-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5149,7 +5204,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-terra-mare-rixos-marina-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5168,7 +5224,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-vero-italiano-rixos-marina-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5187,7 +5244,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-people-s-restaurant-rixos-marina-abu-dhabi-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5206,7 +5264,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-printania-restaurant-abu-dhabi": {
 "flyerId": "card-enbd-food",
@@ -5225,7 +5284,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-hong-loong-dubai": {
 "flyerId": "card-enbd-food",
@@ -5244,7 +5304,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-manava-dubai": {
 "flyerId": "card-enbd-food",
@@ -5263,7 +5324,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-latest-recipe-le-meridien-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5282,7 +5344,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-horizon-le-meridien-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5301,7 +5364,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-ginger-moon-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5320,7 +5384,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-farrago-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5339,7 +5404,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-mina-s-kitchen-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5358,7 +5424,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-the-world-eatery-dubai": {
 "flyerId": "card-enbd-food",
@@ -5377,7 +5444,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-el-sur-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5396,7 +5464,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-baba-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5415,7 +5484,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-bussola-pizzeria-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5434,7 +5504,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-bounty-beets-le-meridien-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5453,7 +5524,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-mare-by-bussola-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5472,7 +5544,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-bussola-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5491,7 +5564,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-conservatory-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5510,7 +5584,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-sui-mui-the-westin-dubai-mina-seyahi-dubai": {
 "flyerId": "card-enbd-food",
@@ -5529,7 +5604,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-moana-seafood-restaurant-dubai": {
 "flyerId": "card-enbd-food",
@@ -5548,7 +5624,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-the-peacock-chinese-restaurant-dubai": {
 "flyerId": "card-enbd-food",
@@ -5567,7 +5644,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-marbles-dubai": {
 "flyerId": "card-enbd-food",
@@ -5586,7 +5664,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-alsafina-restaurant-dubai": {
 "flyerId": "card-enbd-food",
@@ -5605,7 +5684,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-alyasamen-restaurant-dubai": {
 "flyerId": "card-enbd-food",
@@ -5624,7 +5704,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-miss-tess-dubai": {
 "flyerId": "card-enbd-food",
@@ -5643,7 +5724,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-up-on-the-tenth-dubai": {
 "flyerId": "card-enbd-food",
@@ -5662,7 +5744,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-punjab-grill-dubai-dubai": {
 "flyerId": "card-enbd-food",
@@ -5681,7 +5764,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-house-of-zaika-dubai": {
 "flyerId": "card-enbd-food",
@@ -5700,7 +5784,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-treehouse-dubai": {
 "flyerId": "card-enbd-food",
@@ -5719,7 +5804,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-signature-by-sanjeev-kapoor-the-canvas-hotel-dubai": {
 "flyerId": "card-enbd-food",
@@ -5738,7 +5824,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-sumibiya-dubai": {
 "flyerId": "card-enbd-food",
@@ -5757,7 +5844,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-enbd-shabestan-radisson-blu-dubai-deira-creek-dubai": {
 "flyerId": "card-enbd-food",
@@ -5776,7 +5864,8 @@
 "url": "https://lifestyle.emiratesnbd.com/en/deals/bon-appetit",
 "card": "Emirates NBD",
 "bank": "enbd",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-lime-tree-cafe-dubai": {
 "flyerId": "card-fab-food",
@@ -5795,7 +5884,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/lime-tree-cafe-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-grandiosa-pizza-dubai": {
 "flyerId": "card-fab-food",
@@ -5820,7 +5910,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/grandiosa-pizza-italian-cuisine",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-77-texas-bbq-dubai": {
 "flyerId": "card-fab-food",
@@ -5845,7 +5936,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/77-texas-bbq-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-hangry-joe-s-dubai": {
 "flyerId": "card-fab-food",
@@ -5870,7 +5962,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/hangry-joes-food-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-doh-cafe-dubai": {
 "flyerId": "card-fab-food",
@@ -5895,7 +5988,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/doh-cafe-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-icoffee-dubai": {
 "flyerId": "card-fab-food",
@@ -5920,7 +6014,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/icoffee-products-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-bodega3000-dubai": {
 "flyerId": "card-fab-food",
@@ -5945,7 +6040,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/euro-greek-dining-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-pancake-house-dubai": {
 "flyerId": "card-fab-food",
@@ -5970,7 +6066,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/pancake-house-fab-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-coffee-planet-dubai": {
 "flyerId": "card-fab-food",
@@ -5995,7 +6092,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/coffee-planet-fab-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-sumo-sushi-and-bento-dubai": {
 "flyerId": "card-fab-food",
@@ -6020,7 +6118,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/sumo-sushi-bento-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-qwerty-dubai": {
 "flyerId": "card-fab-food",
@@ -6039,7 +6138,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/qwerty-english-cuisine-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-plantation-brasserie-dubai": {
 "flyerId": "card-fab-food",
@@ -6058,7 +6158,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/plantation-brasserie-fab-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-oakberry-acai-bowls-dubai": {
 "flyerId": "card-fab-food",
@@ -6083,7 +6184,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/oakberry-acai-bowls-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-new-earth-cafe-dubai": {
 "flyerId": "card-fab-food",
@@ -6108,7 +6210,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/new-earth-cafe-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-just-fit-food-dubai": {
 "flyerId": "card-fab-food",
@@ -6133,7 +6236,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/just-fit-food-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-maestro-pizza-dubai": {
 "flyerId": "card-fab-food",
@@ -6158,7 +6262,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/maestro-pizza-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-fab-rixos-al-mairid-ras-al-khaimah-ras-al-khaimah": {
 "flyerId": "card-fab-hotel",
@@ -6177,7 +6282,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/rixos-mairid-rak-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "hotel"
 },
 "card-fab-blossom-laundry-dubai": {
 "flyerId": "card-fab-laundry",
@@ -6202,7 +6308,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/blossom-laundry-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "laundry"
 },
 "card-fab-laundroville-dubai": {
 "flyerId": "card-fab-laundry",
@@ -6227,7 +6334,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/laundroville-laundry-services-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "laundry"
 },
 "card-fab-laundryheap-dubai": {
 "flyerId": "card-fab-laundry",
@@ -6252,7 +6360,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/laundryheap-online-laundry-services-cashback",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "laundry"
 },
 "card-fab-metrofitt-gym-dubai": {
 "flyerId": "card-fab-gym",
@@ -6277,7 +6386,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/metrofitt-gym-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "gym"
 },
 "card-fab-dubai-polo-the-gym-spa-pool-dubai": {
 "flyerId": "card-fab-gym",
@@ -6296,7 +6406,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/dubai-polo-gym-spa-pool-cashback",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "gym"
 },
 "card-fab-niyama-spa-dubai": {
 "flyerId": "card-fab-salon",
@@ -6316,7 +6427,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/niyama-spa-services-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "salon"
 },
 "card-fab-paws-and-whiskers-pets-nursery-dubai": {
 "flyerId": "card-fab-vet",
@@ -6341,7 +6453,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/paws-whiskers-pets-nursery",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "vet"
 },
 "card-fab-paw-celebration-dubai": {
 "flyerId": "card-fab-vet",
@@ -6366,7 +6479,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/paw-celebration-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "vet"
 },
 "card-fab-binsina-pharmacy-dubai": {
 "flyerId": "card-fab-shop",
@@ -6391,7 +6505,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/binsina-pharmacy-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-grandiose-dubai": {
 "flyerId": "card-fab-shop",
@@ -6416,7 +6531,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/grandiose-instore-master-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-beyond-the-beach-dubai": {
 "flyerId": "card-fab-shop",
@@ -6441,7 +6557,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/beyond-the-beach-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-seafolly-dubai": {
 "flyerId": "card-fab-shop",
@@ -6466,7 +6583,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/seafolly-women-swim-wear",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-tommy-bahama-dubai": {
 "flyerId": "card-fab-shop",
@@ -6491,7 +6609,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/tommy-bahama-apparel-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-adl-dubai": {
 "flyerId": "card-fab-shop",
@@ -6516,7 +6635,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/adl-fashion-apparel-cashback",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-giant-dubai": {
 "flyerId": "card-fab-shop",
@@ -6541,7 +6661,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/giant-4-percent-cashback-bikes-accessories",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-beyond-the-bike-dubai": {
 "flyerId": "card-fab-shop",
@@ -6566,7 +6687,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/beyond-the-bike-offer",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-american-tourister-dubai": {
 "flyerId": "card-fab-shop",
@@ -6591,7 +6713,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/american-tourister-travel-gear-cashback",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-fab-cozmo-travel-dubai": {
 "flyerId": "card-fab-travel",
@@ -6616,7 +6739,8 @@
 "url": "https://www.bankfab.com/en-ae/personal/credit-cards/offers/cozmo-travel-cashback",
 "card": "FAB",
 "bank": "fab",
-"auto": true
+"auto": true,
+"svc": "travel"
 },
 "card-hsbc-pressman-s-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6635,7 +6759,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-benjarong-dusit-thani-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6654,7 +6779,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-nolo-dusit-thani-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6673,7 +6799,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-view-dusit-thani-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6692,7 +6819,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-makira-dusit-thani-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6711,7 +6839,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-frappy-cheerful-blend-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6730,7 +6859,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-24th-st-world-street-food-restaurant-dusit-thani-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6749,7 +6879,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-x-cafe-and-restaurant-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6768,7 +6899,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-urban-on-4-the-h-hotel-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6787,7 +6919,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-majlis-cafe-md-hotel-by-gewan-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6806,7 +6939,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-emirati-n-more-md-hotel-by-gewan-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6825,7 +6959,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-khaimat-jumeirah-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6844,7 +6979,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-liwan-swissotel-al-ghurair-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6863,7 +6999,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-the-gallery-the-h-hotel-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6882,7 +7019,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-glow-the-h-hotel-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6901,7 +7039,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-eat-meat-the-h-hotel-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6920,7 +7059,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-tent-jumeirah-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6939,7 +7079,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-kanpai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6958,7 +7099,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-diademas-the-h-hotel-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -6977,7 +7119,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-didon-restaurant-ramada-by-wyndham-dubai-barsha--dubai": {
 "flyerId": "card-hsbc-food",
@@ -6996,7 +7139,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-tayba-gourmet-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7015,7 +7159,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-ucci-restaurant-ramada-by-wyndham-dubai-barsha-h-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7034,7 +7179,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-bert-s-cafe-restaurant-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7053,7 +7199,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-le-caf-the-tower-plaza-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7072,7 +7219,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-metro-restaurant-the-tower-plaza-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7091,7 +7239,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-tanatan-dubai-ramee-dream-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7110,7 +7259,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-itsu-restaurant-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7129,7 +7279,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-headlines-jumeriah-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7148,7 +7299,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-pizzaexpress-live-four-points-by-sheraton-produc-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7167,7 +7319,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-wagah-border-four-points-by-sheraton-production--dubai": {
 "flyerId": "card-hsbc-food",
@@ -7186,7 +7339,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-cafe-sushi-fairmont-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7205,7 +7359,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-pronto-fairmont-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7224,7 +7379,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-trophy-room-fairmont-dubai-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7243,7 +7399,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7262,7 +7419,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-ripples-juice-bar-the-retreat-palm-m-gallery-by--dubai": {
 "flyerId": "card-hsbc-food",
@@ -7281,7 +7439,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-deck-se7en-novotel-dubai-al-barsha-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7300,7 +7459,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-kudla-house-restaurant-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7319,7 +7479,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-hookin-cafe-restaurant-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7338,7 +7499,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-caf-java-novotel-dubai-al-barsha-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7357,7 +7519,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-vibe-restaurant-the-retreat-palm-m-gallery-by-so-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7376,7 +7539,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-solmare-the-retreat-palm-m-gallery-by-sofitel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7395,7 +7559,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-asha-s-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7414,7 +7579,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-chapters-the-retreat-palm-m-gallery-by-sofitel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7433,7 +7599,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-flying-elephant-mystical-mixology-novotel-dubai--dubai": {
 "flyerId": "card-hsbc-food",
@@ -7452,7 +7619,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7471,7 +7639,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fisherman-s-hub-royal-ascot-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7490,7 +7659,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-chicago-pizza-more-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7509,7 +7679,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fisherman-s-hub-orchid-vue-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7528,7 +7699,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fisherman-s-hub-arabian-courtyard-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7547,7 +7719,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fisherman-s-hub-sea-view-hotel-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7566,7 +7739,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fisherman-s-hub-arabian-courtyard-hotel-spa-dubai": {
 "flyerId": "card-hsbc-food",
@@ -7585,7 +7759,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.dubai.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-moksh-restaurant-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7604,7 +7779,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-hard-rock-caf-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7623,7 +7799,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-hemingways-radisson-blu-hotel-resort-abu-dhabi-c-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7642,7 +7819,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-riva-ristorante-riva-beach-club-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7661,7 +7839,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-lobby-14-cafe-royal-m-hotel-by-gewan-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7680,7 +7859,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-la-terrazza-radisson-blu-hotel-resort-abu-dhabi--abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7699,7 +7879,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-nihal-restaurant-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7718,7 +7899,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-dna-board-games-cafe-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7737,7 +7919,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-cloud-nine-sheraton-abu-dhabi-resort-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7756,7 +7939,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-le-bistrot-sheraton-abu-dhabi-hotel-resort-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7775,7 +7959,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-mizah-restaurant-royal-m-hotel-by-gewan-abu-d-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7794,7 +7979,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-calicut-paradise-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7813,7 +7999,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-batroun-al-baher-royal-m-hotel-by-gewan-abu-dhab-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7832,7 +8019,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-great-rasoi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7851,7 +8039,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-flavours-restaurant-sheraton-abu-dhabi-hotel-res-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7870,7 +8059,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-samurai-japanese-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7889,7 +8079,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-scorpio-sting-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7908,7 +8099,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-hidd-erth-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7927,7 +8119,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-asrah-erth-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7946,7 +8139,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-rimal-erth-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7965,7 +8159,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-beetza-erth-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -7984,7 +8179,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-dusit-gourmet-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8003,7 +8199,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-urban-kitchen-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8022,7 +8219,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-dusit-breeze-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8041,7 +8239,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-the-snooty-fox-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8060,7 +8259,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-namak-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8079,7 +8279,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-benjarong-dusit-thani-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8098,7 +8299,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8117,7 +8319,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-ushna-restaurant-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8136,7 +8339,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8155,7 +8359,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-selections-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8174,7 +8379,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-porto-gina-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8193,7 +8399,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-chamas-churrascaria-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8212,7 +8419,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-byblos-sur-mer-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8231,7 +8439,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-the-bayshore-beachclub-intercontinental-abu-dhab-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8250,7 +8459,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-fishmarket-intercontinental-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8269,7 +8479,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-bistro-81-intercontinental-residences-abu-dhabi-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8288,7 +8499,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.abu-dhabi.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-valley-view-alberni-jebel-hafeet-hotel-resort-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8307,7 +8519,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-eden-rock-oryx-grand-jebel-hafeet-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8326,7 +8539,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-khayma-oryx-grand-jebel-hafeet-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8345,7 +8559,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-orient-cafe-oryx-grand-jebel-hafeet-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8364,7 +8579,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-le-beveldre-oryx-grand-jebel-hafeet-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8383,7 +8599,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-flavours-restaurant-radisson-blu-al-ain-abu-dhabi": {
 "flyerId": "card-hsbc-food",
@@ -8402,7 +8619,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.al-ain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-arabesque-bahi-ajman-palace-hotel-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8422,7 +8640,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-dragon-s-place-bahi-ajman-palace-hotel-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8442,7 +8661,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-bahi-caf-bahi-ajman-palace-hotel-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8462,7 +8682,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-cote-jardin-buffet-restaurant-coral-beach-resort-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8481,7 +8702,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-h2o-bahi-ajman-palace-hotel-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8501,7 +8723,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-dente-italian-restaurant-coral-beach-resort-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8520,7 +8743,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-casa-samak-seafood-restaurant-coral-beach-resort-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8539,7 +8763,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-curry-fit-restaurant-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8558,7 +8783,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8577,7 +8803,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-sharjah": {
 "flyerId": "card-hsbc-food",
@@ -8596,7 +8823,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.sharjah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-ajman": {
 "flyerId": "card-hsbc-food",
@@ -8615,7 +8843,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.ajman.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-ajman": {
 "flyerId": "card-hsbc-food",
@@ -8634,7 +8863,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.ajman.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-ras-al-khaimah": {
 "flyerId": "card-hsbc-food",
@@ -8653,7 +8883,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.ras-al-khaimah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-ras-al-khaimah": {
 "flyerId": "card-hsbc-food",
@@ -8672,7 +8903,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.ras-al-khaimah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-riha-all-day-dining-royal-m-hotel-by-gewan-fu-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8691,7 +8923,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-shardan-uptown-by-gewan-fujairah-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8710,7 +8943,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-panero-lobby-cafe-royal-m-hotel-by-gewan-fujaira-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8729,7 +8963,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-wabi-sabi-asian-restaurant-royal-m-hotel-resort--fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8748,7 +8983,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-da-nonna-italian-restaurant-royal-m-hotel-resort-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8767,7 +9003,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-nautilus-restaurant-royal-m-hotel-resort-by-gewa-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8786,7 +9023,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8805,7 +9043,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-masala-radisson-blu-resort-fujairah-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8824,7 +9063,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-breeze-radisson-blu-resort-fujairah-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8843,7 +9083,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-cafe-barista-radisson-blu-resort-fujairah-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8862,7 +9103,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-grand-bleu-radisson-blu-resort-fujairah-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8881,7 +9123,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-practical-meal-plans-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8900,7 +9143,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sensasia-restaurant-miramar-al-aqah-beach-resort-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8919,7 +9163,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-moltaqa-miramar-al-aqah-beach-resort-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8938,7 +9183,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-bahari-grill-miramar-al-aqah-beach-resort-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8957,7 +9203,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-al-majlis-restaurant-miramar-al-aqah-beach-resor-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8976,7 +9223,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-la-cucina-restaurant-miramar-al-aqah-beach-resor-fujairah": {
 "flyerId": "card-hsbc-food",
@@ -8995,7 +9243,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.fujairah.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-lumi-umm-al-quwain-beach-hotel-umm-al-quwain": {
 "flyerId": "card-hsbc-food",
@@ -9014,7 +9263,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-the-beach-restaurant-umm-al-quwain-beach-hotel-umm-al-quwain": {
 "flyerId": "card-hsbc-food",
@@ -9033,7 +9283,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-sexy-fish-umm-al-quwain": {
 "flyerId": "card-hsbc-food",
@@ -9052,7 +9303,8 @@
 "url": "https://www.hsbc.ae/credit-cards/i-love-dining.umm-al-quwain.all-categories/",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-hsbc-novomed-dubai": {
 "flyerId": "card-hsbc-aesthetic",
@@ -9072,7 +9324,8 @@
 "url": "https://www.hsbc.ae/credit-cards/special-offers/novomed-up-to-30-discount-with-novomed-clinic-14-02-2027",
 "card": "HSBC",
 "bank": "hsbc",
-"auto": true
+"auto": true,
+"svc": "aesthetic"
 },
 "card-rak-sofitel-dubai-the-palm-dubai": {
 "flyerId": "card-rak-hotel",
@@ -9091,7 +9344,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/sofitel-dubai-the-palm-20/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "hotel"
 },
 "card-rak-img-worlds-of-adventure-dubai": {
 "flyerId": "card-rak-fun",
@@ -9110,7 +9364,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/img-worlds-of-adventure/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "fun"
 },
 "card-rak-kanz-jewellery-dubai": {
 "flyerId": "card-rak-shop",
@@ -9135,7 +9390,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/kanz-jewellery/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "jewel"
 },
 "card-rak-navrang-jewellers-dubai": {
 "flyerId": "card-rak-shop",
@@ -9160,7 +9416,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/navrang-jewellers/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "jewel"
 },
 "card-rak-zaiba-jewellers-dubai": {
 "flyerId": "card-rak-shop",
@@ -9185,7 +9442,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/zaiba-jewellers/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "jewel"
 },
 "card-rak-pallidus-polyclinic-dubai": {
 "flyerId": "card-rak-clinic",
@@ -9210,7 +9468,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/pallidus-polyclinic/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-rak-joe-s-backyard-holiday-inn-suites-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9229,7 +9488,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/joe-s-backyard-holiday-inn-suites/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-zeste-holiday-inn-suites-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9248,7 +9508,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/zeste-holiday-inn-suites/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-mezzaluna-intercontinental-residence-suites-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9267,7 +9528,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/mezzaluna-intercontinental-residence-suites-dfc/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-karam-al-bahr-intercontinental-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9286,7 +9548,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/karam-al-bahr-intercontinental-dfc/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-vista-intercontinental-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9305,7 +9568,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/vista-intercontinental-dfc/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-anise-intercontinental-dfc-dubai": {
 "flyerId": "card-rak-food",
@@ -9324,7 +9588,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/anise-intercontinental-dfc/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-hampton-by-hilton-dubai": {
 "flyerId": "card-rak-hotel",
@@ -9349,7 +9614,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/hampton-by-hilton/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "hotel"
 },
 "card-rak-poco-optics-dubai": {
 "flyerId": "card-rak-optical",
@@ -9369,7 +9635,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/poco-optics/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "optical"
 },
 "card-rak-kaheela-dubai": {
 "flyerId": "card-rak-food",
@@ -9394,7 +9661,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/kaheela/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-farmhouse-by-syrco-dubai": {
 "flyerId": "card-rak-food",
@@ -9419,7 +9687,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/farmhouse-by-syrco/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-paddock-caf-dubai": {
 "flyerId": "card-rak-food",
@@ -9444,7 +9713,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/paddock-cafe/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-europcar-dubai": {
 "flyerId": "card-rak-travel",
@@ -9469,7 +9739,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/europcar/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "travel"
 },
 "card-rak-dr-nutrition-dubai": {
 "flyerId": "card-rak-shop",
@@ -9494,7 +9765,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/dr-nutrition-1/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-rak-mediclinic-dubai": {
 "flyerId": "card-rak-clinic",
@@ -9519,7 +9791,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/mediclinic/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "clinic"
 },
 "card-rak-orient-travel-dubai": {
 "flyerId": "card-rak-travel",
@@ -9544,7 +9817,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/orient-travel/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "travel"
 },
 "card-rak-sun-sands-sports-dubai": {
 "flyerId": "card-rak-shop",
@@ -9569,7 +9843,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/sun-sands-sports-/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-rak-swiszpro-dubai": {
 "flyerId": "card-rak-shop",
@@ -9594,7 +9869,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/swiszpro/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-rak-igp-dubai": {
 "flyerId": "card-rak-shop",
@@ -9619,7 +9895,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/igp/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "shop"
 },
 "card-rak-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-hotel",
@@ -9638,7 +9915,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "hotel"
 },
 "card-rak-sofitel-spa-with-clarins-al-hamra-ras-al-khaimah": {
 "flyerId": "card-rak-salon",
@@ -9657,7 +9935,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/sofitel-spa-with-clarins/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "salon"
 },
 "card-rak-reunion-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9676,7 +9955,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/reunion-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-citron-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9695,7 +9975,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/citron-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-east-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9714,7 +9995,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/east-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-blend-squeeze-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9733,7 +10015,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/blend-squeeze-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-waka-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9752,7 +10035,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/waka-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-samphire-sofitel-al-hamra-beach-resort-ras-al-khaimah": {
 "flyerId": "card-rak-food",
@@ -9771,7 +10055,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/samphire-sofitel-al-hamra-beach-resort/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "food"
 },
 "card-rak-airalo-esim-dubai": {
 "flyerId": "card-rak-travel",
@@ -9796,7 +10081,8 @@
 "url": "https://www.rakbank.ae/en/cards/card-offers/airalo-esim/",
 "card": "RAKBANK",
 "bank": "rak",
-"auto": true
+"auto": true,
+"svc": "travel"
 }
 }
 }

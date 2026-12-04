@@ -47,7 +47,8 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
         out['offers'][oid] = {'flyerId': fid, 'storeId': sid, 'title': title, 'cat': CAT.get(kind, kind), 'was': None, 'now': None,
                               'promo': f"{'Up to ' if re.search(r'up to', head + ' ' + TITLE[kind], re.I) else ''}{p}% {'cashback' if cash else 'off'} · {bank} card",
                               'unit': ' · '.join(x for x in [note if note != head else '', area] if x), 'start': today, 'end': end or '2027-12-31',
-                              'emirates': ems, 'url': link, 'card': bank, 'bank': bid, 'auto': True}
+                              'emirates': ems, 'url': link, 'card': bank, 'bank': bid, 'auto': True,
+                              'svc': 'jewel' if re.search(r'jewel', note + ' ' + name, re.I) else kind}
 for f in out['flyers'].values(): f['count'] = sum(1 for o in out['offers'].values() if out['flyers'].get(o['flyerId']) is f)
 json.dump(out, open('card-offers.json', 'w'), ensure_ascii=False, indent=0)
 by = {}
