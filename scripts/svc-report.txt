@@ -1,12 +1,6 @@
 flydubai: list ok, links 0, offers 0
-etihad: list ok, links 0, offers 0
+etihad: list ok, links 1, offers 0
 airarabia: list ok, links 0, offers 0
-emirates-holidays: list ok, links 0, offers 0
+emirates-holidays: list FAILED failed, links 0, offers 0
 dnata-travel: list ok, links 0, offers 0
-musafir: list FAILED failed, links 0, offers 0
-atlantis: list FAILED failed, links 0, offers 0
-ja-resorts: list ok, links 2, offers 0
-dpr: list FAILED failed, links 0, offers 0
-img: list FAILED failed, links 0, offers 0
-globalvillage: list FAILED failed, links 0, offers 0
-total 124
+total 122
