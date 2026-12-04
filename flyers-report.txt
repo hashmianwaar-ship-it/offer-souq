@@ -11,5 +11,11 @@ OK   grand-gsj: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws
 OK   grand-ghw: 13 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
 OK   grand-gms: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
 OK   grand-ghb: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
-OK   almadina-front-back: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Front-Back-Page-Normal-Size-Al-Madina-copynew.jpg']
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
+FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
+FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
+FAIL westzone-latest: no new flyer on https://westzone.com/supermarkets/, https://westzone.com/news/, https://westzone.com/
+FAIL daytoday-latest: no new flyer on https://daytoday.ae/
+FAIL bigmart-latest: no new flyer on https://www.bigmart.ae/promotions.html, https://www.bigmart.ae/
+FAIL aiko-latest: no new flyer on https://www.aikohyper.com/
+FAIL unioncoop-latest: no new flyer on https://corporate.unioncoop.ae/en/promotions-2/, https://corporate.unioncoop.ae/en/online-store-offers/
