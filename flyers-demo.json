@@ -383,6 +383,29 @@
     "Dubai"
    ],
    "fetched": "2026-12-04"
+  },
+  {
+   "id": "demo-bigmart-hot",
+   "storeId": "big-mart",
+   "title": "Hot offers",
+   "start": "2026-12-04",
+   "end": "2026-12-10",
+   "pages": [
+    "flyers/bigmart-hot/p1.jpg",
+    "flyers/bigmart-hot/p2.jpg",
+    "flyers/bigmart-hot/p3.jpg",
+    "flyers/bigmart-hot/p4.jpg",
+    "flyers/bigmart-hot/p5.jpg",
+    "flyers/bigmart-hot/p6.jpg",
+    "flyers/bigmart-hot/p7.jpg",
+    "flyers/bigmart-hot/p8.jpg",
+    "flyers/bigmart-hot/p9.jpg",
+    "flyers/bigmart-hot/p10.jpg",
+    "flyers/bigmart-hot/p11.jpg",
+    "flyers/bigmart-hot/p12.jpg"
+   ],
+   "sourceUrl": "https://www.bigmart.ae/",
+   "fetched": "2026-12-04"
   }
  ]
 }

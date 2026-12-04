@@ -11,3 +11,10 @@ OK   grand-gsj: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws
 OK   grand-ghw: 13 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
 OK   grand-gms: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
 OK   grand-ghb: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
+OK   bigmart-hot: 12 pages from ['https://www.bigmart.ae/hotoffers.pdf']
+FAIL bigmart-corniche: HTTP Error 404: Not Found
+FAIL bigmart-musaffah: HTTP Error 404: Not Found
+FAIL bigmart-nahda: HTTP Error 404: Not Found
+FAIL bigmart-ajman: HTTP Error 404: Not Found
+FAIL bigmart-fujairah: HTTP Error 404: Not Found
+FAIL aiko-brochure: HTTP Error 404: Not Found
