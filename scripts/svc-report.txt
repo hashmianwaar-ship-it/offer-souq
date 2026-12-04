@@ -1,3 +1,2 @@
-emh: list ok, links 108, offers 39
-aster: list ok, links 56, offers 40
+nmc: list ok, links 4, offers 4
 total 103
