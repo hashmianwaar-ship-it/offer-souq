@@ -1,24 +1,28 @@
-FAIL abudhabicoop: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
 OK   ajmancoop: https://ajmancoop.ae/wp-content/uploads/2021/06/ajman_logo.png
 OK   almadina: https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png
 OK   almaya: https://www.almaya.ae/images/logo.png?v1
 OK   aswaaq: https://aswaaq.ae/wp-content/uploads/logo-1.png
 FAIL carrefour: The read operation timed out
-OK   choithrams: https://www.choithrams.com/assets/brand/curated/logo_primary.png
+FAIL choithrams: HTTP Error 403: Forbidden
 OK   danube-home: https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg
 OK   daytoday: https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png
+OK   eyewa: https://eyewa.com/images/eyewa_logo_desktop.svg
 OK   grand: https://ae.grandhyper.com/images/grand-logo.png
 OK   jumbo: https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png
 FAIL kmtrading: <urlopen error timed out>
 OK   life-pharmacy: https://www.lifepharmacy.com/_assets/icons/mobile-logo.svg
 OK   lulu: https://gcc.luluhypermarket.com/akn-logo-mark.svg
+FAIL magrabi: HTTP Error 403: Forbidden
 OK   nesto: https://nestooffers.com/images/nesto-logo.png
 OK   sharaf-dg: https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg
-OK   sharjahcoop: https://www.sharjahcoop.ae/_ui/responsive/theme-sharjah-new/svg/SHJ_Brandmark.svg
 OK   spinneys: https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg
 OK   throwmenot: https://throwmenot.ae/logo-throwmenot.svg
 FAIL unioncoop: HTTP Error 405: Not allowed
-OK   virgin: https://www.virginmegastore.ae/medias/Virgin-Red-Logo.svg?context=bWFzdGVyfHJvb3R8MTA2MjU1fGltYWdlL3N2Zyt4bWx8YUdVMkwyaGtOaTg1TmpNNU5EazJPVGMwTXpZMkwxWnBjbWRwYmkxU1pXUXRURzluYnk1emRtY3xkZTJjYTRjOWI3Y2IxZWM0NWRmMjM1MzllZWI0N2ZjZjA5NWM2Mjc2YjBlNThjNDZhN2U4OTM4ZGRlNWFjMDM1
 OK   viva: https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg
 OK   waitrose: https://prod-waitrose.azureedge.net/static/spinneys/svg/logo-color.d2e8f78caadf.svg
 OK   westzone: https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png
+OK   bank hsbc
+OK   bank fab
+FAIL bank enbd: HTTP Error 403: Forbidden
+FAIL bank ei: HTTP Error 403: Forbidden
+FAIL bank rak: robots.txt disallows https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png

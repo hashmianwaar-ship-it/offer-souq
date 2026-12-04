@@ -15,10 +15,6 @@
   "file": "logos/aswaaq.png",
   "from": "https://aswaaq.ae/wp-content/uploads/logo-1.png"
  },
- "choithrams": {
-  "file": "logos/choithrams.png",
-  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
- },
  "danube-home": {
   "file": "logos/danube-home.svg",
   "from": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg"
@@ -26,6 +22,10 @@
  "daytoday": {
   "file": "logos/daytoday.png",
   "from": "https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png"
+ },
+ "eyewa": {
+  "file": "logos/eyewa.svg",
+  "from": "https://eyewa.com/images/eyewa_logo_desktop.svg"
  },
  "grand": {
   "file": "logos/grand.png",
@@ -51,10 +51,6 @@
   "file": "logos/sharaf-dg.svg",
   "from": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg"
  },
- "sharjahcoop": {
-  "file": "logos/sharjahcoop.png",
-  "from": "supplied by Offer Souq"
- },
  "spinneys": {
   "file": "logos/spinneys.svg",
   "from": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
@@ -62,10 +58,6 @@
  "throwmenot": {
   "file": "logos/throwmenot.svg",
   "from": "https://throwmenot.ae/logo-throwmenot.svg"
- },
- "virgin": {
-  "file": "logos/virgin.png",
-  "from": "supplied by Offer Souq"
  },
  "viva": {
   "file": "logos/viva.png",
@@ -78,6 +70,18 @@
  "westzone": {
   "file": "logos/westzone.png",
   "from": "https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png"
+ },
+ "choithrams": {
+  "file": "logos/choithrams.png",
+  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
+ },
+ "sharjahcoop": {
+  "file": "logos/sharjahcoop.png",
+  "from": "supplied by Offer Souq"
+ },
+ "virgin": {
+  "file": "logos/virgin.png",
+  "from": "supplied by Offer Souq"
  },
  "abudhabicoop": {
   "file": "logos/abudhabicoop.png",
