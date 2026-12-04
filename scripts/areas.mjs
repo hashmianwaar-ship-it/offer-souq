@@ -20,7 +20,7 @@ async function overpass(q, label) {
   return null;
 }
 const out = { at: new Date().toISOString(), ems: {} };
-const old = fs.existsSync('areas.json') ? JSON.parse(fs.readFileSync('areas.json', 'utf8')) : { ems: {} };
+const old = fs.existsSync('areas-raw.json') ? JSON.parse(fs.readFileSync('areas-raw.json', 'utf8')) : { ems: {} };
 const RANK = { city: 0, town: 1, suburb: 2, quarter: 3, village: 4, neighbourhood: 5 };
 for (const [iso, em] of EMS) {
   const j = await overpass(`[out:json][timeout:150];area["ISO3166-2"="${iso}"]->.a;(node(area.a)["place"~"^(city|town|suburb|quarter|village|neighbourhood)$"]["name"];way(area.a)["place"~"^(suburb|quarter|neighbourhood)$"]["name"];relation(area.a)["place"~"^(suburb|quarter|neighbourhood)$"]["name"];);out center tags;`, em);
@@ -37,4 +37,4 @@ for (const [iso, em] of EMS) {
   console.log(em, out.ems[em].length);
   await sleep(5000);
 }
-fs.writeFileSync('areas.json', JSON.stringify(out));
+fs.writeFileSync('areas-raw.json', JSON.stringify(out));
