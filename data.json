@@ -8480,7 +8480,7 @@
    "createdAt": 1796400000000,
    "notes": "Listed on D4D and ClicFlyer. Offers appear here once the store shares them or publishes them on its own website.",
    "social": {
-    "ig": "shaklanmarketuae",
+    "ig": "shaklan_group",
     "fb": "shaklaanuae"
    }
   },
@@ -11069,7 +11069,12 @@
      "lng": 55.37237,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "geantuae",
+    "fb": "GeantUAE",
+    "tt": "geantuae"
+   }
   },
   "megamart": {
    "name": "Megamart",
@@ -12637,7 +12642,12 @@
      "lng": 55.45421,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "aster_pharmacy",
+    "fb": "AsterPharmacy",
+    "tt": "aster_uae"
+   }
   },
   "health-first-pharmacy": {
    "name": "Health First Pharmacy",
@@ -13435,7 +13445,11 @@
      "lng": 55.37223,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "bootsmiddleeast",
+    "fb": "BootsMiddleEast"
+   }
   },
   "supercare-pharmacy": {
    "name": "Supercare Pharmacy",
@@ -13551,7 +13565,11 @@
      "lng": 54.61045,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "supercarepharmacy",
+    "fb": "supercarepharmacyUAE"
+   }
   },
   "al-manara-pharmacy": {
    "name": "Al Manara Pharmacy",
@@ -14577,7 +14595,11 @@
      "lng": 55.4661,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "homecentrestores",
+    "fb": "Homecentrestores"
+   }
   },
   "pan-home": {
    "name": "Pan Home",
@@ -14969,7 +14991,11 @@
      "lng": 55.78282,
      "osm": ""
     }
-   ]
+   ],
+   "social": {
+    "ig": "mumuso_me",
+    "fb": "MumusoME"
+   }
   },
   "toys-r-us": {
    "name": "Toys R Us",

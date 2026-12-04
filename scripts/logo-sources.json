@@ -36,7 +36,8 @@
   "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
  },
  "skip": [
-  "aswaaq"
+  "aswaaq",
+  "baqer-mohebi"
  ],
  "keep": [
   "abudhabicoop",
