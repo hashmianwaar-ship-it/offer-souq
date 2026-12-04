@@ -642,5 +642,11 @@
  "food-chicken": [
   "fried chicken",
   "grilled chicken plate"
+ ],
+ "svc-play": [
+  "indoor playground children",
+  "soft play area children",
+  "ball pit playground",
+  "family entertainment center arcade"
  ]
 }

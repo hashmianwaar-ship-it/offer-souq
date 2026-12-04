@@ -20,6 +20,33 @@ def pdf_links(page_url, pattern):
     links = [urllib.parse.urljoin(page_url, l) for l in links]
     if pattern: links = [l for l in links if re.search(pattern, l, re.I)]
     return list(dict.fromkeys(links))
+FLY = r'flyer|leaflet|promo|offer|catalog|brochure|deal|weekly|weekend|sale'
+def recent(url, days=40):
+    """True when the file looks new: a /YYYY/MM/ upload folder from the last ~6 weeks, else a recent Last-Modified header."""
+    m = re.search(r'/(20\d\d)/(\d\d)/', url)
+    if m:
+        d = datetime.date(int(m.group(1)), int(m.group(2)), 28)
+        return (datetime.date.today() - d).days <= days
+    try:
+        req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': UA})
+        with urllib.request.urlopen(req, timeout=30) as r: lm = r.headers.get('Last-Modified')
+        if not lm: return False
+        from email.utils import parsedate_to_datetime
+        return (datetime.datetime.now(datetime.timezone.utc) - parsedate_to_datetime(lm)).days <= days
+    except Exception: return False
+def watch_links(pages, pattern):
+    """Flyer files (PDF or image) linked from a store's promotions pages, newest-looking first; old files are ignored."""
+    found = []
+    for pg in pages:
+        if not allowed(pg): continue
+        try: body, _ = get(pg); html = body.decode('utf-8', 'replace')
+        except Exception: continue
+        for l in re.findall(r'''(?:href|src|data-src|data-lazy-src)=["']([^"']+\.(?:pdf|jpe?g|png|webp)(?:\?[^"']*)?)["']''', html, re.I):
+            u = urllib.parse.urljoin(pg, l)
+            if re.search(r'logo|icon|favicon|-\d{2,3}x\d{2,3}\.|thumb|avatar|payment|app-?store|google-?play', u, re.I): continue
+            if re.search(pattern or FLY, u.split('?')[0].rsplit('/', 1)[-1], re.I): found.append(u)
+    found = list(dict.fromkeys(found))
+    return [u for u in found if recent(u)]
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):
     os.makedirs(out_dir, exist_ok=True); tmp = tempfile.mkdtemp()
     try:
@@ -49,6 +76,9 @@ def main():
             if s.get('page'):
                 if not allowed(s['page']): raise Exception('robots.txt disallows ' + s['page'])
                 urls = urls or pdf_links(s['page'], s.get('match'))[: s.get('take', 1)]
+            if not urls and s.get('watch'):
+                urls = watch_links(s['watch'], s.get('match'))[: s.get('take', 1)]
+                if not urls: raise Exception('no new flyer on ' + ', '.join(s['watch']))
             if not urls: raise Exception('no flyer file found')
             for u in urls:
                 if not allowed(u): raise Exception('robots.txt disallows ' + u)
