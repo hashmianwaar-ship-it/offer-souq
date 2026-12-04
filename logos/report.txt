@@ -1,19 +1,21 @@
-OK   ace-hardware: https://dam.alfuttaim.com/dx/api/dam/v1/collections/cf4c65b3-543d-4f7a-92ce-7bc562d93d8e/items/341e2957-94c3-4239-bca4-9f4a6152354f/renditions/fd7f665d-ce4f-4505-b18b-600191c2f721?binary=true
-FAIL al-manara-pharmacy: HTTP Error 502: Bad Gateway
-OK   aster-pharmacy: https://www.asterpharmacy.ae/fileadmin/user_upload/myaster_green_logo.svg
-OK   baqer-mohebi: https://mohebi.com/wp-content/uploads/2016/04/logo_85_video.png
-OK   boots: https://me.boots.com/permanent-b0b701/assets/images/logos/boots-logo.c600e250.jpeg
-FAIL brands-for-less: The read operation timed out
-FAIL daiso: HTTP Error 502: Bad Gateway
-FAIL emax: The read operation timed out
-FAIL emirates-co-op: HTTP Error 403: Forbidden
-OK   geant: https://geantuae.com/wp-content/uploads/topBar-3logos-geant-min.png
-OK   home-centre: https://lmg.a.bigcontent.io/v1/static/website_images_static-pages_brand_exp_images_HomeCentre_logo_variant2?fmt=auto
-FAIL medicina-pharmacy: The read operation timed out
-OK   mumuso: https://static.wixstatic.com/media/721b16_39cf979340aa4520971248aad1cee3e2~mv2.png/v1/crop/x_0,y_1,w_1207,h_217/fill/w_300,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mumusologo.png
-OK   pan-home: https://www.panhomestores.com/media/logo/stores/2/panhome.svg
-OK   shaklan: https://shaklangroup.com/assets/uploads/2022/09/Shaklan-Logo-png-min.png
-OK   supercare-pharmacy: https://www.super-care.ae/wp-content/uploads/2021/01/cropped-supercare_logo.png
+OK   adnoc-oasis: https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786
+FAIL amazon-ae: no logo found
+OK   babyshop: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_babyshop_ae_en_logo-babyshop?fmt=svg
+OK   booba: https://booba.ae/wp-content/uploads/2019/08/image1.png
+OK   centrepoint: https://lmg.a.bigcontent.io/v1/static/website_images_logos_centrepoint_ae_en_logo-centrepoint?fmt=svg
+OK   decathlon: https://decathlon.ae/cdn/shop/t/27/assets/logo.png?v=180814178483981050711759851725
+OK   eros-digital-home: https://www.eros.ae/media/logo/stores/1/Eros_Logo.svg
+OK   ikea: https://www.ikea.com/global/assets/logos/brand/ikea.svg
+FAIL kibsons: HTTP Error 502: Bad Gateway
+FAIL lifestyle: HTTP Error 404: Not Found
+OK   marina-home: https://www.marinahomeinteriors.com/marina-assets/icons/favicon.jpg
+OK   max-fashion: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_max_ae_en_logo-max?fmt=svg
+FAIL mothercare: HTTP Error 404: Not Found
+FAIL namshi: no logo found
+OK   noon: https://f.nooncdn.com/s/app/com/noon/design-system/logos/revamp-logo-en-smaller.svg
+OK   splash: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_logos_splash_ae_en_logo-splash?fmt=svg
+OK   sun-and-sand-sports: https://en-ae.sssports.com/on/demandware.static/Sites-UAE-Site/-/default/dw4ed14d12/images/logo.svg
+FAIL zoom: no logo found
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
