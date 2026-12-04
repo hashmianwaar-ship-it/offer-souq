@@ -182,5 +182,9 @@
  "tradeling": {
   "file": "logos/tradeling.png",
   "from": "supplied by Offer Souq"
+ },
+ "adil-supermarket": {
+  "file": "logos/adil-supermarket.png",
+  "from": "shared by owner"
  }
 }
