@@ -494,6 +494,9 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .clogo{height:16px;max-width:52px;object-fit:contain;margin-inline-end:6px;vertical-align:-3px}
 .blogo{height:14px;max-width:44px;object-fit:contain;margin-inline-end:5px;vertical-align:-2px}
 .b-ei{background:#1f2a44;border-radius:3px;padding:1px 3px}
+.hl{display:flex;flex-wrap:wrap;gap:8px 26px;margin:10px 0 4px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--red) 7%,transparent);border-inline-start:4px solid var(--red);width:fit-content;max-width:100%}
+.hli{display:flex;align-items:baseline;gap:6px}.hli b{font-size:1.45rem;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.hli span{font-size:.9rem;opacity:.75}
+.cpl{display:inline-flex;margin-bottom:6px}.cpl .mono{width:56px;height:56px}
 </style>
 </head>
 <body>
@@ -557,7 +560,7 @@ const STR = {
     card_where: '{b} card offer · {e}', card_note: 'At the venue in {e}. Pay with an {b} card to get the discount; the bank\'s terms apply.', card_src: 'Offer on {b} site',
     photo_store: 'Photo © {s}.', view_product: 'View on store site', visit_store: 'Visit {s}', fly_credit: 'Flyer © {s}, from the store\'s own website. Shown as a preview; prices and stock as per the store.',
     near_stores: 'Nearest stores', near_deals: 'Deals at stores near you', near_branches: 'All nearby branches',
-    services: 'Services', svc_sub: 'Offers from salons, laundries, car washes, gyms, clinics, pet care and more, posted by the businesses themselves.', svc_salon: 'Salons & spas', svc_laundry: 'Laundry & dry cleaning', svc_carwash: 'Car wash & car care', svc_food: 'Restaurants & cafés', svc_gym: 'Gyms & fitness', svc_clinic: 'Clinics & dental', svc_tailor: 'Tailoring', svc_repair: 'Phone & device repair', svc_vet: 'Pet clinics & grooming', svc_aesthetic: 'Aesthetics & skin clinics', svc_fun: 'Fun & attractions', svc_travel: 'Travel & tourism', svc_soon: 'Offers coming soon', svc_offers: 'Service offers', svc_near: 'Near you', svc_around: 'Businesses around you', svc_in: 'In {e}', svc_hint: 'See businesses close to you:', svc_pick: 'Choose your emirate at the top, or tap Near me, to see businesses around you.', svc_loading: 'Loading nearby businesses…', svc_empty: 'No businesses of this kind are mapped around you yet.', svc_none: 'No {c} offers yet. Businesses can post theirs for free.', svc_claim: 'Claim', svc_osm: 'Business locations:', svc_cta_t: 'Run a salon, laundry, car wash or clinic?', svc_cta: 'Post your offers for free and reach shoppers nearby. Add your business, then add an offer with its price and end date.', svc_cta_btn: 'Add your business', svc_cta_static: 'Listing for businesses opens soon.',
+    services: 'Services', svc_sub: 'Offers from salons, laundries, car washes, gyms, clinics, pet care and more, posted by the businesses themselves.', svc_salon: 'Salons & spas', svc_laundry: 'Laundry & dry cleaning', svc_carwash: 'Car wash & car care', svc_food: 'Restaurants & cafés', svc_gym: 'Gyms & fitness', svc_clinic: 'Clinics & dental', svc_tailor: 'Tailoring', svc_repair: 'Phone & device repair', svc_vet: 'Pet clinics & grooming', refurb: 'Refurbished', refurb_sub: 'Renewed, open-box and pre-owned phones, laptops and tablets, checked and sold with a warranty by the stores themselves.', refurb_none: 'No refurbished deals right now.', refurb_note: 'Refurbished items are pre-owned. Check the condition grade, warranty and return period on the store page before you buy.', rk_phone: 'Phones', rk_laptop: 'Laptops', rk_tablet: 'Tablets', rk_watch: 'Watches', rk_audio: 'Audio', hl_deals: 'deals', hl_stores: 'stores', hl_flyers: 'flyers', hl_offers: 'offers', hl_coupons: 'coupons', hl_banks: 'banks', hl_places: 'places', hl_providers: 'businesses', hl_cats: 'categories', hl_pages: 'flyer pages', hl_with_offers: 'with offers now', hl_more: 'service & card offers', sg_groc: 'Supermarkets & hypermarkets', sg_coop: 'Co-ops', sg_elec: 'Electronics', sg_refurb: 'Refurbished electronics', sg_fash: 'Fashion', sg_home: 'Home & furniture', sg_health: 'Pharmacy, health & eyewear', sg_bulk: 'Wholesale & bulk', sg_food: 'Restaurants & cafés', sg_svc: 'Services', sg_other: 'Other stores', svc_aesthetic: 'Aesthetics & skin clinics', svc_fun: 'Fun & attractions', svc_travel: 'Travel & tourism', svc_soon: 'Offers coming soon', svc_offers: 'Service offers', svc_near: 'Near you', svc_around: 'Businesses around you', svc_in: 'In {e}', svc_hint: 'See businesses close to you:', svc_pick: 'Choose your emirate at the top, or tap Near me, to see businesses around you.', svc_loading: 'Loading nearby businesses…', svc_empty: 'No businesses of this kind are mapped around you yet.', svc_none: 'No {c} offers yet. Businesses can post theirs for free.', svc_claim: 'Claim', svc_osm: 'Business locations:', svc_cta_t: 'Run a salon, laundry, car wash or clinic?', svc_cta: 'Post your offers for free and reach shoppers nearby. Add your business, then add an offer with its price and end date.', svc_cta_btn: 'Add your business', svc_cta_static: 'Listing for businesses opens soon.',
     p_svc_t: 'Add a service offer', p_svc_sub: 'For salons, laundries, car washes, gyms, clinics and other services. We check each offer before it goes live.', p_svc_title: 'Offer', p_svc_ph: 'e.g. Haircut + blow-dry, weekdays', p_svc_now: 'Offer price (AED)', p_svc_was: 'Usual price (AED)', p_svc_where: 'Branch or area (optional)', p_svc_where_ph: 'e.g. Al Nahda branch',
     n_branches: '{n} branches', local_row: 'Neighbourhood stores', local_none_t: 'Weekly offers coming soon', local_none: 'This store publishes its weekly offers in its own flyers and app. They will appear here once the store shares them with Offer Souq. Meanwhile you can find its nearest branches below.', local_site: 'Store website', local_owner: 'Own this store? Share your offers',
     local_store: 'Neighbourhood store · {n} branches',
@@ -596,7 +599,7 @@ const STR = {
     card_where: 'عرض بطاقة {b} · {e}', card_note: 'في المكان في {e}. ادفع ببطاقة {b} لتحصل على الخصم؛ تطبق شروط البنك.', card_src: 'العرض على موقع {b}',
     photo_store: 'الصورة © {s}.', view_product: 'عرض على موقع المتجر', visit_store: 'زيارة {s}', fly_credit: 'النشرة © {s} من موقع المتجر الرسمي. معروضة كمعاينة؛ الأسعار والتوفر حسب المتجر.',
     near_stores: 'أقرب المتاجر', near_deals: 'عروض المتاجر القريبة منك', near_branches: 'كل الفروع القريبة',
-    services: 'الخدمات', svc_sub: 'عروض من الصالونات والمغاسل وغسيل السيارات والنوادي والعيادات وغيرها، ينشرها أصحابها.', svc_salon: 'صالونات وسبا', svc_laundry: 'مغاسل وتنظيف جاف', svc_carwash: 'غسيل وصيانة السيارات', svc_food: 'مطاعم ومقاهٍ', svc_gym: 'نوادٍ رياضية', svc_clinic: 'عيادات وأسنان', svc_tailor: 'خياطة', svc_repair: 'تصليح الهواتف والأجهزة', svc_vet: 'عيادات بيطرية وعناية بالحيوانات', svc_aesthetic: 'عيادات التجميل والبشرة', svc_fun: 'ترفيه ومعالم', svc_travel: 'السفر والسياحة', svc_soon: 'العروض قريباً', svc_offers: 'عروض الخدمات', svc_near: 'بالقرب منك', svc_around: 'الأعمال من حولك', svc_in: 'في {e}', svc_hint: 'اعرض الأماكن القريبة منك:', svc_pick: 'اختر إمارتك في الأعلى أو اضغط بالقرب مني لرؤية الأماكن حولك.', svc_loading: 'جارٍ تحميل الأماكن القريبة…', svc_empty: 'لا توجد أماكن من هذا النوع على الخريطة بالقرب منك بعد.', svc_none: 'لا توجد عروض {c} بعد. يمكن لأصحاب الأعمال نشر عروضهم مجاناً.', svc_claim: 'تملك هذا؟', svc_osm: 'مواقع الأعمال:', svc_cta_t: 'تدير صالوناً أو مغسلة أو عيادة؟', svc_cta: 'انشر عروضك مجاناً وصل إلى المتسوقين القريبين. أضف نشاطك ثم أضف عرضاً بسعره وتاريخ انتهائه.', svc_cta_btn: 'أضف نشاطك', svc_cta_static: 'التسجيل لأصحاب الأعمال قريباً.',
+    services: 'الخدمات', svc_sub: 'عروض من الصالونات والمغاسل وغسيل السيارات والنوادي والعيادات وغيرها، ينشرها أصحابها.', svc_salon: 'صالونات وسبا', svc_laundry: 'مغاسل وتنظيف جاف', svc_carwash: 'غسيل وصيانة السيارات', svc_food: 'مطاعم ومقاهٍ', svc_gym: 'نوادٍ رياضية', svc_clinic: 'عيادات وأسنان', svc_tailor: 'خياطة', svc_repair: 'تصليح الهواتف والأجهزة', svc_vet: 'عيادات بيطرية وعناية بالحيوانات', refurb: 'مجدد', refurb_sub: 'هواتف وحواسيب وأجهزة لوحية مجددة ومفتوحة العلبة ومستعملة، مفحوصة ومباعة بضمان من المتاجر نفسها.', refurb_none: 'لا توجد عروض أجهزة مجددة الآن.', refurb_note: 'الأجهزة المجددة مستعملة سابقاً. تحقق من الحالة والضمان ومدة الإرجاع في صفحة المتجر قبل الشراء.', rk_phone: 'هواتف', rk_laptop: 'حواسيب محمولة', rk_tablet: 'أجهزة لوحية', rk_watch: 'ساعات', rk_audio: 'صوتيات', hl_deals: 'عرض', hl_stores: 'متجر', hl_flyers: 'نشرة', hl_offers: 'عرض', hl_coupons: 'قسيمة', hl_banks: 'بنك', hl_places: 'مكان', hl_providers: 'نشاط تجاري', hl_cats: 'فئة', hl_pages: 'صفحة نشرات', hl_with_offers: 'لديها عروض الآن', hl_more: 'عرض خدمات وبطاقات', sg_groc: 'سوبرماركت وهايبرماركت', sg_coop: 'جمعيات تعاونية', sg_elec: 'إلكترونيات', sg_refurb: 'إلكترونيات مجددة', sg_fash: 'أزياء', sg_home: 'منزل وأثاث', sg_health: 'صيدليات وصحة ونظارات', sg_bulk: 'جملة وكميات', sg_food: 'مطاعم ومقاهٍ', sg_svc: 'خدمات', sg_other: 'متاجر أخرى', svc_aesthetic: 'عيادات التجميل والبشرة', svc_fun: 'ترفيه ومعالم', svc_travel: 'السفر والسياحة', svc_soon: 'العروض قريباً', svc_offers: 'عروض الخدمات', svc_near: 'بالقرب منك', svc_around: 'الأعمال من حولك', svc_in: 'في {e}', svc_hint: 'اعرض الأماكن القريبة منك:', svc_pick: 'اختر إمارتك في الأعلى أو اضغط بالقرب مني لرؤية الأماكن حولك.', svc_loading: 'جارٍ تحميل الأماكن القريبة…', svc_empty: 'لا توجد أماكن من هذا النوع على الخريطة بالقرب منك بعد.', svc_none: 'لا توجد عروض {c} بعد. يمكن لأصحاب الأعمال نشر عروضهم مجاناً.', svc_claim: 'تملك هذا؟', svc_osm: 'مواقع الأعمال:', svc_cta_t: 'تدير صالوناً أو مغسلة أو عيادة؟', svc_cta: 'انشر عروضك مجاناً وصل إلى المتسوقين القريبين. أضف نشاطك ثم أضف عرضاً بسعره وتاريخ انتهائه.', svc_cta_btn: 'أضف نشاطك', svc_cta_static: 'التسجيل لأصحاب الأعمال قريباً.',
     p_svc_t: 'أضف عرض خدمة', p_svc_sub: 'للصالونات والمغاسل وغسيل السيارات والنوادي والعيادات وغيرها. نراجع كل عرض قبل نشره.', p_svc_title: 'العرض', p_svc_ph: 'مثال: قص وتصفيف الشعر، أيام الأسبوع', p_svc_now: 'سعر العرض (درهم)', p_svc_was: 'السعر المعتاد (درهم)', p_svc_where: 'الفرع أو المنطقة (اختياري)', p_svc_where_ph: 'مثال: فرع النهدة',
     n_branches: '{n} فرع', local_row: 'متاجر الحي', local_none_t: 'العروض الأسبوعية قريباً', local_none: 'ينشر هذا المتجر عروضه الأسبوعية في نشراته وتطبيقه، وستظهر هنا عندما يشاركها مع عروض سوق. يمكنك الآن معرفة أقرب فروعه أدناه.', local_site: 'موقع المتجر', local_owner: 'تملك هذا المتجر؟ شارك عروضك',
     local_store: 'متجر الحي · {n} فرع',
@@ -733,10 +736,28 @@ const CATS = [
 ];
 const CATKEYS = CATS.map((c) => c[0]);
 const CATCOLOR = Object.fromEntries(CATS);
-const STYPES = { optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', travel: 'Travel & tourism', other: 'Other' };
+const STYPES = { optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', travel: 'Travel & tourism', refurb: 'Refurbished electronics', other: 'Other' };
 // Service businesses (offers posted by the business through the portal; nearby listings from OpenStreetMap)
 const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#a16207'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['travel', '✈️', '#0284c7']];
 const SVC_KEYS = SVC.map((x) => x[0]);
+// Refurbished, renewed, open-box and pre-owned items: from refurbished stores, or marked so by the store's own listing
+const REFURB_RE = /\b(refurbished|renewed|open[ -]?box|pre-?owned|certified used|like new)\b/i;
+const isRefurb = (o) => !!o && (o.refurb || storeOf(o.storeId)?.type === 'refurb' || REFURB_RE.test(o.title || ''));
+// Store groups for the Stores page
+const STORE_GROUPS = [
+  ['groc', '🛒', (s) => ['hyper', 'super'].includes(s.type) && !/co-?op/i.test(s.name)],
+  ['coop', '🏪', (s) => /co-?op|cooperative/i.test(s.name)],
+  ['elec', '📱', (s) => s.type === 'elec'],
+  ['refurb', '♻️', (s) => s.type === 'refurb'],
+  ['fash', '👗', (s) => s.type === 'fashion'],
+  ['home', '🛋️', (s) => s.type === 'home'],
+  ['health', '💊', (s) => ['pharmacy', 'optical', 'clinic', 'aesthetic'].includes(s.type)],
+  ['bulk', '📦', (s) => s.type === 'wholesale'],
+  ['food', '🍽️', (s) => s.type === 'food'],
+  ['svc', '🛎️', (s) => ['salon', 'laundry', 'carwash', 'gym', 'tailor', 'repair', 'vet', 'fun', 'travel', 'hotel', 'shop', 'jewel'].includes(s.type)],
+  ['other', '🏷️', () => true],
+];
+const storeGroup = (s) => (STORE_GROUPS.find(([, , f]) => f(s)) || ['other'])[0];
 const isSvcStore = (st) => !!(st && SVC_KEYS.includes(st.type));
 const CAMPAIGNS = { ramadan: 'Ramadan', eid: 'Eid', 'national-day': 'National Day', dsf: 'Dubai Shopping Festival', 'white-friday': 'White Friday', 'back-to-school': 'Back to school', summer: 'Summer sale', 'new-year': 'New Year' };
 const CH = { website: 'Website', calameo: 'Calaméo', instagram: 'Instagram', facebook: 'Facebook', whatsapp: 'WhatsApp', email: 'Email inbox', other: 'Other' };
@@ -980,7 +1001,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
+const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1406,7 +1427,7 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('services', t('services'), cur === 'services' || cur === 'svc') + L('cards', t('card_offers'), cur === 'cards') + L('bulk', t('bulk_deals'), cur === 'bulk') + L('expiry', t('near_expiry'), cur === 'expiry') + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('deals'), ['deals', 'category', 'offer'].includes(cur)) + L('services', t('services'), cur === 'services' || cur === 'svc') + L('refurb', t('refurb'), cur === 'refurb') + L('cards', t('card_offers'), cur === 'cards') + L('bulk', t('bulk_deals'), cur === 'bulk') + L('expiry', t('near_expiry'), cur === 'expiry') + L('stores', t('stores'), cur === 'stores' || cur === 'store') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select></label><button type="button" class="nearb${S.loc ? ' on' : ''}" id="nearbtn" aria-pressed="${!!S.loc}" aria-label="${esc(t(S.loc ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
@@ -1427,7 +1448,7 @@ function render(force) {
   $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1491,7 +1512,7 @@ function vServices() {
   const so = interleave(liveServiceOffers()), cnt = (k) => so.filter((o) => svcKind(o) === k).length;
   const tiles = SVC.map(([k, ic, col]) => `<a class="svct" href="#svc-${k}" style="--k:${col}"><i aria-hidden="true">${ic}</i><b>${esc(svcName(k))}</b><span class="note">${cnt(k) ? esc(t('n_offers', { n: cnt(k) })) : esc(t('svc_soon'))}</span></a>`).join('');
   const near = (S.loc || S.pf.em) ? svcList('', 12) : [];
-  return `<div class="pagehead"><h1>${esc(t('services'))}</h1><p class="sub">${esc(t('svc_sub'))}</p></div>
+  return `<div class="pagehead"><h1>${esc(t('services'))}</h1><p class="sub">${esc(t('svc_sub'))}</p>${hl([[so.length, 'hl_offers'], [storesOf(so), 'hl_providers'], [SVC.filter(([k]) => cnt(k)).length, 'hl_cats']])}</div>
     <div class="svcg">${tiles}</div>
     ${so.length ? `<section class="sec"><div class="sech"><h2>${esc(t('svc_offers'))}</h2></div>${grid(so)}</section>` : svcCta()}
     <section class="sec"><div class="sech"><h2>${esc(t(S.loc ? 'svc_near' : S.pf.em ? 'svc_in' : 'svc_around', { e: S.pf.em }))}</h2></div>${svcNearbyHint()}${near.length ? `<section class="panel"><ul class="list">${near.map(svcRow).join('')}</ul><p class="note" style="margin-top:8px">${esc(t('svc_osm'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p></section>` : (S.loc || S.pf.em) ? `<p class="note">${esc(t('svc_loading'))}</p>` : `<p class="note">${esc(t('svc_pick'))}</p>`}</section>
@@ -1502,7 +1523,7 @@ function vSvc() {
   const so = interleave(liveServiceOffers().filter((o) => svcKind(o) === k));
   const list = (S.loc || S.pf.em) ? svcList(k, 80) : [];
   const ready = svcEms().every((em) => SVCDIR[SVC_ISO[em]] && !SVCDIR[SVC_ISO[em]].loading);
-  return `<div class="pagehead"><div class="crumbs"><a href="#services">${esc(t('services'))}</a></div><h1>${(SVC.find((x) => x[0] === k) || [])[1]} ${esc(svcName(k))}</h1></div>
+  return `<div class="pagehead"><div class="crumbs"><a href="#services">${esc(t('services'))}</a></div><h1>${(SVC.find((x) => x[0] === k) || [])[1]} ${esc(svcName(k))}</h1>${hl([[so.length, 'hl_offers'], [storesOf(so), 'hl_providers']])}</div>
     ${so.length ? `<section class="sec"><div class="sech"><h2>${esc(t('svc_offers'))}</h2></div>${grid(so)}</section>` : `<p class="note">${esc(t('svc_none', { c: svcName(k).toLowerCase() }))}</p>`}
     <section class="sec"><div class="sech"><h2>${esc(t(S.loc ? 'svc_near' : S.pf.em ? 'svc_in' : 'svc_around', { e: S.pf.em }))}</h2></div>${svcNearbyHint()}
     ${list.length ? `<section class="panel"><ul class="list">${list.map(svcRow).join('')}</ul><p class="note" style="margin-top:8px">${esc(t('svc_osm'))} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p></section>` : (S.loc || S.pf.em) ? `<p class="note">${esc(ready ? t('svc_empty') : t('svc_loading'))}</p>` : `<p class="note">${esc(t('svc_pick'))}</p>`}</section>
@@ -1535,7 +1556,7 @@ document.addEventListener('click', (e) => { const b = e.target.closest('#nearbtn
 function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
-    ${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
+    ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
     ${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
@@ -1617,13 +1638,36 @@ function catRail(active) {
 function dealsPage(title, extra = {}, activeCat = '') {
   const r = filterOffers(liveOffers(), { ...S.pf, ...extra });
   return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
-    <div class="phead"><h1>${esc(title)}</h1><p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
+    <div class="phead"><h1>${esc(title)}</h1>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
     ${catRail(activeCat)}${filters(['cat'])}${grid(r, liveOffers().length ? '' : t('nothing_yet'))}</div></div>`;
 }
 function vDeals() { return dealsPage(t('deals')); }
 function vBulk() {
   const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a));
-  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('bulk_deals'))}</h1><p class="sub">${esc(t('bulk_sub', { n: r.length }))}</p></div>${grid(r, t('no_match'))}`;
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('bulk_deals'))}</h1><p class="sub">${esc(t('bulk_sub', { n: r.length }))}</p>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores']])}</div>${grid(r, t('no_match'))}`;
+}
+// ---------- page highlight: what this page holds, in numbers ----------
+const nfmt = (n) => Number(n || 0).toLocaleString(S.lang === 'ar' ? 'ar-AE' : 'en-US');
+function hl(items) {
+  const xs = items.filter(([n]) => n != null);
+  return xs.length ? `<div class="hl" role="status">${xs.map(([n, k]) => `<span class="hli"><b>${esc(nfmt(n))}</b><span>${esc(t(k, { n }))}</span></span>`).join('')}</div>` : '';
+}
+const storesOf = (list) => new Set(list.map((o) => o.storeId)).size;
+// ---------- refurbished: phones, laptops, tablets sold renewed, open-box or pre-owned ----------
+function vRefurb() {
+  const all = filterOffers(liveOffers(), { em: S.pf.em }).filter(isRefurb);
+  const kinds = [['phone', '📱', /iphone|galaxy|pixel|phone|samsung|xiaomi|huawei|oneplus|redmi/i], ['laptop', '💻', /macbook|laptop|notebook|thinkpad|latitude|elitebook|zenbook|surface laptop|chromebook/i], ['tablet', '📲', /ipad|tablet|galaxy tab/i], ['watch', '⌚', /watch/i], ['audio', '🎧', /airpods|headphone|earbud|buds|speaker/i]];
+  const kindOf = (o) => (kinds.find(([, , re]) => re.test(o.title)) || ['other'])[0];
+  const k = kinds.some(([x]) => x === S.refKind) ? S.refKind : '';
+  const list = all.filter((o) => !k || kindOf(o) === k).sort((a, b) => promoPct(b) - promoPct(a));
+  const chip = (v, label, n, on) => `<button class="chip${on ? ' on' : ''}" data-act="rkind" data-v="${esc(v)}" aria-pressed="${on}">${label} <span>${n}</span></button>`;
+  const stores = [...new Set(all.map((o) => o.storeId))].map(storeOf).filter(Boolean);
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>♻️ ${esc(t('refurb'))}</h1><p class="sub">${esc(t('refurb_sub'))}</p>
+    ${hl([[all.length, 'hl_deals'], [stores.length, 'hl_stores']])}</div>
+    ${stores.length ? `<div class="hrow" style="margin-bottom:12px">${stores.map((st) => `<a class="ncard" href="#store-${esc(st.id)}"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${mark(st)}</span><b>${esc(st.name)}</b><span class="nc">${esc(t('n_offers', { n: all.filter((o) => o.storeId === st.id).length }))}</span></a>`).join('')}</div>` : ''}
+    <div class="chips" role="group">${chip('', esc(t('all')), all.length, !k)}${kinds.filter(([x]) => all.some((o) => kindOf(o) === x)).map(([x, ic]) => chip(x, `${ic} ${esc(t('rk_' + x))}`, all.filter((o) => kindOf(o) === x).length, k === x)).join('')}</div>
+    ${grid(list, t('refurb_none'))}
+    <p class="note" style="margin-top:14px">${esc(t('refurb_note'))}</p>`;
 }
 // ---------- card offers: discounts banks give their cardholders ----------
 function vCards() {
@@ -1634,7 +1678,7 @@ function vCards() {
   const list = byBank.filter((o) => !kind || cardKind(o) === kind).sort((a, b) => promoPct(b) - promoPct(a) || String(a.end).localeCompare(String(b.end)));
   const chip = (act, v, label, n, on) => `<button class="chip${on ? ' on' : ''}" data-act="${act}" data-v="${esc(v)}" aria-pressed="${on}">${label}${n != null ? ` <span>${n}</span>` : ''}</button>`;
   const kname = (k) => t('ck_' + k);
-  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>💳 ${esc(t('card_offers'))}</h1><p class="sub">${esc(t('card_sub', { n: all.length, b: banks.length }))}</p></div>
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>💳 ${esc(t('card_offers'))}</h1><p class="sub">${esc(t('card_sub', { n: all.length, b: banks.length }))}</p>${hl([[all.length, 'hl_offers'], [banks.length, 'hl_banks'], [new Set(all.map((o) => o.storeId)).size, 'hl_places']])}</div>
     <div class="chips" role="group" aria-label="${esc(t('card_bank'))}">${chip('cbank', '', esc(t('all_banks')), all.length, !bank)}${banks.map((b) => { const o1 = all.find((o) => o.card === b); return chip('cbank', b, (bankLogo(o1, 'clogo') || '') + esc(b), all.filter((o) => o.card === b).length, bank === b); }).join('')}</div>
     <div class="chips" role="group" aria-label="${esc(t('category'))}">${chip('ckind', '', esc(t('all_cat')), null, !kind)}${kinds.map(([k, ic]) => chip('ckind', k, `${ic} ${esc(kname(k))}`, byBank.filter((o) => cardKind(o) === k).length, kind === k)).join('')}</div>
     ${grid(list, t('no_match'))}
@@ -1642,7 +1686,7 @@ function vCards() {
 }
 function vExpiry() {
   const r = filterOffers(liveOffers(), { em: S.pf.em }).filter(isExpiry).sort((a, b) => String(a.bb || '9').localeCompare(String(b.bb || '9')) || promoPct(b) - promoPct(a));
-  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('near_expiry'))}</h1><p class="sub">${esc(t('expiry_sub', { n: r.length }))}</p><p class="note">${esc(t('expiry_note'))}</p></div>${grid(r, t('no_match'))}`;
+  return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('near_expiry'))}</h1><p class="sub">${esc(t('expiry_sub', { n: r.length }))}</p>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores']])}<p class="note">${esc(t('expiry_note'))}</p></div>${grid(r, t('no_match'))}`;
 }
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
@@ -1658,7 +1702,7 @@ function vHome() {
   const ending = lo.filter((o) => left(o.end) <= 1).sort((a, b) => promoPct(b) - promoPct(a));
   const T = (k, l) => `<button class="tab" data-act="ftab" data-k="${k}" aria-pressed="${tab === k}">${esc(t(l))}</button>`;
   return `${storeStrip()}<div class="lay">${sideCats('')}<div class="mainc">
-    <div class="phead"><h1>${esc(S.pf.em ? t('hero').replace(/UAE|الإمارات/, S.pf.em) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p></div>
+    <div class="phead"><h1>${esc(S.pf.em ? t('hero').replace(/UAE|الإمارات/, S.pf.em) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
     ${catRail('')}
     ${camps.length ? `<div class="chips">${camps.map((c) => `<a class="chip camp" href="#campaign-${esc(c)}">${esc(CAMPAIGNS[c])}</a>`).join('')}</div>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2><div class="tabs2">${T('top', 'top_picks')}${T('latest', 'latest')}${T('ending', 'ending_soon')}</div></div>
@@ -1669,6 +1713,7 @@ function vHome() {
     ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
     ${rowSection(t('near_expiry'), lo.filter(isExpiry).sort((a, b) => promoPct(b) - promoPct(a)), 'expiry')}
+    ${rowSection(t('refurb'), lo.filter(isRefurb).sort((a, b) => promoPct(b) - promoPct(a)), 'refurb')}
     ${rowSection(t('svc_offers'), interleave(liveServiceOffers().filter((o) => !S.pf.em || (o.emirates || []).includes(S.pf.em)).sort((a, b) => promoPct(b) - promoPct(a))), 'services')}
     ${rowSection(t('card_offers'), liveCardOffers().filter((o) => !S.pf.em || (o.emirates || []).includes(S.pf.em)).sort((a, b) => promoPct(b) - promoPct(a)), 'cards')}
     ${rowSection(t('ending_soon'), ending, '')}
@@ -1707,7 +1752,7 @@ function vFlyers() {
   // by location: flyers for the chosen emirate first-class, then the nearest stores first when Near me is on
   const em = S.pf.em, nk = (f) => { const st = storeOf(f.storeId), r = st && S.loc ? nearestBranch(st) : null; return r ? r.km : 1e9; };
   const list = liveFlyers().filter((f) => !em || !(f.emirates || []).length || f.emirates.includes(em)).sort((a, b) => (((b.pages || []).length > 0) - ((a.pages || []).length > 0)) || (S.loc ? nk(a) - nk(b) : 0) || (b.publishedAt || 0) - (a.publishedAt || 0));
-  return `${storeStrip()}<div class="phead"><h1>${esc(t('flyers'))}</h1></div>
+  return `${storeStrip()}<div class="phead"><h1>${esc(t('flyers'))}</h1>${hl([[list.length, 'hl_flyers'], [new Set(list.map((f) => f.storeId)).size, 'hl_stores'], [list.reduce((a, f) => a + (f.pages || []).length, 0) || null, 'hl_pages']])}</div>
   <div class="fgrid wide">${list.length ? list.map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>${extFlyers(list)}`;
 }
 // stores whose printed flyer lives on their own site: we link to it (pages are shown here only with the store's permission)
@@ -1733,10 +1778,19 @@ function vFly() {
 
 // ---------- stores ----------
 function vStores() {
-  const lo = liveOffers();
+  const lo = liveOffers(), cnt = new Map(); for (const o of lo) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
   const nk = (x) => { const r = nearestBranch(x); return r ? r.km : 1e9; };
-  const list = S.stores.filter((s) => !s.hidden).sort((a, b) => (isFav(b.id) - isFav(a.id)) || (S.loc ? nk(a) - nk(b) : 0) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
-  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1></div><div class="stores">${list.map((s) => { const n = lo.filter((o) => o.storeId === s.id).length; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${mark(s)}</span><span><b>${esc(s.name)}</b>${S.loc && nearestBranch(s) ? ` <span class="kmb">${esc(kmTxt(nearestBranch(s).km))}</span>` : ''}<span>${s.local && !n ? esc(t('local_store', { n: (s.branches || []).length })) : esc(t('live_offers', { n }))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; }).join('') || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}</div>`;
+  const shown = S.stores.filter((s) => !s.hidden && !s.cardOffer && !/^svc-/.test(s.id));
+  const groups = STORE_GROUPS.map(([k, ic]) => [k, ic, shown.filter((s) => storeGroup(s) === k)]).filter(([, , l]) => l.length);
+  const g = groups.some(([k]) => k === S.sgrp) ? S.sgrp : '';
+  const list = shown.filter((s) => !g || storeGroup(s) === g).sort((a, b) => (isFav(b.id) - isFav(a.id)) || (S.loc ? nk(a) - nk(b) : 0) || (((cnt.get(b.id) || 0) > 0) - ((cnt.get(a.id) || 0) > 0)) || ((branchesIn(b, S.pf.em) > 0) - (branchesIn(a, S.pf.em) > 0)) || String(a.name).localeCompare(String(b.name)));
+  const chip = (v, label, n, on) => `<button class="chip${on ? ' on' : ''}" data-act="sgrp" data-v="${esc(v)}" aria-pressed="${on}">${label} <span>${n}</span></button>`;
+  const withOffers = shown.filter((s) => cnt.get(s.id)).length;
+  const row = (s) => { const n = cnt.get(s.id) || 0; return `<div class="sto"><a href="#store-${esc(s.id)}" class="grow" style="display:flex;gap:12px;align-items:center;text-decoration:none"><span class="mono" style="--k:${CATCOLOR[catKey(s.cat)]}">${mark(s)}</span><span><b>${esc(s.name)}</b>${S.loc && nearestBranch(s) ? ` <span class="kmb">${esc(kmTxt(nearestBranch(s).km))}</span>` : ''}<span>${n ? esc(t('live_offers', { n })) : esc((s.branches || []).length ? t('local_store', { n: s.branches.length }) : t('svc_soon'))} · ${esc(STYPES[s.type] || catName(s.cat))}${branchesIn(s, S.pf.em) ? ' · ' + esc(t(branchesIn(s, S.pf.em) === 1 ? 'br_near1' : 'br_near', { n: branchesIn(s, S.pf.em), e: S.pf.em })) : ''}</span></span></a><button class="small ${isFav(s.id) ? 'on' : ''}" data-act="fav" data-s="${esc(s.id)}" aria-pressed="${isFav(s.id)}">${esc(isFav(s.id) ? t('following') : t('follow'))}</button></div>`; };
+  const body = g ? `<div class="stores">${list.map(row).join('')}</div>` : groups.map(([k, ic]) => { const l = list.filter((s) => storeGroup(s) === k); return l.length ? `<section class="sec"><div class="sech"><h2>${ic} ${esc(t('sg_' + k))} <span class="note">${l.length}</span></h2></div><div class="stores">${l.map(row).join('')}</div></section>` : ''; }).join('');
+  return `<div class="pagehead"><h1>${esc(t('stores'))}</h1>${hl([[shown.length, 'hl_stores'], [withOffers, 'hl_with_offers'], [groups.length, 'hl_cats']])}</div>
+    <div class="chips" role="group" aria-label="${esc(t('category'))}">${chip('', esc(t('all')), shown.length, !g)}${groups.map(([k, ic, l]) => chip(k, `${ic} ${esc(t('sg_' + k))}`, l.length, g === k)).join('')}</div>
+    ${body || `<div class="empty"><b>${esc(t('no_match'))}</b></div>`}`;
 }
 function branchesBox(s) {
   const em = S.pf.em, all = s.branches || [], loc = safeUrl(s.locator);
@@ -1800,8 +1854,8 @@ function vOffer() {
 // ---------- coupons & events ----------
 function vCoupons() {
   const list = S.coupons.filter((c) => !c.expires || left(c.expires) >= 0).filter((c) => !storeOf(c.storeId)?.hidden).sort((a, b) => String(a.expires || '9').localeCompare(String(b.expires || '9')));
-  return `<div class="pagehead"><div class="actions" style="justify-content:space-between"><h1>${esc(t('coupons_title'))}</h1><a class="btn" href="#events">${esc(t('events'))}</a></div></div>
-  <div class="cgrid">${list.length ? list.map((c) => { const st = storeOf(c.storeId), u = safeUrl(c.url); return `<div class="coupon"><div class="cl1"><b class="disc">${esc(c.discount || '')}</b><span>${lname(st)}</span></div><div class="grow"><h3>${esc(c.title)}</h3>${c.terms ? `<p class="note">${esc(c.terms)}</p>` : ''}<p class="note">${c.expires ? esc(t('expires', { d: fmtD(c.expires) })) : ''}</p>
+  return `<div class="pagehead"><div class="actions" style="justify-content:space-between"><h1>${esc(t('coupons_title'))}</h1><a class="btn" href="#events">${esc(t('events'))}</a></div>${hl([[list.length, 'hl_coupons'], [new Set(list.map((c) => c.storeId)).size, 'hl_stores']])}</div>
+  <div class="cgrid">${list.length ? list.map((c) => { const st = storeOf(c.storeId), u = safeUrl(c.url); return `<div class="coupon"><div class="cl1">${st ? `<a class="cpl" href="#store-${esc(st.id)}" title="${esc(st.name)}"><span class="mono" style="--k:${CATCOLOR[catKey(st.cat)]}">${mark(st)}</span></a>` : ''}<b class="disc">${esc(c.discount || '')}</b><span>${esc(st?.name || '')}</span></div><div class="grow"><h3>${esc(c.title)}</h3>${c.terms ? `<p class="note">${esc(c.terms)}</p>` : ''}<p class="note">${c.expires ? esc(t('expires', { d: fmtD(c.expires) })) : ''}</p>
     <div class="actions">${c.code ? `<button class="code" data-act="copy" data-v="${esc(c.code)}" data-m="${esc(t('copied'))}">${esc(c.code)} · ${esc(t('copy_code'))}</button>` : `<span class="note">${esc(t('no_code'))}</span>`}${u ? `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${esc(t('shop_online'))} ↗</a>` : ''}</div></div></div>`; }).join('') : `<div class="empty"><b>${esc(t('no_coupons'))}</b></div>`}</div>`;
 }
 function vEvents() {
@@ -1898,6 +1952,8 @@ async function shopClick(a, b) {
   if (a === 'claim') { S.claim = { name: b.dataset.n, type: b.dataset.c, em: b.dataset.e }; location.hash = '#partner'; return true; }
   if (a === 'nearme') { askLocation(); return true; }
   if (a === 'cbank') { S.cardBank = b.dataset.v; S.cardKind = ''; render(true); return true; }
+  if (a === 'sgrp') { S.sgrp = b.dataset.v; render(true); return true; }
+  if (a === 'rkind') { S.refKind = b.dataset.v; render(true); return true; }
   if (a === 'ckind') { S.cardKind = b.dataset.v; render(true); return true; }
   if (a === 'nearoff') { S.loc = null; nearestCache.clear(); render(true); return true; }
   if (a === 'clear') { S.pf = { q: '', cat: '', em: '', type: '', min: 0, sort: 'discount' }; render(true); return true; }
