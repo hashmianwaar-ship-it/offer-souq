@@ -189,5 +189,66 @@
   "fb": "MumusoME",
   "from": "site",
   "at": "2026-12-04"
+ },
+ "adnoc-oasis": {
+  "ig": "adnocdistribution",
+  "fb": "adnocdistribution",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "booba": {
+  "fb": "Booba.TasteTells",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "noon": {
+  "ig": "noon_uae",
+  "fb": "noon.UnitedArabEmirates",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "centrepoint": {
+  "ig": "CentrepointME",
+  "fb": "CentrepointME",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "max-fashion": {
+  "ig": "maxfashionMENA",
+  "fb": "MaxfashionMENA",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "babyshop": {
+  "ig": "BabyshopArabia",
+  "fb": "BabyshopArabia",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "splash": {
+  "ig": "SplashFashions",
+  "fb": "SplashFashions",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "decathlon": {
+  "ig": "decathlonme",
+  "fb": "DecathlonUAE",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "ikea": {
+  "ig": "ikeauae",
+  "fb": "IKEAUAE",
+  "tt": "ikeauae",
+  "from": "site",
+  "at": "2026-12-04"
+ },
+ "eros-digital-home": {
+  "ig": "erosUAE",
+  "fb": "ErosUAE",
+  "tt": "erosuae",
+  "from": "site",
+  "at": "2026-12-04"
  }
 }
