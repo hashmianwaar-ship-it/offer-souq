@@ -297,5 +297,47 @@
   ],
   "take": 1,
   "maxPages": 16
+ },
+ {
+  "id": "geant-latest",
+  "store": "geant",
+  "title": "Latest flyer",
+  "watch": [
+   "https://geantuae.com/",
+   "https://geantuae.com/promotions"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "mohebi-latest",
+  "store": "baqer-mohebi",
+  "title": "Latest flyer",
+  "watch": [
+   "https://mohebi.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "emiratescoop-latest",
+  "store": "emirates-co-op",
+  "title": "Latest promotion",
+  "watch": [
+   "http://www.emiratescoop.ae/",
+   "http://www.emiratescoop.ae/promotions"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "shaklan-latest",
+  "store": "shaklan",
+  "title": "Latest flyer",
+  "watch": [
+   "https://shaklangroup.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
  }
 ]
