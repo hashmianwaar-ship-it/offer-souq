@@ -11,8 +11,8 @@ BANKS = {  # file key -> (bank name, offers page, bank id for the logo)
 }
 ENBD_PAGE = {'food': 'bon-appetit', 'salon': 'live-well', 'clinic': 'live-well', 'gym': 'live-well', 'aesthetic': 'live-well'}
 TITLE = {'food': '{p}% off the bill', 'salon': '{p}% off treatments', 'clinic': '{p}% off', 'gym': '{p}% off memberships', 'aesthetic': 'Up to {p}% off aesthetic treatments',
-         'optical': 'Up to {p}% off eyewear', 'laundry': '{p}% off laundry', 'vet': '{p}% off pet care', 'shop': '{p}% off', 'fun': '{p}% off tickets', 'hotel': '{p}% off', 'travel': '{p}% off'}
-CAT = {'optical': 'eye', 'shop': 'fash', 'fun': 'toys', 'hotel': 'home', 'travel': 'home'}
+         'optical': 'Up to {p}% off eyewear', 'laundry': '{p}% off laundry', 'vet': '{p}% off pet care', 'shop': '{p}% off', 'fun': '{p}% off tickets', 'play': '{p}% off play', 'hotel': '{p}% off', 'travel': '{p}% off'}
+CAT = {'optical': 'eye', 'shop': 'fash', 'fun': 'toys', 'play': 'toys', 'hotel': 'home', 'travel': 'home'}
 EMS = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah']
 ERX = [('Dubai', r'dubai|mirdif|jumeirah|deira|business bay|jbr|difc|festival city|mina seyahi|barsha|jaddaf|al seef|umm hurair|mankhool|habtoor|sheikh zayed|ibn battuta|wasl|healthcare city|oasis center'),
        ('Abu Dhabi', r'abu dhabi|yas mall|al marina|al maqta|electra|al ain'), ('Sharjah', r'sharjah'), ('Ajman', r'ajman'),
@@ -60,7 +60,7 @@ def short(note):  # first plain sentence of the page summary, without search-eng
     parts = [x.strip() for x in re.split(r'(?<=[.!])\s+', note) if x.strip() and not re.search(r'near me|best .* in dubai|book (now|online)|call us', x, re.I)]
     t = parts[0] if parts else ''
     return t if len(t) <= 140 else t[:137].rsplit(' ', 1)[0] + '…'
-SCAT = {'optical': 'eye', 'fun': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
+SCAT = {'optical': 'eye', 'fun': 'toys', 'play': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
 soon = (datetime.date.today() + datetime.timedelta(days=14)).isoformat()
 nsvc = 0
 for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):

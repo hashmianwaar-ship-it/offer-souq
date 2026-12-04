@@ -3038,7 +3038,9 @@
     }
    ],
    "branches": [],
-   "createdAt": 1796260443296
+   "createdAt": 1796260443296,
+   "nearExpiry": true,
+   "how": "Online shop, prices with best-before dates"
   },
   "tradeling": {
    "name": "Tradeling",
@@ -10540,6 +10542,102 @@
    "channels": [],
    "branches": [],
    "createdAt": 1796410000000
+  },
+  "hylomart": {
+   "name": "Hylomart",
+   "cat": "groc",
+   "type": "other",
+   "nearExpiry": true,
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://hylomart.com",
+   "notes": "Online shop in Sharjah selling surplus and short-dated stock from known brands, delivered across the UAE.",
+   "how": "Online shop, delivers across the UAE",
+   "channels": [
+    {
+     "id": "hylo-web",
+     "type": "website",
+     "url": "https://hylomart.com",
+     "cadence": "daily",
+     "last": ""
+    }
+   ],
+   "createdAt": 1796403045862,
+   "branches": []
+  },
+  "peekabox": {
+   "name": "Peekabox",
+   "cat": "groc",
+   "type": "other",
+   "nearExpiry": true,
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://apps.apple.com/app/id6762754847",
+   "notes": "App selling end-of-day surplus \"surprise boxes\" from cafés, bakeries, restaurants and grocery stores at 50–70% off, for same-day pickup.",
+   "how": "Surprise boxes in the app, 50–70% off",
+   "channels": [],
+   "createdAt": 1796403045862,
+   "branches": []
+  },
+  "platable": {
+   "name": "Platable",
+   "cat": "groc",
+   "type": "other",
+   "nearExpiry": true,
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://www.platablenow.com/",
+   "notes": "App where restaurants, bakeries and supermarkets list surplus food as discounted mystery boxes.",
+   "how": "Mystery boxes in the app",
+   "channels": [],
+   "createdAt": 1796403045862,
+   "branches": []
+  },
+  "yabalash": {
+   "name": "YaBalash",
+   "cat": "groc",
+   "type": "other",
+   "nearExpiry": true,
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "perm": "not-asked",
+   "online": "https://apps.apple.com/app/id6476609550",
+   "notes": "App with daily deals and surprise bags of surplus food from restaurants, bakeries and grocery shops.",
+   "how": "Daily deals and surprise bags in the app",
+   "channels": [],
+   "createdAt": 1796403045862,
+   "branches": []
   }
  },
  "flyers": {
