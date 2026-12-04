@@ -23,6 +23,8 @@ def pdf_links(page_url, pattern):
 FLY = r'flyer|leaflet|promo|offer|catalog|brochure|deal|weekly|weekend|sale'
 def recent(url, days=40):
     """True when the file looks new: a /YYYY/MM/ upload folder from the last ~6 weeks, else a recent Last-Modified header."""
+    ts = re.search(r'/(1[7-9]\d{8})_', url)  # upload time in the file name (Unix seconds), as on some store sites
+    if ts: return (datetime.datetime.now().timestamp() - int(ts.group(1))) / 86400 <= days
     m = re.search(r'/(20\d\d)/(\d\d)/', url)
     if m:
         d = datetime.date(int(m.group(1)), int(m.group(2)), 28)

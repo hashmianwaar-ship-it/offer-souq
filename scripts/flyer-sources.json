@@ -107,7 +107,7 @@
  {
   "id": "grand-gmj",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GMJ",
+  "title": "Eid Al Etihad offers · branch GMJ",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b961130283dbb49612f",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
@@ -122,7 +122,7 @@
  {
   "id": "grand-gcm",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GCM",
+  "title": "Eid Al Etihad offers · branch GCM",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1244501130283dbb496db0",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796359247888-GCM%20EID%20Al%20Etihad%2003%20to%2004%20Dec.pdf"
@@ -137,7 +137,7 @@
  {
   "id": "grand-gcm2",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GCM",
+  "title": "Eid Al Etihad offers · branch GCM",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9a581130283dbb49612d",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
@@ -152,7 +152,7 @@
  {
   "id": "grand-gsj",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GSJ",
+  "title": "Eid Al Etihad offers · branch GSJ",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e525c1130283dbb495aa9",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
@@ -167,7 +167,7 @@
  {
   "id": "grand-ghw",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GHW",
+  "title": "Eid Al Etihad offers · branch GHW",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e4f671130283dbb495a95",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
@@ -182,7 +182,7 @@
  {
   "id": "grand-gms",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GMS",
+  "title": "Eid Al Etihad offers · branch GMS",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e510d1130283dbb495a9e",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
@@ -197,7 +197,7 @@
  {
   "id": "grand-ghb",
   "store": "grand",
-  "title": "Eid Al Etihad offers \u00b7 branch GHB",
+  "title": "Eid Al Etihad offers · branch GHB",
   "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b061130283dbb49612e",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
@@ -220,5 +220,82 @@
   "maxPages": 1,
   "start": "2026-11-06",
   "end": "2027-01-31"
+ },
+ {
+  "id": "safari-latest",
+  "store": "safari-hypermarket",
+  "title": "Latest flyer",
+  "watch": [
+   "https://safarihypermarket.ae/",
+   "https://safarihypermarket.ae/en"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "safeer-latest",
+  "store": "safeer-market",
+  "title": "Latest flyer",
+  "watch": [
+   "https://www.safeermarket.ae/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "westzone-latest",
+  "store": "westzone",
+  "title": "Latest flyer",
+  "watch": [
+   "https://westzone.com/supermarkets/",
+   "https://westzone.com/news/",
+   "https://westzone.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "daytoday-latest",
+  "store": "daytoday",
+  "title": "Latest flyer",
+  "watch": [
+   "https://daytoday.ae/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "bigmart-latest",
+  "store": "big-mart",
+  "title": "Hot offers",
+  "watch": [
+   "https://www.bigmart.ae/promotions.html",
+   "https://www.bigmart.ae/"
+  ],
+  "match": "\\.pdf",
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "aiko-latest",
+  "store": "aiko-mall-hypermarket",
+  "title": "Latest offers",
+  "watch": [
+   "https://www.aikohyper.com/"
+  ],
+  "match": "\\.pdf",
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "unioncoop-latest",
+  "store": "unioncoop",
+  "title": "Latest promotion",
+  "watch": [
+   "https://corporate.unioncoop.ae/en/promotions-2/",
+   "https://corporate.unioncoop.ae/en/online-store-offers/"
+  ],
+  "take": 1,
+  "maxPages": 16
  }
 ]
