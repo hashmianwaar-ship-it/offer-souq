@@ -190,5 +190,9 @@
  "safeer-market": {
   "file": "logos/safeer-market.png",
   "from": "shared by owner"
+ },
+ "daiso": {
+  "file": "logos/daiso.png",
+  "from": "shared by owner"
  }
 }
