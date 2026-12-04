@@ -36,7 +36,6 @@
   "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
  },
  "skip": [
-  "aswaaq",
   "baqer-mohebi"
  ],
  "keep": [
@@ -49,7 +48,11 @@
   "daiso",
   "health-first-pharmacy",
   "medicina-pharmacy",
-  "binsina-pharmacy"
+  "binsina-pharmacy",
+  "kmtrading",
+  "alam-supermarket",
+  "thumbay-pharmacy",
+  "aswaaq"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",

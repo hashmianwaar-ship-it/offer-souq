@@ -206,5 +206,21 @@
  "binsina-pharmacy": {
   "file": "logos/binsina-pharmacy.png",
   "from": "shared by owner"
+ },
+ "kmtrading": {
+  "file": "logos/kmtrading.png",
+  "from": "shared by owner"
+ },
+ "alam-supermarket": {
+  "file": "logos/alam-supermarket.png",
+  "from": "shared by owner"
+ },
+ "thumbay-pharmacy": {
+  "file": "logos/thumbay-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "aswaaq": {
+  "file": "logos/aswaaq.png",
+  "from": "shared by owner"
  }
 }
