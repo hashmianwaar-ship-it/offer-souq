@@ -210,23 +210,15 @@
   ]
  },
  {
-  "id": "almadina-front-back",
-  "store": "almadina",
-  "title": "Front & back page offers",
-  "page": "https://almadinahypermarket.com/",
-  "images": [
-   "https://almadinahypermarket.com/wp-content/uploads/2026/11/Front-Back-Page-Normal-Size-Al-Madina-copynew.jpg"
-  ],
-  "maxPages": 2
- },
- {
   "id": "almadina-winter",
   "store": "almadina",
-  "title": "Winter Dreams shopping spectacular",
+  "title": "Winter Dreams: spend AED 1, win prizes (AED 500,000 vouchers)",
   "page": "https://almadinahypermarket.com/",
   "images": [
    "https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png"
   ],
-  "maxPages": 1
+  "maxPages": 1,
+  "start": "2026-11-06",
+  "end": "2027-01-31"
  }
 ]
