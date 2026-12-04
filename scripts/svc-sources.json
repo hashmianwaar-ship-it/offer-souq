@@ -496,7 +496,8 @@
    "https://www.flydubai.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "etihad",
@@ -522,7 +523,8 @@
    "https://www.etihad.com/sitemap.xml"
   ],
   "sitemapHint": "en-ae|deal|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "airarabia",
@@ -547,7 +549,8 @@
   "sitemap": [
    "https://www.airarabia.com/sitemap.xml"
   ],
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "emirates-holidays",
@@ -573,7 +576,9 @@
    "https://www.emiratesholidays.com/sitemap.xml"
   ],
   "sitemapHint": "ae_en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true,
+  "renderPages": true
  },
  {
   "id": "dnata-travel",
@@ -600,7 +605,9 @@
    "https://www.dnatatravel.com/sitemap.xml"
   ],
   "sitemapHint": "offer|holiday|deal",
-  "datedPages": true
+  "datedPages": true,
+  "render": true,
+  "renderPages": true
  },
  {
   "id": "arabian-adventures",
@@ -615,7 +622,8 @@
    "https://arabian-adventures.com/special-offers"
   ],
   "link": "^/(special-offers|offers)/[a-z0-9-]+/?$",
-  "max": 10
+  "max": 10,
+  "render": true
  },
  {
   "id": "musafir",
@@ -641,7 +649,9 @@
    "https://www.musafir.com/sitemap.xml"
   ],
   "sitemapHint": "offer|deal",
-  "datedPages": true
+  "datedPages": true,
+  "render": true,
+  "renderPages": true
  },
  {
   "id": "rotana",
@@ -661,7 +671,12 @@
   ],
   "link": "/offers/\\d+/?$",
   "max": 25,
-  "kinds": [],
+  "kinds": [
+   [
+    "dining|gastropub|afternoon tea|brunch|restaurant|dinner|lunch|buffet",
+    "food"
+   ]
+  ],
   "sitemap": [
    "https://www.rotana.com/sitemap.xml"
   ],
@@ -686,7 +701,8 @@
    "https://www.jumeirah.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "atlantis",
@@ -705,7 +721,8 @@
    "https://www.atlantis.com/sitemap.xml"
   ],
   "sitemapHint": "dubai|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "ja-resorts",
@@ -723,7 +740,8 @@
   "sitemap": [
    "https://www.jaresortshotels.com/sitemap.xml"
   ],
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "yas",
@@ -745,7 +763,8 @@
    "https://www.ferrariworldabudhabi.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "dpr",
@@ -764,7 +783,8 @@
    "https://www.dubaiparksandresorts.com/sitemap.xml"
   ],
   "sitemapHint": "en|offer",
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "img",
@@ -784,7 +804,8 @@
    "https://www.imgworlds.com/sitemap.xml",
    "https://www.imgworlds.com/sitemap_index.xml"
   ],
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  },
  {
   "id": "globalvillage",
@@ -802,6 +823,7 @@
   "sitemap": [
    "https://www.globalvillage.ae/sitemap.xml"
   ],
-  "datedPages": true
+  "datedPages": true,
+  "render": true
  }
 ]

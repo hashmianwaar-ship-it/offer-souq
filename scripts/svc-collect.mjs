@@ -35,8 +35,15 @@ async function allowed(u) {
   for (const r of robots[x.host]) if (robotMatch(r.p, x.pathname + x.search) && (!best || r.p.length > best.p.length)) best = r;
   return !best || best.allow;
 }
-async function get(u, useApify) {
+async function get(u, useApify, render) {
   if (!(await allowed(u))) return { html: '', why: 'robots' };
+  if (render && TOKEN) { // pages drawn by scripts: let the Apify browser draw them first
+    try {
+      const q = new URLSearchParams({ url: u, formats: 'html', unwrap: 'true', wait: '6000' });
+      const r = await fetch('https://apify--web-fetch.apify.actor/?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(90000) });
+      if (r.ok) { const h = await r.text(); if (h.length > 2000) return { html: h, final: u, via: 'apify-render' }; }
+    } catch {}
+  }
   try { const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(25000) }); if (r.ok) { const h = await r.text(); if (h.length > 2000 && !/cf-chl|captcha|Just a moment/i.test(h.slice(0, 5000))) return { html: h, final: r.url }; } } catch {}
   if (!TOKEN || useApify === false) return { html: '', why: 'blocked' };
   try {
@@ -112,7 +119,7 @@ for (const s of SRC) {
   if (Date.now() - t0 > BUDGET) { if (keep[s.id]) lines[s.id] = keep[s.id]; report.push(`${s.id}: skipped (time)`); continue; }
   const links = new Set(), rx = s.link ? new RegExp(s.link, 'i') : null; let listOk = false, why = '';
   for (const lu of s.list) {
-    const { html, why: w } = await get(lu); if (!html) { why = w; continue; } listOk = true;
+    const { html, why: w } = await get(lu, undefined, s.render); if (!html) { why = w; continue; } listOk = true;
     if (!rx) { links.add(lu); continue; }
     for (const m of html.matchAll(/href=["']([^"'#]+)["']/gi)) { try { const u = new URL(ent(m[1]), lu); u.hash = ''; if (rx.test(u.pathname) && u.host === new URL(lu).host && u.href.replace(/\/$/, '') !== lu.replace(/\/$/, '')) links.add(u.href); } catch {} }
   }
@@ -136,7 +143,7 @@ for (const s of SRC) {
   const out = [];
   for (const u of [...links].slice(0, s.max || 40)) {
     if (s.skip && new RegExp(s.skip, 'i').test(u)) continue;
-    const { html } = await get(u, s.apify); if (!html) continue;
+    const { html } = await get(u, s.apify, s.renderPages); if (!html) continue;
     const o = readOffer(html, u, s);
     if (!o.title || (o.now == null && !o.pct && !s.noPrice) || o.end === 'EXPIRED') continue;
     if (s.maxPrice && o.now > s.maxPrice) continue;
