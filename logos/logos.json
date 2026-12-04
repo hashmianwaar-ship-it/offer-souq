@@ -23,10 +23,6 @@
   "file": "logos/big-mart.png",
   "from": "https://www.bigmart.ae/img/site_logo.png"
  },
- "carrefour": {
-  "file": "logos/carrefour.svg",
-  "from": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg"
- },
  "choithrams": {
   "file": "logos/choithrams.png",
   "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
@@ -67,6 +63,14 @@
   "file": "logos/nesto.png",
   "from": "https://nestooffers.com/images/nesto-logo.png"
  },
+ "refab": {
+  "file": "logos/refab.png",
+  "from": "https://www.refab.me/cdn/shop/files/Refab_ME_Logo_200px.webp?v=1710515827&width=110"
+ },
+ "revibe": {
+  "file": "logos/revibe.svg",
+  "from": "https://revibe.me/cdn/shop/files/Full_logo_-_black-cropped_140x.svg?v=1725347493"
+ },
  "sharaf-dg": {
   "file": "logos/sharaf-dg.svg",
   "from": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg"
@@ -79,6 +83,10 @@
   "file": "logos/throwmenot.svg",
   "from": "https://throwmenot.ae/logo-throwmenot.svg"
  },
+ "unioncoop": {
+  "file": "logos/unioncoop.svg",
+  "from": "https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg"
+ },
  "viva": {
   "file": "logos/viva.png",
   "from": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg"
@@ -90,6 +98,10 @@
  "westzone": {
   "file": "logos/westzone.png",
   "from": "https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png"
+ },
+ "carrefour": {
+  "file": "logos/carrefour.svg",
+  "from": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg"
  },
  "sharjahcoop": {
   "file": "logos/sharjahcoop.png",
