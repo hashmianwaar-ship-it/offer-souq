@@ -4,7 +4,7 @@ own website. Finds the site from candidate domains, then scans its home page and
 import json, re, os, sys, urllib.parse, concurrent.futures as cf
 sys.path.insert(0, os.path.dirname(__file__))
 from flyers import get, allowed, recent, UA  # noqa
-PAGE_RE = re.compile(r'flyer|leaflet|promotion|promo|offers?\b|catalog|brochure|weekly|deals|special|عروض', re.I)
+PAGE_RE = re.compile(r'flyer|leaflet|promotion|promo|offers?\b|catalog|brochure|weekly|deals|special|sale\b|عروض', re.I)
 FILE_RE = re.compile(r'flyer|leaflet|promo|offer|catalog|brochure|deal|weekly|weekend|sale|mailer', re.I)
 BOOK_RE = re.compile(r'https?://(?:www\.)?(?:issuu\.com|flipsnack\.com|yumpu\.com|publuu\.com|heyzine\.com|anyflip\.com|fliphtml5\.com|online\.flippingbook\.com|calameo\.com|joomag\.com)/[^\s"\'<>]+', re.I)
 BAD = re.compile(r'logo|icon|favicon|-\d{2,3}x\d{2,3}\.|thumb|avatar|payment|app-?store|google-?play|banner-?app', re.I)
@@ -56,7 +56,7 @@ def scan(t):
     return r
 
 if __name__ == '__main__':
-    T = json.load(open(os.path.join(os.path.dirname(__file__), 'flyer-hunt-targets.json')))
+    T = json.load(open(os.environ.get('TARGETS') or os.path.join(os.path.dirname(__file__), 'flyer-hunt-targets.json')))
     with cf.ThreadPoolExecutor(12) as ex: res = list(ex.map(scan, T))
     os.makedirs('out', exist_ok=True)
     json.dump(res, open('out/flyer-hunt.json', 'w'), indent=1, ensure_ascii=False)

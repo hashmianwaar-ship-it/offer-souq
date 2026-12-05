@@ -1,678 +1,210 @@
 [
  {
-  "id": "lulu",
-  "name": "LuLu Hypermarket",
+  "id": "magrabi-optical",
+  "name": "MAGRABi Optical",
   "key": [
-   "lulu"
+   "magrabi"
   ],
   "cands": [
-   "https://gcc.luluhypermarket.com/en-ae/",
-   "https://www.luluhypermarket.com/en-ae",
-   "https://gcc.luluhypermarket.com/en-ae/"
-  ],
-  "known": true
- },
- {
-  "id": "carrefour",
-  "name": "Carrefour",
-  "key": [
-   "carrefour"
-  ],
-  "cands": [
-   "https://www.carrefouruae.com"
-  ],
-  "known": true
- },
- {
-  "id": "kmtrading",
-  "name": "KM Trading",
-  "key": [
-   "km trading"
-  ],
-  "cands": [
-   "https://www.kmtrading.ae",
-   "https://kmtradinguae.com",
-   "https://www.kmtrading.com"
+   "https://www.magrabi.com/en-ae",
+   "https://www.magrabi.com",
+   "https://magrabioptical.com"
   ],
   "known": false
  },
  {
-  "id": "mark-save",
-  "name": "Mark & Save",
+  "id": "dubai-optical",
+  "name": "Dubai Optical",
   "key": [
-   "mark",
-   "save"
+   "dubai optical"
   ],
   "cands": [
-   "https://uae.markandsave.com"
+   "https://www.dubaioptical.com",
+   "https://dubaioptical.ae",
+   "https://www.dubai-optical.com"
   ],
   "known": false
  },
  {
-  "id": "day-star-department-store",
-  "name": "Day Star Department Store",
+  "id": "rivoli-eyezone",
+  "name": "Rivoli EyeZone",
   "key": [
-   "day",
-   "star"
+   "rivoli",
+   "eyezone"
   ],
   "cands": [
-   "https://www.daystar.ae",
-   "https://daystaruae.com"
+   "https://www.rivolieyezone.com",
+   "https://rivolivision.com",
+   "https://www.rivolishop.com/eyewear",
+   "https://rivoligroup.com/r-concepts/rivoli-eyezone"
   ],
   "known": false
  },
  {
-  "id": "talal-market",
-  "name": "Talal Market",
+  "id": "lenskart",
+  "name": "Lenskart",
   "key": [
-   "talal"
+   "lenskart"
   ],
   "cands": [
-   "https://www.talalmarket.com",
-   "https://talalgroup.com"
+   "https://www.lenskart.ae",
+   "https://lenskart.ae"
   ],
   "known": false
  },
  {
-  "id": "night-to-night-department-store",
-  "name": "Night to Night Department Store",
+  "id": "al-jaber-optical",
+  "name": "Al Jaber Optical",
   "key": [
-   "night",
-   "night"
+   "jaber"
   ],
   "cands": [
-   "https://nighttonight.ae",
-   "https://www.nighttonightuae.com"
+   "https://www.aljaberoptical.com",
+   "https://aljaberoptical.ae",
+   "https://www.aljaberoptical.ae"
   ],
   "known": false
  },
  {
-  "id": "delta-centre",
-  "name": "Delta Centre",
+  "id": "yateem-optician",
+  "name": "Yateem Optician",
   "key": [
-   "delta"
+   "yateem"
   ],
   "cands": [
-   "https://deltacentre.ae",
-   "https://www.deltacentreuae.com"
+   "https://www.yateemoptician.com",
+   "https://yateem.com",
+   "https://www.yateem.ae",
+   "https://yateemoptician.ae"
   ],
   "known": false
  },
  {
-  "id": "al-nahda-gifts-center",
-  "name": "Al Nahda Gifts Center",
+  "id": "aster-opticals",
+  "name": "Aster Opticals",
   "key": [
-   "nahda",
-   "gifts"
+   "aster"
   ],
   "cands": [
-   "https://alnahdagifts.com"
+   "https://www.asteropticals.com",
+   "https://asteropticals.ae",
+   "https://www.asteroptical.com",
+   "https://www.grandoptics.com"
   ],
   "known": false
  },
  {
-  "id": "pasons-hypermarket",
-  "name": "Pasons Hypermarket",
+  "id": "owndays",
+  "name": "OWNDAYS",
   "key": [
-   "pasons"
+   "owndays"
   ],
   "cands": [
-   "https://pasonsgroup.com",
-   "https://www.pasons.ae"
+   "https://www.owndays.com/ae/en",
+   "https://www.owndays.com/ae",
+   "https://www.owndays.com"
   ],
   "known": false
  },
  {
-  "id": "mango-hypermarket",
-  "name": "Mango Hypermarket",
+  "id": "emirates-optical",
+  "name": "Emirates Optical",
   "key": [
-   "mango"
+   "emirates optical"
   ],
   "cands": [
-   "https://www.mangohypermarket.com",
-   "https://mangohypermarket.ae"
+   "https://www.emiratesoptical.com",
+   "https://emiratesoptical.ae",
+   "https://www.emirates-optical.com"
   ],
   "known": false
  },
  {
-  "id": "express-al-madeena-hypermarket",
-  "name": "Express Al Madeena Hypermarket",
+  "id": "barakat-optical",
+  "name": "Barakat Optical",
   "key": [
-   "madeena"
+   "barakat"
   ],
   "cands": [
-   "https://expressalmadeena.com"
+   "https://www.barakatoptical.com",
+   "https://barakatoptical.ae",
+   "https://www.barakatoptical.ae"
   ],
   "known": false
  },
  {
-  "id": "united-hypermarket",
-  "name": "United Hypermarket",
+  "id": "majestic-optics",
+  "name": "Majestic Optics",
   "key": [
-   "united"
+   "majestic"
   ],
   "cands": [
-   "https://unitedhypermarket.com",
-   "https://www.unitedhypermarket.ae"
+   "https://www.majesticoptics.com",
+   "https://majesticoptics.ae",
+   "https://www.majesticoptics.ae"
   ],
   "known": false
  },
  {
-  "id": "friday-center",
-  "name": "Friday Center",
+  "id": "poco-optics",
+  "name": "POCO Optics",
   "key": [
-   "friday"
+   "poco"
   ],
   "cands": [
-   "https://fridaycenter.ae",
-   "https://www.fridaycentre.com"
+   "https://www.pocooptics.com",
+   "https://pocooptics.ae",
+   "https://www.pocooptics.ae"
   ],
   "known": false
  },
  {
-  "id": "istanbul-supermarket",
-  "name": "Istanbul Supermarket",
+  "id": "sunglass-hut",
+  "name": "Sunglass Hut",
   "key": [
-   "istanbul"
+   "sunglass hut"
   ],
   "cands": [
-   "https://www.istanbulsupermarket.ae",
-   "https://istanbulsupermarket.com"
+   "https://me.sunglasshut.com/ae-en",
+   "https://www.sunglasshut.com/ae",
+   "https://me.sunglasshut.com"
   ],
   "known": false
  },
  {
-  "id": "dream-land",
-  "name": "Dream Land",
+  "id": "optifashion",
+  "name": "Optifashion",
   "key": [
-   "dream",
-   "land"
-  ],
-  "cands": [],
-  "known": false
- },
- {
-  "id": "trolleys-supermarket",
-  "name": "Trolleys Supermarket",
-  "key": [
-   "trolleys"
+   "optifashion"
   ],
   "cands": [
-   "https://www.trolleys.ae",
-   "https://trolleys.com"
+   "https://www.optifashion.ae",
+   "https://optifashion.com",
+   "https://www.optifashion.com"
   ],
   "known": false
  },
  {
-  "id": "ramez",
-  "name": "Ramez",
+  "id": "thumbay-opticals",
+  "name": "Thumbay Opticals",
   "key": [
-   "ramez"
+   "thumbay"
   ],
   "cands": [
-   "https://www.aswaqramez.com",
-   "https://ramezgroup.com",
-   "https://www.ramez.ae"
+   "https://www.thumbayopticals.com",
+   "https://thumbayopticals.ae"
   ],
   "known": false
  },
  {
-  "id": "metro-discount-center",
-  "name": "Metro Discount Center",
+  "id": "optivision",
+  "name": "Optivision",
   "key": [
-   "metro",
-   "discount"
-  ],
-  "cands": [],
-  "known": false
- },
- {
-  "id": "adil-supermarket",
-  "name": "Adil Supermarket",
-  "key": [
-   "adil"
+   "optivision"
   ],
   "cands": [
-   "https://www.adildubai.com",
-   "https://adildubai.net"
-  ],
-  "known": false
- },
- {
-  "id": "green-gift-department-store",
-  "name": "Green Gift Department Store",
-  "key": [
-   "green",
-   "gift"
-  ],
-  "cands": [
-   "https://greengift.ae"
-  ],
-  "known": false
- },
- {
-  "id": "madhoor-supermarket",
-  "name": "Madhoor Supermarket",
-  "key": [
-   "madhoor"
-  ],
-  "cands": [
-   "https://madhoorsupermarket.com",
-   "https://madhoor.ae"
-  ],
-  "known": false
- },
- {
-  "id": "grand-emirates-market",
-  "name": "Grand Emirates Market",
-  "key": [
-   "grand",
-   "emirates"
-  ],
-  "cands": [
-   "https://grandemiratesmarket.com",
-   "https://www.gem.ae"
-  ],
-  "known": false
- },
- {
-  "id": "safa-hyper-safa-express",
-  "name": "Safa Hyper / Safa Express",
-  "key": [
-   "safa",
-   "hyper",
-   "safa"
-  ],
-  "cands": [
-   "https://www.safahyper.com",
-   "https://safaexpress.ae"
-  ],
-  "known": false
- },
- {
-  "id": "al-safa",
-  "name": "Al Safa",
-  "key": [
-   "safa"
-  ],
-  "cands": [
-   "https://alsafasupermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "leptis-hypermarket",
-  "name": "Leptis Hypermarket",
-  "key": [
-   "leptis"
-  ],
-  "cands": [
-   "https://www.leptis.ae",
-   "https://leptishypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "baniyas-spike",
-  "name": "Baniyas Spike",
-  "key": [
-   "baniyas",
-   "spike"
-  ],
-  "cands": [
-   "https://www.baniyasspike.com",
-   "https://baniyasspike.ae"
-  ],
-  "known": false
- },
- {
-  "id": "sharaf-dg",
-  "name": "Sharaf DG",
-  "key": [
-   "sharaf"
-  ],
-  "cands": [
-   "https://uae.sharafdg.com"
-  ],
-  "known": true
- },
- {
-  "id": "rishees-the-new-gen-hypermarket",
-  "name": "Rishees The New Gen Hypermarket",
-  "key": [
-   "rishees"
-  ],
-  "cands": [
-   "https://rishees.com",
-   "https://www.risheeshypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "choithrams",
-  "name": "Choithrams",
-  "key": [
-   "choithrams"
-  ],
-  "cands": [
-   "https://choithrams.com"
-  ],
-  "known": true
- },
- {
-  "id": "ecity",
-  "name": "eCity",
-  "key": [
-   "ecity"
-  ],
-  "cands": [
-   "https://www.ecityuae.com",
-   "https://ecity.ae"
-  ],
-  "known": false
- },
- {
-  "id": "emax",
-  "name": "Emax",
-  "key": [
-   "emax"
-  ],
-  "cands": [
-   "https://www.emaxme.com",
-   "https://uae.emaxme.com"
-  ],
-  "known": false
- },
- {
-  "id": "seven-emirates-supermarket",
-  "name": "Seven Emirates Supermarket",
-  "key": [
-   "seven",
-   "emirates"
-  ],
-  "cands": [
-   "https://sevenemirates.ae",
-   "https://www.sevenemiratessupermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "jumbo",
-  "name": "Jumbo Electronics",
-  "key": [
-   "jumbo",
-   "electronics"
-  ],
-  "cands": [
-   "https://www.jumbo.ae"
-  ],
-  "known": true
- },
- {
-  "id": "royal-gulf-hypermarket",
-  "name": "Royal Gulf Hypermarket",
-  "key": [
-   "royal",
-   "gulf"
-  ],
-  "cands": [
-   "https://royalgulfhypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "azhar-al-madina-hypermarket",
-  "name": "Azhar Al Madina Hypermarket",
-  "key": [
-   "azhar",
-   "madina"
-  ],
-  "cands": [
-   "https://azharalmadina.com",
-   "https://www.azharalmadinahypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "earth-supermarket",
-  "name": "Earth Supermarket",
-  "key": [
-   "earth"
-  ],
-  "cands": [
-   "https://www.earthsupermarket.ae",
-   "https://earthsupermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "ansar-gallery",
-  "name": "Ansar Gallery",
-  "key": [
-   "ansar",
-   "gallery"
-  ],
-  "cands": [
-   "https://www.ansargallery.ae"
-  ],
-  "known": false
- },
- {
-  "id": "gate",
-  "name": "Gate",
-  "key": [
-   "gate"
-  ],
-  "cands": [
-   "https://gatehypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "sharjahcoop",
-  "name": "Sharjah Coop",
-  "key": [
-   "sharjah",
-   "coop"
-  ],
-  "cands": [
-   "https://www.sharjahcoop.ae"
-  ],
-  "known": true
- },
- {
-  "id": "gala-supermarket",
-  "name": "Gala Supermarket",
-  "key": [
-   "gala"
-  ],
-  "cands": [
-   "https://www.galasupermarket.com",
-   "https://galasupermarket.ae"
-  ],
-  "known": false
- },
- {
-  "id": "hashim-hypermarket",
-  "name": "Hashim Hypermarket",
-  "key": [
-   "hashim"
-  ],
-  "cands": [
-   "https://hashimhypermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "kenz-hypermarket",
-  "name": "Kenz Hypermarket",
-  "key": [
-   "kenz"
-  ],
-  "cands": [
-   "https://www.kenzhypermarket.com",
-   "https://kenzhypermarket.ae"
-  ],
-  "known": false
- },
- {
-  "id": "last-chance",
-  "name": "Last Chance",
-  "key": [
-   "last",
-   "chance"
-  ],
-  "cands": [
-   "https://www.lastchance.ae",
-   "https://lastchanceuae.com"
-  ],
-  "known": false
- },
- {
-  "id": "ajmancoop",
-  "name": "Ajman Coop",
-  "key": [
-   "ajman",
-   "coop"
-  ],
-  "cands": [
-   "https://www.ajmancoop.ae",
-   "https://ajmancoop.com"
-  ],
-  "known": false
- },
- {
-  "id": "kerala-hypermarket",
-  "name": "Kerala Hypermarket",
-  "key": [
-   "kerala"
-  ],
-  "cands": [
-   "https://keralahypermarket.com",
-   "https://www.keralahypermarket.ae"
-  ],
-  "known": false
- },
- {
-  "id": "parco-hypermarkets",
-  "name": "Parco Hypermarkets",
-  "key": [
-   "parco"
-  ],
-  "cands": [
-   "https://www.parcohypermarkets.com",
-   "https://parco.ae"
-  ],
-  "known": false
- },
- {
-  "id": "afcoop-hypermarket",
-  "name": "AFCOOP Hypermarket",
-  "key": [
-   "afcoop"
-  ],
-  "cands": [
-   "https://www.afcoop.ae",
-   "https://afcoop.com"
-  ],
-  "known": false
- },
- {
-  "id": "grand-mart-supermarket",
-  "name": "Grand Mart Supermarket",
-  "key": [
-   "grand",
-   "mart"
-  ],
-  "cands": [
-   "https://www.grandmart.ae",
-   "https://grandmartuae.com"
-  ],
-  "known": false
- },
- {
-  "id": "coops-supermarket",
-  "name": "Coops Supermarket",
-  "key": [
-   "coops"
-  ],
-  "cands": [
-   "https://coopssupermarket.com"
-  ],
-  "known": false
- },
- {
-  "id": "life-pharmacy",
-  "name": "Life Pharmacy",
-  "key": [
-   "life",
-   "pharmacy"
-  ],
-  "cands": [
-   "https://www.lifepharmacy.com"
-  ],
-  "known": true
- },
- {
-  "id": "smart-baby",
-  "name": "Smart Baby",
-  "key": [
-   "smart",
-   "baby"
-  ],
-  "cands": [
-   "https://smartbaby.ae",
-   "https://www.smartbabyuae.com"
-  ],
-  "known": false
- },
- {
-  "id": "lucky-center",
-  "name": "Lucky Center",
-  "key": [
-   "lucky"
-  ],
-  "cands": [
-   "https://luckycenter.ae",
-   "https://www.luckycentre.ae"
-  ],
-  "known": false
- },
- {
-  "id": "home-style-furniture-homeware",
-  "name": "Home Style Furniture & Homeware",
-  "key": [
-   "home",
-   "style"
-  ],
-  "cands": [
-   "https://homestyle.ae",
-   "https://www.homestyleuae.com"
-  ],
-  "known": false
- },
- {
-  "id": "home-box",
-  "name": "Home Box",
-  "key": [
-   "home",
-   "box"
-  ],
-  "cands": [
-   "https://www.homeboxstores.com/ae/en",
-   "https://www.homeboxstores.com"
-  ],
-  "known": false
- },
- {
-  "id": "al-hoot",
-  "name": "Al Hoot",
-  "key": [
-   "hoot"
-  ],
-  "cands": [
-   "https://www.alhoot.ae",
-   "https://alhootgroup.com"
+   "https://www.optivision.ae",
+   "https://optivisionuae.com"
   ],
   "known": false
  }
