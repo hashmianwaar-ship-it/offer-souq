@@ -1,0 +1,3839 @@
+[
+ {
+  "name": "RAK Coop",
+  "cat": "groc",
+  "segment": "Co-op supermarket",
+  "url": "https://www.rakcoop.ae",
+  "site": {
+   "id": "0",
+   "name": "RAK Coop",
+   "url": "https://www.rakcoop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "RAK Coop",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.7922165,
+    "lng": 55.9699586,
+    "address": "",
+    "mall": "",
+    "osm": "node/3456903832"
+   }
+  ]
+ },
+ {
+  "name": "Umm Al Quwain Coop",
+  "cat": "groc",
+  "segment": "Co-op supermarket",
+  "url": "https://www.uaqcoop.ae",
+  "site": {
+   "id": "1",
+   "name": "Umm Al Quwain Coop",
+   "url": "https://www.uaqcoop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Fujairah Coop",
+  "cat": "groc",
+  "segment": "Co-op supermarket",
+  "url": "https://www.fujairahcoop.ae",
+  "site": {
+   "id": "2",
+   "name": "Fujairah Coop",
+   "url": "https://www.fujairahcoop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Al Ain Coop",
+  "cat": "groc",
+  "segment": "Co-op supermarket",
+  "url": "https://www.alaincoop.ae",
+  "site": {
+   "id": "3",
+   "name": "Al Ain Coop",
+   "url": "https://www.alaincoop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Al Ain Co-op Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.2037091,
+    "lng": 55.5845058,
+    "address": "",
+    "mall": "",
+    "osm": "node/4917073413"
+   },
+   {
+    "name": "Al Ain Co-operative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.2204437,
+    "lng": 55.7701787,
+    "address": "",
+    "mall": "",
+    "osm": "way/102804945"
+   },
+   {
+    "name": "Al Ain Cooperative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.0399147,
+    "lng": 55.8445713,
+    "address": "",
+    "mall": "",
+    "osm": "way/483468762"
+   },
+   {
+    "name": "Al Ain Co-op Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.2072546,
+    "lng": 55.7198442,
+    "address": "",
+    "mall": "",
+    "osm": "way/500255189"
+   }
+  ]
+ },
+ {
+  "name": "Hamriyah Coop",
+  "cat": "groc",
+  "segment": "Co-op supermarket",
+  "url": "https://www.hamriyahcoop.ae",
+  "site": {
+   "id": "4",
+   "name": "Hamriyah Coop",
+   "url": "https://www.hamriyahcoop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Talabat Mart",
+  "cat": "groc",
+  "segment": "Online grocery (quick delivery)",
+  "url": "https://www.talabat.com/uae/talabat-mart",
+  "site": {
+   "id": "5",
+   "name": "Talabat Mart",
+   "url": "https://www.talabat.com/uae/talabat-mart",
+   "status": 200,
+   "final": "https://www.talabat.com/uae/talabat-mart",
+   "title": "talabat mart delivery service in UAE | Talabat",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Careem Quik",
+  "cat": "groc",
+  "segment": "Online grocery (quick delivery)",
+  "url": "https://www.careem.com/en-AE/quik/",
+  "site": {
+   "id": "6",
+   "name": "Careem Quik",
+   "url": "https://www.careem.com/en-AE/quik/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "elGrocer",
+  "cat": "groc",
+  "segment": "Online grocery",
+  "url": "https://www.elgrocer.com",
+  "site": {
+   "id": "7",
+   "name": "elGrocer",
+   "url": "https://www.elgrocer.com",
+   "status": null,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Instashop",
+  "cat": "groc",
+  "segment": "Online grocery",
+  "url": "https://instashop.com",
+  "site": {
+   "id": "8",
+   "name": "Instashop",
+   "url": "https://instashop.com",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Organic Foods & Café",
+  "cat": "fresh",
+  "segment": "Organic supermarket",
+  "url": "https://www.organicfoodsandcafe.com",
+  "site": {
+   "id": "9",
+   "name": "Organic Foods & Café",
+   "url": "https://www.organicfoodsandcafe.com",
+   "status": 200,
+   "final": "https://organicfoodsandcafe.com/",
+   "title": "UAE's Destination for Organic Delights | Organic Foods & Café",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Organic Foods & Café",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4642595,
+    "lng": 54.3282,
+    "address": "Corniche Street",
+    "mall": "",
+    "osm": "node/11333126212"
+   },
+   {
+    "name": "Organic Foods and Café",
+    "emirate": "Dubai",
+    "lat": 25.1709722,
+    "lng": 55.2424457,
+    "address": "Sheikh Zayed Road",
+    "mall": "",
+    "osm": "way/1107693054"
+   }
+  ]
+ },
+ {
+  "name": "Barakat",
+  "cat": "fresh",
+  "segment": "Fruit, vegetables & juices",
+  "url": "https://www.barakatfresh.ae",
+  "site": {
+   "id": "10",
+   "name": "Barakat",
+   "url": "https://www.barakatfresh.ae",
+   "status": 200,
+   "final": "https://barakatfresh.ae/",
+   "title": "Barakat Fresh: Order Groceries Online Delivery in Dubai, Sharjah, Abu Dhabi, Ajman & Al Ain | Fruits | Vegetables | Juic",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Barakat",
+    "emirate": "Dubai",
+    "lat": 25.2709342,
+    "lng": 55.2982546,
+    "address": "Al Khor Street",
+    "mall": "",
+    "osm": "node/4932499789"
+   }
+  ]
+ },
+ {
+  "name": "Meat One",
+  "cat": "fresh",
+  "segment": "Butcher",
+  "url": "https://www.meatone.ae",
+  "site": {
+   "id": "11",
+   "name": "Meat One",
+   "url": "https://www.meatone.ae",
+   "status": 200,
+   "final": "https://meatone.ae/",
+   "title": "Best Meat Shop in Dubai - Fresh Beef, Mutton & Chicken",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Meat One",
+    "emirate": "Dubai",
+    "lat": 25.2875712,
+    "lng": 55.3687572,
+    "address": "",
+    "mall": "",
+    "osm": "node/4937742705"
+   },
+   {
+    "name": "Meat one",
+    "emirate": "Dubai",
+    "lat": 25.1204184,
+    "lng": 55.3726589,
+    "address": "97 Street, دبي",
+    "mall": "",
+    "osm": "node/10181061433"
+   }
+  ]
+ },
+ {
+  "name": "The Butcher Shop & Grill",
+  "cat": "fresh",
+  "segment": "Butcher",
+  "url": "https://www.thebutchershop.ae",
+  "site": {
+   "id": "12",
+   "name": "The Butcher Shop & Grill",
+   "url": "https://www.thebutchershop.ae",
+   "status": null,
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Bateel",
+  "cat": "groc",
+  "segment": "Dates & gourmet",
+  "url": "https://www.bateel.com",
+  "site": {
+   "id": "13",
+   "name": "Bateel",
+   "url": "https://www.bateel.com",
+   "status": 200,
+   "final": "https://bateel.com/en_us/",
+   "title": "Bateel | Luxury Dates & Gourmet Gifts | Express Delivery across US",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Bateel",
+    "emirate": "Dubai",
+    "lat": 25.215314,
+    "lng": 55.2510374,
+    "address": "",
+    "mall": "",
+    "osm": "node/10159070756"
+   }
+  ]
+ },
+ {
+  "name": "Al Rifai",
+  "cat": "groc",
+  "segment": "Nuts & roastery",
+  "url": "https://www.alrifai.com",
+  "site": {
+   "id": "14",
+   "name": "Al Rifai",
+   "url": "https://www.alrifai.com",
+   "status": 200,
+   "final": "https://www.alrifai.com",
+   "title": "Home - Rifai Lebanon",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Al Rifai",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4714103,
+    "lng": 54.3793483,
+    "address": "Mahdar Wafd Street",
+    "mall": "",
+    "osm": "node/4722629788"
+   },
+   {
+    "name": "Al Rifai - The Meadows Town Centre",
+    "emirate": "Dubai",
+    "lat": 25.0540589,
+    "lng": 55.1713151,
+    "address": "",
+    "mall": "",
+    "osm": "node/13428139511"
+   }
+  ]
+ },
+ {
+  "name": "Siafa Dates",
+  "cat": "groc",
+  "segment": "Dates",
+  "url": "https://www.siafa.ae",
+  "site": {
+   "id": "15",
+   "name": "Siafa Dates",
+   "url": "https://www.siafa.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Patchi",
+  "cat": "groc",
+  "segment": "Chocolates",
+  "url": "https://www.patchi.com",
+  "site": {
+   "id": "16",
+   "name": "Patchi",
+   "url": "https://www.patchi.com",
+   "status": 200,
+   "final": "https://patchi.com/us/en",
+   "title": "Best Chocolate Shop in USA",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "lat": 25.2648263,
+    "lng": 55.3270668,
+    "address": "",
+    "mall": "",
+    "osm": "node/4411437189"
+   },
+   {
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "lat": 25.1960047,
+    "lng": 55.2782359,
+    "address": "",
+    "mall": "",
+    "osm": "node/4521753897"
+   },
+   {
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "lat": 25.2165541,
+    "lng": 55.2524298,
+    "address": "",
+    "mall": "",
+    "osm": "node/11515801566"
+   },
+   {
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "lat": 25.040261,
+    "lng": 55.1972326,
+    "address": "",
+    "mall": "",
+    "osm": "node/13791188501"
+   },
+   {
+    "name": "Patchi",
+    "emirate": "Sharjah",
+    "lat": 25.325776,
+    "lng": 55.3798969,
+    "address": "Corniche Street",
+    "mall": "",
+    "osm": "node/4932620246"
+   }
+  ]
+ },
+ {
+  "name": "Marks & Spencer",
+  "cat": "fash",
+  "segment": "Fashion & food hall",
+  "url": "https://www.marksandspencer.ae",
+  "site": {
+   "id": "17",
+   "name": "Marks & Spencer",
+   "url": "https://www.marksandspencer.ae",
+   "status": 200,
+   "final": "https://www.marksandspencer.ae/en/fashion",
+   "title": "Marks & Spencer UAE | M&S Friday – 25% Off* Fashion",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Marks & Spencer",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4849318,
+    "lng": 54.3582367,
+    "address": "",
+    "mall": "",
+    "osm": "node/840037820"
+   },
+   {
+    "name": "Marks & Spencers",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4751502,
+    "lng": 54.3211505,
+    "address": "",
+    "mall": "",
+    "osm": "node/2146148410"
+   },
+   {
+    "name": "Marks & Spencer",
+    "emirate": "Abu Dhabi",
+    "lat": 24.489784,
+    "lng": 54.6087885,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077706177"
+   },
+   {
+    "name": "Marks & Spencer",
+    "emirate": "Dubai",
+    "lat": 25.2687394,
+    "lng": 55.3166167,
+    "address": "",
+    "mall": "",
+    "osm": "node/6292991963"
+   },
+   {
+    "name": "Marks & Spencers",
+    "emirate": "Dubai",
+    "lat": 25.0289585,
+    "lng": 55.1074782,
+    "address": "",
+    "mall": "",
+    "osm": "node/7468794400"
+   }
+  ]
+ },
+ {
+  "name": "Sephora",
+  "cat": "beau",
+  "segment": "Beauty & cosmetics",
+  "url": "https://www.sephora.ae",
+  "site": {
+   "id": "18",
+   "name": "Sephora",
+   "url": "https://www.sephora.ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.sephora.ae",
+   "title": "Sephora — We've moved",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Sephora",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4894488,
+    "lng": 54.6086557,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077706626"
+   },
+   {
+    "name": "Sephora",
+    "emirate": "Dubai",
+    "lat": 25.076178,
+    "lng": 55.131562,
+    "address": "",
+    "mall": "",
+    "osm": "node/2826597002"
+   },
+   {
+    "name": "Sephora",
+    "emirate": "Dubai",
+    "lat": 25.2098469,
+    "lng": 55.2604861,
+    "address": "",
+    "mall": "",
+    "osm": "node/3687386429"
+   },
+   {
+    "name": "Sephora",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.5728372,
+    "lng": 55.5581556,
+    "address": "",
+    "mall": "",
+    "osm": "node/4933224505"
+   }
+  ]
+ },
+ {
+  "name": "Faces",
+  "cat": "beau",
+  "segment": "Beauty & fragrance",
+  "url": "https://www.faces.com/ae-en",
+  "site": {
+   "id": "19",
+   "name": "Faces",
+   "url": "https://www.faces.com/ae-en",
+   "status": 200,
+   "final": "https://www.faces.ae/en",
+   "title": "Shop for Perfume, Makeup, Skin Care & Cosmetics | FACES UAE",
+   "via": "direct",
+   "verdict": "ok",
+   "moved": true
+  },
+  "branches": []
+ },
+ {
+  "name": "Bath & Body Works",
+  "cat": "beau",
+  "segment": "Body care & fragrance",
+  "url": "https://www.bathandbodyworks.ae",
+  "site": {
+   "id": "20",
+   "name": "Bath & Body Works",
+   "url": "https://www.bathandbodyworks.ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.bathandbodyworks.ae",
+   "title": "Bath & Body Works UAE | Shop Bath And Body Products Online",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Bath & Body Works",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4881673,
+    "lng": 54.6096645,
+    "address": "",
+    "mall": "",
+    "osm": "node/5072791011"
+   },
+   {
+    "name": "Bath & Body Works",
+    "emirate": "Dubai",
+    "lat": 25.1685605,
+    "lng": 55.2281542,
+    "address": "",
+    "mall": "",
+    "osm": "node/10311355546"
+   },
+   {
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "lat": 25.2978792,
+    "lng": 55.3734064,
+    "address": "",
+    "mall": "",
+    "osm": "node/12314077636"
+   },
+   {
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "lat": 25.344982,
+    "lng": 55.3989155,
+    "address": "",
+    "mall": "",
+    "osm": "node/12330950270"
+   },
+   {
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "lat": 25.2979867,
+    "lng": 55.3732953,
+    "address": "",
+    "mall": "",
+    "osm": "node/12498810694"
+   }
+  ]
+ },
+ {
+  "name": "The Body Shop",
+  "cat": "beau",
+  "segment": "Body care",
+  "url": "https://www.thebodyshop.ae",
+  "site": {
+   "id": "21",
+   "name": "The Body Shop",
+   "url": "https://www.thebodyshop.ae",
+   "status": 200,
+   "final": "https://thebodyshop.ae/",
+   "title": "The Body Shop - Skincare, Haircare & Bodycare Products Online in UAE – The Body Shop UAE",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "The Body Shop",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4891507,
+    "lng": 54.6101658,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077678637"
+   },
+   {
+    "name": "The Body Shop",
+    "emirate": "Dubai",
+    "lat": 25.0291053,
+    "lng": 55.2704598,
+    "address": "",
+    "mall": "",
+    "osm": "node/4270706790"
+   },
+   {
+    "name": "The Body Shop",
+    "emirate": "Dubai",
+    "lat": 25.2690838,
+    "lng": 55.316901,
+    "address": "",
+    "mall": "",
+    "osm": "node/6292991984"
+   },
+   {
+    "name": "The Body Shop",
+    "emirate": "Sharjah",
+    "lat": 25.3449366,
+    "lng": 55.3988566,
+    "address": "",
+    "mall": "",
+    "osm": "node/12330950263"
+   },
+   {
+    "name": "The Body Shop",
+    "emirate": "Ajman",
+    "lat": 25.39979,
+    "lng": 55.4786813,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228660"
+   }
+  ]
+ },
+ {
+  "name": "KIKO Milano",
+  "cat": "beau",
+  "segment": "Cosmetics",
+  "url": "https://www.kikocosmetics.com/en-ae/",
+  "site": {
+   "id": "22",
+   "name": "KIKO Milano",
+   "url": "https://www.kikocosmetics.com/en-ae/",
+   "status": 200,
+   "final": "https://www.kikocosmetics.com/en-ae/",
+   "title": "Affordable Makeup & Skincare to Reveal Your True Beauty | KIKO",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Kiko",
+    "emirate": "Dubai",
+    "lat": 25.118517,
+    "lng": 55.1997126,
+    "address": "",
+    "mall": "",
+    "osm": "node/5851403786"
+   },
+   {
+    "name": "KIKO Milano",
+    "emirate": "Sharjah",
+    "lat": 25.2972453,
+    "lng": 55.3720148,
+    "address": "",
+    "mall": "",
+    "osm": "node/13063643662"
+   },
+   {
+    "name": "KIKO Milano",
+    "emirate": "Ajman",
+    "lat": 25.3996689,
+    "lng": 55.4785017,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228663"
+   }
+  ]
+ },
+ {
+  "name": "Lush",
+  "cat": "beau",
+  "segment": "Handmade cosmetics",
+  "url": "https://www.lush.ae",
+  "site": {
+   "id": "23",
+   "name": "Lush",
+   "url": "https://www.lush.ae",
+   "status": null,
+   "error": "<urlopen error timed out>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Lush Handmade Cosmetics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4891969,
+    "lng": 54.6102698,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077694969"
+   },
+   {
+    "name": "Lush nails",
+    "emirate": "Dubai",
+    "lat": 25.0592124,
+    "lng": 55.2121201,
+    "address": "",
+    "mall": "",
+    "osm": "node/11558579627"
+   },
+   {
+    "name": "Lush Loom Carpets & Curtains",
+    "emirate": "Dubai",
+    "lat": 25.1236904,
+    "lng": 55.2147011,
+    "address": "Warehouse 64, 23rd Street, Dubai",
+    "mall": "",
+    "osm": "node/13513819880"
+   }
+  ]
+ },
+ {
+  "name": "Ajmal Perfumes",
+  "cat": "beau",
+  "segment": "Perfumes & oud",
+  "url": "https://www.ajmalperfume.com",
+  "site": {
+   "id": "24",
+   "name": "Ajmal Perfumes",
+   "url": "https://www.ajmalperfume.com",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Ajmal",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4838184,
+    "lng": 54.3597625,
+    "address": "",
+    "mall": "",
+    "osm": "node/4332020889"
+   },
+   {
+    "name": "Ajmal Decor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4824238,
+    "lng": 54.3739082,
+    "address": "",
+    "mall": "",
+    "osm": "node/4751350471"
+   },
+   {
+    "name": "Ajmal",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4775,
+    "lng": 54.3534888,
+    "address": "",
+    "mall": "",
+    "osm": "node/4758943932"
+   },
+   {
+    "name": "Ajmal Perfume Co.",
+    "emirate": "Dubai",
+    "lat": 25.2691041,
+    "lng": 55.2993271,
+    "address": "Souk Deira Street",
+    "mall": "",
+    "osm": "node/4932663989"
+   },
+   {
+    "name": "Al Nawaem Al Ajmal Ladies Salon",
+    "emirate": "Dubai",
+    "lat": 25.2807934,
+    "lng": 55.3451611,
+    "address": "3b Street",
+    "mall": "",
+    "osm": "node/4939134374"
+   },
+   {
+    "name": "Al Ajmal Gents Salon LLC",
+    "emirate": "Dubai",
+    "lat": 25.1726024,
+    "lng": 55.4035535,
+    "address": "",
+    "mall": "",
+    "osm": "node/14335689385"
+   },
+   {
+    "name": "Ajmal's Perfume Manufacturing & Oudh Processing",
+    "emirate": "Dubai",
+    "lat": 25.1280547,
+    "lng": 55.2245105,
+    "address": "",
+    "mall": "",
+    "osm": "way/490699617"
+   },
+   {
+    "name": "Ajmal Khan Used Furniture",
+    "emirate": "Sharjah",
+    "lat": 25.3373333,
+    "lng": 55.3916231,
+    "address": "Al Estiqlal Street",
+    "mall": "",
+    "osm": "node/4927016610"
+   },
+   {
+    "name": "Al Bait Ajmal",
+    "emirate": "Sharjah",
+    "lat": 25.34151,
+    "lng": 55.395156,
+    "address": "Al Estiqlal Street",
+    "mall": "",
+    "osm": "node/4927056568"
+   },
+   {
+    "name": "Ajmal",
+    "emirate": "Sharjah",
+    "lat": 25.359271,
+    "lng": 55.3870151,
+    "address": "",
+    "mall": "",
+    "osm": "node/4929422536"
+   },
+   {
+    "name": "Al Ajmal",
+    "emirate": "Sharjah",
+    "lat": 25.339623,
+    "lng": 55.3945585,
+    "address": "Talaha Bin Obaid Allah Street",
+    "mall": "",
+    "osm": "node/4932410730"
+   },
+   {
+    "name": "Ajmal",
+    "emirate": "Sharjah",
+    "lat": 25.3372416,
+    "lng": 55.427063,
+    "address": "Wasit Street",
+    "mall": "",
+    "osm": "node/4955708366"
+   },
+   {
+    "name": "Al Ajmal Hardware Trading",
+    "emirate": "Sharjah",
+    "lat": 25.3247567,
+    "lng": 55.396264,
+    "address": "61184, Inds Area No 1",
+    "mall": "",
+    "osm": "node/5291652421"
+   },
+   {
+    "name": "Ajmal Garage",
+    "emirate": "Ajman",
+    "lat": 25.4310124,
+    "lng": 55.5153826,
+    "address": "",
+    "mall": "",
+    "osm": "node/4966328648"
+   },
+   {
+    "name": "Ajmal",
+    "emirate": "Fujairah",
+    "lat": 25.1216577,
+    "lng": 56.3410733,
+    "address": "",
+    "mall": "",
+    "osm": "node/5255664741"
+   }
+  ]
+ },
+ {
+  "name": "Arabian Oud",
+  "cat": "beau",
+  "segment": "Perfumes & oud",
+  "url": "https://www.arabianoud.com",
+  "site": {
+   "id": "25",
+   "name": "Arabian Oud",
+   "url": "https://www.arabianoud.com",
+   "status": 200,
+   "final": "https://us.arabianoud.com/en",
+   "title": "Arabian Oud Luxury Perfumes Fragrances",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Arabian Oud",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4774166,
+    "lng": 54.35337,
+    "address": "",
+    "mall": "",
+    "osm": "node/4758943931"
+   },
+   {
+    "name": "Arabian Oud",
+    "emirate": "Dubai",
+    "lat": 25.2708329,
+    "lng": 55.3002836,
+    "address": "Naif Road",
+    "mall": "",
+    "osm": "node/4931572197"
+   }
+  ]
+ },
+ {
+  "name": "Rasasi",
+  "cat": "beau",
+  "segment": "Perfumes",
+  "url": "https://www.rasasi.com",
+  "site": {
+   "id": "26",
+   "name": "Rasasi",
+   "url": "https://www.rasasi.com",
+   "status": 200,
+   "final": "https://www.rasasi.com",
+   "title": "Rasasi",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "lat": 25.2690792,
+    "lng": 55.3057779,
+    "address": "18th Street",
+    "mall": "",
+    "osm": "node/4931303238"
+   },
+   {
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "lat": 25.2694525,
+    "lng": 55.3007061,
+    "address": "12 Street",
+    "mall": "",
+    "osm": "node/4932624555"
+   },
+   {
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "lat": 25.2690707,
+    "lng": 55.2993877,
+    "address": "Souk Deira Street",
+    "mall": "",
+    "osm": "node/4932663988"
+   },
+   {
+    "name": "Rasasi",
+    "emirate": "Sharjah",
+    "lat": 25.3648006,
+    "lng": 55.4019241,
+    "address": "",
+    "mall": "",
+    "osm": "node/4438541561"
+   },
+   {
+    "name": "Rasasi",
+    "emirate": "Sharjah",
+    "lat": 25.3590896,
+    "lng": 55.3872978,
+    "address": "",
+    "mall": "",
+    "osm": "node/4929422524"
+   },
+   {
+    "name": "Rasasi Perfumes",
+    "emirate": "Sharjah",
+    "lat": 25.297778,
+    "lng": 55.3735309,
+    "address": "",
+    "mall": "",
+    "osm": "node/13063643646"
+   },
+   {
+    "name": "Al Rasasi",
+    "emirate": "Ajman",
+    "lat": 25.4052548,
+    "lng": 55.438432,
+    "address": "Street 52",
+    "mall": "",
+    "osm": "node/4942394739"
+   }
+  ]
+ },
+ {
+  "name": "Swiss Arabian",
+  "cat": "beau",
+  "segment": "Perfumes",
+  "url": "https://www.swissarabian.com",
+  "site": {
+   "id": "27",
+   "name": "Swiss Arabian",
+   "url": "https://www.swissarabian.com",
+   "status": 200,
+   "final": "https://swissarabian.com/",
+   "title": "Luxury Online Perfume Store for Arabian Scents – Swiss Arabian Global",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4789694,
+    "lng": 54.3561798,
+    "address": "",
+    "mall": "",
+    "osm": "node/4735250113"
+   },
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Abu Dhabi",
+    "lat": 24.221662,
+    "lng": 55.769783,
+    "address": "",
+    "mall": "",
+    "osm": "node/4755059721"
+   },
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Dubai",
+    "lat": 25.2718468,
+    "lng": 55.2999952,
+    "address": "Al Soor Street",
+    "mall": "",
+    "osm": "node/4931575825"
+   },
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Dubai",
+    "lat": 25.2690443,
+    "lng": 55.299592,
+    "address": "Souk Deira Street",
+    "mall": "",
+    "osm": "node/4932607792"
+   },
+   {
+    "name": "Swiss Arabian Perfumes Group",
+    "emirate": "Sharjah",
+    "lat": 25.3072304,
+    "lng": 55.3673275,
+    "address": "Al Taawun Street",
+    "mall": "",
+    "osm": "node/4329054389"
+   },
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Sharjah",
+    "lat": 25.3593241,
+    "lng": 55.386927,
+    "address": "",
+    "mall": "",
+    "osm": "node/4929422538"
+   },
+   {
+    "name": "Swiss Arabian",
+    "emirate": "Sharjah",
+    "lat": 25.2972483,
+    "lng": 55.3714011,
+    "address": "",
+    "mall": "",
+    "osm": "node/12498810738"
+   }
+  ]
+ },
+ {
+  "name": "Mumzworld",
+  "cat": "baby",
+  "segment": "Baby & mother (online)",
+  "url": "https://www.mumzworld.com",
+  "site": {
+   "id": "28",
+   "name": "Mumzworld",
+   "url": "https://www.mumzworld.com",
+   "status": 200,
+   "final": "https://www.mumzworld.com/en",
+   "title": "Mother, Child & Baby Shop in the UAE - Mumzworld",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Pottery Barn Kids",
+  "cat": "baby",
+  "segment": "Kids furniture & nursery",
+  "url": "https://www.potterybarnkids.ae",
+  "site": {
+   "id": "29",
+   "name": "Pottery Barn Kids",
+   "url": "https://www.potterybarnkids.ae",
+   "status": 503,
+   "error": "HTTP Error 503: OK",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "LEGO Store",
+  "cat": "kids",
+  "segment": "Toys",
+  "url": "https://www.lego.com/en-ae/stores",
+  "site": {
+   "id": "30",
+   "name": "LEGO Store",
+   "url": "https://www.lego.com/en-ae/stores",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.lego.com/en-ae/stores",
+   "title": "Official LEGO® AE | Official LEGO® AE",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Lego",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4891715,
+    "lng": 54.6082378,
+    "address": "",
+    "mall": "",
+    "osm": "node/5042307038"
+   },
+   {
+    "name": "Lego",
+    "emirate": "Dubai",
+    "lat": 25.1965501,
+    "lng": 55.2783505,
+    "address": "",
+    "mall": "",
+    "osm": "node/12307626951"
+   }
+  ]
+ },
+ {
+  "name": "Build-A-Bear Workshop",
+  "cat": "kids",
+  "segment": "Toys",
+  "url": "https://www.buildabear.ae",
+  "site": {
+   "id": "31",
+   "name": "Build-A-Bear Workshop",
+   "url": "https://www.buildabear.ae",
+   "status": 200,
+   "final": "https://www.buildabear.ae",
+   "title": "Build A Bear – Build A Bear",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "GNC",
+  "cat": "health",
+  "segment": "Vitamins & supplements",
+  "url": "https://www.gnc.ae",
+  "site": {
+   "id": "32",
+   "name": "GNC",
+   "url": "https://www.gnc.ae",
+   "status": 200,
+   "final": "https://gnc.ae/",
+   "title": "Aftermarket.com | GNC.ae is for sale",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4996529,
+    "lng": 54.3735597,
+    "address": "Al Fakhr Street",
+    "mall": "",
+    "osm": "node/4308888212"
+   },
+   {
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4940238,
+    "lng": 54.3700225,
+    "address": "Hamdan Bin Mohammed Street",
+    "mall": "",
+    "osm": "node/4309026289"
+   },
+   {
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4948475,
+    "lng": 54.3709435,
+    "address": "Hamdan Bin Mohammed Street",
+    "mall": "",
+    "osm": "node/4749341867"
+   },
+   {
+    "name": "GNC",
+    "emirate": "Dubai",
+    "lat": 25.1729926,
+    "lng": 55.2190445,
+    "address": "Jumeira Street",
+    "mall": "",
+    "osm": "node/4897660022"
+   },
+   {
+    "name": "GNC",
+    "emirate": "Dubai",
+    "lat": 25.2164707,
+    "lng": 55.277682,
+    "address": "Sheikh Zayed Road, دبي",
+    "mall": "",
+    "osm": "node/4899843469"
+   },
+   {
+    "name": "GNC",
+    "emirate": "Ajman",
+    "lat": 25.3984848,
+    "lng": 55.4776455,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900185198"
+   }
+  ]
+ },
+ {
+  "name": "Holland & Barrett",
+  "cat": "health",
+  "segment": "Health food & vitamins",
+  "url": "https://www.hollandandbarrett.ae",
+  "site": {
+   "id": "33",
+   "name": "Holland & Barrett",
+   "url": "https://www.hollandandbarrett.ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.hollandandbarrett.ae",
+   "title": "Holland & Barrett UAE - Leading Health & Wellbeing Store",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Sporter",
+  "cat": "health",
+  "segment": "Sports nutrition (online)",
+  "url": "https://www.sporter.com/en-ae/",
+  "site": {
+   "id": "34",
+   "name": "Sporter",
+   "url": "https://www.sporter.com/en-ae/",
+   "status": 200,
+   "final": "https://www.sporter.com/en-ae/",
+   "title": "Sporter UAE | Best Vitamins, Supplements & Healthy Snacks",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Planet Pharmacy",
+  "cat": "health",
+  "segment": "Pharmacy",
+  "url": "https://www.planetpharmacies.ae",
+  "site": {
+   "id": "35",
+   "name": "Planet Pharmacy",
+   "url": "https://www.planetpharmacies.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Planet Pharmacy",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4501181,
+    "lng": 54.6007511,
+    "address": "Khalifa City Abu Dhabi Al Bandar Area, Al Bandar",
+    "mall": "Khalifa City Abu Dhabi Al Bandar Area",
+    "osm": "node/3946545885"
+   }
+  ]
+ },
+ {
+  "name": "Bloom Pharmacy",
+  "cat": "health",
+  "segment": "Pharmacy",
+  "url": "https://www.bloompharmacy.ae",
+  "site": {
+   "id": "36",
+   "name": "Bloom Pharmacy",
+   "url": "https://www.bloompharmacy.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Zahrat Al Shefa Pharmacy",
+  "cat": "health",
+  "segment": "Pharmacy",
+  "url": "https://www.zahratalshefa.com",
+  "site": {
+   "id": "37",
+   "name": "Zahrat Al Shefa Pharmacy",
+   "url": "https://www.zahratalshefa.com",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Axiom Telecom",
+  "cat": "mobile",
+  "segment": "Mobiles & accessories",
+  "url": "https://www.axiomtelecom.com",
+  "site": {
+   "id": "38",
+   "name": "Axiom Telecom",
+   "url": "https://www.axiomtelecom.com",
+   "status": 200,
+   "final": "https://www.axiomxgroup.com/",
+   "title": "Axiom X | Your Operational Growth Engine",
+   "via": "direct",
+   "verdict": "ok",
+   "moved": true
+  },
+  "branches": [
+   {
+    "name": "Axiom Care",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4912034,
+    "lng": 54.3940071,
+    "address": "Paragon Mall, Reem Island",
+    "mall": "",
+    "osm": "node/3671750914"
+   },
+   {
+    "name": "Axiom Telecom",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4872672,
+    "lng": 54.3569067,
+    "address": "",
+    "mall": "",
+    "osm": "node/3979155669"
+   },
+   {
+    "name": "Axiom Telecom",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4354959,
+    "lng": 54.4559695,
+    "address": "",
+    "mall": "",
+    "osm": "node/3999013057"
+   },
+   {
+    "name": "axiom telecom",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4704217,
+    "lng": 54.3731399,
+    "address": "",
+    "mall": "",
+    "osm": "node/4286602190"
+   },
+   {
+    "name": "Axiom Telecom",
+    "emirate": "Sharjah",
+    "lat": 25.3883096,
+    "lng": 55.4214676,
+    "address": "",
+    "mall": "",
+    "osm": "node/4537609803"
+   }
+  ]
+ },
+ {
+  "name": "Apple Store",
+  "cat": "mobile",
+  "segment": "Phones, computers",
+  "url": "https://www.apple.com/ae/retail/",
+  "site": {
+   "id": "39",
+   "name": "Apple Store",
+   "url": "https://www.apple.com/ae/retail/",
+   "status": 200,
+   "final": "https://www.apple.com/ae/retail/",
+   "title": "Apple Store - Find a Store - Apple (AE)",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4882474,
+    "lng": 54.6085335,
+    "address": "",
+    "mall": "",
+    "osm": "node/3841085834"
+   },
+   {
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "lat": 24.5013132,
+    "lng": 54.3883852,
+    "address": "أبو ظبي",
+    "mall": "",
+    "osm": "node/10068830551"
+   },
+   {
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "lat": 24.5013098,
+    "lng": 54.3883868,
+    "address": "",
+    "mall": "",
+    "osm": "way/1100786341"
+   },
+   {
+    "name": "Apple Store",
+    "emirate": "Dubai",
+    "lat": 25.1189001,
+    "lng": 55.201001,
+    "address": "",
+    "mall": "",
+    "osm": "node/4496162791"
+   },
+   {
+    "name": "Apple Store",
+    "emirate": "Dubai",
+    "lat": 25.1958465,
+    "lng": 55.2776554,
+    "address": "",
+    "mall": "",
+    "osm": "node/6001222991"
+   },
+   {
+    "name": "Apple Star Computer LLC",
+    "emirate": "Dubai",
+    "lat": 25.2604399,
+    "lng": 55.2907294,
+    "address": "",
+    "mall": "",
+    "osm": "node/8327606950"
+   }
+  ]
+ },
+ {
+  "name": "Samsung Experience Store",
+  "cat": "mobile",
+  "segment": "Phones & electronics",
+  "url": "https://www.samsung.com/ae/",
+  "site": {
+   "id": "40",
+   "name": "Samsung Experience Store",
+   "url": "https://www.samsung.com/ae/",
+   "status": 200,
+   "final": "https://www.samsung.com/ae/",
+   "title": "Samsung Gulf | Mobiles | Home Appliances | TVs | Electronics",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Samsung",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4706793,
+    "lng": 54.3508643,
+    "address": "",
+    "mall": "",
+    "osm": "node/4109715693"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4937398,
+    "lng": 54.3814814,
+    "address": "شارع طَوِي العُوَيرة",
+    "mall": "",
+    "osm": "node/5546847321"
+   },
+   {
+    "name": "Samsung Service Centre",
+    "emirate": "Dubai",
+    "lat": 25.2631991,
+    "lng": 55.3319141,
+    "address": "",
+    "mall": "",
+    "osm": "node/1119021422"
+   },
+   {
+    "name": "Samsung Showroom",
+    "emirate": "Dubai",
+    "lat": 25.2478439,
+    "lng": 55.3134077,
+    "address": "",
+    "mall": "",
+    "osm": "node/4690976889"
+   },
+   {
+    "name": "Samsung Peripheil and Parts",
+    "emirate": "Dubai",
+    "lat": 25.2597322,
+    "lng": 55.2883416,
+    "address": "Khalid Bin Waleed Road",
+    "mall": "",
+    "osm": "node/4898199885"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "lat": 25.2737452,
+    "lng": 55.3435664,
+    "address": "Salah Al Din Street",
+    "mall": "",
+    "osm": "node/4911476920"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "lat": 25.2275435,
+    "lng": 55.2745219,
+    "address": "Satwa Road",
+    "mall": "",
+    "osm": "node/4917320568"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "lat": 25.2267749,
+    "lng": 55.2739553,
+    "address": "Satwa Road",
+    "mall": "",
+    "osm": "node/4917362497"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "lat": 25.1189001,
+    "lng": 55.201164,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560867"
+   },
+   {
+    "name": "EROS Service Center",
+    "emirate": "Dubai",
+    "lat": 25.1269537,
+    "lng": 55.2184784,
+    "address": "",
+    "mall": "",
+    "osm": "node/14119613125"
+   },
+   {
+    "name": "Juma Al Majid Group",
+    "emirate": "Dubai",
+    "lat": 25.2735802,
+    "lng": 55.3434934,
+    "address": "Salahuddin Road",
+    "mall": "",
+    "osm": "way/414263571"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "lat": 25.366022,
+    "lng": 55.4027239,
+    "address": "",
+    "mall": "",
+    "osm": "node/4438541563"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "lat": 25.3466663,
+    "lng": 55.3979872,
+    "address": "Al Estiqlal Street",
+    "mall": "",
+    "osm": "node/4924493102"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "lat": 25.2984178,
+    "lng": 55.3752173,
+    "address": "",
+    "mall": "",
+    "osm": "node/12294449610"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Ajman",
+    "lat": 25.4144544,
+    "lng": 55.4446795,
+    "address": "Sheikh Rashid bin Humaid Al Nuaimi Street",
+    "mall": "",
+    "osm": "node/4927616252"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Ajman",
+    "lat": 25.3987783,
+    "lng": 55.478151,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228617"
+   },
+   {
+    "name": "Samsung",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.5859208,
+    "lng": 55.5758491,
+    "address": "",
+    "mall": "",
+    "osm": "node/4937278903"
+   }
+  ]
+ },
+ {
+  "name": "Huawei Experience Store",
+  "cat": "mobile",
+  "segment": "Phones & electronics",
+  "url": "https://consumer.huawei.com/ae-en/",
+  "site": {
+   "id": "41",
+   "name": "Huawei Experience Store",
+   "url": "https://consumer.huawei.com/ae-en/",
+   "status": 200,
+   "final": "https://consumer.huawei.com/ae-en/",
+   "title": "HUAWEI UAE",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Huawei",
+    "emirate": "Dubai",
+    "lat": 25.2316465,
+    "lng": 55.2775125,
+    "address": "Al Satwa Road",
+    "mall": "",
+    "osm": "node/4917412999"
+   },
+   {
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "lat": 25.3463592,
+    "lng": 55.3984356,
+    "address": "Al Estiqlal Street",
+    "mall": "",
+    "osm": "node/4924774718"
+   },
+   {
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "lat": 25.3475792,
+    "lng": 55.3991941,
+    "address": "University City Road",
+    "mall": "",
+    "osm": "node/4944303869"
+   },
+   {
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "lat": 25.3584559,
+    "lng": 55.3886721,
+    "address": "Al Arouba Street",
+    "mall": "",
+    "osm": "node/4949522678"
+   }
+  ]
+ },
+ {
+  "name": "Xiaomi Store",
+  "cat": "mobile",
+  "segment": "Phones & electronics",
+  "url": "https://www.mi.com/ae/",
+  "site": {
+   "id": "42",
+   "name": "Xiaomi Store",
+   "url": "https://www.mi.com/ae/",
+   "status": 200,
+   "final": "https://www.mi.com/ae-en/",
+   "title": "Xiaomi® United Arab Emirates | Xiaomi Official Online",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Plug-Ins Electronix",
+  "cat": "elec",
+  "segment": "Electronics",
+  "url": "https://www.pluginselectronix.com",
+  "site": {
+   "id": "43",
+   "name": "Plug-Ins Electronix",
+   "url": "https://www.pluginselectronix.com",
+   "status": 200,
+   "final": "https://www.pluginselectronix.com",
+   "title": "Home - Plugins Electronix",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Microless",
+  "cat": "elec",
+  "segment": "Electronics (online)",
+  "url": "https://uae.microless.com",
+  "site": {
+   "id": "44",
+   "name": "Microless",
+   "url": "https://uae.microless.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://uae.microless.com",
+   "title": "Computer Parts, Laptops, Gaming PCs and More Online Shopping in UAE! Best Prices Guaranteed - Microless.com",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Better Life",
+  "cat": "appl",
+  "segment": "Home appliances",
+  "url": "https://www.betterlife.ae",
+  "site": {
+   "id": "45",
+   "name": "Better Life",
+   "url": "https://www.betterlife.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "THE One",
+  "cat": "home",
+  "segment": "Furniture & decor",
+  "url": "https://www.theone.com",
+  "site": {
+   "id": "46",
+   "name": "THE One",
+   "url": "https://www.theone.com",
+   "status": 200,
+   "final": "https://www.theone.com",
+   "title": "Furniture Store | Affordable Home Décor Online - THE One UAE |...",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "The ONE",
+    "emirate": "Abu Dhabi",
+    "lat": 24.465883,
+    "lng": 54.3392349,
+    "address": "أبو ظبي",
+    "mall": "",
+    "osm": "node/916428799"
+   }
+  ]
+ },
+ {
+  "name": "Pottery Barn",
+  "cat": "home",
+  "segment": "Furniture & decor",
+  "url": "https://www.potterybarn.ae",
+  "site": {
+   "id": "47",
+   "name": "Pottery Barn",
+   "url": "https://www.potterybarn.ae",
+   "status": 503,
+   "error": "HTTP Error 503: OK",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Pottery Barn",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4898361,
+    "lng": 54.6095417,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077707432"
+   }
+  ]
+ },
+ {
+  "name": "West Elm",
+  "cat": "home",
+  "segment": "Furniture & decor",
+  "url": "https://www.westelm.ae",
+  "site": {
+   "id": "48",
+   "name": "West Elm",
+   "url": "https://www.westelm.ae",
+   "status": 503,
+   "error": "HTTP Error 503: OK",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "West Elm",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4885824,
+    "lng": 54.6102682,
+    "address": "",
+    "mall": "",
+    "osm": "node/5072808316"
+   }
+  ]
+ },
+ {
+  "name": "Crate & Barrel",
+  "cat": "home",
+  "segment": "Furniture & kitchenware",
+  "url": "https://www.crateandbarrel.ae",
+  "site": {
+   "id": "49",
+   "name": "Crate & Barrel",
+   "url": "https://www.crateandbarrel.ae",
+   "status": null,
+   "error": "The read operation timed out",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Crate and Barrel",
+    "emirate": "Dubai",
+    "lat": 25.2140306,
+    "lng": 55.4072848,
+    "address": "",
+    "mall": "",
+    "osm": "node/5530284045"
+   }
+  ]
+ },
+ {
+  "name": "Zara Home",
+  "cat": "home",
+  "segment": "Home textiles & decor",
+  "url": "https://www.zarahome.com/ae/",
+  "site": {
+   "id": "50",
+   "name": "Zara Home",
+   "url": "https://www.zarahome.com/ae/",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.zarahome.com/ae/",
+   "title": "Zara Home UAE - DUBAI/SHARJAH/AJMAN/UAQ/FUJAIRAH | Official website",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Zara Home",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4877297,
+    "lng": 54.6087302,
+    "address": "",
+    "mall": "",
+    "osm": "node/5042741057"
+   },
+   {
+    "name": "Zara Home",
+    "emirate": "Dubai",
+    "lat": 25.2333652,
+    "lng": 55.2641212,
+    "address": "Jumeira Street",
+    "mall": "",
+    "osm": "node/4898199827"
+   },
+   {
+    "name": "Zara Home",
+    "emirate": "Dubai",
+    "lat": 25.2164492,
+    "lng": 55.2523536,
+    "address": "",
+    "mall": "",
+    "osm": "node/11515801565"
+   }
+  ]
+ },
+ {
+  "name": "Ashley HomeStore",
+  "cat": "home",
+  "segment": "Furniture",
+  "url": "https://www.ashleyhomestore.ae",
+  "site": {
+   "id": "51",
+   "name": "Ashley HomeStore",
+   "url": "https://www.ashleyhomestore.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Tavola",
+  "cat": "home",
+  "segment": "Kitchen & tableware",
+  "url": "https://www.tavola.ae",
+  "site": {
+   "id": "52",
+   "name": "Tavola",
+   "url": "https://www.tavola.ae",
+   "status": null,
+   "error": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Tavola",
+    "emirate": "Dubai",
+    "lat": 25.1687286,
+    "lng": 55.2279037,
+    "address": "",
+    "mall": "",
+    "osm": "node/10591386196"
+   },
+   {
+    "name": "Tavola - Meadows Town Centre",
+    "emirate": "Dubai",
+    "lat": 25.0541161,
+    "lng": 55.1709535,
+    "address": "",
+    "mall": "",
+    "osm": "node/13428293047"
+   }
+  ]
+ },
+ {
+  "name": "MUJI",
+  "cat": "home",
+  "segment": "Household & stationery",
+  "url": "https://www.muji.ae",
+  "site": {
+   "id": "53",
+   "name": "MUJI",
+   "url": "https://www.muji.ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.muji.ae",
+   "title": "Muji UAE | Women's & Men's Clothing, Health & Beauty",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Muji",
+    "emirate": "Abu Dhabi",
+    "lat": 24.488176,
+    "lng": 54.6097231,
+    "address": "",
+    "mall": "",
+    "osm": "node/5072786188"
+   }
+  ]
+ },
+ {
+  "name": "Jashanmal",
+  "cat": "home",
+  "segment": "Department store & books",
+  "url": "https://www.jashanmal.com",
+  "site": {
+   "id": "54",
+   "name": "Jashanmal",
+   "url": "https://www.jashanmal.com",
+   "status": 200,
+   "final": "https://www.jashanmal.com",
+   "title": "Jashanmal Online Sale | Shop Appliances, Luggage & Home",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Jashanmal",
+    "emirate": "Dubai",
+    "lat": 25.1124951,
+    "lng": 55.2052536,
+    "address": "Street 13",
+    "mall": "",
+    "osm": "node/4900095605"
+   },
+   {
+    "name": "Jashanmal National Company LLC",
+    "emirate": "Dubai",
+    "lat": 25.2696174,
+    "lng": 55.308643,
+    "address": "",
+    "mall": "",
+    "osm": "node/4946130824"
+   },
+   {
+    "name": "Jashanmal Clothing",
+    "emirate": "Dubai",
+    "lat": 25.2669929,
+    "lng": 55.3178264,
+    "address": "",
+    "mall": "",
+    "osm": "node/6292991937"
+   },
+   {
+    "name": "Jashanmal National Company",
+    "emirate": "Dubai",
+    "lat": 25.1225557,
+    "lng": 55.2183485,
+    "address": "Street 19",
+    "mall": "",
+    "osm": "way/488505057"
+   }
+  ]
+ },
+ {
+  "name": "Homes 4 Less",
+  "cat": "home",
+  "segment": "Furniture & decor (value)",
+  "url": "https://www.homes4less.ae",
+  "site": {
+   "id": "55",
+   "name": "Homes 4 Less",
+   "url": "https://www.homes4less.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Dragon Mart",
+  "cat": "home",
+  "segment": "Wholesale & household mall",
+  "url": "https://www.dragonmart.ae",
+  "site": {
+   "id": "56",
+   "name": "Dragon Mart",
+   "url": "https://www.dragonmart.ae",
+   "status": 200,
+   "final": "https://www.dragonmart.ae/en",
+   "title": "Dragon Mart | The Largest Chinese Market in Dubai",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Dragon mart 2",
+    "emirate": "Dubai",
+    "lat": 25.1730628,
+    "lng": 55.4244743,
+    "address": "",
+    "mall": "",
+    "osm": "node/4195769589"
+   },
+   {
+    "name": "Dragon Mart Sun Tour",
+    "emirate": "Dubai",
+    "lat": 25.1751197,
+    "lng": 55.4149479,
+    "address": "",
+    "mall": "",
+    "osm": "node/14079342974"
+   }
+  ]
+ },
+ {
+  "name": "H&M",
+  "cat": "fash",
+  "segment": "Fashion",
+  "url": "https://ae.hm.com",
+  "site": {
+   "id": "57",
+   "name": "H&M",
+   "url": "https://ae.hm.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://ae.hm.com",
+   "title": "Shop Women, Men & Kids Fashion Online | H&M UAE",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "H & M Clothing",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4894288,
+    "lng": 54.6093561,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077681108"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4962291,
+    "lng": 54.3828581,
+    "address": "",
+    "mall": "",
+    "osm": "node/4109454393"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4691237,
+    "lng": 54.3729383,
+    "address": "",
+    "mall": "",
+    "osm": "node/5763302858"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4884719,
+    "lng": 54.6101592,
+    "address": "",
+    "mall": "",
+    "osm": "node/5839567189"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.2524937,
+    "lng": 55.3322081,
+    "address": "",
+    "mall": "",
+    "osm": "node/3120381926"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.0409186,
+    "lng": 55.196218,
+    "address": "",
+    "mall": "",
+    "osm": "node/4314177434"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.1190137,
+    "lng": 55.1995112,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560861"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.1972673,
+    "lng": 55.27852,
+    "address": "",
+    "mall": "",
+    "osm": "node/5038155543"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.2473824,
+    "lng": 55.3640104,
+    "address": "",
+    "mall": "",
+    "osm": "node/5831003838"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.2169133,
+    "lng": 55.2527482,
+    "address": "",
+    "mall": "",
+    "osm": "node/8643885947"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Dubai",
+    "lat": 25.2538318,
+    "lng": 55.3028771,
+    "address": "",
+    "mall": "",
+    "osm": "node/12309105705"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Sharjah",
+    "lat": 25.3168903,
+    "lng": 55.4553745,
+    "address": "",
+    "mall": "",
+    "osm": "way/1121707310"
+   },
+   {
+    "name": "H&M",
+    "emirate": "Ajman",
+    "lat": 25.3993167,
+    "lng": 55.4780928,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900185182"
+   }
+  ]
+ },
+ {
+  "name": "Zara",
+  "cat": "fash",
+  "segment": "Fashion",
+  "url": "https://www.zara.com/ae/",
+  "site": {
+   "id": "58",
+   "name": "Zara",
+   "url": "https://www.zara.com/ae/",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.zara.com/ae/",
+   "title": "ZARA UAE - Dubai/Sharjah/Ajman/UAQ/Fujairah | New Collection Online",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Zara",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4876997,
+    "lng": 54.6085597,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077699337"
+   },
+   {
+    "name": "Zara",
+    "emirate": "Dubai",
+    "lat": 25.2526878,
+    "lng": 55.3322296,
+    "address": "",
+    "mall": "",
+    "osm": "node/3120381925"
+   },
+   {
+    "name": "Zara",
+    "emirate": "Dubai",
+    "lat": 25.1180855,
+    "lng": 55.2003324,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560864"
+   },
+   {
+    "name": "Zara",
+    "emirate": "Dubai",
+    "lat": 25.1971022,
+    "lng": 55.280183,
+    "address": "",
+    "mall": "",
+    "osm": "node/5038155536"
+   },
+   {
+    "name": "Zara",
+    "emirate": "Sharjah",
+    "lat": 25.3171321,
+    "lng": 55.4558599,
+    "address": "",
+    "mall": "",
+    "osm": "way/1121707309"
+   }
+  ]
+ },
+ {
+  "name": "Mango",
+  "cat": "fash",
+  "segment": "Fashion",
+  "url": "https://shop.mango.com/ae",
+  "site": {
+   "id": "59",
+   "name": "Mango",
+   "url": "https://shop.mango.com/ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://shop.mango.com/ae",
+   "title": "مانجو الإمارات العربية المتحدة | أزياء أون لاين",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Mango",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4884956,
+    "lng": 54.6082701,
+    "address": "",
+    "mall": "",
+    "osm": "node/3965797911"
+   },
+   {
+    "name": "MANGO",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4956761,
+    "lng": 54.382906,
+    "address": "",
+    "mall": "",
+    "osm": "node/5658334421"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Dubai",
+    "lat": 25.2522463,
+    "lng": 55.331087,
+    "address": "",
+    "mall": "",
+    "osm": "node/3120382733"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Dubai",
+    "lat": 25.275865,
+    "lng": 55.3337118,
+    "address": "30a Street",
+    "mall": "",
+    "osm": "node/4942582646"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Dubai",
+    "lat": 25.0766081,
+    "lng": 55.1402266,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967262271"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Dubai",
+    "lat": 25.1180997,
+    "lng": 55.1998145,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560859"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Dubai",
+    "lat": 25.216529,
+    "lng": 55.2526185,
+    "address": "",
+    "mall": "",
+    "osm": "node/8643885944"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "lat": 25.3254962,
+    "lng": 55.3918839,
+    "address": "Al Wahda Street",
+    "mall": "",
+    "osm": "node/4925008858"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "lat": 25.3246953,
+    "lng": 55.3914007,
+    "address": "Al Wahda Street",
+    "mall": "",
+    "osm": "node/4925068886"
+   },
+   {
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "lat": 25.3168988,
+    "lng": 55.4555998,
+    "address": "",
+    "mall": "",
+    "osm": "way/1121707312"
+   }
+  ]
+ },
+ {
+  "name": "LC Waikiki",
+  "cat": "fash",
+  "segment": "Fashion (value)",
+  "url": "https://www.lcwaikiki.ae",
+  "site": {
+   "id": "60",
+   "name": "LC Waikiki",
+   "url": "https://www.lcwaikiki.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "LC Waikiki",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3321209,
+    "lng": 54.5237503,
+    "address": "",
+    "mall": "",
+    "osm": "node/12858431908"
+   },
+   {
+    "name": "LC Waikiki",
+    "emirate": "Sharjah",
+    "lat": 25.2979706,
+    "lng": 55.3700065,
+    "address": "",
+    "mall": "",
+    "osm": "node/12314077644"
+   },
+   {
+    "name": "LC Waikiki",
+    "emirate": "Ajman",
+    "lat": 25.3989226,
+    "lng": 55.4786761,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228627"
+   }
+  ]
+ },
+ {
+  "name": "DeFacto",
+  "cat": "fash",
+  "segment": "Fashion (value)",
+  "url": "https://www.defacto.ae",
+  "site": {
+   "id": "61",
+   "name": "DeFacto",
+   "url": "https://www.defacto.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Shoe Mart",
+  "cat": "fash",
+  "segment": "Footwear",
+  "url": "https://www.shoemartstores.com/ae/en/",
+  "site": {
+   "id": "62",
+   "name": "Shoe Mart",
+   "url": "https://www.shoemartstores.com/ae/en/",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.shoemartstores.com/ae/en/",
+   "title": "",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Shoe Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4805727,
+    "lng": 54.365158,
+    "address": "",
+    "mall": "",
+    "osm": "node/4332297689"
+   },
+   {
+    "name": "Shoe Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4335843,
+    "lng": 54.4131682,
+    "address": "",
+    "mall": "",
+    "osm": "node/4523501692"
+   },
+   {
+    "name": "Shoemart",
+    "emirate": "Dubai",
+    "lat": 25.2698232,
+    "lng": 55.3229044,
+    "address": "",
+    "mall": "",
+    "osm": "node/3053763363"
+   },
+   {
+    "name": "Centrepoint",
+    "emirate": "Sharjah",
+    "lat": 25.3486636,
+    "lng": 55.4097391,
+    "address": "",
+    "mall": "",
+    "osm": "node/13927933093"
+   },
+   {
+    "name": "Centrepoint",
+    "emirate": "Ajman",
+    "lat": 25.4009046,
+    "lng": 55.4795414,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900185181"
+   }
+  ]
+ },
+ {
+  "name": "6thStreet",
+  "cat": "fash",
+  "segment": "Fashion (online)",
+  "url": "https://en-ae.6thstreet.com",
+  "site": {
+   "id": "63",
+   "name": "6thStreet",
+   "url": "https://en-ae.6thstreet.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://en-ae.6thstreet.com",
+   "title": "Shop Online @ AIVI.com for Men, Women & Kids across GCC",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Ounass",
+  "cat": "fash",
+  "segment": "Luxury fashion (online)",
+  "url": "https://www.ounass.ae",
+  "site": {
+   "id": "64",
+   "name": "Ounass",
+   "url": "https://www.ounass.ae",
+   "status": 200,
+   "final": "https://www.ounass.ae",
+   "title": "OUNASS UAE | The Definitive Home of Luxury",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Styli",
+  "cat": "fash",
+  "segment": "Fashion (online)",
+  "url": "https://stylishop.com/ae/en",
+  "site": {
+   "id": "65",
+   "name": "Styli",
+   "url": "https://stylishop.com/ae/en",
+   "status": 200,
+   "final": "https://stylishop.com/ae/en",
+   "title": "Styli for Online Fashion & Lifestyle Shopping in UAE",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Adventure HQ",
+  "cat": "sports",
+  "segment": "Outdoor & camping",
+  "url": "https://www.adventurehq.ae",
+  "site": {
+   "id": "66",
+   "name": "Adventure HQ",
+   "url": "https://www.adventurehq.ae",
+   "status": 200,
+   "final": "https://adventurehq.ae/",
+   "title": "Adventure HQ - Outdoor Gear, Equipment, and Experiences",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Adventure HQ",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4882072,
+    "lng": 54.6085617,
+    "address": "Yas Leisure Drive, Yas Mall, أبو ظبي",
+    "mall": "Yas Mall",
+    "osm": "node/3858128957"
+   },
+   {
+    "name": "Adventure HQ (Dalma Mall)",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3336074,
+    "lng": 54.5238783,
+    "address": "Dalma Mall, Al Wazn Street, أبو ظبي",
+    "mall": "",
+    "osm": "node/8922323032"
+   },
+   {
+    "name": "Adventure HQ",
+    "emirate": "Dubai",
+    "lat": 25.1401637,
+    "lng": 55.2197853,
+    "address": "دبي",
+    "mall": "",
+    "osm": "node/1472949963"
+   },
+   {
+    "name": "Adventure HQ",
+    "emirate": "Dubai",
+    "lat": 25.0776903,
+    "lng": 55.1334994,
+    "address": "Al Mamsha Street",
+    "mall": "",
+    "osm": "node/2829156027"
+   }
+  ]
+ },
+ {
+  "name": "Nike",
+  "cat": "sports",
+  "segment": "Sportswear",
+  "url": "https://www.nike.com/ae/",
+  "site": {
+   "id": "67",
+   "name": "Nike",
+   "url": "https://www.nike.com/ae/",
+   "status": 200,
+   "final": "https://www.nike.ae/en/home/",
+   "title": "Nike UAE Official Online Store - Shop Shoes, Clothing, Bags & More",
+   "via": "direct",
+   "verdict": "ok",
+   "moved": true
+  },
+  "branches": [
+   {
+    "name": "Nike",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4869419,
+    "lng": 54.6084397,
+    "address": "",
+    "mall": "",
+    "osm": "node/3965903024"
+   },
+   {
+    "name": "Nike Golf",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4868854,
+    "lng": 54.6079919,
+    "address": "",
+    "mall": "",
+    "osm": "node/5059801325"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Dubai",
+    "lat": 25.2024924,
+    "lng": 55.2509962,
+    "address": "Al Wasl Road",
+    "mall": "",
+    "osm": "node/4906099588"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Dubai",
+    "lat": 25.1184763,
+    "lng": 55.2028924,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560870"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Dubai",
+    "lat": 25.2167926,
+    "lng": 55.2528745,
+    "address": "",
+    "mall": "",
+    "osm": "node/8643885941"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Dubai",
+    "lat": 25.1021142,
+    "lng": 55.2394668,
+    "address": "",
+    "mall": "",
+    "osm": "node/14214107875"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Sharjah",
+    "lat": 25.2972822,
+    "lng": 55.371623,
+    "address": "",
+    "mall": "",
+    "osm": "node/12498810745"
+   },
+   {
+    "name": "Nike",
+    "emirate": "Ajman",
+    "lat": 25.4002046,
+    "lng": 55.4787882,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228676"
+   }
+  ]
+ },
+ {
+  "name": "Adidas",
+  "cat": "sports",
+  "segment": "Sportswear",
+  "url": "https://www.adidas.ae",
+  "site": {
+   "id": "68",
+   "name": "Adidas",
+   "url": "https://www.adidas.ae",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.adidas.ae",
+   "title": "adidas Official Website | adidas United Arab Emirates",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Adidas",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4925686,
+    "lng": 54.3666631,
+    "address": "",
+    "mall": "",
+    "osm": "node/4029336617"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4869223,
+    "lng": 54.6083323,
+    "address": "",
+    "mall": "",
+    "osm": "node/5068404835"
+   },
+   {
+    "name": "Adidas Outlet",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4786261,
+    "lng": 54.3535953,
+    "address": "",
+    "mall": "",
+    "osm": "node/11869033296"
+   },
+   {
+    "name": "Adidas Factory Outlet",
+    "emirate": "Dubai",
+    "lat": 25.2529946,
+    "lng": 55.3433007,
+    "address": "",
+    "mall": "",
+    "osm": "node/4319275079"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.2113312,
+    "lng": 55.2569705,
+    "address": "",
+    "mall": "",
+    "osm": "node/4568927044"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.2026698,
+    "lng": 55.2511188,
+    "address": "شارع الوصل",
+    "mall": "",
+    "osm": "node/4906099587"
+   },
+   {
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "lat": 25.2857785,
+    "lng": 55.3900119,
+    "address": "Damascus Street",
+    "mall": "",
+    "osm": "node/4927353845"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.0766615,
+    "lng": 55.1402991,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967262270"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.1444669,
+    "lng": 55.2221189,
+    "address": "",
+    "mall": "",
+    "osm": "node/9931665841"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.075128,
+    "lng": 55.1309212,
+    "address": "",
+    "mall": "",
+    "osm": "node/11057698507"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.2164846,
+    "lng": 55.2527173,
+    "address": "",
+    "mall": "",
+    "osm": "node/11515801563"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.1103525,
+    "lng": 55.3757297,
+    "address": "",
+    "mall": "",
+    "osm": "node/12188463602"
+   },
+   {
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "lat": 25.264042,
+    "lng": 55.3218074,
+    "address": "",
+    "mall": "",
+    "osm": "node/12254610721"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.2577396,
+    "lng": 55.3450337,
+    "address": "",
+    "mall": "",
+    "osm": "node/13995452730"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "lat": 25.1015896,
+    "lng": 55.2402142,
+    "address": "",
+    "mall": "",
+    "osm": "node/14214107874"
+   },
+   {
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "lat": 25.0734681,
+    "lng": 55.4000992,
+    "address": "",
+    "mall": "",
+    "osm": "way/1116106665"
+   },
+   {
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "lat": 25.0736806,
+    "lng": 55.3994474,
+    "address": "",
+    "mall": "",
+    "osm": "way/1116112141"
+   },
+   {
+    "name": "Adidas Originals",
+    "emirate": "Sharjah",
+    "lat": 25.344788,
+    "lng": 55.398943,
+    "address": "",
+    "mall": "",
+    "osm": "node/12330950244"
+   },
+   {
+    "name": "Adidas",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.6836342,
+    "lng": 55.7823819,
+    "address": "",
+    "mall": "",
+    "osm": "node/12422221209"
+   }
+  ]
+ },
+ {
+  "name": "Skechers",
+  "cat": "sports",
+  "segment": "Footwear",
+  "url": "https://www.skechers.ae",
+  "site": {
+   "id": "69",
+   "name": "Skechers",
+   "url": "https://www.skechers.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Skechers",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4337917,
+    "lng": 54.4128789,
+    "address": "",
+    "mall": "",
+    "osm": "node/4523487593"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4960776,
+    "lng": 54.3837587,
+    "address": "",
+    "mall": "",
+    "osm": "node/4728911293"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Dubai",
+    "lat": 25.2678613,
+    "lng": 55.3056,
+    "address": "18th Street",
+    "mall": "",
+    "osm": "node/4926988727"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Dubai",
+    "lat": 25.1181612,
+    "lng": 55.2007561,
+    "address": "",
+    "mall": "",
+    "osm": "node/4967560865"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Sharjah",
+    "lat": 25.3446924,
+    "lng": 55.3988776,
+    "address": "",
+    "mall": "",
+    "osm": "node/12330950249"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Sharjah",
+    "lat": 25.2972692,
+    "lng": 55.3717577,
+    "address": "",
+    "mall": "",
+    "osm": "node/12498810743"
+   },
+   {
+    "name": "Skechers",
+    "emirate": "Ajman",
+    "lat": 25.3987255,
+    "lng": 55.4783023,
+    "address": "",
+    "mall": "",
+    "osm": "node/13900228619"
+   }
+  ]
+ },
+ {
+  "name": "Probike",
+  "cat": "sports",
+  "segment": "Bicycles",
+  "url": "https://www.probike.ae",
+  "site": {
+   "id": "70",
+   "name": "Probike",
+   "url": "https://www.probike.ae",
+   "status": null,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "Probike",
+    "emirate": "Dubai",
+    "lat": 25.1169546,
+    "lng": 55.2049508,
+    "address": "5 Street",
+    "mall": "",
+    "osm": "node/4898302382"
+   }
+  ]
+ },
+ {
+  "name": "Wolfi's Bike Shop",
+  "cat": "sports",
+  "segment": "Bicycles",
+  "url": "https://www.wolfis.com",
+  "site": {
+   "id": "71",
+   "name": "Wolfi's Bike Shop",
+   "url": "https://www.wolfis.com",
+   "status": 200,
+   "final": "https://www.wolfis.com",
+   "title": "Wolfis.com - Wolf Internet Services",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Wolfi's",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4173267,
+    "lng": 54.3456932,
+    "address": "",
+    "mall": "",
+    "osm": "way/1330886171"
+   },
+   {
+    "name": "Wolfi's",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4175524,
+    "lng": 54.3495049,
+    "address": "",
+    "mall": "",
+    "osm": "way/1330886181"
+   },
+   {
+    "name": "Wolfi's Bike Shop",
+    "emirate": "Dubai",
+    "lat": 25.1529923,
+    "lng": 55.2254109,
+    "address": "Dubai",
+    "mall": "",
+    "osm": "node/916305759"
+   }
+  ]
+ },
+ {
+  "name": "Sports Corner",
+  "cat": "sports",
+  "segment": "Sports equipment",
+  "url": "https://www.sportscorner.ae",
+  "site": {
+   "id": "72",
+   "name": "Sports Corner",
+   "url": "https://www.sportscorner.ae",
+   "status": 200,
+   "final": "https://www.sportscorner.ae/404.html",
+   "title": "404 Error",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Dubai Pet Food",
+  "cat": "pets",
+  "segment": "Pet food & supplies",
+  "url": "https://www.dubaipetfood.com",
+  "site": {
+   "id": "73",
+   "name": "Dubai Pet Food",
+   "url": "https://www.dubaipetfood.com",
+   "status": null,
+   "error": "<urlopen error [Errno -5] No address associated with hostname>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Petzone",
+  "cat": "pets",
+  "segment": "Pet supplies",
+  "url": "https://www.petzone.com",
+  "site": {
+   "id": "74",
+   "name": "Petzone",
+   "url": "https://www.petzone.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.petzone.com",
+   "title": "Best Pet Shop in Kuwait - Where Pets Are Family | Petzone",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Petzone",
+    "emirate": "Dubai",
+    "lat": 25.2220402,
+    "lng": 55.4336987,
+    "address": "",
+    "mall": "",
+    "osm": "node/4446867894"
+   },
+   {
+    "name": "Petzone",
+    "emirate": "Dubai",
+    "lat": 25.1134377,
+    "lng": 55.2053497,
+    "address": "16 Street",
+    "mall": "",
+    "osm": "node/4897839054"
+   }
+  ]
+ },
+ {
+  "name": "Pet Corner",
+  "cat": "pets",
+  "segment": "Pet supplies",
+  "url": "https://www.petcornerdubai.com",
+  "site": {
+   "id": "75",
+   "name": "Pet Corner",
+   "url": "https://www.petcornerdubai.com",
+   "status": 200,
+   "final": "https://petcornerdubai.com/",
+   "title": "Pet Shop In UAE | Best Deals | 15 Minute Delivery| 25,000 Pet Products | Cheapest Prices",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Pet Corner",
+    "emirate": "Dubai",
+    "lat": 25.1133995,
+    "lng": 55.1942121,
+    "address": "Al Barsha 1 Street",
+    "mall": "",
+    "osm": "node/4898449944"
+   }
+  ]
+ },
+ {
+  "name": "Pets Delight",
+  "cat": "pets",
+  "segment": "Pet supplies",
+  "url": "https://www.petsdelight.com",
+  "site": {
+   "id": "76",
+   "name": "Pets Delight",
+   "url": "https://www.petsdelight.com",
+   "status": 200,
+   "final": "https://www.petsdelight.com",
+   "title": "Pet Food & Supplies Delivered in 60 Minutes | Pet's Delight",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Magrudy's",
+  "cat": "stat",
+  "segment": "Books & stationery",
+  "url": "https://www.magrudy.com",
+  "site": {
+   "id": "77",
+   "name": "Magrudy's",
+   "url": "https://www.magrudy.com",
+   "status": 200,
+   "final": "https://www.magrudy.com",
+   "title": "Magrudy | ‮المجرودي‬ - Books, Toys, Stationery and Gifts.‬",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": []
+ },
+ {
+  "name": "Kinokuniya",
+  "cat": "stat",
+  "segment": "Books & stationery",
+  "url": "https://uae.kinokuniya.com",
+  "site": {
+   "id": "78",
+   "name": "Kinokuniya",
+   "url": "https://uae.kinokuniya.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://uae.kinokuniya.com",
+   "title": "Books Kinokuniya UAE- Books Kinokuniya UAE",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Kinokuniya",
+    "emirate": "Dubai",
+    "lat": 25.1984601,
+    "lng": 55.2782636,
+    "address": "",
+    "mall": "",
+    "osm": "node/4521743488"
+   },
+   {
+    "name": "Kinokuniya",
+    "emirate": "Dubai",
+    "lat": 25.1980624,
+    "lng": 55.2787747,
+    "address": "",
+    "mall": "",
+    "osm": "node/7575101485"
+   }
+  ]
+ },
+ {
+  "name": "WHSmith",
+  "cat": "stat",
+  "segment": "Books, magazines & stationery",
+  "url": "https://www.whsmith.ae",
+  "site": {
+   "id": "79",
+   "name": "WHSmith",
+   "url": "https://www.whsmith.ae",
+   "status": null,
+   "error": "<urlopen error timed out>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": [
+   {
+    "name": "W H Smith",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4890553,
+    "lng": 54.6104438,
+    "address": "",
+    "mall": "",
+    "osm": "node/4077694310"
+   },
+   {
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4514459,
+    "lng": 54.640076,
+    "address": "",
+    "mall": "",
+    "osm": "node/11634345385"
+   },
+   {
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4518713,
+    "lng": 54.6405852,
+    "address": "",
+    "mall": "",
+    "osm": "node/11634345403"
+   },
+   {
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4529728,
+    "lng": 54.642139,
+    "address": "",
+    "mall": "",
+    "osm": "node/12254809215"
+   },
+   {
+    "name": "WH Smith",
+    "emirate": "Abu Dhabi",
+    "lat": 24.333971,
+    "lng": 54.5298323,
+    "address": "",
+    "mall": "",
+    "osm": "node/14111303884"
+   }
+  ]
+ },
+ {
+  "name": "Office Depot",
+  "cat": "stat",
+  "segment": "Office supplies",
+  "url": "https://www.officedepot.ae",
+  "site": {
+   "id": "80",
+   "name": "Office Depot",
+   "url": "https://www.officedepot.ae",
+   "status": null,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Al Adil Trading",
+  "cat": "groc",
+  "segment": "Indian groceries & spices",
+  "url": "https://www.aladil.ae",
+  "site": {
+   "id": "81",
+   "name": "Al Adil Trading",
+   "url": "https://www.aladil.ae",
+   "status": 200,
+   "final": "https://www.aladil.ae",
+   "title": "AL ADIL GENERAL TRADING LLC | AL ADIL METAL COATING LLC – General Trading , Galvanizing Services , Metal Coating",
+   "via": "direct",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Al Adil Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3367311,
+    "lng": 54.5379451,
+    "address": "",
+    "mall": "",
+    "osm": "node/6267465307"
+   },
+   {
+    "name": "Al Adil Super Market",
+    "emirate": "Dubai",
+    "lat": 25.2629364,
+    "lng": 55.2997509,
+    "address": "Al Fahidi (19th) Street, دبي",
+    "mall": "",
+    "osm": "node/2488206194"
+   },
+   {
+    "name": "Al Adil Supermarket",
+    "emirate": "Dubai",
+    "lat": 25.0494427,
+    "lng": 55.1316824,
+    "address": "1 A Street",
+    "mall": "",
+    "osm": "node/4289913791"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Dubai",
+    "lat": 25.2606991,
+    "lng": 55.2928733,
+    "address": "",
+    "mall": "",
+    "osm": "node/4576627894"
+   },
+   {
+    "name": "Al adil supermarket",
+    "emirate": "Dubai",
+    "lat": 25.2606952,
+    "lng": 55.2928825,
+    "address": "",
+    "mall": "",
+    "osm": "node/4576632790"
+   },
+   {
+    "name": "Al Adil Trading",
+    "emirate": "Dubai",
+    "lat": 25.1165996,
+    "lng": 55.1942417,
+    "address": "Shiekh Zayed Street",
+    "mall": "",
+    "osm": "node/4900332678"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Dubai",
+    "lat": 25.2466804,
+    "lng": 55.3084414,
+    "address": "Za'abeel Street",
+    "mall": "",
+    "osm": "node/4902841788"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Dubai",
+    "lat": 25.2897462,
+    "lng": 55.3655594,
+    "address": "Baghdad Street",
+    "mall": "",
+    "osm": "node/4924988754"
+   },
+   {
+    "name": "Al Adil Trading Co.",
+    "emirate": "Dubai",
+    "lat": 25.2684603,
+    "lng": 55.2945799,
+    "address": "Al Ahmadiya Street",
+    "mall": "",
+    "osm": "node/4929596853"
+   },
+   {
+    "name": "Al Adil Baker",
+    "emirate": "Dubai",
+    "lat": 25.2762048,
+    "lng": 55.3376365,
+    "address": "21c Street",
+    "mall": "",
+    "osm": "node/4942635695"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Dubai",
+    "lat": 25.2484198,
+    "lng": 55.3009286,
+    "address": "",
+    "mall": "",
+    "osm": "node/8540611957"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Dubai",
+    "lat": 25.116811,
+    "lng": 55.2057016,
+    "address": "",
+    "mall": "",
+    "osm": "node/8594170139"
+   },
+   {
+    "name": "Al Adil Trading Co. LLC",
+    "emirate": "Dubai",
+    "lat": 25.0336492,
+    "lng": 55.141602,
+    "address": "",
+    "mall": "",
+    "osm": "node/9717919195"
+   },
+   {
+    "name": "Al Adil Supermarket",
+    "emirate": "Dubai",
+    "lat": 25.1098655,
+    "lng": 55.3780613,
+    "address": "",
+    "mall": "",
+    "osm": "node/10732600028"
+   },
+   {
+    "name": "Al Adil Al Thahabi Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3616957,
+    "lng": 55.3927012,
+    "address": "Arabian Gulf Street",
+    "mall": "",
+    "osm": "node/4937442576"
+   },
+   {
+    "name": "Al Adil International General Trading",
+    "emirate": "Sharjah",
+    "lat": 25.3537762,
+    "lng": 55.3872943,
+    "address": "Mohammed Al Khamis Street",
+    "mall": "",
+    "osm": "node/4938731343"
+   },
+   {
+    "name": "Al Adil Hairdressing Salon",
+    "emirate": "Sharjah",
+    "lat": 25.3451001,
+    "lng": 55.4036189,
+    "address": "Atteyah Bin Nuwayrah Street",
+    "mall": "",
+    "osm": "node/4944752632"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Sharjah",
+    "lat": 25.3045307,
+    "lng": 55.3835305,
+    "address": "",
+    "mall": "",
+    "osm": "node/13041415657"
+   },
+   {
+    "name": "Al Adil Trading",
+    "emirate": "Ajman",
+    "lat": 25.4124784,
+    "lng": 55.4436483,
+    "address": "",
+    "mall": "",
+    "osm": "node/2471549962"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Ajman",
+    "lat": 25.4121494,
+    "lng": 55.4437314,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "mall": "",
+    "osm": "node/4941209115"
+   }
+  ]
+ },
+ {
+  "name": "Lals Supermarket",
+  "cat": "groc",
+  "segment": "Supermarket",
+  "url": "https://www.lals.ae",
+  "site": {
+   "id": "82",
+   "name": "Lals Supermarket",
+   "url": "https://www.lals.ae",
+   "status": null,
+   "error": "<urlopen error [Errno -5] No address associated with hostname>",
+   "via": "direct",
+   "verdict": "broken"
+  },
+  "branches": []
+ },
+ {
+  "name": "Al Raya Supermarket",
+  "cat": "groc",
+  "segment": "Supermarket",
+  "url": "",
+  "site": {
+   "verdict": "no website"
+  },
+  "branches": []
+ },
+ {
+  "name": "SPAR",
+  "cat": "groc",
+  "segment": "Supermarket",
+  "url": "https://www.spar-uae.com",
+  "site": {
+   "id": "84",
+   "name": "SPAR",
+   "url": "https://www.spar-uae.com",
+   "status": 200,
+   "error": "",
+   "via": "apify",
+   "final": "https://www.spar-uae.com",
+   "title": "",
+   "verdict": "ok"
+  },
+  "branches": [
+   {
+    "name": "Spar",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4700619,
+    "lng": 54.3421246,
+    "address": "",
+    "mall": "",
+    "osm": "node/2668249949"
+   },
+   {
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4955946,
+    "lng": 54.3755927,
+    "address": "Sheikh Zayed The First Street",
+    "mall": "",
+    "osm": "node/2961038955"
+   },
+   {
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4343518,
+    "lng": 54.4333618,
+    "address": "",
+    "mall": "",
+    "osm": "node/4066165032"
+   },
+   {
+    "name": "Sparkle Laundry",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4902873,
+    "lng": 54.3718654,
+    "address": "",
+    "mall": "",
+    "osm": "node/4111918750"
+   },
+   {
+    "name": "SPAR express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.5169003,
+    "lng": 54.3807281,
+    "address": "",
+    "mall": "",
+    "osm": "node/4213989196"
+   },
+   {
+    "name": "Spare",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3869832,
+    "lng": 54.723013,
+    "address": "أبو ظبي",
+    "mall": "",
+    "osm": "node/4312218189"
+   },
+   {
+    "name": "Spark",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4829732,
+    "lng": 54.37465,
+    "address": "",
+    "mall": "",
+    "osm": "node/4751350467"
+   },
+   {
+    "name": "Spark Techino Crafts",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35472,
+    "lng": 54.4950644,
+    "address": "14th Street",
+    "mall": "",
+    "osm": "node/4758452776"
+   },
+   {
+    "name": "Spar Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4065481,
+    "lng": 54.5693335,
+    "address": "Abudhabi",
+    "mall": "",
+    "osm": "node/5673424808"
+   },
+   {
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4936544,
+    "lng": 54.3847655,
+    "address": "Ahmed Bin Hamed Al Hamed Street",
+    "mall": "",
+    "osm": "node/8186572668"
+   },
+   {
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.5032775,
+    "lng": 54.3700307,
+    "address": "",
+    "mall": "",
+    "osm": "node/9599685819"
+   },
+   {
+    "name": "Spar",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4712946,
+    "lng": 54.3483614,
+    "address": "",
+    "mall": "",
+    "osm": "way/480877745"
+   },
+   {
+    "name": "Sparkle Oasis Laundry",
+    "emirate": "Dubai",
+    "lat": 25.114088,
+    "lng": 55.2048675,
+    "address": "دبي",
+    "mall": "",
+    "osm": "node/3097268784"
+   },
+   {
+    "name": "Sparke Oasis Laundry",
+    "emirate": "Dubai",
+    "lat": 25.0895048,
+    "lng": 55.1945407,
+    "address": "30b Street",
+    "mall": "",
+    "osm": "node/4892957471"
+   },
+   {
+    "name": "Sparkle Laundry",
+    "emirate": "Dubai",
+    "lat": 25.1146231,
+    "lng": 55.1923157,
+    "address": "Al Barsha 1 Street",
+    "mall": "",
+    "osm": "node/4898449948"
+   },
+   {
+    "name": "Sparkle Shine",
+    "emirate": "Dubai",
+    "lat": 25.2462338,
+    "lng": 55.308321,
+    "address": "Za'abeel Street",
+    "mall": "",
+    "osm": "node/4902841785"
+   },
+   {
+    "name": "Spare Parts & Hardware Co.",
+    "emirate": "Dubai",
+    "lat": 25.2542446,
+    "lng": 55.3409629,
+    "address": "Airport Road",
+    "mall": "",
+    "osm": "node/4917725933"
+   },
+   {
+    "name": "Spartan General Trading",
+    "emirate": "Dubai",
+    "lat": 25.2708645,
+    "lng": 55.3084419,
+    "address": "Al Nakhal Street",
+    "mall": "",
+    "osm": "node/4939159819"
+   },
+   {
+    "name": "Sparkle Line Laundry (BC)",
+    "emirate": "Dubai",
+    "lat": 25.0721321,
+    "lng": 55.1422708,
+    "address": "",
+    "mall": "",
+    "osm": "node/5273347302"
+   },
+   {
+    "name": "Sparkle Wash Laundry",
+    "emirate": "Dubai",
+    "lat": 25.1168016,
+    "lng": 55.3695935,
+    "address": "21, Dubai",
+    "mall": "",
+    "osm": "node/14339390866"
+   },
+   {
+    "name": "Spare Parts",
+    "emirate": "Sharjah",
+    "lat": 25.3408047,
+    "lng": 55.4036666,
+    "address": "Al Wahda Street",
+    "mall": "",
+    "osm": "node/4924599258"
+   }
+  ]
+ },
+ {
+  "name": "Hyper Max",
+  "cat": "groc",
+  "segment": "Hypermarket",
+  "url": "",
+  "site": {
+   "verdict": "no website"
+  },
+  "branches": []
+ },
+ {
+  "name": "Sunny Supermarket",
+  "cat": "groc",
+  "segment": "Supermarket",
+  "url": "",
+  "site": {
+   "verdict": "no website"
+  },
+  "branches": []
+ }
+]
