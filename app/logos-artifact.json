@@ -370,5 +370,37 @@
  "firstcry-ae": {
   "file": "logos/firstcry-ae.png",
   "from": "https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png"
+ },
+ "al-hoot": {
+  "file": "logos/al-hoot.png",
+  "from": "shared by owner"
+ },
+ "coppins": {
+  "file": "logos/coppins.png",
+  "from": "shared by owner"
+ },
+ "wmart": {
+  "file": "logos/wmart.png",
+  "from": "shared by owner"
+ },
+ "al-douri-mart": {
+  "file": "logos/al-douri-mart.png",
+  "from": "shared by owner"
+ },
+ "al-manama-supermarket": {
+  "file": "logos/al-manama-supermarket.png",
+  "from": "shared by owner"
+ },
+ "toys-r-us": {
+  "file": "logos/toys-r-us.png",
+  "from": "shared by owner"
+ },
+ "express-al-madeena-hypermarket": {
+  "file": "logos/express-al-madeena-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "grand-emirates-market": {
+  "file": "logos/grand-emirates-market.png",
+  "from": "shared by owner"
  }
 }
