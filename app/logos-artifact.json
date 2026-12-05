@@ -402,5 +402,45 @@
  "grand-emirates-market": {
   "file": "logos/grand-emirates-market.png",
   "from": "shared by owner"
+ },
+ "seven-emirates-supermarket": {
+  "file": "logos/seven-emirates-supermarket.png",
+  "from": "shared by owner"
+ },
+ "gala-supermarket": {
+  "file": "logos/gala-supermarket.png",
+  "from": "shared by owner"
+ },
+ "royal-gulf-hypermarket": {
+  "file": "logos/royal-gulf-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "ecity": {
+  "file": "logos/ecity.png",
+  "from": "shared by owner"
+ },
+ "al-nahdi-pharmacy": {
+  "file": "logos/al-nahdi-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "docib-pharmacy": {
+  "file": "logos/docib-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "leptis-hypermarket": {
+  "file": "logos/leptis-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "last-chance": {
+  "file": "logos/last-chance.png",
+  "from": "shared by owner"
+ },
+ "al-nahda-gifts-center": {
+  "file": "logos/al-nahda-gifts-center.png",
+  "from": "shared by owner"
+ },
+ "everyday-center": {
+  "file": "logos/everyday-center.png",
+  "from": "shared by owner"
  }
 }

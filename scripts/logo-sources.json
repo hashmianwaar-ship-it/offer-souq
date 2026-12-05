@@ -91,7 +91,17 @@
     "al-manama-supermarket",
     "toys-r-us",
     "express-al-madeena-hypermarket",
-    "grand-emirates-market"
+    "grand-emirates-market",
+    "seven-emirates-supermarket",
+    "gala-supermarket",
+    "royal-gulf-hypermarket",
+    "ecity",
+    "al-nahdi-pharmacy",
+    "docib-pharmacy",
+    "leptis-hypermarket",
+    "last-chance",
+    "al-nahda-gifts-center",
+    "everyday-center"
   ],
   "banks": {
     "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
