@@ -22647,7 +22647,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 10,
+   "count": 11,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -22674,7 +22674,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 14,
+   "count": 16,
    "campaign": "",
    "featured": false,
    "createdAt": 1796256000000,
@@ -22861,7 +22861,7 @@
    "pages": [],
    "status": "published",
    "draft": [],
-   "count": 26,
+   "count": 25,
    "campaign": "",
    "featured": false,
    "createdAt": 1796260000000,
@@ -24493,7 +24493,7 @@
    "seen": "2026-12-05",
    "start": "2026-12-05",
    "end": "2026-12-08",
-   "count": 13,
+   "count": 12,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -30955,7 +30955,7 @@
    "deal": ""
   },
   "arstm83": {
-   "flyerId": "crf-produce",
+   "flyerId": "crf-bakery",
    "storeId": "carrefour",
    "title": "Beetroot",
    "brand": "Beetroot",
@@ -31577,15 +31577,15 @@
    "gone": true
   },
   "a1f096zy": {
-   "flyerId": "crf-fresh",
+   "flyerId": "crf-bakery",
    "storeId": "carrefour",
    "title": "Grapes Red Seedless",
    "brand": "Grapes",
    "cat": "fresh",
    "was": 10,
-   "now": 7.5,
+   "now": 9,
    "unit": "",
-   "promo": "25% OFF",
+   "promo": "10% OFF",
    "start": "2026-12-05",
    "end": "2026-12-08",
    "emirates": [
@@ -31609,7 +31609,7 @@
    "dropAt": "2026-12-05"
   },
   "a1miu822": {
-   "flyerId": "crf-produce",
+   "flyerId": "crf-bakery",
    "storeId": "carrefour",
    "title": "Persimmon",
    "brand": "Persimmon",
@@ -31797,7 +31797,7 @@
    "unit": "",
    "promo": "73% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -31813,7 +31813,8 @@
    "createdAt": 1796252713718,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a33al9f": {
    "flyerId": "crf-bakery",
@@ -31826,7 +31827,7 @@
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -31844,7 +31845,8 @@
    "per": "",
    "deal": "",
    "prev": 10,
-   "dropAt": "2026-12-04"
+   "dropAt": "2026-12-04",
+   "gone": true
   },
   "a1gtgoeg": {
    "flyerId": "crf-bakery",
@@ -31857,7 +31859,7 @@
    "unit": "",
    "promo": "23% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -31873,7 +31875,8 @@
    "createdAt": 1796252713718,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "abmoabc": {
    "flyerId": "crf-bakery",
@@ -31886,7 +31889,7 @@
    "unit": "",
    "promo": "53% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -31902,7 +31905,8 @@
    "createdAt": 1796252713718,
    "bb": "",
    "per": "",
-   "deal": ""
+   "deal": "",
+   "gone": true
   },
   "a110me1b": {
    "flyerId": "crf-bakery",
@@ -31915,7 +31919,7 @@
    "unit": "",
    "promo": "40% OFF",
    "start": "2026-12-03",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -31933,7 +31937,8 @@
    "per": "",
    "deal": "",
    "prev": 10,
-   "dropAt": "2026-12-04"
+   "dropAt": "2026-12-04",
+   "gone": true
   },
   "a1bgez7q": {
    "flyerId": "crf-bakery",
@@ -42459,7 +42464,7 @@
    "gone": true
   },
   "ao7wo92": {
-   "flyerId": "crf-fresh",
+   "flyerId": "crf-bakery",
    "storeId": "carrefour",
    "title": "Green Beans",
    "brand": "Green",
@@ -42471,8 +42476,8 @@
    "deal": "",
    "bb": "",
    "per": "",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -42487,7 +42492,7 @@
    "img": "",
    "auto": true,
    "createdAt": 1796289521335,
-   "gone": true
+   "gone": false
   },
   "a1g0qocy": {
    "flyerId": "crf-bakery",
@@ -54041,7 +54046,7 @@
    "createdAt": 1796356235381
   },
   "al4cdck": {
-   "flyerId": "crf-fresh",
+   "flyerId": "crf-bakery",
    "storeId": "carrefour",
    "title": "Long Okra (Bhindi)",
    "brand": "Long",
@@ -54296,7 +54301,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-04",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -54310,7 +54315,8 @@
    "url": "https://www.carrefouruae.com/mafuae/en/exotic-fruit/custard-apple/p/349797",
    "img": "",
    "auto": true,
-   "createdAt": 1796356235381
+   "createdAt": 1796356235381,
+   "gone": true
   },
   "a1qs1j4s": {
    "flyerId": "crf-fresh",
@@ -67269,7 +67275,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-05",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -67283,7 +67289,8 @@
    "url": "https://www.carrefouruae.com/mafuae/en/organic-vegetables/org-marrow-pp/p/919610",
    "img": "",
    "auto": true,
-   "createdAt": 1796444265174
+   "createdAt": 1796444265174,
+   "gone": true
   },
   "a938nue": {
    "flyerId": "crf-produce",
@@ -67889,7 +67896,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-05",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -67903,7 +67910,8 @@
    "url": "https://gcc.luluhypermarket.com/en-ae/listerine-fresh-burst-mouthwash-value-pack-2-x-250-ml/p/1394547/",
    "img": "https://bf1af2.akinoncloudcdn.com/products/2025/02/26/351926/36a53fc8-5dc2-4523-876e-1921028333bf_size1920x1799_cropCenter.jpg",
    "auto": true,
-   "createdAt": 1796444328041
+   "createdAt": 1796444328041,
+   "gone": true
   },
   "al3h99d": {
    "flyerId": "lulu-groc",
@@ -72694,7 +72702,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-05",
-   "end": "2026-12-08",
+   "end": "2026-12-04",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -72708,7 +72716,8 @@
    "url": "https://gcc.luluhypermarket.com/en-ae/al-balad-fresh-white-eggs-large-30-pcs/p/2473563/",
    "img": "https://bf1af2.akinoncloudcdn.com/products/2025/04/25/365079/11382c6b-9199-4278-bfec-da974a76f07c_size1920x1799_cropCenter.jpg",
    "auto": true,
-   "createdAt": 1796451683722
+   "createdAt": 1796451683722,
+   "gone": true
   },
   "atrzaou": {
    "flyerId": "lulu-eggs",
@@ -77246,6 +77255,130 @@
    "img": "https://yateem.com/_next/image?url=https%3A%2F%2Fd166k8idvyo6r9.cloudfront.net%2Fuploads%2Fproducts%2F1742886838298-Blue-colorblends.jpg&w=3840&q=75",
    "auto": true,
    "createdAt": 1796473864484
+  },
+  "akz2xh1": {
+   "flyerId": "crf-fresh",
+   "storeId": "carrefour",
+   "title": "Baby Pakchoi",
+   "refurb": false,
+   "brand": "Baby",
+   "cat": "baby",
+   "was": 6.99,
+   "now": 5.99,
+   "unit": "",
+   "promo": "14% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/asian-vegetable/pak-choi-baby-pp/p/1268891",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796477820751
+  },
+  "a9ej33m": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Australian Stroganoff Beef",
+   "refurb": false,
+   "brand": "Australian",
+   "cat": "fresh",
+   "was": 41.5,
+   "now": 32.5,
+   "unit": "",
+   "promo": "22% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/australian-beef/aus-beef-stroganoff-dc-/p/264677",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796477877947
+  },
+  "anp17sf": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Australian Beef Ribeye Steak",
+   "refurb": false,
+   "brand": "Australian",
+   "cat": "fresh",
+   "was": 59.5,
+   "now": 42.5,
+   "unit": "",
+   "promo": "29% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/australian-beef/aus-beef-ribeye-steak-dc-/p/264650",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796477877948
+  },
+  "aqxxyyz": {
+   "flyerId": "crf-bakery",
+   "storeId": "carrefour",
+   "title": "Fresh Shrimps 20/30",
+   "refurb": false,
+   "brand": "Fresh",
+   "cat": "fresh",
+   "was": 27.3,
+   "now": 20,
+   "unit": "",
+   "promo": "27% OFF",
+   "deal": "",
+   "bb": "",
+   "per": "",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "campaign": "",
+   "url": "https://www.carrefouruae.com/mafuae/en/fresh-shrimp/fresh-shrimps-20-30/p/73218",
+   "img": "",
+   "auto": true,
+   "createdAt": 1796477877948
   }
  },
  "coupons": {
@@ -78273,50 +78406,278 @@
  },
  "meta": {
   "updated": "2026-12-05",
-  "ranAt": "2026-12-05T12:31:04.489Z",
+  "ranAt": "2026-12-05T13:44:29.123Z",
   "runs": [
    {
-    "id": "yateem-sunglasses",
-    "title": "Sunglasses offers",
+    "id": "lulu-tv",
+    "title": "TV deals – sorted by discount",
+    "ok": true,
+    "found": 50,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "crf-fresh",
+    "title": "Fresh Savers – fruit & vegetables",
+    "ok": true,
+    "found": 26,
+    "added": 1,
+    "changed": 0,
+    "drops": 0,
+    "gone": 1
+   },
+   {
+    "id": "crf-produce",
+    "title": "Fruits & Vegetables – today's deals",
+    "ok": true,
+    "found": 11,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-home",
+    "title": "Home & living deals",
+    "ok": true,
+    "found": 12,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-groc",
+    "title": "Grocery, fresh & household savers",
+    "ok": true,
+    "found": 25,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 1
+   },
+   {
+    "id": "lulu-elec",
+    "title": "Electronics & appliances deals",
+    "ok": true,
+    "found": 20,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "crf-bakery",
+    "title": "Bakery, meat & fresh food deals",
+    "ok": true,
+    "found": 16,
+    "added": 3,
+    "changed": 1,
+    "drops": 0,
+    "gone": 6
+   },
+   {
+    "id": "lulu-value-pack",
+    "title": "Value packs – bulk savings",
+    "ok": true,
+    "found": 50,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "scs-promo",
+    "title": "In-store promotions",
+    "ok": true,
+    "found": 5,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "scs-fresh",
+    "title": "Fresh deals",
+    "ok": false,
+    "err": "The operation was aborted due to timeout"
+   },
+   {
+    "id": "scs-weekend",
+    "title": "Weekend offers",
+    "ok": false,
+    "err": "The operation was aborted due to timeout"
+   },
+   {
+    "id": "choithrams-deals",
+    "title": "This week's offers",
+    "ok": true,
+    "found": 20,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-milk",
+    "title": "Fresh milk deals",
+    "ok": true,
+    "found": 6,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-rice",
+    "title": "Rice deals",
+    "ok": true,
+    "found": 15,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "crf-sugar-baking",
+    "title": "Sugar & home baking deals",
     "ok": false,
     "err": "no products found (layout may have changed)"
    },
    {
-    "id": "yateem-sale",
-    "title": "Sale",
+    "id": "lulu-baking",
+    "title": "Sugar, flour & baking deals",
     "ok": true,
-    "found": 15,
-    "added": 15,
+    "found": 27,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
-    "id": "yateem-eyeglasses",
-    "title": "Eyeglasses offers",
+    "id": "lulu-eggs",
+    "title": "Egg deals",
     "ok": true,
-    "found": 2,
-    "added": 2,
+    "found": 12,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 1
+   },
+   {
+    "id": "lulu-px-veg",
+    "title": "Vegetables – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 45,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
-    "id": "yateem-lenses",
-    "title": "Contact lens offers",
+    "id": "lulu-px-fruit",
+    "title": "Fruits – everyday prices",
     "ok": true,
-    "found": 15,
-    "added": 15,
+    "found": 0,
+    "prices": 40,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-bakery",
+    "title": "Bakery – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 44,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-onion",
+    "title": "Onions – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 45,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-potato",
+    "title": "Potatoes – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 43,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-dal",
+    "title": "Lentils & dal – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 50,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-banana",
+    "title": "Bananas – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 49,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-dates",
+    "title": "Dates – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 48,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-sugar",
+    "title": "Sugar – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 39,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "lulu-px-laban",
+    "title": "Laban – everyday prices",
+    "ok": true,
+    "found": 0,
+    "prices": 46,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    }
   ],
   "imgCache": {
-   "https://www.carrefouruae.com/mafuae/en/beans-peas/sugar-snaps-pp/p/351791": {
-    "img": "https://cdn.mafrservices.com/pim-content/UAE/media/product/351791/1782203471/351791_main.jpg",
-    "at": "2026-12-05"
-   },
    "https://www.carrefouruae.com/mafuae/en/onion-shalots/onion-red-premium/p/1791340": {
     "miss": true,
     "at": "2026-12-05"
