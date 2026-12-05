@@ -22203,13 +22203,38 @@
    "cat": "eye",
    "emirates": [
     "Abu Dhabi",
+    "Ajman",
     "Dubai",
-    "Sharjah",
-    "Ajman"
+    "Sharjah"
    ],
    "online": "https://www.aljaberoptical.com",
    "perm": "not-asked",
-   "branches": [],
+   "branches": [
+    {
+     "id": "o0",
+     "name": "Al Jaber Optical",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43542,
+     "lng": 54.4556
+    },
+    {
+     "id": "o1",
+     "name": "Al Jaber Optical",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29806,
+     "lng": 55.37364
+    },
+    {
+     "id": "o2",
+     "name": "Al Jaber Optical",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29729,
+     "lng": 55.37156
+    }
+   ],
    "createdAt": 1796469789665,
    "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
   },
@@ -22218,12 +22243,257 @@
    "type": "optical",
    "cat": "eye",
    "emirates": [
+    "Abu Dhabi",
+    "Ajman",
     "Dubai",
-    "Abu Dhabi"
+    "Fujairah",
+    "Ras Al Khaimah",
+    "Sharjah"
    ],
    "online": "https://www.yateemoptician.com/ae-en",
    "perm": "not-asked",
-   "branches": [],
+   "branches": [
+    {
+     "id": "o0",
+     "name": "Yateem Optician",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49322,
+     "lng": 54.36878
+    },
+    {
+     "id": "o1",
+     "name": "Yateem Optician",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49191,
+     "lng": 54.36058
+    },
+    {
+     "id": "o2",
+     "name": "Yateem Optics",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48795,
+     "lng": 54.60697
+    },
+    {
+     "id": "o3",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43377,
+     "lng": 54.41277
+    },
+    {
+     "id": "o4",
+     "name": "Yateem Optician",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43914,
+     "lng": 54.57492
+    },
+    {
+     "id": "o5",
+     "name": "Yateem Optician",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22196,
+     "lng": 55.76762
+    },
+    {
+     "id": "o6",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.07518,
+     "lng": 52.67186
+    },
+    {
+     "id": "o7",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47013,
+     "lng": 54.37241
+    },
+    {
+     "id": "o8",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22208,
+     "lng": 55.78183
+    },
+    {
+     "id": "o9",
+     "name": "Yateem Optician",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.40863,
+     "lng": 54.49127
+    },
+    {
+     "id": "o10",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.50197,
+     "lng": 54.39087
+    },
+    {
+     "id": "o11",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47581,
+     "lng": 54.32217
+    },
+    {
+     "id": "o12",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49586,
+     "lng": 54.38268
+    },
+    {
+     "id": "o13",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.31303,
+     "lng": 54.62075
+    },
+    {
+     "id": "o14",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.33279,
+     "lng": 54.52428
+    },
+    {
+     "id": "o15",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.46998,
+     "lng": 54.3521
+    },
+    {
+     "id": "o16",
+     "name": "Yateem Optics",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4899,
+     "lng": 54.60916
+    },
+    {
+     "id": "o17",
+     "name": "Yateem Optics",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.33442,
+     "lng": 54.52434
+    },
+    {
+     "id": "o18",
+     "name": "Yateem Optics",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.3983,
+     "lng": 54.56014
+    },
+    {
+     "id": "o19",
+     "name": "Yateem",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.41059,
+     "lng": 54.5657
+    },
+    {
+     "id": "o20",
+     "name": "Yateem",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31709,
+     "lng": 55.45479
+    },
+    {
+     "id": "o21",
+     "name": "Yateem",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.32535,
+     "lng": 55.39369
+    },
+    {
+     "id": "o22",
+     "name": "Yateem",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29764,
+     "lng": 55.37142
+    },
+    {
+     "id": "o23",
+     "name": "Yateem",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.32374,
+     "lng": 55.38191
+    },
+    {
+     "id": "o24",
+     "name": "Yateem Optician",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29773,
+     "lng": 55.37519
+    },
+    {
+     "id": "o25",
+     "name": "Yateem Optician",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.40652,
+     "lng": 55.44388
+    },
+    {
+     "id": "o26",
+     "name": "Yateem",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.78398,
+     "lng": 55.96537
+    },
+    {
+     "id": "o27",
+     "name": "Yateem",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.77236,
+     "lng": 55.95959
+    },
+    {
+     "id": "o28",
+     "name": "Yateem",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12143,
+     "lng": 56.33105
+    },
+    {
+     "id": "o29",
+     "name": "Yateem",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12319,
+     "lng": 56.31637
+    }
+   ],
    "createdAt": 1796469789665,
    "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
   },
@@ -22232,13 +22502,30 @@
    "type": "optical",
    "cat": "eye",
    "emirates": [
-    "Dubai",
     "Abu Dhabi",
+    "Dubai",
     "Sharjah"
    ],
    "online": "https://www.asteropticals.com",
    "perm": "not-asked",
-   "branches": [],
+   "branches": [
+    {
+     "id": "o0",
+     "name": "Grand Optics",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48953,
+     "lng": 54.60912
+    },
+    {
+     "id": "o1",
+     "name": "Grand Optics",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.38848,
+     "lng": 55.42133
+    }
+   ],
    "createdAt": 1796469789665,
    "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
   },
