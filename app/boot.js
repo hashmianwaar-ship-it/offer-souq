@@ -96,6 +96,7 @@ route();
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
+  Promise.all([1, 2].map((n) => fetch('kinds-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.KIND_PACK = k; render(true); } });
   fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }

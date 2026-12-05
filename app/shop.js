@@ -67,12 +67,12 @@ function photoOf(o, st) {
   const u = canShow(st) && safeUrl(o.img); if (u) return { src: u, kind: 'store' };
   const f = o.ofi && safeUrl(o.ofi.img); if (f) return { src: f, kind: 'off' };
   const k = window.photoKey ? window.photoKey(o) : '', c = k && (window.KIND_PHOTOS || {})[k];
-  return c ? { src: 'img/kinds/' + k + '.jpg', kind: 'gen', key: k, c } : null;
+  return c ? { src: kindSrc(k), kind: 'gen', key: k, c } : null;
 }
 // If the provider's own photo fails to load, fall back to the freely licensed photo of that kind of item or place.
 const photo = (o, st) => {
   const p = photoOf(o, st); if (!p) return '';
-  const k = p.kind !== 'gen' && window.photoKey ? window.photoKey(o) : '', fb = k && (window.KIND_PHOTOS || {})[k] ? 'img/kinds/' + k + '.jpg' : '';
+  const k = p.kind !== 'gen' && window.photoKey ? window.photoKey(o) : '', fb = k && (window.KIND_PHOTOS || {})[k] ? kindSrc(k) : '';
   const err = fb ? `if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb='';this.className='pimg gen'}else this.remove()` : 'this.remove()';
   return `<img class="pimg ${p.kind}" alt="" src="${esc(p.src)}"${fb ? ` data-fb="${esc(fb)}"` : ''} loading="lazy" referrerpolicy="no-referrer" onerror="${err}">`;
 };
@@ -164,7 +164,7 @@ function vTerms() {
   return `<div class="pagehead"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.sub)}</p></div><section class="panel terms">${T.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}<p class="note">${esc(T.contact)}: ${mail}</p><p class="note">${esc(T.updated.replace('{d}', window.TERMS_UPDATED || ''))}</p></section>`;
 }
 function vCredits() {
-  const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="img/kinds/${esc(k)}.jpg" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
+  const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="${esc(kindSrc(k))}" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
   return `<div class="pagehead"><h1>${esc(t('credits'))}</h1><p class="sub">${esc(t('credits_sub'))}</p></div><section class="panel"><ul class="list">${rows}</ul></section>`;
 }
 const flyerLink = (st, f) => safeUrl(st?.flyerUrl) || safeUrl(f?.sourceUrl);

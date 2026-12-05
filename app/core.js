@@ -299,6 +299,8 @@ const isConsole = () => S.route.name.startsWith('c-');
 
 // ---------- flyer viewer (shared by shoppers and the team) ----------
 // a page is either an uploaded blob id or a path to an image file shipped with the site (demo flyers)
+// Category photos: in the app they come bundled in kinds-pack-*.json (data URIs, keeps the app under its file limit); on the site, as files.
+const kindSrc = (k) => (window.KIND_PACK && window.KIND_PACK[k]) || 'img/kinds/' + k + '.jpg';
 const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : String(p);
 const VW = { el: null, sc: null, pages: [], ret: null, flyer: null };
 const vwIdx = () => Math.round(VW.sc.scrollLeft / Math.max(1, VW.sc.clientWidth)) * (document.documentElement.dir === 'rtl' ? -1 : 1);

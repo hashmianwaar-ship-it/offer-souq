@@ -1212,6 +1212,8 @@ const isConsole = () => S.route.name.startsWith('c-');
 
 // ---------- flyer viewer (shared by shoppers and the team) ----------
 // a page is either an uploaded blob id or a path to an image file shipped with the site (demo flyers)
+// Category photos: in the app they come bundled in kinds-pack-*.json (data URIs, keeps the app under its file limit); on the site, as files.
+const kindSrc = (k) => (window.KIND_PACK && window.KIND_PACK[k]) || 'img/kinds/' + k + '.jpg';
 const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : String(p);
 const VW = { el: null, sc: null, pages: [], ret: null, flyer: null };
 const vwIdx = () => Math.round(VW.sc.scrollLeft / Math.max(1, VW.sc.clientWidth)) * (document.documentElement.dir === 'rtl' ? -1 : 1);
@@ -1673,12 +1675,12 @@ function photoOf(o, st) {
   const u = canShow(st) && safeUrl(o.img); if (u) return { src: u, kind: 'store' };
   const f = o.ofi && safeUrl(o.ofi.img); if (f) return { src: f, kind: 'off' };
   const k = window.photoKey ? window.photoKey(o) : '', c = k && (window.KIND_PHOTOS || {})[k];
-  return c ? { src: 'img/kinds/' + k + '.jpg', kind: 'gen', key: k, c } : null;
+  return c ? { src: kindSrc(k), kind: 'gen', key: k, c } : null;
 }
 // If the provider's own photo fails to load, fall back to the freely licensed photo of that kind of item or place.
 const photo = (o, st) => {
   const p = photoOf(o, st); if (!p) return '';
-  const k = p.kind !== 'gen' && window.photoKey ? window.photoKey(o) : '', fb = k && (window.KIND_PHOTOS || {})[k] ? 'img/kinds/' + k + '.jpg' : '';
+  const k = p.kind !== 'gen' && window.photoKey ? window.photoKey(o) : '', fb = k && (window.KIND_PHOTOS || {})[k] ? kindSrc(k) : '';
   const err = fb ? `if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb='';this.className='pimg gen'}else this.remove()` : 'this.remove()';
   return `<img class="pimg ${p.kind}" alt="" src="${esc(p.src)}"${fb ? ` data-fb="${esc(fb)}"` : ''} loading="lazy" referrerpolicy="no-referrer" onerror="${err}">`;
 };
@@ -1770,7 +1772,7 @@ function vTerms() {
   return `<div class="pagehead"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.sub)}</p></div><section class="panel terms">${T.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}<p class="note">${esc(T.contact)}: ${mail}</p><p class="note">${esc(T.updated.replace('{d}', window.TERMS_UPDATED || ''))}</p></section>`;
 }
 function vCredits() {
-  const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="img/kinds/${esc(k)}.jpg" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
+  const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="${esc(kindSrc(k))}" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
   return `<div class="pagehead"><h1>${esc(t('credits'))}</h1><p class="sub">${esc(t('credits_sub'))}</p></div><section class="panel"><ul class="list">${rows}</ul></section>`;
 }
 const flyerLink = (st, f) => safeUrl(st?.flyerUrl) || safeUrl(f?.sourceUrl);
@@ -3592,6 +3594,7 @@ route();
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
+  Promise.all([1, 2].map((n) => fetch('kinds-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.KIND_PACK = k; render(true); } });
   fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }
