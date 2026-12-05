@@ -35,6 +35,12 @@ async function allowed(url) {
 
 const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`) + (it.promo ? ` · ${it.promo}` : '');
 const results = [];
+// Everyday shelf prices (prices.json): grocery products at their normal price, so the comparison and best basket can
+// price staples that are not on offer this week. Never shown as deals. Sources with "prices": true only feed this file.
+const PFILE = new URL('../prices.json', import.meta.url);
+const PR = (() => { try { return JSON.parse(fs.readFileSync(PFILE, 'utf8')); } catch { return { items: {} }; } })();
+PR.items = PR.items || {};
+const GROC = new Set(['groc', 'fresh', 'bev', 'house']);
 const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean); // manual runs: only these source ids (prefixes)
 const STARTED = Date.now(), BUDGET = 38 * 60e3; // stop starting new pages after 38 minutes so the run always saves
 async function doSource(id, src) {
@@ -46,6 +52,11 @@ async function doSource(id, src) {
     const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
     const all = P.fn(await fetchPage(src.url, P.fmt, src.wait), src.url);
     if (!all.length) throw new Error('no products found (layout may have changed)');
+    if (src.prices || GROC.has(src.cat)) {
+      const reg = all.filter((x) => x.now > 0 && !(x.was && x.was > x.now) && !(x.pct > 0) && !x.bb).slice(0, 150);
+      if (reg.length || src.prices) PR.items[id] = { storeId: src.storeId, seen: T, list: reg.map((x) => ({ t: x.title, now: x.now, unit: unitOf(x.title), url: x.url || '' })) };
+    }
+    if (src.prices) { Object.assign(row, { ok: true, found: 0, prices: (PR.items[id]?.list || []).length, added: 0, changed: 0, drops: 0, gone: 0 }); console.log(`✓ ${row.title}: ${row.prices} shelf prices`); results.push(row); return; }
     const items = all.filter((x) => (x.was && x.was > x.now) || x.pct > 0).slice(0, 120);
     if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
     const mine = Object.entries(D.offers).filter(([, o]) => o.flyerId === id);
@@ -78,6 +89,8 @@ await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) {
 // Drop offers that ended more than 30 days ago to keep the file small.
 for (const [k, o] of Object.entries(D.offers)) if (o.end && o.end < addDays(T, -30)) delete D.offers[k];
 const ok = results.filter((r) => r.ok).length;
+for (const [k, v] of Object.entries(PR.items)) if (!v.seen || v.seen < addDays(T, -7) || !(D.sources || {})[k]) delete PR.items[k]; // drop prices not seen for a week
+PR.updated = T; fs.writeFileSync(PFILE, JSON.stringify(PR));
 D.meta = { updated: ok ? T : (D.meta?.updated || T), ranAt: new Date().toISOString(), runs: results };
 fs.writeFileSync(FILE, JSON.stringify(D, null, 1));
 console.log(`${ok} of ${results.length} sources refreshed.`);

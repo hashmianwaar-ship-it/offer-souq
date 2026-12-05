@@ -81,7 +81,7 @@ function sgShow(raw) {
 }
 function sgHide() { if (SG.el) SG.el.hidden = true; SG.idx = -1; const inp = document.getElementById('gq'); if (inp) { inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); } }
 function sgPick(i) {
-  const it = SG.items[i]; if (!it) return; sgHide();
+  const it = SG.items[i]; if (!it) return; sgHide(); if (typeof anPick === 'function') anPick(it.kind, it.label);
   const inp = document.getElementById('gq');
   if (it.href) { if (it.cst) { S.cst = it.cst; S.cq = ''; } S.pf.q = ''; if (inp) inp.value = ''; if (location.hash === it.href) render(true); else location.hash = it.href.slice(1); return; }
   if (inp) inp.value = it.q; const f = document.getElementById('gsearch'); if (f) f.requestSubmit ? f.requestSubmit() : f.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));

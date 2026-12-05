@@ -5,6 +5,8 @@ const LANGS = [
 const RTL = ['ar', 'ur'];
 const STR = {
   en: {
+    cmp_regular: "regular price",
+    rp_link: "Report a problem / removal", rp_title: "Report a problem or request removal", rp_sub: "Tell us about a wrong price, an ended offer or a missing store. Store and brand owners can ask us to remove their content; we act on removal requests within 2 working days.", rp_reason: "What is it about?", rp_r_wrong_price: "Price is different in store", rp_r_expired: "Offer has ended", rp_r_not_in_store: "Not available in store", rp_r_removal: "Remove my content (I own this store, brand or image)", rp_r_missing: "A store or offer is missing", rp_r_other: "Something else", rp_item: "Which store or offer?", rp_item_ph: "e.g. LuLu – Basmati rice 5 kg", rp_msg: "Details", rp_msg_ph: "What is wrong, and where you saw it", rp_contact: "Your email (optional, so we can reply)", rp_note: "Please don't include card numbers, passwords or other private details.", rp_send: "Send", rp_sent: "Thank you. We'll check it and fix or remove it.",
     sgs_deals: "Deals", sgs_bulk: "Bulk", sgs_expiry: "Near expiry", sgs_flyers: "Flyers", sg_k_bank: "Bank",
     sg_deals: "Deals", sg_bulk: "Bulk", sg_expiry: "Near expiry", sg_flyers: "Flyers", sg_k_store: "Store", sg_k_cat: "Category", sg_k_brand: "Brand",
     srch_compare: "Compare prices for “{q}” across stores",
@@ -53,6 +55,8 @@ const STR = {
     stored_here: 'Saved in this browser only.', stored_acct: 'Saved to your account.', tap_items: 'Tap a highlighted product to see its offer', offer: 'Offer', more_from: 'More from {store}',
   },
   ar: {
+    cmp_regular: "السعر العادي",
+    rp_link: "الإبلاغ عن مشكلة / طلب إزالة", rp_title: "الإبلاغ عن مشكلة أو طلب إزالة", rp_sub: "أخبرنا عن سعر خاطئ أو عرض منتهٍ أو متجر غير موجود. يمكن لأصحاب المتاجر والعلامات التجارية طلب إزالة محتواهم، ونستجيب لطلبات الإزالة خلال يومي عمل.", rp_reason: "بخصوص ماذا؟", rp_r_wrong_price: "السعر مختلف في المتجر", rp_r_expired: "انتهى العرض", rp_r_not_in_store: "غير متوفر في المتجر", rp_r_removal: "إزالة محتواي (أملك هذا المتجر أو العلامة أو الصورة)", rp_r_missing: "متجر أو عرض غير موجود", rp_r_other: "أمر آخر", rp_item: "أي متجر أو عرض؟", rp_item_ph: "مثال: لولو – أرز بسمتي 5 كجم", rp_msg: "التفاصيل", rp_msg_ph: "ما الخطأ وأين رأيته", rp_contact: "بريدك الإلكتروني (اختياري للرد عليك)", rp_note: "يرجى عدم إدخال أرقام البطاقات أو كلمات المرور أو أي بيانات خاصة.", rp_send: "إرسال", rp_sent: "شكراً لك. سنراجع البلاغ ونصححه أو نزيله.",
     sgs_deals: "العروض", sgs_bulk: "بالجملة", sgs_expiry: "قرب الانتهاء", sgs_flyers: "النشرات", sg_k_bank: "بنك",
     sg_deals: "العروض", sg_bulk: "بالجملة", sg_expiry: "قرب الانتهاء", sg_flyers: "النشرات", sg_k_store: "متجر", sg_k_cat: "فئة", sg_k_brand: "علامة تجارية",
     srch_compare: "قارن أسعار «{q}» بين المتاجر",

@@ -40,7 +40,24 @@ const STAPLES = [
   ['tissues', 'Tissues & toilet rolls', 'مناديل', /tissue|toilet roll|kitchen roll|kitchen towel/, /holder|dispenser|box cover/],
 ];
 
-function cmpPool() { return filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card); }
+// Everyday shelf prices (prices.json): normal-price grocery items, used only here and in the best basket.
+let _shelf = null, _shelfKey = '';
+function shelfItems() {
+  const P = window.SHELF_PRICES; if (!P || !P.items) return [];
+  const key = (P.updated || '') + ':' + S.stores.length; if (_shelf && _shelfKey === key) return _shelf;
+  const out = []; let i = 0;
+  for (const [src, v] of Object.entries(P.items)) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
+    for (const x of v.list || []) out.push({ id: 'p-' + src + '-' + (i++), storeId: v.storeId, title: x.t, now: x.now, was: null, unit: x.unit || '', url: x.url || '', cat: 'groc', emirates: st.emirates || [], shelf: true, end: '', promo: '' }); }
+  _shelfKey = key; return (_shelf = out);
+}
+// Offers link to their page; shelf prices link to the product on the store's own site.
+const cmpHref = (o) => (o.shelf ? `href="${esc(safeUrl(o.url) || safeUrl(storeOf(o.storeId)?.online) || '#')}" target="_blank" rel="noopener nofollow"` : `href="#offer-${esc(o.id)}"`);
+const shelfTag = (o) => (o.shelf ? ` <span class="note shelf">${esc(t('cmp_regular'))}</span>` : '');
+function cmpPool() {
+  const deals = filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card);
+  const have = new Set(deals.map((o) => o.storeId + '|' + String(o.title).toLowerCase()));
+  return deals.concat(shelfItems().filter((o) => (!S.pf.em || o.emirates.includes(S.pf.em)) && !have.has(o.storeId + '|' + String(o.title).toLowerCase())));
+}
 const NOT_FOOD = /\bcats?\b|kitten|\bdogs?\b|puppy|\bpet\b|churu|reflex|bbq mix|tandoori mix|masala mix|shampoo|conditioner|soap|lotion|body wash|hair|serum|baby (rice|cereal|food)|hero baby|cerelac|protein bar|chocolate|lindt|lindor|piccoli|candy|biscuit|cookie|wafer|snack bar|ma.?amoul|coated|perfume|candle|toy/;
 const COUNT_ONLY = new Set(['eggs', 'diapers', 'tissues']);
 function stapleOffers(st, pool) {
@@ -93,7 +110,7 @@ function groupNow(pool) {
 
 function cmpTable(rows, unit) {
   const best = rows[0];
-  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a href="#offer-${esc(o.id)}">${esc(o.title)}</a><div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a ${cmpHref(o)}>${esc(o.title)}</a>${shelfTag(o)}<div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
 }
 
 function stapleBest(st, pool) {

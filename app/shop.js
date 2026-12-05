@@ -36,10 +36,10 @@ function render(force) {
   }
   $('.foot').style.display = con ? 'none' : '';
   document.body.classList.toggle('con', con);
-  $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
+  $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -162,6 +162,23 @@ function vTerms() {
   const T = (window.TERMS || {})[LANG] || (window.TERMS || {}).en; if (!T) return notFound();
   const mail = window.CONTACT_EMAIL ? `<a href="mailto:${esc(window.CONTACT_EMAIL)}">${esc(window.CONTACT_EMAIL)}</a>` : `<a href="https://github.com/hashmianwaar-ship-it/offer-souq/issues" target="_blank" rel="noopener">GitHub</a>`;
   return `<div class="pagehead"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.sub)}</p></div><section class="panel terms">${T.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}<p class="note">${esc(T.contact)}: ${mail}</p><p class="note">${esc(T.updated.replace('{d}', window.TERMS_UPDATED || ''))}</p></section>`;
+}
+// Report a problem or ask for content to be removed. In the app it goes to the reports list; on the public site it
+// opens a pre-filled email (or a GitHub issue until a contact email is set).
+const RP_KEYS = ['wrong_price', 'expired', 'not_in_store', 'removal', 'missing', 'other'];
+function vReport() {
+  const c = S.rq || {}, o = c.offer ? offerOf(c.offer) : null, st = c.store ? storeOf(c.store) : o ? storeOf(o.storeId) : null;
+  const item = o ? o.title + (st ? ' – ' + st.name : '') : st ? st.name : '';
+  if (S.rqSent) return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1></div><section class="panel"><p><b>✓ ${esc(t('rp_sent'))}</b></p><p><a class="btn" href="#home">${esc(t('home'))}</a></p></section>`;
+  return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1><p class="sub">${esc(t('rp_sub'))}</p></div>
+  <form class="panel" id="rpForm" style="display:grid;gap:14px;max-width:640px">
+    <label>${esc(t('rp_reason'))}<select id="rpr">${RP_KEYS.map((k) => `<option value="${k}" ${c.reason === k ? 'selected' : ''}>${esc(t('rp_r_' + k))}</option>`).join('')}</select></label>
+    <label>${esc(t('rp_item'))}<input id="rpi" maxlength="200" value="${esc(item)}" placeholder="${esc(t('rp_item_ph'))}"></label>
+    <label>${esc(t('rp_msg'))}<textarea id="rpm" maxlength="1000" rows="5" required placeholder="${esc(t('rp_msg_ph'))}"></textarea></label>
+    <label>${esc(t('rp_contact'))}<input id="rpc" maxlength="120" type="email" autocomplete="email" placeholder="name@example.com"></label>
+    <p class="note">${esc(t('rp_note'))}</p>
+    <div class="actions"><button class="pri" type="submit">${esc(t('rp_send'))}</button></div>
+  </form>`;
 }
 function vCredits() {
   const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="${esc(kindSrc(k))}" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
@@ -319,14 +336,23 @@ function vExpiry() {
   const strip = xs.length ? `<section class="sec"><div class="sech"><h2>⏳ ${esc(t('xs_title'))} <span class="note">${xs.length}</span></h2></div><p class="note">${esc(t('xs_note'))}</p><div class="stores">${xs.map(sx).join('')}</div></section>` : '';
   return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('near_expiry'))}</h1><p class="sub">${esc(t('expiry_sub', { n: r.length }))}</p>${hl([[r.length, 'hl_deals'], [Math.max(storesOf(r), xs.length), 'hl_stores']])}<p class="note">${esc(t('expiry_note'))}</p></div>${grid(r, t('no_match'))}${strip}`;
 }
+// Store flyers only: service and card listings have their own rows, so they stay out of the flyer sections.
+const isStoreFlyer = (f) => !f.card && !String(f.id).startsWith('svc-') && !String(f.storeId).startsWith('svc-');
+// Top picks: printed flyers first, then featured, then grocery, then the fullest; one per store so the row is varied.
+function topFlyers(fl) {
+  const sc = (f) => ((f.pages || []).length ? 1000 : 0) + (f.featured ? 400 : 0) + (catKey((storeOf(f.storeId) || {}).cat) === 'groc' ? 150 : 0) + Math.min(f.count || 0, 60) + (left(f.end) <= 2 ? 20 : 0);
+  const all = fl.slice().sort((a, b) => sc(b) - sc(a)), seen = new Set(), first = [], rest = [];
+  for (const f of all) (seen.has(f.storeId) ? rest : (seen.add(f.storeId), first)).push(f);
+  return first.concat(rest);
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
-  const fl = liveFlyers().filter((f) => !S.pf.em || (f.emirates || []).includes(S.pf.em));
+  const fl = liveFlyers().filter(isStoreFlyer).filter((f) => !S.pf.em || !(f.emirates || []).length || f.emirates.includes(S.pf.em));
   const tab = S.ftab, tc = trendingCounts();
   const sorted = tab === 'latest' ? fl.slice().sort((a, b) => (b.publishedAt || 0) - (a.publishedAt || 0))
     : tab === 'ending' ? fl.slice().sort((a, b) => String(a.end).localeCompare(String(b.end)))
-    : fl.slice().sort((a, b) => (b.featured - a.featured) || ((b.count || 0) - (a.count || 0)));
+    : topFlyers(fl);
   const camps = [...new Set(lo.map((o) => o.campaign).filter((c) => c && CAMPAIGNS[c]))];
   const trending = lo.slice().sort((a, b) => (tc.get(b.id) || 0) - (tc.get(a.id) || 0) || promoPct(b) - promoPct(a)).slice(0, 12);
   const mine = lo.filter((o) => ME.fav.includes(o.storeId)).sort((a, b) => promoPct(b) - promoPct(a));
@@ -383,7 +409,7 @@ function notFound() { return `<div class="pagehead"><h1>${esc(t('no_match'))}</h
 function vFlyers() {
   // by location: flyers for the chosen emirate first-class, then the nearest stores first when Near me is on
   const em = S.pf.em, nk = (f) => { const st = storeOf(f.storeId), r = st && S.loc ? nearestBranch(st) : null; return r ? r.km : 1e9; };
-  const list = liveFlyers().filter((f) => !em || !(f.emirates || []).length || f.emirates.includes(em)).sort((a, b) => (((b.pages || []).length > 0) - ((a.pages || []).length > 0)) || (S.loc ? nk(a) - nk(b) : 0) || (b.publishedAt || 0) - (a.publishedAt || 0));
+  const list = liveFlyers().filter(isStoreFlyer).filter((f) => !em || !(f.emirates || []).length || f.emirates.includes(em)).sort((a, b) => (((b.pages || []).length > 0) - ((a.pages || []).length > 0)) || (S.loc ? nk(a) - nk(b) : 0) || (b.publishedAt || 0) - (a.publishedAt || 0));
   return `${storeStrip()}<div class="phead"><h1>${esc(t('flyers'))}</h1>${hl([[list.length, 'hl_flyers'], [new Set(list.map((f) => f.storeId)).size, 'hl_stores'], [list.reduce((a, f) => a + (f.pages || []).length, 0) || null, 'hl_pages']])}</div>
   <div class="fgrid wide">${list.length ? list.map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>${extFlyers(list)}`;
 }
@@ -568,6 +594,19 @@ async function shopSubmit(e) {
   if (id === 'watchForm') { const v = $('#witem').value.trim().slice(0, 60); if (v && !ME.watches.includes(v)) { setMe({ watches: [...ME.watches, v] }); render(true); } return true; }
   if (id === 'cardForm') { const n = $('#cnum').value.replace(/\s+/g, ''); setMe({ cards: [...ME.cards, { id: uid(), store: $('#cstore').value.trim().slice(0, 40), number: n.slice(0, 30), name: $('#cname').value.trim().slice(0, 40) }] }); render(true); return true; }
   if (id === 'receiptForm') { setMe({ receipts: [...ME.receipts, { id: uid(), item: $('#ritem').value.trim().slice(0, 60), store: $('#rstore').value.trim().slice(0, 40), date: $('#rdate').value, amount: num($('#ramount').value), warrantyEnd: $('#rwar').value, note: $('#rnote2').value.trim().slice(0, 80) }] }); render(true); return true; }
+  if (id === 'rpForm') {
+    const r = { reason: $('#rpr').value, item: $('#rpi').value.trim().slice(0, 200), msg: $('#rpm').value.trim().slice(0, 1000), contact: $('#rpc').value.trim().slice(0, 120) };
+    if (!r.msg) return true;
+    const o = S.rq && S.rq.offer ? offerOf(S.rq.offer) : null;
+    if (window.__STATIC || !S.db) {
+      const subj = `[Offer Souq] ${t('rp_r_' + r.reason)}: ${r.item}`.slice(0, 150), body = `${t('rp_reason')}: ${t('rp_r_' + r.reason)}\n${t('rp_item')}: ${r.item}\n${o ? 'Offer id: ' + o.id + '\n' : ''}${t('rp_contact')}: ${r.contact}\n\n${r.msg}`;
+      const url = window.CONTACT_EMAIL ? `mailto:${window.CONTACT_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}` : `https://github.com/hashmianwaar-ship-it/offer-souq/issues/new?title=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+      window.open(url, '_blank', 'noopener'); S.rqSent = true; render(true); return true;
+    }
+    try { await S.db.collection('reports').add({ offerId: o ? o.id : '', offerTitle: r.item, reason: r.reason, note: (r.msg + (r.contact ? ' — ' + r.contact : '')).slice(0, 1200), resolved: false, createdAt: Date.now() }); S.rqSent = true; render(true); }
+    catch (err) { toast(dbErr(err), true); }
+    return true;
+  }
   if (id === 'reportForm') {
     const o = offerOf(S.report); if (!o || !S.db) return true;
     try { await S.db.collection('reports').add({ offerId: o.id, offerTitle: o.title, reason: $('#rreason').value, note: $('#rnote').value.trim().slice(0, 500), resolved: false, createdAt: Date.now() }); S.report = 'sent'; render(true); }
@@ -601,7 +640,7 @@ async function shopClick(a, b) {
   if (a === 'up') { const id = b.dataset.o; setMe({ up: ME.up.includes(id) ? ME.up.filter((x) => x !== id) : [...ME.up, id] }); render(true); return true; }
   if (a === 'copy') { await copyText(b.dataset.v, b.dataset.m); return true; }
   if (a === 'inflyer') { openViewer(b.dataset.f, +b.dataset.i || 0); return true; }
-  if (a === 'report') { S.report = b.dataset.o; render(true); return true; }
+  if (a === 'report') { if (window.__STATIC) { S.rq = { offer: b.dataset.o }; S.rqSent = false; location.hash = 'report'; return true; } S.report = b.dataset.o; render(true); return true; }
   if (a === 'norep') { S.report = null; render(true); return true; }
   if (a === 'ltick') { setMe({ list: ME.list.map((i) => (i.id === b.dataset.l ? { ...i, done: b.checked } : i)) }); render(true); return true; }
   if (a === 'ldel') { const it = ME.list.find((i) => i.id === b.dataset.l); setMe({ list: ME.list.filter((i) => i.id !== b.dataset.l), saved: it?.offerId ? ME.saved.filter((x) => x !== it.offerId) : ME.saved }); render(true); return true; }

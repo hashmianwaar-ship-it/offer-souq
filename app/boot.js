@@ -3,6 +3,7 @@
 function route() {
   const prev = S.route && S.route.name;
   S.route = parseHash(); const r = S.route.name;
+  if (r !== 'report' || prev !== 'report') S.rqSent = false; if (r !== 'report') S.rq = null; // the report form starts fresh each visit
   // The search only belongs to the results pages: going anywhere else (or to Home from another page) clears it.
   if (r !== 'deals' && r !== 'category' && !(r === 'home' && prev === 'home')) { S.pf.q = ''; S.searchBack = null; }
   if (!team() && S.ready && r.startsWith('c-') && S.canWrite !== null) { /* render shows the access note */ }
@@ -39,7 +40,7 @@ document.addEventListener('submit', (e) => {
   if (e.target.id !== 'gsearch') return;
   e.preventDefault(); const q = $('#gq').value.trim().slice(0, 80); $('#gq').blur();
   if (!q) { clearSearch(); return; }
-  S.pf.q = q;
+  S.pf.q = q; if (typeof anSearch === 'function') anSearch(q, searchCount(q));
   if (S.route.name !== 'deals' && S.route.name !== 'category' && S.route.name !== 'home') { S.searchBack = location.hash || '#home'; location.hash = 'deals'; } else render(true);
 });
 V.addEventListener('dragover', (e) => { const d = e.target.closest('#drop'); if (d) { e.preventDefault(); d.classList.add('on'); } });
@@ -92,7 +93,10 @@ route();
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
   fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
   fetch('areas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.ems) { window.AREAS = j.ems; if (ME.area && !S.loc) setArea(ME.area); render(true); } }).catch(() => {});
-  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = v.file; render(true); } }).catch(() => {});
+  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = (window.LOGO_PACK && window.LOGO_PACK[k]) || v.file; render(true); } }).catch(() => {});
+  // In the app, logos come bundled in logos-pack-*.json (keeps it under its file limit); the site uses the files.
+  if (!window.__STATIC) Promise.all([1, 2].map((n) => fetch('logos-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.LOGO_PACK = k; Object.assign(window.STORE_LOGOS, k); render(true); } });
+  fetch('prices.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.items) { window.SHELF_PRICES = j; render(true); } }).catch(() => {});
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
@@ -166,3 +170,5 @@ document.addEventListener('click', (e) => {
   const a = e.target.closest('a[href="#home"]'); if (!a) return;
   if ((S.route.name === 'home') && S.pf.q) { e.preventDefault(); S.pf.q = ''; const g = $('#gq'); if (g) g.value = ''; render(true); scrollTo({ top: 0 }); }
 });
+
+if (typeof anStart === 'function') anStart();

@@ -623,6 +623,8 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    cmp_regular: "regular price",
+    rp_link: "Report a problem / removal", rp_title: "Report a problem or request removal", rp_sub: "Tell us about a wrong price, an ended offer or a missing store. Store and brand owners can ask us to remove their content; we act on removal requests within 2 working days.", rp_reason: "What is it about?", rp_r_wrong_price: "Price is different in store", rp_r_expired: "Offer has ended", rp_r_not_in_store: "Not available in store", rp_r_removal: "Remove my content (I own this store, brand or image)", rp_r_missing: "A store or offer is missing", rp_r_other: "Something else", rp_item: "Which store or offer?", rp_item_ph: "e.g. LuLu – Basmati rice 5 kg", rp_msg: "Details", rp_msg_ph: "What is wrong, and where you saw it", rp_contact: "Your email (optional, so we can reply)", rp_note: "Please don't include card numbers, passwords or other private details.", rp_send: "Send", rp_sent: "Thank you. We'll check it and fix or remove it.",
     sgs_deals: "Deals", sgs_bulk: "Bulk", sgs_expiry: "Near expiry", sgs_flyers: "Flyers", sg_k_bank: "Bank",
     sg_deals: "Deals", sg_bulk: "Bulk", sg_expiry: "Near expiry", sg_flyers: "Flyers", sg_k_store: "Store", sg_k_cat: "Category", sg_k_brand: "Brand",
     srch_compare: "Compare prices for “{q}” across stores",
@@ -672,6 +674,8 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    cmp_regular: "السعر العادي",
+    rp_link: "الإبلاغ عن مشكلة / طلب إزالة", rp_title: "الإبلاغ عن مشكلة أو طلب إزالة", rp_sub: "أخبرنا عن سعر خاطئ أو عرض منتهٍ أو متجر غير موجود. يمكن لأصحاب المتاجر والعلامات التجارية طلب إزالة محتواهم، ونستجيب لطلبات الإزالة خلال يومي عمل.", rp_reason: "بخصوص ماذا؟", rp_r_wrong_price: "السعر مختلف في المتجر", rp_r_expired: "انتهى العرض", rp_r_not_in_store: "غير متوفر في المتجر", rp_r_removal: "إزالة محتواي (أملك هذا المتجر أو العلامة أو الصورة)", rp_r_missing: "متجر أو عرض غير موجود", rp_r_other: "أمر آخر", rp_item: "أي متجر أو عرض؟", rp_item_ph: "مثال: لولو – أرز بسمتي 5 كجم", rp_msg: "التفاصيل", rp_msg_ph: "ما الخطأ وأين رأيته", rp_contact: "بريدك الإلكتروني (اختياري للرد عليك)", rp_note: "يرجى عدم إدخال أرقام البطاقات أو كلمات المرور أو أي بيانات خاصة.", rp_send: "إرسال", rp_sent: "شكراً لك. سنراجع البلاغ ونصححه أو نزيله.",
     sgs_deals: "العروض", sgs_bulk: "بالجملة", sgs_expiry: "قرب الانتهاء", sgs_flyers: "النشرات", sg_k_bank: "بنك",
     sg_deals: "العروض", sg_bulk: "بالجملة", sg_expiry: "قرب الانتهاء", sg_flyers: "النشرات", sg_k_store: "متجر", sg_k_cat: "فئة", sg_k_brand: "علامة تجارية",
     srch_compare: "قارن أسعار «{q}» بين المتاجر",
@@ -1212,7 +1216,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms', 'compare'];
+const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms', 'compare', 'report'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1658,10 +1662,10 @@ function render(force) {
   }
   $('.foot').style.display = con ? 'none' : '';
   document.body.classList.toggle('con', con);
-  $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
+  $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1784,6 +1788,23 @@ function vTerms() {
   const T = (window.TERMS || {})[LANG] || (window.TERMS || {}).en; if (!T) return notFound();
   const mail = window.CONTACT_EMAIL ? `<a href="mailto:${esc(window.CONTACT_EMAIL)}">${esc(window.CONTACT_EMAIL)}</a>` : `<a href="https://github.com/hashmianwaar-ship-it/offer-souq/issues" target="_blank" rel="noopener">GitHub</a>`;
   return `<div class="pagehead"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.sub)}</p></div><section class="panel terms">${T.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}<p class="note">${esc(T.contact)}: ${mail}</p><p class="note">${esc(T.updated.replace('{d}', window.TERMS_UPDATED || ''))}</p></section>`;
+}
+// Report a problem or ask for content to be removed. In the app it goes to the reports list; on the public site it
+// opens a pre-filled email (or a GitHub issue until a contact email is set).
+const RP_KEYS = ['wrong_price', 'expired', 'not_in_store', 'removal', 'missing', 'other'];
+function vReport() {
+  const c = S.rq || {}, o = c.offer ? offerOf(c.offer) : null, st = c.store ? storeOf(c.store) : o ? storeOf(o.storeId) : null;
+  const item = o ? o.title + (st ? ' – ' + st.name : '') : st ? st.name : '';
+  if (S.rqSent) return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1></div><section class="panel"><p><b>✓ ${esc(t('rp_sent'))}</b></p><p><a class="btn" href="#home">${esc(t('home'))}</a></p></section>`;
+  return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1><p class="sub">${esc(t('rp_sub'))}</p></div>
+  <form class="panel" id="rpForm" style="display:grid;gap:14px;max-width:640px">
+    <label>${esc(t('rp_reason'))}<select id="rpr">${RP_KEYS.map((k) => `<option value="${k}" ${c.reason === k ? 'selected' : ''}>${esc(t('rp_r_' + k))}</option>`).join('')}</select></label>
+    <label>${esc(t('rp_item'))}<input id="rpi" maxlength="200" value="${esc(item)}" placeholder="${esc(t('rp_item_ph'))}"></label>
+    <label>${esc(t('rp_msg'))}<textarea id="rpm" maxlength="1000" rows="5" required placeholder="${esc(t('rp_msg_ph'))}"></textarea></label>
+    <label>${esc(t('rp_contact'))}<input id="rpc" maxlength="120" type="email" autocomplete="email" placeholder="name@example.com"></label>
+    <p class="note">${esc(t('rp_note'))}</p>
+    <div class="actions"><button class="pri" type="submit">${esc(t('rp_send'))}</button></div>
+  </form>`;
 }
 function vCredits() {
   const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="${esc(kindSrc(k))}" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
@@ -1941,14 +1962,23 @@ function vExpiry() {
   const strip = xs.length ? `<section class="sec"><div class="sech"><h2>⏳ ${esc(t('xs_title'))} <span class="note">${xs.length}</span></h2></div><p class="note">${esc(t('xs_note'))}</p><div class="stores">${xs.map(sx).join('')}</div></section>` : '';
   return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('near_expiry'))}</h1><p class="sub">${esc(t('expiry_sub', { n: r.length }))}</p>${hl([[r.length, 'hl_deals'], [Math.max(storesOf(r), xs.length), 'hl_stores']])}<p class="note">${esc(t('expiry_note'))}</p></div>${grid(r, t('no_match'))}${strip}`;
 }
+// Store flyers only: service and card listings have their own rows, so they stay out of the flyer sections.
+const isStoreFlyer = (f) => !f.card && !String(f.id).startsWith('svc-') && !String(f.storeId).startsWith('svc-');
+// Top picks: printed flyers first, then featured, then grocery, then the fullest; one per store so the row is varied.
+function topFlyers(fl) {
+  const sc = (f) => ((f.pages || []).length ? 1000 : 0) + (f.featured ? 400 : 0) + (catKey((storeOf(f.storeId) || {}).cat) === 'groc' ? 150 : 0) + Math.min(f.count || 0, 60) + (left(f.end) <= 2 ? 20 : 0);
+  const all = fl.slice().sort((a, b) => sc(b) - sc(a)), seen = new Set(), first = [], rest = [];
+  for (const f of all) (seen.has(f.storeId) ? rest : (seen.add(f.storeId), first)).push(f);
+  return first.concat(rest);
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
-  const fl = liveFlyers().filter((f) => !S.pf.em || (f.emirates || []).includes(S.pf.em));
+  const fl = liveFlyers().filter(isStoreFlyer).filter((f) => !S.pf.em || !(f.emirates || []).length || f.emirates.includes(S.pf.em));
   const tab = S.ftab, tc = trendingCounts();
   const sorted = tab === 'latest' ? fl.slice().sort((a, b) => (b.publishedAt || 0) - (a.publishedAt || 0))
     : tab === 'ending' ? fl.slice().sort((a, b) => String(a.end).localeCompare(String(b.end)))
-    : fl.slice().sort((a, b) => (b.featured - a.featured) || ((b.count || 0) - (a.count || 0)));
+    : topFlyers(fl);
   const camps = [...new Set(lo.map((o) => o.campaign).filter((c) => c && CAMPAIGNS[c]))];
   const trending = lo.slice().sort((a, b) => (tc.get(b.id) || 0) - (tc.get(a.id) || 0) || promoPct(b) - promoPct(a)).slice(0, 12);
   const mine = lo.filter((o) => ME.fav.includes(o.storeId)).sort((a, b) => promoPct(b) - promoPct(a));
@@ -2005,7 +2035,7 @@ function notFound() { return `<div class="pagehead"><h1>${esc(t('no_match'))}</h
 function vFlyers() {
   // by location: flyers for the chosen emirate first-class, then the nearest stores first when Near me is on
   const em = S.pf.em, nk = (f) => { const st = storeOf(f.storeId), r = st && S.loc ? nearestBranch(st) : null; return r ? r.km : 1e9; };
-  const list = liveFlyers().filter((f) => !em || !(f.emirates || []).length || f.emirates.includes(em)).sort((a, b) => (((b.pages || []).length > 0) - ((a.pages || []).length > 0)) || (S.loc ? nk(a) - nk(b) : 0) || (b.publishedAt || 0) - (a.publishedAt || 0));
+  const list = liveFlyers().filter(isStoreFlyer).filter((f) => !em || !(f.emirates || []).length || f.emirates.includes(em)).sort((a, b) => (((b.pages || []).length > 0) - ((a.pages || []).length > 0)) || (S.loc ? nk(a) - nk(b) : 0) || (b.publishedAt || 0) - (a.publishedAt || 0));
   return `${storeStrip()}<div class="phead"><h1>${esc(t('flyers'))}</h1>${hl([[list.length, 'hl_flyers'], [new Set(list.map((f) => f.storeId)).size, 'hl_stores'], [list.reduce((a, f) => a + (f.pages || []).length, 0) || null, 'hl_pages']])}</div>
   <div class="fgrid wide">${list.length ? list.map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>${extFlyers(list)}`;
 }
@@ -2190,6 +2220,19 @@ async function shopSubmit(e) {
   if (id === 'watchForm') { const v = $('#witem').value.trim().slice(0, 60); if (v && !ME.watches.includes(v)) { setMe({ watches: [...ME.watches, v] }); render(true); } return true; }
   if (id === 'cardForm') { const n = $('#cnum').value.replace(/\s+/g, ''); setMe({ cards: [...ME.cards, { id: uid(), store: $('#cstore').value.trim().slice(0, 40), number: n.slice(0, 30), name: $('#cname').value.trim().slice(0, 40) }] }); render(true); return true; }
   if (id === 'receiptForm') { setMe({ receipts: [...ME.receipts, { id: uid(), item: $('#ritem').value.trim().slice(0, 60), store: $('#rstore').value.trim().slice(0, 40), date: $('#rdate').value, amount: num($('#ramount').value), warrantyEnd: $('#rwar').value, note: $('#rnote2').value.trim().slice(0, 80) }] }); render(true); return true; }
+  if (id === 'rpForm') {
+    const r = { reason: $('#rpr').value, item: $('#rpi').value.trim().slice(0, 200), msg: $('#rpm').value.trim().slice(0, 1000), contact: $('#rpc').value.trim().slice(0, 120) };
+    if (!r.msg) return true;
+    const o = S.rq && S.rq.offer ? offerOf(S.rq.offer) : null;
+    if (window.__STATIC || !S.db) {
+      const subj = `[Offer Souq] ${t('rp_r_' + r.reason)}: ${r.item}`.slice(0, 150), body = `${t('rp_reason')}: ${t('rp_r_' + r.reason)}\n${t('rp_item')}: ${r.item}\n${o ? 'Offer id: ' + o.id + '\n' : ''}${t('rp_contact')}: ${r.contact}\n\n${r.msg}`;
+      const url = window.CONTACT_EMAIL ? `mailto:${window.CONTACT_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}` : `https://github.com/hashmianwaar-ship-it/offer-souq/issues/new?title=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+      window.open(url, '_blank', 'noopener'); S.rqSent = true; render(true); return true;
+    }
+    try { await S.db.collection('reports').add({ offerId: o ? o.id : '', offerTitle: r.item, reason: r.reason, note: (r.msg + (r.contact ? ' — ' + r.contact : '')).slice(0, 1200), resolved: false, createdAt: Date.now() }); S.rqSent = true; render(true); }
+    catch (err) { toast(dbErr(err), true); }
+    return true;
+  }
   if (id === 'reportForm') {
     const o = offerOf(S.report); if (!o || !S.db) return true;
     try { await S.db.collection('reports').add({ offerId: o.id, offerTitle: o.title, reason: $('#rreason').value, note: $('#rnote').value.trim().slice(0, 500), resolved: false, createdAt: Date.now() }); S.report = 'sent'; render(true); }
@@ -2223,7 +2266,7 @@ async function shopClick(a, b) {
   if (a === 'up') { const id = b.dataset.o; setMe({ up: ME.up.includes(id) ? ME.up.filter((x) => x !== id) : [...ME.up, id] }); render(true); return true; }
   if (a === 'copy') { await copyText(b.dataset.v, b.dataset.m); return true; }
   if (a === 'inflyer') { openViewer(b.dataset.f, +b.dataset.i || 0); return true; }
-  if (a === 'report') { S.report = b.dataset.o; render(true); return true; }
+  if (a === 'report') { if (window.__STATIC) { S.rq = { offer: b.dataset.o }; S.rqSent = false; location.hash = 'report'; return true; } S.report = b.dataset.o; render(true); return true; }
   if (a === 'norep') { S.report = null; render(true); return true; }
   if (a === 'ltick') { setMe({ list: ME.list.map((i) => (i.id === b.dataset.l ? { ...i, done: b.checked } : i)) }); render(true); return true; }
   if (a === 'ldel') { const it = ME.list.find((i) => i.id === b.dataset.l); setMe({ list: ME.list.filter((i) => i.id !== b.dataset.l), saved: it?.offerId ? ME.saved.filter((x) => x !== it.offerId) : ME.saved }); render(true); return true; }
@@ -2282,7 +2325,24 @@ const STAPLES = [
   ['tissues', 'Tissues & toilet rolls', 'مناديل', /tissue|toilet roll|kitchen roll|kitchen towel/, /holder|dispenser|box cover/],
 ];
 
-function cmpPool() { return filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card); }
+// Everyday shelf prices (prices.json): normal-price grocery items, used only here and in the best basket.
+let _shelf = null, _shelfKey = '';
+function shelfItems() {
+  const P = window.SHELF_PRICES; if (!P || !P.items) return [];
+  const key = (P.updated || '') + ':' + S.stores.length; if (_shelf && _shelfKey === key) return _shelf;
+  const out = []; let i = 0;
+  for (const [src, v] of Object.entries(P.items)) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
+    for (const x of v.list || []) out.push({ id: 'p-' + src + '-' + (i++), storeId: v.storeId, title: x.t, now: x.now, was: null, unit: x.unit || '', url: x.url || '', cat: 'groc', emirates: st.emirates || [], shelf: true, end: '', promo: '' }); }
+  _shelfKey = key; return (_shelf = out);
+}
+// Offers link to their page; shelf prices link to the product on the store's own site.
+const cmpHref = (o) => (o.shelf ? `href="${esc(safeUrl(o.url) || safeUrl(storeOf(o.storeId)?.online) || '#')}" target="_blank" rel="noopener nofollow"` : `href="#offer-${esc(o.id)}"`);
+const shelfTag = (o) => (o.shelf ? ` <span class="note shelf">${esc(t('cmp_regular'))}</span>` : '');
+function cmpPool() {
+  const deals = filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card);
+  const have = new Set(deals.map((o) => o.storeId + '|' + String(o.title).toLowerCase()));
+  return deals.concat(shelfItems().filter((o) => (!S.pf.em || o.emirates.includes(S.pf.em)) && !have.has(o.storeId + '|' + String(o.title).toLowerCase())));
+}
 const NOT_FOOD = /\bcats?\b|kitten|\bdogs?\b|puppy|\bpet\b|churu|reflex|bbq mix|tandoori mix|masala mix|shampoo|conditioner|soap|lotion|body wash|hair|serum|baby (rice|cereal|food)|hero baby|cerelac|protein bar|chocolate|lindt|lindor|piccoli|candy|biscuit|cookie|wafer|snack bar|ma.?amoul|coated|perfume|candle|toy/;
 const COUNT_ONLY = new Set(['eggs', 'diapers', 'tissues']);
 function stapleOffers(st, pool) {
@@ -2335,7 +2395,7 @@ function groupNow(pool) {
 
 function cmpTable(rows, unit) {
   const best = rows[0];
-  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a href="#offer-${esc(o.id)}">${esc(o.title)}</a><div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a ${cmpHref(o)}>${esc(o.title)}</a>${shelfTag(o)}<div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
 }
 
 function stapleBest(st, pool) {
@@ -2501,7 +2561,7 @@ function vBasket() {
   const src = (k, l) => `<button type="button" class="tab" data-bk="${k}" aria-pressed="${(S.bk || 'daily') === k}">${esc(t(l))}</button>`;
   const chips = S.bk === 'mine' ? '' : `<div class="bkchips">${(S.bk === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily')).map((it) => { const on = !(S.bkOff || []).includes(it[0]); return `<button type="button" class="bkchip${on ? ' on' : ''}" data-bkitem="${it[0]}" aria-pressed="${on}">${esc(itemName(it))}${it[5] ? ` <small>${esc(qtyTxt(it[5]))}</small>` : ''}</button>`; }).join('')}</div>`;
   const where = S.loc ? t('bk_near', { r: S.bkR || 10, p: S.loc.area ? placeLabel() : t('bk_you') }) : t('bk_noloc', { e: S.pf.em || t('all_uae') });
-  const row = (e, p) => `<li class="row"><div class="grow"><b>${esc(e.label)}</b>${p ? `<div class="note"><a href="#offer-${esc(p.o.id)}">${esc(p.o.title)}</a>${p.scaled && e.it ? ` · ${esc(t('bk_scaled', { q: qtyTxt(e.it[5]), u: unitTxt(p.o) }))}` : ''}</div>` : `<div class="note">${esc(t('bk_notfound'))}</div>`}</div>${p ? `<b class="r">AED ${esc(money(Math.round(p.cost * 100) / 100))}</b>` : ''}</li>`;
+  const row = (e, p) => `<li class="row"><div class="grow"><b>${esc(e.label)}</b>${p ? `<div class="note"><a ${cmpHref(p.o)}>${esc(p.o.title)}</a>${shelfTag(p.o)}${p.scaled && e.it ? ` · ${esc(t('bk_scaled', { q: qtyTxt(e.it[5]), u: unitTxt(p.o) }))}` : ''}</div>` : `<div class="note">${esc(t('bk_notfound'))}</div>`}</div>${p ? `<b class="r">AED ${esc(money(Math.round(p.cost * 100) / 100))}</b>` : ''}</li>`;
   const storeCard = (x, i) => { const miss = B.items.filter((_, k) => !x.picks[k]).map((e) => e.label); return `<details class="cmpg bks"${i === 0 ? ' open' : ''}><summary><div class="grow"><b>${lname(x.st)}</b><div class="note">${x.km != null ? esc(kmTxt(x.km)) + ' · ' : ''}${x.online ? esc(t('bk_onl')) + ' · ' : ''}${esc(t('bk_found', { n: x.n, m }))}</div></div><span class="bktot">AED ${esc(money(Math.round(x.total * 100) / 100))}</span></summary><ul class="list">${B.items.map((e, k) => (x.picks[k] ? row(e, x.picks[k]) : '')).join('')}</ul>${miss.length ? `<p class="note bkmiss">${esc(t('bk_missing', { x: miss.join(', ') }))}</p>` : ''}</details>`; };
   const sp = B.split.filter(Boolean), spStores = [...new Set(sp.map((p) => p.o.storeId))];
   const body = !m ? `<div class="empty">${esc(t('bk_empty_mine'))} <a href="#list">${esc(t('mylist'))}</a></div>`
@@ -2628,7 +2688,7 @@ function sgShow(raw) {
 }
 function sgHide() { if (SG.el) SG.el.hidden = true; SG.idx = -1; const inp = document.getElementById('gq'); if (inp) { inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); } }
 function sgPick(i) {
-  const it = SG.items[i]; if (!it) return; sgHide();
+  const it = SG.items[i]; if (!it) return; sgHide(); if (typeof anPick === 'function') anPick(it.kind, it.label);
   const inp = document.getElementById('gq');
   if (it.href) { if (it.cst) { S.cst = it.cst; S.cq = ''; } S.pf.q = ''; if (inp) inp.value = ''; if (location.hash === it.href) render(true); else location.hash = it.href.slice(1); return; }
   if (inp) inp.value = it.q; const f = document.getElementById('gsearch'); if (f) f.requestSubmit ? f.requestSubmit() : f.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
@@ -2646,6 +2706,42 @@ document.addEventListener('mousedown', (e) => { const b = e.target.closest('[dat
 document.addEventListener('submit', (e) => { if (e.target.id === 'gsearch') sgHide(); }, true);
 addEventListener('resize', () => { if (SG.el && !SG.el.hidden) sgHide(); });
 addEventListener('hashchange', sgHide);
+
+</script>
+<script>
+// Privacy-friendly visit and search counts for the public site, through GoatCounter (no cookies, no personal data,
+// respects "Do Not Track"). Off until ANALYTICS_CODE is set to the GoatCounter site code (the part before
+// .goatcounter.com). Never runs inside the Claude app, which blocks outside requests anyway.
+window.ANALYTICS_CODE = '';
+
+const AN = { on: false, q: [] };
+function anStart() {
+  if (!window.__STATIC || !window.ANALYTICS_CODE || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+  AN.on = true;
+  window.goatcounter = { no_onload: true, allow_local: false };
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://' + window.ANALYTICS_CODE + '.goatcounter.com/count';
+  s.onload = () => { anPage(); AN.q.splice(0).forEach((a) => anSend(...a)); };
+  document.head.appendChild(s);
+}
+function anSend(path, title, event) {
+  if (!AN.on) return;
+  if (!window.goatcounter || !window.goatcounter.count) { AN.q.push([path, title, event]); return; }
+  try { window.goatcounter.count({ path, title, event: !!event }); } catch (e) {}
+}
+// Page views by section only (store, category, offer pages), not by visitor.
+function anPage() { const r = S.route || {}; anSend('/' + (r.name || 'home') + (r.id && ['store', 'category', 'svc', 'campaign'].includes(r.name) ? '/' + r.id : ''), document.title); }
+// Search words are cleaned and dropped if they look like personal details (emails, phone or card numbers).
+function anTerm(q) { const s = String(q || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 40); return !s || /@|\d{6,}/.test(s.replace(/\s/g, '')) ? '' : s; }
+function anSearch(q, n) { const s = anTerm(q); if (s) anSend((n ? 'search/' : 'search-none/') + s, n ? 'Search' : 'Search with no results', true); }
+function anPick(kind, label) { const s = anTerm(label); if (s) anSend('suggest/' + kind + '/' + s, 'Search suggestion picked', true); }
+// How many things a search finds across every section (stores included), to spot searches that find nothing.
+function searchCount(q) {
+  const words = wordRes(q), st = S.stores.filter((s) => !s.hidden && words.every((w) => w.test(s.name))).length;
+  return st + (typeof sgSegments === 'function' ? sgSegments(q).reduce((a, x) => a + x[1], 0) : 0);
+}
+addEventListener('hashchange', () => setTimeout(anPage, 0));
 
 </script>
 <script>
@@ -3619,6 +3715,7 @@ function subsChange(el) {
 function route() {
   const prev = S.route && S.route.name;
   S.route = parseHash(); const r = S.route.name;
+  if (r !== 'report' || prev !== 'report') S.rqSent = false; if (r !== 'report') S.rq = null; // the report form starts fresh each visit
   // The search only belongs to the results pages: going anywhere else (or to Home from another page) clears it.
   if (r !== 'deals' && r !== 'category' && !(r === 'home' && prev === 'home')) { S.pf.q = ''; S.searchBack = null; }
   if (!team() && S.ready && r.startsWith('c-') && S.canWrite !== null) { /* render shows the access note */ }
@@ -3655,7 +3752,7 @@ document.addEventListener('submit', (e) => {
   if (e.target.id !== 'gsearch') return;
   e.preventDefault(); const q = $('#gq').value.trim().slice(0, 80); $('#gq').blur();
   if (!q) { clearSearch(); return; }
-  S.pf.q = q;
+  S.pf.q = q; if (typeof anSearch === 'function') anSearch(q, searchCount(q));
   if (S.route.name !== 'deals' && S.route.name !== 'category' && S.route.name !== 'home') { S.searchBack = location.hash || '#home'; location.hash = 'deals'; } else render(true);
 });
 V.addEventListener('dragover', (e) => { const d = e.target.closest('#drop'); if (d) { e.preventDefault(); d.classList.add('on'); } });
@@ -3708,7 +3805,10 @@ route();
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
   fetch('app/stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
   fetch('areas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.ems) { window.AREAS = j.ems; if (ME.area && !S.loc) setArea(ME.area); render(true); } }).catch(() => {});
-  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = v.file; render(true); } }).catch(() => {});
+  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = (window.LOGO_PACK && window.LOGO_PACK[k]) || v.file; render(true); } }).catch(() => {});
+  // In the app, logos come bundled in logos-pack-*.json (keeps it under its file limit); the site uses the files.
+  if (!window.__STATIC) Promise.all([1, 2].map((n) => fetch('logos-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.LOGO_PACK = k; Object.assign(window.STORE_LOGOS, k); render(true); } });
+  fetch('prices.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.items) { window.SHELF_PRICES = j; render(true); } }).catch(() => {});
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
@@ -3782,6 +3882,8 @@ document.addEventListener('click', (e) => {
   const a = e.target.closest('a[href="#home"]'); if (!a) return;
   if ((S.route.name === 'home') && S.pf.q) { e.preventDefault(); S.pf.q = ''; const g = $('#gq'); if (g) g.value = ''; render(true); scrollTo({ top: 0 }); }
 });
+
+if (typeof anStart === 'function') anStart();
 
 </script>
 </body>
