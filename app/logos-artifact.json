@@ -502,5 +502,29 @@
  "day-star-department-store": {
   "file": "logos/day-star-department-store.png",
   "from": "shared by owner"
+ },
+ "al-jaber-optical": {
+  "file": "logos/al-jaber-optical.png",
+  "from": "store website"
+ },
+ "barakat-optical": {
+  "file": "logos/barakat-optical.png",
+  "from": "store website"
+ },
+ "poco-optics": {
+  "file": "logos/poco-optics.png",
+  "from": "store website"
+ },
+ "yateem-optician": {
+  "file": "logos/yateem-optician.png",
+  "from": "store website"
+ },
+ "aster-opticals": {
+  "file": "logos/aster-opticals.png",
+  "from": "store website"
+ },
+ "optifashion": {
+  "file": "logos/optifashion.png",
+  "from": "store website"
  }
 }

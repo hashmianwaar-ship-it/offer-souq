@@ -116,7 +116,13 @@
     "night-to-night-department-store",
     "al-nadi-hypermarket",
     "al-safa",
-    "day-star-department-store"
+    "day-star-department-store",
+    "al-jaber-optical",
+    "barakat-optical",
+    "poco-optics",
+    "yateem-optician",
+    "aster-opticals",
+    "optifashion"
   ],
   "banks": {
     "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
