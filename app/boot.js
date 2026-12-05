@@ -96,7 +96,11 @@ route();
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
-  fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
+  // The daily flyer list comes from the public site (always current); the bundled copy is the fallback.
+  const takeFlyers = (j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); return true; } return false; };
+  const localFlyers = () => fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then(takeFlyers).catch(() => {});
+  if (LOCAL_FLYERS) localFlyers();
+  else fetch(SITE_BASE + 'flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!takeFlyers(j)) localFlyers(); }).catch(localFlyers);
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }
   S.db = db;

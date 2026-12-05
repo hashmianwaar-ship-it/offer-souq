@@ -299,7 +299,10 @@ const isConsole = () => S.route.name.startsWith('c-');
 
 // ---------- flyer viewer (shared by shoppers and the team) ----------
 // a page is either an uploaded blob id or a path to an image file shipped with the site (demo flyers)
-const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : String(p);
+// Daily flyer pages are hosted on the public site; the app loads them from there instead of bundling them (keeps the app under its file limit).
+const SITE_BASE = 'https://hashmianwaar-ship-it.github.io/offer-souq/';
+const LOCAL_FLYERS = /github\.io$|^localhost$|^127\./.test(location.hostname);
+const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : (!LOCAL_FLYERS && /^flyers\//.test(String(p)) ? SITE_BASE + p : String(p));
 const VW = { el: null, sc: null, pages: [], ret: null, flyer: null };
 const vwIdx = () => Math.round(VW.sc.scrollLeft / Math.max(1, VW.sc.clientWidth)) * (document.documentElement.dir === 'rtl' ? -1 : 1);
 function vwMeta(i) { $('#vwn').textContent = VW.pages.length > 1 ? `${i + 1} / ${VW.pages.length}` : ''; $('#vwo').href = pageSrc(VW.pages[i]); $('#vwp').disabled = i <= 0; $('#vwx').disabled = i >= VW.pages.length - 1; }

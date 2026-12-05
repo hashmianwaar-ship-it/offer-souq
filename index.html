@@ -1212,7 +1212,10 @@ const isConsole = () => S.route.name.startsWith('c-');
 
 // ---------- flyer viewer (shared by shoppers and the team) ----------
 // a page is either an uploaded blob id or a path to an image file shipped with the site (demo flyers)
-const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : String(p);
+// Daily flyer pages are hosted on the public site; the app loads them from there instead of bundling them (keeps the app under its file limit).
+const SITE_BASE = 'https://hashmianwaar-ship-it.github.io/offer-souq/';
+const LOCAL_FLYERS = /github\.io$|^localhost$|^127\./.test(location.hostname);
+const pageSrc = (p) => /^[\w-]+$/.test(String(p)) ? '/_blob/' + p : (!LOCAL_FLYERS && /^flyers\//.test(String(p)) ? SITE_BASE + p : String(p));
 const VW = { el: null, sc: null, pages: [], ret: null, flyer: null };
 const vwIdx = () => Math.round(VW.sc.scrollLeft / Math.max(1, VW.sc.clientWidth)) * (document.documentElement.dir === 'rtl' ? -1 : 1);
 function vwMeta(i) { $('#vwn').textContent = VW.pages.length > 1 ? `${i + 1} / ${VW.pages.length}` : ''; $('#vwo').href = pageSrc(VW.pages[i]); $('#vwp').disabled = i <= 0; $('#vwx').disabled = i >= VW.pages.length - 1; }
@@ -3592,7 +3595,11 @@ route();
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
-  fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
+  // The daily flyer list comes from the public site (always current); the bundled copy is the fallback.
+  const takeFlyers = (j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); return true; } return false; };
+  const localFlyers = () => fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then(takeFlyers).catch(() => {});
+  if (LOCAL_FLYERS) localFlyers();
+  else fetch(SITE_BASE + 'flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!takeFlyers(j)) localFlyers(); }).catch(localFlyers);
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }
   S.db = db;
