@@ -538,6 +538,11 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
 .cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
 .cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
+/* store portal: tick-box rows and price-sheet preview */
+label.chk { display: flex !important; flex-direction: row !important; align-items: flex-start; gap: 10px; font-weight: 400; }
+label.chk input[type=checkbox] { width: 18px !important; height: 18px; min-height: 0 !important; flex: none; margin: 2px 0 0; padding: 0; }
+td.psitem { min-width: 180px; }
+#psPanel .tbl { max-height: 460px; overflow: auto; }
 /* search suggestions */
 .sgbox { position: fixed; z-index: 60; background: var(--bg, #fff); border: 1px solid var(--line, #e3e3e8); border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.14); padding: 6px; max-height: min(70vh, 520px); overflow-y: auto; }
 .sgi { display: flex; gap: 10px; align-items: flex-start; justify-content: flex-start; margin: 0; min-height: 0; height: auto; width: 100%; padding: 9px 10px; border: 0; border-radius: 10px; background: none; text-align: start; font: inherit; color: inherit; cursor: pointer; }
@@ -623,6 +628,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    su_business: "Business details", su_legal: "Legal name (as on trade licence)", su_licence: "Trade licence number", su_lic_exp: "Licence expiry date", su_lic_file: "Copy of trade licence (PDF or photo)", su_lic_have: "Licence copy received", su_lic_big: "The licence file is over 8 MB. Please send a smaller copy.", su_uploading: "Uploading…", su_contact: "Contact", su_person: "Contact person", su_whatsapp: "WhatsApp number", su_email: "Email", su_sells: "What you sell", su_branches: "Branches: one per line", su_branches_ph: "Branch name | Area, Emirate | Opening hours | Phone\ne.g. Al Nahda | Al Nahda 2, Dubai | 7am–1am | 04 123 4567", su_delivery: "Delivery", su_del_yes: "We deliver", su_del_min: "Minimum order (AED)", su_del_areas: "Delivery areas", su_apps: "Also on these apps", su_pay: "Payment methods", su_pay_cash: "Cash", su_pay_card: "Card", su_pay_tabby: "Tabby", su_pay_tamara: "Tamara", su_pay_applepay: "Apple Pay", su_pay_cod: "Cash on delivery", su_fday: "New flyer each week on", su_d_mon: "Monday", su_d_tue: "Tuesday", su_d_wed: "Wednesday", su_d_thu: "Thursday", su_d_fri: "Friday", su_d_sat: "Saturday", su_d_sun: "Sunday", su_d_varies: "It varies", su_pos: "Till (POS) system, if any", su_pos_ph: "Name of your billing software", su_agree: "I confirm I may act for this store, and I give Offer Souq permission to show our offers, prices, logo, photos and branch details, with links back to us. We can ask for anything to be removed at any time.", su_signer: "Your full name", su_role: "Your role", su_agreed_on: "Permission given by {n} on {d}.", su_need_agree: "Please tick the permission box and type your name.", ps_title: "Price sheet", ps_sub: "Send your full price list: normal prices and offers. Use our template, export from your till, or copy rows from Excel and paste them. Barcodes let shoppers compare the exact same product across stores.", ps_download: "Download the template", ps_cols: "Columns: barcode, item name, brand, size, category, normal price, offer price, offer start, offer end, branch", ps_file: "Upload a CSV file (in Excel: File → Save as → CSV)", ps_paste: "Or paste rows from Excel, with the header row", ps_paste_ph: "barcode\titem_name\tnormal_price\toffer_price …", ps_check: "Check the sheet", ps_clear: "Start again", ps_nothing: "Upload a file or paste some rows first.", ps_big: "That file is over 3 MB. Send up to 600 rows at a time.", ps_xlsx: "Please save the Excel file as CSV first (File → Save as → CSV), then upload that.", ps_empty: "The sheet looks empty.", ps_no_name_col: "No item name column found. Add a header row with “item_name” (or Name, Description).", ps_no_price_col: "No price column found. Add “normal_price” and/or “offer_price”.", ps_too_many: "Only the first {n} rows were read. Send the rest in another sheet.", ps_i_name: "no item name", ps_i_price: "no price", ps_i_barcode: "barcode looks wrong", ps_i_offer_high: "offer price is not below the normal price", ps_i_offer_low: "offer is over 80% off: please check", ps_i_date: "date not understood", ps_i_no_end: "offer has no end date", ps_i_date_order: "end date is before start date", ps_i_dup: "listed twice", ps_known: "matches “{n}” in the catalogue", ps_more: "…and {n} more rows.", ps_only_issues: "Show only rows that need checking", ps_h_rows: "rows", ps_h_offers: "offers", ps_h_regular: "regular prices", ps_h_known: "matched by barcode", ps_h_issues: "to check", ps_no_barcode_note: "{n} rows have no valid barcode. They can still go live, but are compared by name only.", ps_c_line: "Row", ps_c_item: "Item", ps_c_barcode: "Barcode", ps_c_normal: "Normal", ps_c_offer: "Offer", ps_c_dates: "Offer dates", ps_c_check: "Check", ps_confirm: "These prices are correct and we will honour them in store for the dates given.", ps_confirm_first: "Please tick the confirmation box.", ps_send: "Send {n} rows for review", ps_sent: "Price sheet sent. Our team will check it before it goes live.", ps_sent_list: "Sheets you sent", ps_sheet_of: "Price sheet of {d}", ps_sheet_line: "{n} rows · {o} offers · {r} regular prices", ps_st_live: "Accepted", cmp_regular_store: "store price list",
     cmp_regular: "regular price",
     rp_link: "Report a problem / removal", rp_title: "Report a problem or request removal", rp_sub: "Tell us about a wrong price, an ended offer or a missing store. Store and brand owners can ask us to remove their content; we act on removal requests within 2 working days.", rp_reason: "What is it about?", rp_r_wrong_price: "Price is different in store", rp_r_expired: "Offer has ended", rp_r_not_in_store: "Not available in store", rp_r_removal: "Remove my content (I own this store, brand or image)", rp_r_missing: "A store or offer is missing", rp_r_other: "Something else", rp_item: "Which store or offer?", rp_item_ph: "e.g. LuLu – Basmati rice 5 kg", rp_msg: "Details", rp_msg_ph: "What is wrong, and where you saw it", rp_contact: "Your email (optional, so we can reply)", rp_note: "Please don't include card numbers, passwords or other private details.", rp_send: "Send", rp_sent: "Thank you. We'll check it and fix or remove it.",
     sgs_deals: "Deals", sgs_bulk: "Bulk", sgs_expiry: "Near expiry", sgs_flyers: "Flyers", sg_k_bank: "Bank",
@@ -674,6 +680,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    su_business: "بيانات النشاط التجاري", su_legal: "الاسم القانوني (كما في الرخصة التجارية)", su_licence: "رقم الرخصة التجارية", su_lic_exp: "تاريخ انتهاء الرخصة", su_lic_file: "نسخة من الرخصة التجارية (PDF أو صورة)", su_lic_have: "تم استلام نسخة الرخصة", su_lic_big: "حجم ملف الرخصة أكبر من 8 ميغابايت. يرجى إرسال نسخة أصغر.", su_uploading: "جارٍ الرفع…", su_contact: "التواصل", su_person: "الشخص المسؤول", su_whatsapp: "رقم واتساب", su_email: "البريد الإلكتروني", su_sells: "ماذا تبيعون", su_branches: "الفروع: فرع في كل سطر", su_branches_ph: "اسم الفرع | المنطقة، الإمارة | ساعات العمل | الهاتف", su_delivery: "التوصيل", su_del_yes: "نقدم خدمة التوصيل", su_del_min: "الحد الأدنى للطلب (درهم)", su_del_areas: "مناطق التوصيل", su_apps: "متوفرون أيضاً على هذه التطبيقات", su_pay: "طرق الدفع", su_pay_cash: "نقداً", su_pay_card: "بطاقة", su_pay_tabby: "تابي", su_pay_tamara: "تمارا", su_pay_applepay: "Apple Pay", su_pay_cod: "الدفع عند الاستلام", su_fday: "تصدر نشرة جديدة كل أسبوع يوم", su_d_mon: "الاثنين", su_d_tue: "الثلاثاء", su_d_wed: "الأربعاء", su_d_thu: "الخميس", su_d_fri: "الجمعة", su_d_sat: "السبت", su_d_sun: "الأحد", su_d_varies: "يختلف", su_pos: "نظام نقاط البيع إن وجد", su_pos_ph: "اسم برنامج الفواتير لديكم", su_agree: "أؤكد أنني مخول بالتصرف نيابة عن هذا المتجر، وأمنح Offer Souq الإذن بعرض عروضنا وأسعارنا وشعارنا وصورنا وبيانات فروعنا مع روابط إلينا. ويمكننا طلب إزالة أي محتوى في أي وقت.", su_signer: "اسمك الكامل", su_role: "صفتك", su_agreed_on: "منح الإذن {n} بتاريخ {d}.", su_need_agree: "يرجى تأكيد الإذن وكتابة اسمك.", ps_title: "قائمة الأسعار", ps_sub: "أرسلوا قائمة أسعاركم كاملة: الأسعار العادية والعروض. استخدموا النموذج، أو صدّروها من نظام البيع، أو انسخوا الصفوف من إكسل والصقوها. الباركود يتيح للمتسوقين مقارنة المنتج نفسه بين المتاجر.", ps_download: "تنزيل النموذج", ps_cols: "الأعمدة: الباركود، اسم الصنف، العلامة، الحجم، الفئة، السعر العادي، سعر العرض، بداية العرض، نهاية العرض، الفرع", ps_file: "ارفعوا ملف CSV (في إكسل: ملف ← حفظ باسم ← CSV)", ps_paste: "أو الصقوا الصفوف من إكسل مع صف العناوين", ps_paste_ph: "barcode\titem_name\tnormal_price\toffer_price …", ps_check: "فحص القائمة", ps_clear: "البدء من جديد", ps_nothing: "ارفعوا ملفاً أو الصقوا بعض الصفوف أولاً.", ps_big: "الملف أكبر من 3 ميغابايت. أرسلوا حتى 600 صف في كل مرة.", ps_xlsx: "يرجى حفظ ملف إكسل بصيغة CSV أولاً ثم رفعه.", ps_empty: "القائمة فارغة.", ps_no_name_col: "لم نجد عمود اسم الصنف. أضيفوا صف عناوين فيه item_name.", ps_no_price_col: "لم نجد عمود السعر. أضيفوا normal_price أو offer_price.", ps_too_many: "تمت قراءة أول {n} صف فقط. أرسلوا الباقي في قائمة أخرى.", ps_i_name: "بلا اسم", ps_i_price: "بلا سعر", ps_i_barcode: "الباركود غير صحيح", ps_i_offer_high: "سعر العرض ليس أقل من السعر العادي", ps_i_offer_low: "خصم أكثر من 80٪: يرجى التحقق", ps_i_date: "تاريخ غير مفهوم", ps_i_no_end: "العرض بلا تاريخ انتهاء", ps_i_date_order: "تاريخ الانتهاء قبل البداية", ps_i_dup: "مكرر", ps_known: "يطابق «{n}» في الدليل", ps_more: "…و{n} صفاً آخر.", ps_only_issues: "عرض الصفوف التي تحتاج مراجعة فقط", ps_h_rows: "صفاً", ps_h_offers: "عرضاً", ps_h_regular: "سعراً عادياً", ps_h_known: "مطابق بالباركود", ps_h_issues: "للمراجعة", ps_no_barcode_note: "{n} صفاً بلا باركود صحيح. يمكن نشرها، لكن المقارنة ستكون بالاسم فقط.", ps_c_line: "الصف", ps_c_item: "الصنف", ps_c_barcode: "الباركود", ps_c_normal: "العادي", ps_c_offer: "العرض", ps_c_dates: "مدة العرض", ps_c_check: "الفحص", ps_confirm: "هذه الأسعار صحيحة وسنلتزم بها في المتجر خلال المدة المحددة.", ps_confirm_first: "يرجى تأكيد صحة الأسعار.", ps_send: "إرسال {n} صفاً للمراجعة", ps_sent: "تم إرسال قائمة الأسعار. سيراجعها فريقنا قبل نشرها.", ps_sent_list: "القوائم المرسلة", ps_sheet_of: "قائمة أسعار {d}", ps_sheet_line: "{n} صفاً · {o} عرضاً · {r} سعراً عادياً", ps_st_live: "مقبولة", cmp_regular_store: "قائمة أسعار المتجر",
     cmp_regular: "السعر العادي",
     rp_link: "الإبلاغ عن مشكلة / طلب إزالة", rp_title: "الإبلاغ عن مشكلة أو طلب إزالة", rp_sub: "أخبرنا عن سعر خاطئ أو عرض منتهٍ أو متجر غير موجود. يمكن لأصحاب المتاجر والعلامات التجارية طلب إزالة محتواهم، ونستجيب لطلبات الإزالة خلال يومي عمل.", rp_reason: "بخصوص ماذا؟", rp_r_wrong_price: "السعر مختلف في المتجر", rp_r_expired: "انتهى العرض", rp_r_not_in_store: "غير متوفر في المتجر", rp_r_removal: "إزالة محتواي (أملك هذا المتجر أو العلامة أو الصورة)", rp_r_missing: "متجر أو عرض غير موجود", rp_r_other: "أمر آخر", rp_item: "أي متجر أو عرض؟", rp_item_ph: "مثال: لولو – أرز بسمتي 5 كجم", rp_msg: "التفاصيل", rp_msg_ph: "ما الخطأ وأين رأيته", rp_contact: "بريدك الإلكتروني (اختياري للرد عليك)", rp_note: "يرجى عدم إدخال أرقام البطاقات أو كلمات المرور أو أي بيانات خاصة.", rp_send: "إرسال", rp_sent: "شكراً لك. سنراجع البلاغ ونصححه أو نزيله.",
     sgs_deals: "العروض", sgs_bulk: "بالجملة", sgs_expiry: "قرب الانتهاء", sgs_flyers: "النشرات", sg_k_bank: "بنك",
@@ -1034,7 +1041,7 @@ function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); retu
 let _liveCache = null, _liveKey = '';
 function liveOffers() {
   const key = S.offers.length + ':' + S.flyers.length + ':' + S.stores.length + ':' + (S._v || 0);
-  if (key !== _liveKey) { _liveKey = key; const all = S.offers.filter(isLive), shop = all.filter((o) => !o.card); _liveCard = all.filter((o) => o.card); _liveCache = shop.filter((o) => !isSvcStore(storeOf(o.storeId))); _liveSvc = shop.filter((o) => isSvcStore(storeOf(o.storeId))); }
+  if (key !== _liveKey) { _liveKey = key; const all = S.offers.filter((o) => isLive(o) && !o.shelf), shop = all.filter((o) => !o.card); _liveCard = all.filter((o) => o.card); _liveCache = shop.filter((o) => !isSvcStore(storeOf(o.storeId))); _liveSvc = shop.filter((o) => isSvcStore(storeOf(o.storeId))); }
   return _liveCache;
 }
 let _liveSvc = [], _liveCard = [];
@@ -2328,11 +2335,12 @@ const STAPLES = [
 // Everyday shelf prices (prices.json): normal-price grocery items, used only here and in the best basket.
 let _shelf = null, _shelfKey = '';
 function shelfItems() {
-  const P = window.SHELF_PRICES; if (!P || !P.items) return [];
-  const key = (P.updated || '') + ':' + S.stores.length; if (_shelf && _shelfKey === key) return _shelf;
+  const P = window.SHELF_PRICES || { items: {} };
+  const key = (P.updated || '') + ':' + S.stores.length + ':' + S.offers.length; if (_shelf && _shelfKey === key) return _shelf;
   const out = []; let i = 0;
-  for (const [src, v] of Object.entries(P.items)) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
+  for (const [src, v] of Object.entries(P.items || {})) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
     for (const x of v.list || []) out.push({ id: 'p-' + src + '-' + (i++), storeId: v.storeId, title: x.t, now: x.now, was: null, unit: x.unit || '', url: x.url || '', cat: 'groc', emirates: st.emirates || [], shelf: true, end: '', promo: '' }); }
+  for (const o of S.offers) if (o.shelf && isLive(o)) { const st = storeOf(o.storeId); if (st && !st.hidden) out.push(Object.assign({}, o, { shelf: true, emirates: o.emirates || st.emirates || [] })); } // shelf prices sent by stores themselves
   _shelfKey = key; return (_shelf = out);
 }
 // Offers link to their page; shelf prices link to the product on the store's own site.
@@ -3135,7 +3143,7 @@ async function extract(blobs) {
     render(true);
   }
 }
-const cleanRow = (r) => ({ inc: !!r.inc, title: String(r.title || '').slice(0, 140), brand: String(r.brand || '').slice(0, 40), cat: catKey(r.cat), was: num(r.was), now: num(r.now), unit: String(r.unit || '').slice(0, 30), promo: String(r.promo || '').slice(0, 60), page: Number.isInteger(r.page) ? r.page : null, box: Array.isArray(r.box) ? r.box : null });
+const cleanRow = (r) => ({ inc: !!r.inc, title: String(r.title || '').slice(0, 140), brand: String(r.brand || '').slice(0, 40), cat: catKey(r.cat), was: num(r.was), now: num(r.now), unit: String(r.unit || '').slice(0, 30), promo: String(r.promo || '').slice(0, 60), page: Number.isInteger(r.page) ? r.page : null, box: Array.isArray(r.box) ? r.box : null, barcode: /^\d{8,14}$/.test(String(r.barcode || '')) ? String(r.barcode) : '', shelf: !!r.shelf });
 async function saveDraft() {
   const fd = S.fd; if (!S.db || !fd) return;
   await S.db.doc('flyers/' + fd.id).update({ title: String(fd.title || '').slice(0, 100), start: pd(fd.start) ? fd.start : '', end: pd(fd.end) ? fd.end : '', emirates: fd.emirates, sourceUrl: /^https?:\/\//i.test(fd.sourceUrl || '') ? String(fd.sourceUrl).slice(0, 500) : '', campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', featured: !!fd.featured, draft: fd.draft.slice(0, 300).map(cleanRow) });
@@ -3153,7 +3161,7 @@ async function publish() {
   await clearOffers(fd.id);
   for (let i = 0; i < rows.length; i++) {
     S.busy = `Publishing offer ${i + 1} of ${rows.length}`; render(true); const r = rows[i];
-    await S.db.collection('offers').add({ flyerId: fd.id, storeId: fd.storeId, title: r.title.trim(), brand: r.brand, cat: r.cat, was: r.was && r.now && r.was > r.now ? r.was : null, now: r.now, unit: r.unit.trim(), promo: r.promo.trim(), start: fd.start, end: fd.end, emirates: fd.emirates, campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', page: r.page, box: r.box, createdAt: Date.now() });
+    await S.db.collection('offers').add({ flyerId: fd.id, storeId: fd.storeId, title: r.title.trim(), brand: r.brand, cat: r.cat, was: r.was && r.now && r.was > r.now ? r.was : null, now: r.now, unit: r.unit.trim(), promo: r.promo.trim(), start: fd.start, end: fd.end, emirates: fd.emirates, campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', page: r.page, box: r.box, barcode: r.barcode || '', shelf: !!r.shelf, createdAt: Date.now() });
   }
   await S.db.doc('flyers/' + fd.id).update({ status: 'published', count: rows.length, publishedAt: Date.now() });
   S.busy = ''; S.flash = { ok: true, text: `${rows.length} offers are live in the shopper app.` }; render(true);
@@ -3567,6 +3575,45 @@ async function renderFiles(files, room) {
   return out;
 }
 
+// Sign-up details: who the store is (licence, contact), what and where it sells, and how often its prices change.
+const PAY = ['cash', 'card', 'tabby', 'tamara', 'applepay', 'cod'];
+const FDAYS = ['varies', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+const TERMS_UPDATED_STR = () => window.TERMS_UPDATED || '';
+function pSignupFields(s) {
+  const d = s.delivery || {};
+  return `<fieldset class="full"><legend>${esc(t('su_business'))}</legend><div class="form">
+      <label>${esc(t('su_legal'))}<input id="pLegal" maxlength="120" value="${esc(s.legal || '')}"></label>
+      <label>${esc(t('su_licence'))}<input id="pLic" maxlength="40" required value="${esc(s.licence || '')}"></label>
+      <label>${esc(t('su_lic_exp'))}<input id="pLicExp" type="date" value="${esc(s.licenceExp || '')}"></label>
+      <label>${esc(t('su_lic_file'))}<input id="pLicFile" type="file" accept="application/pdf,image/png,image/jpeg">${s.licenceFile ? `<span class="note">✓ ${esc(t('su_lic_have'))}</span>` : ''}</label>
+    </div></fieldset>
+    <fieldset class="full"><legend>${esc(t('su_contact'))}</legend><div class="form">
+      <label>${esc(t('su_person'))}<input id="pPerson" maxlength="80" required value="${esc(s.contact || '')}"></label>
+      <label>${esc(t('su_whatsapp'))}<input id="pWa" type="tel" maxlength="30" placeholder="+971 5…" value="${esc(s.whatsapp || '')}"></label>
+      <label>${esc(t('su_email'))}<input id="pEmail" type="email" maxlength="120" required value="${esc(s.email || '')}"></label>
+      <label>Instagram<input id="pIg" maxlength="120" placeholder="@" value="${esc(s.instagram || '')}"></label>
+    </div></fieldset>
+    <fieldset class="full"><legend>${esc(t('su_sells'))}</legend><div class="chips">${CATKEYS.map((k) => `<label class="chip"><input type="checkbox" name="pCat" value="${k}" ${(s.cats || []).includes(k) ? 'checked' : ''}> ${esc(catName(k))}</label>`).join('')}</div></fieldset>
+    <label class="full">${esc(t('su_branches'))}<textarea id="pBranches" rows="4" maxlength="4000" placeholder="${esc(t('su_branches_ph'))}">${esc(s.branchesText || '')}</textarea></label>
+    <fieldset class="full"><legend>${esc(t('su_delivery'))}</legend><div class="form">
+      <label class="chk"><input type="checkbox" id="pDel" ${d.yes ? 'checked' : ''}> ${esc(t('su_del_yes'))}</label>
+      <label>${esc(t('su_del_min'))}<input id="pDelMin" type="number" min="0" step="1" inputmode="numeric" value="${esc(d.min ?? '')}"></label>
+      <label class="full">${esc(t('su_del_areas'))}<input id="pDelAreas" maxlength="300" value="${esc(d.areas || '')}"></label>
+      <label class="full">${esc(t('su_apps'))}<input id="pApps" maxlength="200" placeholder="talabat, Careem, Noon, Instashop…" value="${esc(s.apps || '')}"></label>
+    </div></fieldset>
+    <fieldset class="full"><legend>${esc(t('su_pay'))}</legend><div class="chips">${PAY.map((k) => `<label class="chip"><input type="checkbox" name="pPay" value="${k}" ${(s.pay || []).includes(k) ? 'checked' : ''}> ${esc(t('su_pay_' + k))}</label>`).join('')}</div></fieldset>
+    <label>${esc(t('su_fday'))}<select id="pFday">${FDAYS.map((k) => `<option value="${k}" ${s.flyerDay === k ? 'selected' : ''}>${esc(t('su_d_' + k))}</option>`).join('')}</select></label>
+    <label>${esc(t('su_pos'))}<input id="pPos" maxlength="60" placeholder="${esc(t('su_pos_ph'))}" value="${esc(s.pos || '')}"></label>`;
+}
+function pSignupRead() {
+  const v = (id, n) => ($('#' + id)?.value || '').trim().slice(0, n);
+  const ck = (name) => [...document.querySelectorAll(`input[name=${name}]:checked`)].map((x) => x.value);
+  const email = v('pEmail', 120), exp = v('pLicExp', 10);
+  return { legal: v('pLegal', 120), licence: v('pLic', 40), licenceExp: pd(exp) ? exp : '', contact: v('pPerson', 80), whatsapp: v('pWa', 30), email: /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? email : '', instagram: v('pIg', 120),
+    cats: ck('pCat').filter((k) => CATKEYS.includes(k)), branchesText: v('pBranches', 4000), delivery: { yes: !!$('#pDel')?.checked, min: Number($('#pDelMin')?.value) || null, areas: v('pDelAreas', 300) }, apps: v('pApps', 200),
+    pay: ck('pPay').filter((k) => PAY.includes(k)), flyerDay: FDAYS.includes($('#pFday')?.value) ? $('#pFday').value : 'varies', pos: v('pPos', 60) };
+}
+
 const subFlyers = () => (S.sub?.flyers || []).slice().sort((a, b) => (b.at || 0) - (a.at || 0));
 function subStatus(x) {
   if (x.status === 'rejected') return ['p_st_changes', 'red'];
@@ -3588,7 +3635,12 @@ function vPartner() {
       <label>${esc(t('p_web'))}<input id="pWeb" type="url" maxlength="200" placeholder="https://" value="${esc(s.website || '')}"></label>
       <label>${esc(t('p_phone'))}<input id="pPhone" type="tel" maxlength="30" value="${esc(s.phone || '')}"></label>
       <fieldset class="full"><legend>${esc(t('p_emirates'))}</legend><div class="chips">${EM.map((e) => `<label class="chip"><input type="checkbox" name="pEm" value="${esc(e)}" ${(s.emirates || EM).includes(e) ? 'checked' : ''}> ${esc(e)}</label>`).join('')}</div></fieldset>
+      ${pSignupFields(s)}
       <p class="note full">${esc(t('p_consent'))}</p>
+      <label class="full chk"><input type="checkbox" id="pAgree" ${s.consent && s.consent.at ? 'checked' : ''} required> ${esc(t('su_agree'))}</label>
+      <label>${esc(t('su_signer'))}<input id="pSigner" required maxlength="80" value="${esc((s.consent && s.consent.name) || '')}"></label>
+      <label>${esc(t('su_role'))}<input id="pRole" maxlength="60" value="${esc((s.consent && s.consent.role) || '')}"></label>
+      ${s.consent && s.consent.at ? `<p class="note full">${esc(t('su_agreed_on', { n: s.consent.name, d: fmtD(new Date(s.consent.at).toISOString().slice(0, 10)) }))}</p>` : ''}
       <div class="full"><button class="pri" type="submit">${esc(t(s.name ? 'p_save' : 'p_create'))}</button></div></form></section>`;
   const thumbs = pu.pages.length ? `<div class="thumbs">${pu.pages.map((p, i) => `<figure><img alt="${esc(t('p_page', { n: i + 1 }))}" src="${esc(p.url)}"><button class="small" data-act="pDropPage" data-i="${i}" aria-label="${esc(t('remove'))}">×</button></figure>`).join('')}</div>` : '';
   const rows = pu.rows ? `<h3>${esc(t('p_found', { n: pu.rows.length }))}</h3>${pu.rows.length ? `<ul class="list">${pu.rows.map((r, i) => `<li class="row"><div class="grow"><b>${esc(r.title)}</b><div class="note">${r.now != null ? 'AED ' + esc(money(r.now)) : ''}${r.was ? ` <s>${esc(money(r.was))}</s>` : ''}${r.promo ? ' · ' + esc(r.promo) : ''}</div></div><button class="small" data-act="pDropRow" data-i="${i}">${esc(t('remove'))}</button></li>`).join('')}</ul>` : `<p class="note">${esc(t('p_none_found'))}</p>`}` : '';
@@ -3614,7 +3666,8 @@ function vPartner() {
       <div class="full"><button class="pri" type="submit">${esc(t('p_send'))}</button></div></form></section>` : '';
   const list = subFlyers();
   const mine = `<section class="panel"><h2>${esc(t('p_yours'))}</h2>${list.length ? `<ul class="list">${list.map((x) => { const [k, cls] = subStatus(x); const f = x.flyerId && flyerOf(x.flyerId); return `<li class="row"><div class="grow"><h3>${esc(x.title || t('p_untitled'))}</h3><div class="note">${x.start ? esc(fmtD(x.start)) + ' – ' + esc(fmtD(x.end)) + ' · ' : ''}${esc(t('n_offers', { n: (x.rows || []).length }))} · ${esc(t('p_pages', { n: (x.pages || []).length }))}</div>${x.note ? `<div class="note">${esc(x.note)}</div>` : ''}</div><span class="badge ${cls}">${esc(t(k))}</span>${f && flyerState(f) === 'live' ? `<a class="btn small" href="#fly-${esc(f.id)}">${esc(t('open'))}</a>` : ''}</li>`; }).join('')}</ul>` : `<p class="note">${esc(t('p_none_yet'))}</p>`}</section>`;
-  return head + `<div class="cols">${profile}<div>${svcForm}${upload}${mine}</div></div>`;
+  const sheet = s.name && typeof vPriceSheet === 'function' ? vPriceSheet(s) : '';
+  return head + `<div class="cols">${profile}<div>${svcForm}${upload}${sheet}${mine}</div></div>`;
 }
 
 async function partnerTake(files) {
@@ -3629,9 +3682,16 @@ async function partnerSubmit(e) {
     const name = $('#pName').value.trim(); if (!name) return true;
     const em = [...document.querySelectorAll('input[name=pEm]:checked')].map((x) => x.value).filter((x) => EM.includes(x));
     const web = $('#pWeb').value.trim();
-    const body = Object.assign({}, S.sub || {}, { name: name.slice(0, 80), type: STYPES[$('#pType').value] ? $('#pType').value : 'other', website: /^https:\/\//i.test(web) ? web.slice(0, 200) : '', phone: $('#pPhone').value.trim().slice(0, 30), emirates: em.length ? em : EM.slice(), flyers: S.sub?.flyers || [], updatedAt: Date.now() });
+    if (!$('#pAgree').checked || !$('#pSigner').value.trim()) { toast(t('su_need_agree'), true); return true; }
+    const extra = pSignupRead();
+    const lf = $('#pLicFile')?.files?.[0];
+    if (lf) { if (!S.assets) { toast(t('p_access'), true); return true; } if (lf.size > 8e6) { toast(t('su_lic_big'), true); return true; } toast(t('su_uploading')); extra.licenceFile = (await S.assets.upload(lf, { type: lf.type || 'application/octet-stream' })).id; }
+    const prevConsent = (S.sub && S.sub.consent) || {};
+    extra.consent = { name: $('#pSigner').value.trim().slice(0, 80), role: $('#pRole').value.trim().slice(0, 60), at: prevConsent.at && prevConsent.name === $('#pSigner').value.trim() ? prevConsent.at : Date.now(), version: TERMS_UPDATED_STR() };
+    const body = Object.assign({}, S.sub || {}, extra, { name: name.slice(0, 80), type: STYPES[$('#pType').value] ? $('#pType').value : 'other', website: /^https:\/\//i.test(web) ? web.slice(0, 200) : '', phone: $('#pPhone').value.trim().slice(0, 30), emirates: em.length ? em : EM.slice(), flyers: S.sub?.flyers || [], sheets: S.sub?.sheets || [], updatedAt: Date.now() });
     await S.db.doc('submissions/' + S.uid).set(body); toast(t('p_saved')); return true;
   }
+  if (id === 'pSheet') { await psSubmit(); return true; }
   if (id === 'pSvc') {
     const title = $('#psTitle').value.trim(), now = Number($('#psNow').value) || null, was = Number($('#psWas').value) || null, start = $('#psStart').value, end = $('#psEnd').value, where = $('#psWhere').value.trim();
     if (!title || !pd(end)) { toast(t('p_dates'), true); return true; }
@@ -3655,6 +3715,9 @@ async function partnerSubmit(e) {
 }
 async function partnerClick(a, b) {
   const pu = S.pu;
+  if (a === 'psTemplate') { psDownloadTemplate(); return true; }
+  if (a === 'psCheck') { const txt = $('#psPaste')?.value || ''; if (!txt.trim() && !(S.ps && S.ps.fromFile)) { toast(t('ps_nothing'), true); return true; } psCheck(txt.trim() ? txt : S.ps.text, !txt.trim()); return true; }
+  if (a === 'psClear') { S.ps = null; render(true); return true; }
   if (a === 'pDropPage' && pu) { pu.pages.splice(Number(b.dataset.i), 1); pu.rows = null; render(true); return true; }
   if (a === 'pDropRow' && pu && pu.rows) { pu.rows.splice(Number(b.dataset.i), 1); render(true); return true; }
   if (a === 'pRead' && pu && S.sample) {
@@ -3670,17 +3733,25 @@ async function partnerClick(a, b) {
   }
   return false;
 }
-function partnerChange(el) { if (el.id === 'pfile') { S.pu = S.pu || { pages: [], rows: null, title: '', start: '', end: '', busy: '' }; S.pu.busy = t('p_preparing'); render(true); partnerTake(el.files); return true; } return false; }
+function partnerChange(el) {
+  if (el.id === 'psFile' && el.files && el.files[0]) { const f = el.files[0]; if (f.size > 3e6) { toast(t('ps_big'), true); return true; } if (/\.xlsx?$/i.test(f.name)) { toast(t('ps_xlsx'), true); el.value = ''; return true; } f.text().then((txt) => psCheck(txt, true)); return true; }
+  if (el.dataset && el.dataset.act === 'psOnlyIssues' && S.ps) { S.ps.onlyIssues = el.checked; render(true); return true; }
+  if (el.id === 'pfile') { S.pu = S.pu || { pages: [], rows: null, title: '', start: '', end: '', busy: '' }; S.pu.busy = t('p_preparing'); render(true); partnerTake(el.files); return true; } return false; }
 
 // ---------- console: store submissions ----------
+function subDetails(s) {
+  const bits = [s.legal && 'Legal name: ' + s.legal, s.licence && 'Trade licence ' + s.licence + (s.licenceExp ? ' (expires ' + s.licenceExp + ')' : ''), s.contact && 'Contact: ' + s.contact, s.email, s.whatsapp && 'WhatsApp ' + s.whatsapp, (s.cats || []).length && 'Sells: ' + s.cats.map(catName).join(', '), s.delivery && s.delivery.yes && 'Delivers' + (s.delivery.areas ? ' to ' + s.delivery.areas : '') + (s.delivery.min ? ', minimum AED ' + s.delivery.min : ''), (s.pay || []).length && 'Pays: ' + s.pay.join(', '), s.flyerDay && s.flyerDay !== 'varies' && 'New flyer on ' + s.flyerDay, s.pos && 'Till system: ' + s.pos, s.apps && 'On: ' + s.apps].filter(Boolean);
+  const warn = [!s.licence && 'no trade licence number', !s.licenceFile && 'no licence copy', !(s.consent && s.consent.at) && 'permission not given'].filter(Boolean);
+  return `${bits.length ? `<div class="note">${esc(bits.join(' · '))}</div>` : ''}${s.branchesText ? `<details class="note"><summary>Branches</summary><pre style="white-space:pre-wrap;font:inherit">${esc(s.branchesText)}</pre></details>` : ''}${s.consent && s.consent.at ? `<div class="note">Permission given by ${esc(s.consent.name)}${s.consent.role ? ' (' + esc(s.consent.role) + ')' : ''} on ${esc(new Date(s.consent.at).toLocaleDateString('en-GB'))}</div>` : ''}${warn.length ? `<div class="note" style="color:#b42318">Missing: ${esc(warn.join(', '))}</div>` : ''}`;
+}
 function cSubs() {
   const subs = S.submissions.slice().sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
   const waiting = subs.reduce((n, s) => n + (s.flyers || []).filter((x) => x.status === 'submitted').length, 0);
   return `<div class="pagehead"><h1>Store uploads</h1><p class="sub">Flyers that stores sent through the store portal (${esc(APP_URL)}#partner). Open one to check the AI's reading and publish it. ${waiting} waiting.</p></div>${connNote()}
-  ${subs.length ? subs.map((s) => { const st = s.storeId && storeOf(s.storeId); return `<section class="panel"><div class="colhead"><div><h2 style="margin:0">${esc(s.name || 'Unnamed store')}</h2><div class="note">${esc(STYPES[s.type] || '')}${s.phone ? ' · ' + esc(s.phone) : ''}${safeUrl(s.website) ? ` · <a href="${esc(safeUrl(s.website))}" target="_blank" rel="noopener nofollow">website</a>` : ''} · ${st ? 'linked to ' + esc(st.name) : 'not linked yet'}</div></div>
+  ${subs.length ? subs.map((s) => { const st = s.storeId && storeOf(s.storeId); return `<section class="panel"><div class="colhead"><div><h2 style="margin:0">${esc(s.name || 'Unnamed store')}</h2><div class="note">${esc(STYPES[s.type] || '')}${s.phone ? ' · ' + esc(s.phone) : ''}${safeUrl(s.website) ? ` · <a href="${esc(safeUrl(s.website))}" target="_blank" rel="noopener nofollow">website</a>` : ''} · ${st ? 'linked to ' + esc(st.name) : 'not linked yet'}</div>${subDetails(s)}</div>
     <label class="note">Link to<select data-act="subLink" data-id="${esc(s.id)}"><option value="">New store from this profile</option>${S.stores.map((x) => `<option value="${esc(x.id)}" ${s.storeId === x.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label></div>
     <ul class="list">${(s.flyers || []).slice().sort((a, b) => (b.at || 0) - (a.at || 0)).map((x) => { const [k, cls] = subStatus(x); return `<li class="row"><div class="grow"><h3>${esc(x.title || 'Untitled flyer')}</h3><div class="note">${x.start ? esc(fmtD(x.start)) + ' – ' + esc(fmtD(x.end)) + ' · ' : 'no dates · '}${(x.rows || []).length} offers read · ${(x.pages || []).length} pages · sent ${esc(new Date(x.at || 0).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}</div></div>
-      <span class="badge ${cls}">${esc(STR.en[k])}</span>${x.status === 'submitted' ? `<button class="small pri" data-act="subOpen" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Review</button><button class="small" data-act="subReject" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Ask for changes</button>` : x.flyerId && flyerOf(x.flyerId) ? `<a class="btn small" href="#c-flyer-${esc(x.flyerId)}">Open</a>` : ''}</li>`; }).join('') || '<li class="note">No flyers yet.</li>'}</ul></section>`; }).join('') : `<section class="panel"><p class="note">No store has used the portal yet. Share ${esc(APP_URL)}#partner with a store and give them Contributor access.</p></section>`}`;
+      <span class="badge ${cls}">${esc(STR.en[k])}</span>${x.status === 'submitted' ? `<button class="small pri" data-act="subOpen" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Review</button><button class="small" data-act="subReject" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Ask for changes</button>` : x.flyerId && flyerOf(x.flyerId) ? `<a class="btn small" href="#c-flyer-${esc(x.flyerId)}">Open</a>` : ''}</li>`; }).join('') || '<li class="note">No flyers yet.</li>'}${(s.sheets || []).slice().sort((a, b) => (b.at || 0) - (a.at || 0)).map((x) => `<li class="row"><div class="grow"><h3>Price sheet</h3><div class="note">${x.count || 0} rows · ${x.offers || 0} offers · ${x.regular || 0} regular prices · ${x.known || 0} matched to the catalogue · sent ${esc(new Date(x.at || 0).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}</div></div><span class="badge ${x.status === 'imported' ? 'ok' : x.status === 'rejected' ? 'red' : 'warn'}">${esc(x.status === 'imported' ? 'In review / live' : x.status === 'rejected' ? 'Changes asked' : 'Waiting')}</span>${x.status === 'submitted' ? `<button class="small pri" data-act="subSheet" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Review</button><button class="small" data-act="subSheetReject" data-id="${esc(s.id)}" data-f="${esc(x.id)}">Ask for changes</button>` : x.flyerId && flyerOf(x.flyerId) ? `<a class="btn small" href="#c-flyer-${esc(x.flyerId)}">Open</a>` : ''}</li>`).join('')}</ul></section>`; }).join('') : `<section class="panel"><p class="note">No store has used the portal yet. Share ${esc(APP_URL)}#partner with a store and give them Contributor access.</p></section>`}`;
 }
 async function subOpen(subId, fid) {
   const s = S.submissions.find((x) => x.id === subId), x = s && (s.flyers || []).find((f) => f.id === fid); if (!x) return;
@@ -3698,6 +3769,12 @@ async function subOpen(subId, fid) {
 }
 async function subsClick(a, b) {
   if (a === 'subOpen') { await subOpen(b.dataset.id, b.dataset.f); return true; }
+  if (a === 'subSheet') { await subSheetOpen(b.dataset.id, b.dataset.f); return true; }
+  if (a === 'subSheetReject') {
+    const s = S.submissions.find((x) => x.id === b.dataset.id); if (!s) return true;
+    await S.db.doc('submissions/' + s.id).update({ sheets: (s.sheets || []).map((f) => (f.id === b.dataset.f ? Object.assign({}, f, { status: 'rejected', note: 'Please fix the rows marked in the check column and send the sheet again.' }) : f)) });
+    toast('The store will see that changes are needed.'); return true;
+  }
   if (a === 'subReject') {
     const s = S.submissions.find((x) => x.id === b.dataset.id); if (!s) return true;
     const note = 'Please upload clearer pages or add the offer dates.';
@@ -3710,6 +3787,181 @@ function subsChange(el) {
   if (el.dataset.act !== 'subLink') return false;
   S.db.doc('submissions/' + el.dataset.id).update({ storeId: el.value || null }).catch((e) => toast(dbErr(e), true)); return true;
 }
+
+</script>
+<script>
+// Store price sheets: a store downloads our template (or exports from its till), uploads or pastes it, sees what we
+// read and what needs fixing, and sends it for review. Rows are matched by barcode against the shared catalogue
+// (every barcode already live on Offer Souq), so the same product compares exactly across stores.
+
+const PS_COLS = ['barcode', 'item_name', 'brand', 'size', 'category', 'normal_price', 'offer_price', 'offer_start', 'offer_end', 'branch'];
+// Column names stores' own systems use, mapped to ours.
+const PS_SYN = {
+  barcode: /^(barcode|bar ?code|ean|ean ?13|upc|gtin|item ?code|sku|plu|product ?code|code)$/,
+  item_name: /^(item ?name|name|description|item ?description|product|product ?name|item|desc|article)$/,
+  brand: /^(brand|brand ?name|make|manufacturer)$/,
+  size: /^(size|pack ?size|weight|volume|uom|unit|pack|qty|quantity|net ?(wt|weight))$/,
+  category: /^(category|dept|department|group|section|class|family)$/,
+  normal_price: /^(normal ?price|price|regular ?price|rsp|retail ?price|selling ?price|mrp|unit ?price|price ?aed|old ?price|was)$/,
+  offer_price: /^(offer ?price|promo ?price|sale ?price|special ?price|discount ?price|offer|promo|now|new ?price)$/,
+  offer_start: /^(offer ?start|start|start ?date|from|valid ?from|promo ?start)$/,
+  offer_end: /^(offer ?end|end|end ?date|to|until|valid ?(to|until)|promo ?end|expiry)$/,
+  branch: /^(branch|store|outlet|location|shop)$/,
+};
+const PS_MAX = 600;
+
+function psTemplate() {
+  const ex = [
+    ['6281007031107', 'Full Cream Fresh Milk', 'Almarai', '2 L', 'Fresh food', '10.50', '9.25', '2026-12-04', '2026-12-10', ''],
+    ['', 'Onion India', '', '1 kg', 'Fresh food', '2.95', '', '', '', 'All branches'],
+  ];
+  return [PS_COLS, ...ex].map((r) => r.map((v) => (/[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v)).join(',')).join('\r\n') + '\r\n';
+}
+
+// CSV / tab-separated text (Excel "Save as CSV", or rows copied from Excel and pasted) into rows of cells.
+function psSplit(text) {
+  text = String(text || '').replace(/^﻿/, '');
+  const first = text.split(/\r?\n/).find((l) => l.trim()) || '';
+  const d = (first.match(/\t/g) || []).length ? '\t' : (first.match(/;/g) || []).length > (first.match(/,/g) || []).length ? ';' : ',';
+  const rows = []; let row = [], cell = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; continue; }
+    if (c === '"' && cell === '') { q = true; continue; }
+    if (c === d) { row.push(cell); cell = ''; continue; }
+    if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; continue; }
+    cell += c;
+  }
+  if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+  return rows.map((r) => r.map((x) => x.trim())).filter((r) => r.some((x) => x));
+}
+
+// Barcode check digit (GTIN-8/12/13/14), so typos are caught before they reach the catalogue.
+function psGtinOk(b) {
+  if (!/^\d{8}$|^\d{12,14}$/.test(b)) return false;
+  const d = b.split('').map(Number), chk = d.pop(); let s = 0;
+  d.reverse().forEach((n, i) => { s += n * (i % 2 === 0 ? 3 : 1); });
+  return (10 - (s % 10)) % 10 === chk;
+}
+const psPrice = (v) => { const n = Number(String(v || '').replace(/aed|dhs?|د\.إ|,/gi, '').trim()); return Number.isFinite(n) && n > 0 ? Math.round(n * 100) / 100 : null; };
+// Dates: 2026-12-04, 04/12/2026 or 4-12-26 (day first, as in the UAE), or an Excel serial number.
+function psDate(v) {
+  v = String(v || '').trim(); if (!v) return ''; let m;
+  if ((m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(v))) return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+  if ((m = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})$/.exec(v))) { const y = m[3].length === 2 ? '20' + m[3] : m[3]; return `${y}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`; }
+  if (/^\d{5}$/.test(v)) { const d = new Date(Date.UTC(1899, 11, 30) + Number(v) * 864e5); return d.toISOString().slice(0, 10); }
+  return 'bad';
+}
+const PS_CAT = [['fresh', /fresh|fruit|veg|meat|poultry|fish|dairy|bakery|bread|egg/], ['bev', /bever|drink|juice|water|soda|tea|coffee/], ['house', /house|clean|laundry|detergent|tissue/], ['beau', /beauty|cosmetic|personal|hair|skin|perfume/], ['baby', /baby|diaper|infant/], ['health', /health|pharma|vitamin|medic/], ['elec', /electr|tv|computer|laptop/], ['mobile', /mobile|phone|tablet/], ['appl', /appliance/], ['home', /home|kitchen|furniture/], ['fash', /fashion|cloth|apparel|shoe/], ['kids', /toy|kid/], ['sports', /sport|fitness|outdoor/], ['pets', /pet|cat food|dog/], ['stat', /station|book|office/], ['eye', /eye|optic|lens/]];
+function psCat(v, fallback) { const s = String(v || '').toLowerCase(); if (CATKEYS.includes(s)) return s; for (const [k, re] of PS_CAT) if (re.test(s)) return k; for (const k of CATKEYS) if (catName(k).toLowerCase() === s) return k; return fallback || 'groc'; }
+
+// The shared catalogue: every barcode already live on Offer Souq (from any store), plus the bundled seed list.
+function psCatalog() {
+  const m = new Map(Object.entries(window.CATALOG || {}));
+  for (const o of S.offers) if (o.barcode && !m.has(o.barcode)) m.set(o.barcode, { n: o.title, b: o.brand || '', s: o.size || '' });
+  return m;
+}
+
+function psRead(text, storeCat) {
+  const grid = psSplit(text); if (!grid.length) return { rows: [], problems: [{ row: 0, msg: t('ps_empty') }], map: {} };
+  const head = grid[0].map((h) => h.toLowerCase().replace(/[_\-.]+/g, ' ').replace(/\s+/g, ' ').trim());
+  const map = {}; head.forEach((h, i) => { for (const [k, re] of Object.entries(PS_SYN)) if (map[k] == null && re.test(h)) { map[k] = i; break; } });
+  const problems = [];
+  if (map.item_name == null) problems.push({ row: 1, msg: t('ps_no_name_col') });
+  if (map.normal_price == null && map.offer_price == null) problems.push({ row: 1, msg: t('ps_no_price_col') });
+  if (problems.length) return { rows: [], problems, map };
+  const cat = psCatalog(), rows = [], seen = new Set();
+  for (let i = 1; i < grid.length && rows.length < PS_MAX; i++) {
+    const g = (k) => (map[k] != null ? grid[i][map[k]] || '' : '');
+    const r = { line: i + 1, b: g('barcode').replace(/\s+/g, ''), n: g('item_name').slice(0, 140), br: g('brand').slice(0, 40), sz: g('size').slice(0, 30), c: psCat(g('category'), storeCat), p: psPrice(g('normal_price')), o: psPrice(g('offer_price')), s: psDate(g('offer_start')), e: psDate(g('offer_end')), w: g('branch').slice(0, 60), issues: [] };
+    if (!r.n && !r.b) continue;
+    if (!r.n) r.issues.push(t('ps_i_name'));
+    if (!r.p && !r.o) r.issues.push(t('ps_i_price'));
+    if (r.b && !psGtinOk(r.b)) { r.issues.push(t('ps_i_barcode')); r.bad = true; }
+    if (r.p && r.o && r.o >= r.p) r.issues.push(t('ps_i_offer_high'));
+    if (r.p && r.o && r.o < r.p * 0.2) r.issues.push(t('ps_i_offer_low'));
+    if (r.s === 'bad' || r.e === 'bad') { r.issues.push(t('ps_i_date')); if (r.s === 'bad') r.s = ''; if (r.e === 'bad') r.e = ''; }
+    if (r.o && !r.e) r.issues.push(t('ps_i_no_end'));
+    if (r.s && r.e && r.e < r.s) r.issues.push(t('ps_i_date_order'));
+    const key = (r.b || r.n.toLowerCase()) + '|' + r.w; if (seen.has(key)) r.issues.push(t('ps_i_dup')); seen.add(key);
+    if (r.b && !r.bad && cat.has(r.b)) { r.known = cat.get(r.b); }
+    rows.push(r);
+  }
+  if (grid.length - 1 > PS_MAX) problems.push({ row: 0, msg: t('ps_too_many', { n: PS_MAX }) });
+  return { rows, problems, map };
+}
+
+function psSummary(rows) {
+  return { total: rows.length, offers: rows.filter((r) => r.o && (!r.p || r.o < r.p)).length, regular: rows.filter((r) => r.p && !r.o).length, known: rows.filter((r) => r.known).length, barcodes: rows.filter((r) => r.b && !r.bad).length, issues: rows.filter((r) => r.issues.length).length };
+}
+const psCompact = (r) => ({ b: r.b && !r.bad ? r.b : '', n: r.n, br: r.br, sz: r.sz, c: r.c, p: r.p, o: r.o, s: r.s, e: r.e, w: r.w });
+
+function vPriceSheet(s) {
+  const ps = S.ps || {};
+  const sum = ps.rows ? psSummary(ps.rows) : null;
+  const shown = ps.rows ? (ps.onlyIssues ? ps.rows.filter((r) => r.issues.length) : ps.rows).slice(0, 80) : [];
+  const table = ps.rows && ps.rows.length ? `<div class="tbl"><table class="t"><thead><tr><th>${esc(t('ps_c_line'))}</th><th>${esc(t('ps_c_item'))}</th><th>${esc(t('ps_c_barcode'))}</th><th class="r">${esc(t('ps_c_normal'))}</th><th class="r">${esc(t('ps_c_offer'))}</th><th>${esc(t('ps_c_dates'))}</th><th>${esc(t('ps_c_check'))}</th></tr></thead><tbody>${shown.map((r) => `<tr><td>${r.line}</td><td class="psitem"><b>${esc(r.n)}</b>${r.br || r.sz ? `<div class="note">${esc([r.br, r.sz].filter(Boolean).join(' · '))}</div>` : ''}${r.known ? `<div class="note">✓ ${esc(t('ps_known', { n: r.known.n }))}</div>` : ''}</td><td>${esc(r.b || '—')}</td><td class="r">${r.p ? esc(money(r.p)) : ''}</td><td class="r">${r.o ? esc(money(r.o)) : ''}</td><td class="note">${r.s || r.e ? esc((r.s ? fmtD(r.s) : '…') + ' – ' + (r.e ? fmtD(r.e) : '…')) : ''}</td><td>${r.issues.length ? `<span class="badge warn">${esc(r.issues.join('; '))}</span>` : '<span class="badge ok">OK</span>'}</td></tr>`).join('')}</tbody></table></div>${(ps.onlyIssues ? sum.issues : ps.rows.length) > shown.length ? `<p class="note">${esc(t('ps_more', { n: (ps.onlyIssues ? sum.issues : ps.rows.length) - shown.length }))}</p>` : ''}` : '';
+  const sheets = (s.sheets || []).slice().sort((a, b) => (b.at || 0) - (a.at || 0));
+  return `<section class="panel" id="psPanel"><h2>${esc(t('ps_title'))}</h2><p class="note">${esc(t('ps_sub'))}</p>
+    <div class="actions"><button type="button" class="small" data-act="psTemplate">${esc(t('ps_download'))}</button><span class="note">${esc(t('ps_cols'))}</span></div>
+    <form id="pSheet" class="form">
+      <label class="full drop">${esc(t('ps_file'))}<input id="psFile" type="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label>
+      <label class="full">${esc(t('ps_paste'))}<textarea id="psPaste" rows="4" placeholder="${esc(t('ps_paste_ph'))}">${esc(ps.text && !ps.fromFile ? ps.text : '')}</textarea></label>
+      <div class="full actions"><button type="button" data-act="psCheck">${esc(t('ps_check'))}</button>${ps.rows ? `<button type="button" class="small" data-act="psClear">${esc(t('ps_clear'))}</button>` : ''}</div>
+      ${ps.problems && ps.problems.length ? `<div class="full flash bad">${ps.problems.map((p) => esc(p.msg)).join('<br>')}</div>` : ''}
+      ${sum ? `<div class="full">${hl([[sum.total, 'ps_h_rows'], [sum.offers, 'ps_h_offers'], [sum.regular, 'ps_h_regular'], [sum.known, 'ps_h_known'], [sum.issues || null, 'ps_h_issues']])}
+        ${sum.issues ? `<label class="note chk"><input type="checkbox" data-act="psOnlyIssues" ${ps.onlyIssues ? 'checked' : ''}> ${esc(t('ps_only_issues'))}</label>` : ''}${table}
+        ${sum.barcodes < sum.total ? `<p class="note">${esc(t('ps_no_barcode_note', { n: sum.total - sum.barcodes }))}</p>` : ''}</div>
+      <label class="full chk"><input type="checkbox" id="psConfirm" required> ${esc(t('ps_confirm'))}</label>
+      <div class="full"><button class="pri" type="submit" ${!sum.total ? 'disabled' : ''}>${esc(t('ps_send', { n: sum.total }))}</button></div>` : ''}
+    </form>
+    ${sheets.length ? `<h3>${esc(t('ps_sent_list'))}</h3><ul class="list">${sheets.map((x) => `<li class="row"><div class="grow"><b>${esc(t('ps_sheet_of', { d: new Date(x.at || 0).toLocaleDateString(LANG === 'ar' ? 'ar-AE' : 'en-GB', { day: 'numeric', month: 'short' }) }))}</b><div class="note">${esc(t('ps_sheet_line', { n: x.count || (x.rows || []).length, o: x.offers || 0, r: x.regular || 0 }))}</div>${x.note ? `<div class="note">${esc(x.note)}</div>` : ''}</div><span class="badge ${x.status === 'imported' ? 'ok' : x.status === 'rejected' ? 'red' : 'warn'}">${esc(t(x.status === 'imported' ? 'ps_st_live' : x.status === 'rejected' ? 'p_st_changes' : 'p_st_waiting'))}</span></li>`).join('')}</ul>` : ''}
+  </section>`;
+}
+
+function psCheck(text, fromFile) {
+  const s = S.sub || {};
+  const storeCat = s.storeId && storeOf(s.storeId) ? storeOf(s.storeId).cat : (s.cats && s.cats[0]) || 'groc';
+  const res = psRead(text, storeCat);
+  S.ps = Object.assign({ text, fromFile: !!fromFile, onlyIssues: false }, res);
+  render(true);
+}
+async function psSubmit() {
+  const ps = S.ps; if (!ps || !ps.rows || !ps.rows.length || !S.db || !S.uid) return;
+  if (!$('#psConfirm')?.checked) { toast(t('ps_confirm_first'), true); return; }
+  const sum = psSummary(ps.rows);
+  let file = '';
+  if (S.assets) { try { file = (await S.assets.upload(new Blob([ps.text], { type: 'text/csv' }), { type: 'text/csv' })).id; } catch (e) { console.warn(e); } }
+  const item = { id: uid(), at: Date.now(), status: 'submitted', count: sum.total, offers: sum.offers, regular: sum.regular, known: sum.known, file, rows: ps.rows.map(psCompact) };
+  await S.db.doc('submissions/' + S.uid).update({ sheets: [item, ...((S.sub && S.sub.sheets) || [])].slice(0, 8), updatedAt: Date.now() });
+  S.ps = null; toast(t('ps_sent')); render(true);
+}
+function psDownloadTemplate() {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['﻿' + psTemplate()], { type: 'text/csv;charset=utf-8' }));
+  a.download = 'offer-souq-price-sheet.csv'; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
+// ---------- console: turn a price sheet into a reviewable flyer ----------
+// Offer rows become offers; normal-price rows become shelf prices (used by compare and the basket, never shown as deals).
+async function subSheetOpen(subId, sid) {
+  const s = S.submissions.find((x) => x.id === subId), x = s && (s.sheets || []).find((f) => f.id === sid); if (!x) return;
+  S.busy = 'Preparing review'; render(true);
+  let st = s.storeId && storeOf(s.storeId);
+  if (!st) { toast('Link this store to a store on the site first (or review one of its flyers, which creates it).', true); S.busy = ''; render(true); return; }
+  const rows = x.rows || [], today = dstr(new Date());
+  const starts = rows.map((r) => r.s).filter(Boolean).sort(), ends = rows.map((r) => r.e).filter(Boolean).sort();
+  const start = starts[0] || today, end = ends[ends.length - 1] || addDaysStr(today, 7);
+  const draft = rows.filter((r) => r.n && (r.o || r.p)).map((r) => {
+    const offer = r.o && (!r.p || r.o < r.p), title = [r.br && !String(r.n).toLowerCase().includes(String(r.br).toLowerCase()) ? r.br : '', r.n, r.sz && !String(r.n).toLowerCase().includes(String(r.sz).toLowerCase()) ? r.sz : ''].filter(Boolean).join(' ');
+    return { inc: true, title: title.slice(0, 140), brand: r.br || '', cat: r.c || st.cat || 'groc', was: offer ? r.p || null : null, now: offer ? r.o : r.p, unit: r.sz || '', promo: offer ? '' : 'Regular price', barcode: r.b || '', shelf: !offer, page: null, box: null };
+  });
+  const ref = await S.db.collection('flyers').add({ storeId: st.id, storeName: st.name, title: 'Price list ' + new Date(x.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }), sourceUrl: '', start, end, emirates: (s.emirates || st.emirates || EM).slice(), pages: [], status: 'review', draft, campaign: '', featured: false, source: 'pricesheet', createdAt: Date.now() });
+  await S.db.doc('submissions/' + subId).update({ sheets: (s.sheets || []).map((f) => (f.id === sid ? Object.assign({}, f, { status: 'imported', flyerId: ref.id }) : f)) });
+  S.busy = ''; location.hash = 'c-flyer-' + ref.id;
+}
+const addDaysStr = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 
 </script>
 <script>

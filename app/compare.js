@@ -43,11 +43,12 @@ const STAPLES = [
 // Everyday shelf prices (prices.json): normal-price grocery items, used only here and in the best basket.
 let _shelf = null, _shelfKey = '';
 function shelfItems() {
-  const P = window.SHELF_PRICES; if (!P || !P.items) return [];
-  const key = (P.updated || '') + ':' + S.stores.length; if (_shelf && _shelfKey === key) return _shelf;
+  const P = window.SHELF_PRICES || { items: {} };
+  const key = (P.updated || '') + ':' + S.stores.length + ':' + S.offers.length; if (_shelf && _shelfKey === key) return _shelf;
   const out = []; let i = 0;
-  for (const [src, v] of Object.entries(P.items)) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
+  for (const [src, v] of Object.entries(P.items || {})) { const st = storeOf(v.storeId); if (!st || st.hidden) continue;
     for (const x of v.list || []) out.push({ id: 'p-' + src + '-' + (i++), storeId: v.storeId, title: x.t, now: x.now, was: null, unit: x.unit || '', url: x.url || '', cat: 'groc', emirates: st.emirates || [], shelf: true, end: '', promo: '' }); }
+  for (const o of S.offers) if (o.shelf && isLive(o)) { const st = storeOf(o.storeId); if (st && !st.hidden) out.push(Object.assign({}, o, { shelf: true, emirates: o.emirates || st.emirates || [] })); } // shelf prices sent by stores themselves
   _shelfKey = key; return (_shelf = out);
 }
 // Offers link to their page; shelf prices link to the product on the store's own site.

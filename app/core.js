@@ -103,7 +103,7 @@ function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); retu
 let _liveCache = null, _liveKey = '';
 function liveOffers() {
   const key = S.offers.length + ':' + S.flyers.length + ':' + S.stores.length + ':' + (S._v || 0);
-  if (key !== _liveKey) { _liveKey = key; const all = S.offers.filter(isLive), shop = all.filter((o) => !o.card); _liveCard = all.filter((o) => o.card); _liveCache = shop.filter((o) => !isSvcStore(storeOf(o.storeId))); _liveSvc = shop.filter((o) => isSvcStore(storeOf(o.storeId))); }
+  if (key !== _liveKey) { _liveKey = key; const all = S.offers.filter((o) => isLive(o) && !o.shelf), shop = all.filter((o) => !o.card); _liveCard = all.filter((o) => o.card); _liveCache = shop.filter((o) => !isSvcStore(storeOf(o.storeId))); _liveSvc = shop.filter((o) => isSvcStore(storeOf(o.storeId))); }
   return _liveCache;
 }
 let _liveSvc = [], _liveCard = [];

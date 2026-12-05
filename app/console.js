@@ -385,7 +385,7 @@ async function extract(blobs) {
     render(true);
   }
 }
-const cleanRow = (r) => ({ inc: !!r.inc, title: String(r.title || '').slice(0, 140), brand: String(r.brand || '').slice(0, 40), cat: catKey(r.cat), was: num(r.was), now: num(r.now), unit: String(r.unit || '').slice(0, 30), promo: String(r.promo || '').slice(0, 60), page: Number.isInteger(r.page) ? r.page : null, box: Array.isArray(r.box) ? r.box : null });
+const cleanRow = (r) => ({ inc: !!r.inc, title: String(r.title || '').slice(0, 140), brand: String(r.brand || '').slice(0, 40), cat: catKey(r.cat), was: num(r.was), now: num(r.now), unit: String(r.unit || '').slice(0, 30), promo: String(r.promo || '').slice(0, 60), page: Number.isInteger(r.page) ? r.page : null, box: Array.isArray(r.box) ? r.box : null, barcode: /^\d{8,14}$/.test(String(r.barcode || '')) ? String(r.barcode) : '', shelf: !!r.shelf });
 async function saveDraft() {
   const fd = S.fd; if (!S.db || !fd) return;
   await S.db.doc('flyers/' + fd.id).update({ title: String(fd.title || '').slice(0, 100), start: pd(fd.start) ? fd.start : '', end: pd(fd.end) ? fd.end : '', emirates: fd.emirates, sourceUrl: /^https?:\/\//i.test(fd.sourceUrl || '') ? String(fd.sourceUrl).slice(0, 500) : '', campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', featured: !!fd.featured, draft: fd.draft.slice(0, 300).map(cleanRow) });
@@ -403,7 +403,7 @@ async function publish() {
   await clearOffers(fd.id);
   for (let i = 0; i < rows.length; i++) {
     S.busy = `Publishing offer ${i + 1} of ${rows.length}`; render(true); const r = rows[i];
-    await S.db.collection('offers').add({ flyerId: fd.id, storeId: fd.storeId, title: r.title.trim(), brand: r.brand, cat: r.cat, was: r.was && r.now && r.was > r.now ? r.was : null, now: r.now, unit: r.unit.trim(), promo: r.promo.trim(), start: fd.start, end: fd.end, emirates: fd.emirates, campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', page: r.page, box: r.box, createdAt: Date.now() });
+    await S.db.collection('offers').add({ flyerId: fd.id, storeId: fd.storeId, title: r.title.trim(), brand: r.brand, cat: r.cat, was: r.was && r.now && r.was > r.now ? r.was : null, now: r.now, unit: r.unit.trim(), promo: r.promo.trim(), start: fd.start, end: fd.end, emirates: fd.emirates, campaign: CAMPAIGNS[fd.campaign] ? fd.campaign : '', page: r.page, box: r.box, barcode: r.barcode || '', shelf: !!r.shelf, createdAt: Date.now() });
   }
   await S.db.doc('flyers/' + fd.id).update({ status: 'published', count: rows.length, publishedAt: Date.now() });
   S.busy = ''; S.flash = { ok: true, text: `${rows.length} offers are live in the shopper app.` }; render(true);
