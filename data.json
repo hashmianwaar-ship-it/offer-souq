@@ -78159,6 +78159,116 @@
    "wait": 5000,
    "title": "Contact lens offers",
    "url": "https://yateem.com/ae-en/products/contact-lens"
+  },
+  "lulu-px-veg": {
+   "storeId": "lulu",
+   "title": "Vegetables – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-fruits-vegetables-vegetables/?page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-fruit": {
+   "storeId": "lulu",
+   "title": "Fruits – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-fruits-vegetables-fruits/?page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-bakery": {
+   "storeId": "lulu",
+   "title": "Bakery – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-bakery/?page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-onion": {
+   "storeId": "lulu",
+   "title": "Onions – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=onion&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-potato": {
+   "storeId": "lulu",
+   "title": "Potatoes – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=potato&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-banana": {
+   "storeId": "lulu",
+   "title": "Bananas – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-dal": {
+   "storeId": "lulu",
+   "title": "Lentils & dal – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=dal&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-dates": {
+   "storeId": "lulu",
+   "title": "Dates – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=dates&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-sugar": {
+   "storeId": "lulu",
+   "title": "Sugar – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=sugar&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-laban": {
+   "storeId": "lulu",
+   "title": "Laban – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=laban&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
   }
  },
  "meta": {
