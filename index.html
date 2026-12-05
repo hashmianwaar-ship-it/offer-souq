@@ -524,6 +524,20 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .stile b{font-size:13.5px;font-weight:600;line-height:1.25}
 .stile span:last-child{font-size:12px;color:var(--grn,#0f8a4a)}
 @media(max-width:600px){.stiles{grid-template-columns:repeat(2,minmax(0,1fr))}.segs{margin-top:12px}}
+/* price comparison */
+.cmpq input { width: 100%; max-width: 560px; padding: 10px 14px; border: 1px solid var(--line, #d9d9de); border-radius: 10px; font: inherit; }
+.cmpgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.cmpc { display: flex; flex-direction: column; gap: 2px; text-align: start; padding: 12px; border: 1px solid var(--line, #e3e3e8); border-radius: 12px; background: #fff; color: inherit; text-decoration: none; cursor: pointer; font: inherit; }
+.cmpc b { font-weight: 600; font-size: 14px; } .cmpc span { font-size: 13px; color: #0a7a3d; font-weight: 600; } .cmpc small { font-size: 12px; opacity: .7; }
+.cmpc.on, .cmpc:hover { border-color: #d7191f; } .cmpc.on { box-shadow: 0 0 0 2px rgba(215,25,31,.15); }
+.cmpt th { font-weight: 600; font-size: 12.5px; text-align: start; } .cmpt tr.best td { background: #eefaf2; }
+.bestb { display: inline-block; margin-inline-start: 6px; padding: 1px 7px; border-radius: 999px; background: #0a7a3d; color: #fff; font-size: 11px; font-weight: 600; }
+.cmpgl { display: flex; flex-direction: column; gap: 8px; }
+.cmpg { border: 1px solid var(--line, #e3e3e8); border-radius: 12px; background: #fff; }
+.cmpg summary { display: flex; gap: 10px; align-items: center; padding: 12px 14px; cursor: pointer; list-style: none; } .cmpg summary::-webkit-details-marker { display: none; }
+.cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
+.cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
+.cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
 /* protection + terms */
 img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .fdisc { margin-top: 6px; font-size: 11.5px; line-height: 1.5; opacity: .8; }
@@ -587,6 +601,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    nav_compare: "Compare", cmp_title: "Price comparison", cmp_sub: "Compare the same product across stores, and everyday essentials by price per kg, litre or piece.", cmp_ph: "Search to compare, e.g. basmati 5kg or iPhone 15", cmp_staples: "Everyday essentials", cmp_same: "Same product, different prices", cmp_cheapest: "Cheapest", cmp_store: "Store", cmp_item: "Product", cmp_pack: "Pack", cmp_price: "Price", cmp_unit: "Unit price", cmp_pc: "piece", cmp_offers: "{n} offers", cmp_soon: "Coming soon", cmp_stores: "{n} stores", cmp_best: "Lowest {p} at {s}", cmp_save: "Save up to AED {a} ({p}%)", cmp_none: "No matching products to compare yet.", cmp_clear: "Close", cmp_nosize: "Pack size not shown", cmp_home: "Compare prices",
     terms: "Terms & disclaimer", rights: "All rights reserved. No copying without permission.", disc_short: "Information is collected and refreshed from publicly available websites, social media pages and other sources for research and study. Offers, prices and comparisons may change or contain errors; Offer Souq is not responsible for them. Check with the store before you buy.", cmp_disc: "Comparison is automatic, based on available data, and may match items that are not identical or miss changes. Check with the store.", copy_note: "Content from Offer Souq. Copying or republishing without written permission is not allowed.",
     ext_fly: 'Flyers on store websites', ext_fly_sub: 'These stores publish their printed flyer on their own site. Their prices also appear in our deals once we have read them.', ext_fly_note: "This week's flyer and branch offers", ext_fly_open: 'Open flyer on {s}',
     ck_food: 'Restaurants & cafés', ck_shop: 'Shopping', ck_salon: 'Spas & salons', ck_clinic: 'Clinics & hospitals', ck_aesthetic: 'Aesthetics', ck_gym: 'Gyms', ck_laundry: 'Laundry', ck_vet: 'Pet care', ck_optical: 'Eyewear', ck_fun: 'Fun & attractions', ck_hotel: 'Hotels & staycations', ck_travel: 'Travel', card_offers: 'Card offers', card_sub: '{n} discounts and cashback offers that {b} UAE banks give their cardholders at restaurants, shops, spas, clinics and more.', card_bank: 'Bank', all_banks: 'All banks', card_terms: 'Pay with the named bank\'s card to get the discount. Each bank\'s terms apply; check the offer page before you go.', cat_eye_short: 'Eyewear',
@@ -627,6 +642,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    nav_compare: "قارن", cmp_title: "مقارنة الأسعار", cmp_sub: "قارن المنتج نفسه بين المتاجر، والمواد الأساسية حسب السعر لكل كيلو أو لتر أو قطعة.", cmp_ph: "ابحث للمقارنة، مثل: بسمتي 5 كغ أو آيفون 15", cmp_staples: "المواد الأساسية اليومية", cmp_same: "المنتج نفسه بأسعار مختلفة", cmp_cheapest: "الأرخص", cmp_store: "المتجر", cmp_item: "المنتج", cmp_pack: "العبوة", cmp_price: "السعر", cmp_unit: "سعر الوحدة", cmp_pc: "قطعة", cmp_offers: "{n} عرضًا", cmp_soon: "قريبًا", cmp_stores: "{n} متاجر", cmp_best: "الأقل {p} في {s}", cmp_save: "وفّر حتى {a} درهم ({p}%)", cmp_none: "لا توجد منتجات مطابقة للمقارنة بعد.", cmp_clear: "إغلاق", cmp_nosize: "حجم العبوة غير مذكور", cmp_home: "قارن الأسعار",
     terms: "الشروط وإخلاء المسؤولية", rights: "جميع الحقوق محفوظة. يُمنع النسخ دون إذن.", disc_short: "تُجمع المعلومات وتُحدَّث من مواقع إلكترونية وصفحات تواصل اجتماعي ومصادر أخرى متاحة للعامة لأغراض البحث والدراسة. قد تتغير العروض والأسعار والمقارنات أو تحتوي على أخطاء، ولا يتحمل Offer Souq مسؤوليتها. تحقق من المتجر قبل الشراء.", cmp_disc: "المقارنة تلقائية وتعتمد على البيانات المتاحة، وقد تقارن بين منتجات غير متطابقة أو تفوّت تغييرات. تحقق من المتجر.", copy_note: "محتوى من Offer Souq. يُمنع النسخ أو إعادة النشر دون إذن كتابي.",
     ext_fly: 'نشرات على مواقع المتاجر', ext_fly_sub: 'تنشر هذه المتاجر نشرتها المطبوعة على موقعها. تظهر أسعارها أيضاً في عروضنا بعد قراءتها.', ext_fly_note: 'نشرة هذا الأسبوع وعروض الفروع', ext_fly_open: 'افتح النشرة على موقع {s}',
     ck_food: 'مطاعم ومقاهٍ', ck_shop: 'تسوق', ck_salon: 'سبا وصالونات', ck_clinic: 'عيادات ومستشفيات', ck_aesthetic: 'تجميل', ck_gym: 'نوادٍ رياضية', ck_laundry: 'مغاسل', ck_vet: 'رعاية الحيوانات', ck_optical: 'نظارات', ck_fun: 'ترفيه', ck_hotel: 'فنادق وإقامات', ck_travel: 'سفر', card_offers: 'عروض البطاقات', card_sub: '{n} خصماً تقدمها {b} بنوك إماراتية لحاملي بطاقاتها في المطاعم والسبا والعيادات والمتاجر.', card_bank: 'البنك', all_banks: 'كل البنوك', card_terms: 'ادفع ببطاقة البنك المذكور لتحصل على الخصم. تطبق شروط كل بنك؛ راجع صفحة العرض قبل الذهاب.', cat_eye_short: 'نظارات',
@@ -666,6 +682,7 @@ const STR = {
     stored_here: 'محفوظ في هذا المتصفح فقط.', stored_acct: 'محفوظ في حسابك.', tap_items: 'اضغط على منتج مميز لرؤية عرضه', offer: 'العرض', more_from: 'المزيد من {store}',
   },
   ur: {
+    nav_compare: "موازنہ", cmp_title: "قیمتوں کا موازنہ", cmp_home: "قیمتوں کا موازنہ",
     terms: "شرائط و دستبرداری", rights: "جملہ حقوق محفوظ ہیں۔ اجازت کے بغیر نقل ممنوع ہے۔", disc_short: "معلومات عوامی ویب سائٹس، سوشل میڈیا صفحات اور دیگر ذرائع سے تحقیق و مطالعہ کے لیے جمع اور تازہ کی جاتی ہیں۔ آفرز، قیمتیں اور موازنے بدل سکتے ہیں یا ان میں غلطی ہو سکتی ہے؛ Offer Souq اس کا ذمہ دار نہیں۔ خریدنے سے پہلے اسٹور سے تصدیق کریں۔", cmp_disc: "موازنہ خودکار ہے اور دستیاب ڈیٹا پر مبنی ہے؛ اس میں غلطی ہو سکتی ہے۔ اسٹور سے تصدیق کریں۔",
     deals: 'پروڈکٹ ڈیلز', top_picks: 'بہترین انتخاب', latest: 'تازہ ترین', all_uae: 'پورا یو اے ای', n_offers: '{n} آفرز', categories: 'زمرے', retailers: 'اسٹورز', home: 'ہوم', view_offers: 'آفرز دیکھیں', shop_now: 'آن لائن خریدیں', off: 'رعایت',
     offers: 'آفرز', flyers: 'فلائرز', stores: 'اسٹورز', coupons: 'کوپن', mylist: 'میری فہرست', wallet: 'والٹ', inbox: 'اطلاعات', team: 'ٹیم کنسول',
@@ -688,6 +705,7 @@ const STR = {
     stored_here: 'صرف اس براؤزر میں محفوظ۔', stored_acct: 'آپ کے اکاؤنٹ میں محفوظ۔', tap_items: 'آفر دیکھنے کے لیے نمایاں چیز پر ٹیپ کریں', offer: 'آفر', more_from: '{store} سے مزید',
   },
   hi: {
+    nav_compare: "तुलना", cmp_title: "दामों की तुलना", cmp_home: "दामों की तुलना",
     terms: "शर्तें और अस्वीकरण", rights: "सर्वाधिकार सुरक्षित। अनुमति के बिना नकल वर्जित।", disc_short: "जानकारी सार्वजनिक वेबसाइटों, सोशल मीडिया पेजों और अन्य स्रोतों से शोध और अध्ययन के लिए एकत्र और अपडेट की जाती है। ऑफ़र, दाम और तुलना बदल सकते हैं या उनमें त्रुटि हो सकती है; Offer Souq इसके लिए ज़िम्मेदार नहीं है। ख़रीदने से पहले स्टोर से पुष्टि करें।", cmp_disc: "तुलना स्वचालित है और उपलब्ध डेटा पर आधारित है; इसमें त्रुटि हो सकती है। स्टोर से पुष्टि करें।",
     deals: 'प्रोडक्ट डील्स', top_picks: 'टॉप पिक्स', latest: 'नवीनतम', all_uae: 'पूरा यूएई', n_offers: '{n} ऑफ़र', categories: 'श्रेणियाँ', retailers: 'स्टोर', home: 'होम', view_offers: 'ऑफ़र देखें', shop_now: 'ऑनलाइन खरीदें', off: 'छूट',
     offers: 'ऑफ़र', flyers: 'फ़्लायर', stores: 'स्टोर', coupons: 'कूपन', mylist: 'मेरी सूची', wallet: 'वॉलेट', inbox: 'सूचनाएँ', team: 'टीम कंसोल',
@@ -710,6 +728,7 @@ const STR = {
     stored_here: 'सिर्फ़ इस ब्राउज़र में सेव।', stored_acct: 'आपके खाते में सेव।', tap_items: 'ऑफ़र देखने के लिए हाइलाइट की गई चीज़ पर टैप करें', offer: 'ऑफ़र', more_from: '{store} से और',
   },
   ml: {
+    nav_compare: "താരതമ്യം", cmp_title: "വില താരതമ്യം", cmp_home: "വില താരതമ്യം",
     terms: "നിബന്ധനകളും നിരാകരണവും", rights: "എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. അനുമതിയില്ലാതെ പകർത്തരുത്.", disc_short: "പൊതുവായി ലഭ്യമായ വെബ്‌സൈറ്റുകൾ, സോഷ്യൽ മീഡിയ പേജുകൾ, മറ്റ് സ്രോതസ്സുകൾ എന്നിവയിൽ നിന്ന് ഗവേഷണത്തിനും പഠനത്തിനുമായി വിവരങ്ങൾ ശേഖരിച്ച് പുതുക്കുന്നു. ഓഫറുകളും വിലകളും താരതമ്യങ്ങളും മാറാം അല്ലെങ്കിൽ തെറ്റാകാം; Offer Souq ഉത്തരവാദിയല്ല. വാങ്ങുന്നതിന് മുമ്പ് സ്റ്റോറിൽ ഉറപ്പാക്കുക.", cmp_disc: "താരതമ്യം സ്വയമേവയുള്ളതും ലഭ്യമായ ഡാറ്റയെ ആശ്രയിച്ചുള്ളതുമാണ്; തെറ്റുകൾ ഉണ്ടാകാം. സ്റ്റോറിൽ ഉറപ്പാക്കുക.",
     deals: 'ഉൽപ്പന്ന ഡീലുകൾ', top_picks: 'മികച്ചവ', latest: 'ഏറ്റവും പുതിയത്', all_uae: 'മുഴുവൻ യുഎഇ', n_offers: '{n} ഓഫറുകൾ', categories: 'വിഭാഗങ്ങൾ', retailers: 'സ്റ്റോറുകൾ', home: 'ഹോം', view_offers: 'ഓഫറുകൾ കാണുക', shop_now: 'ഓൺലൈനായി വാങ്ങുക', off: 'കിഴിവ്',
     offers: 'ഓഫറുകൾ', flyers: 'ഫ്ലയറുകൾ', stores: 'സ്റ്റോറുകൾ', coupons: 'കൂപ്പണുകൾ', mylist: 'എന്റെ ലിസ്റ്റ്', wallet: 'വാലറ്റ്', inbox: 'അറിയിപ്പുകൾ', team: 'ടീം കൺസോൾ',
@@ -732,6 +751,7 @@ const STR = {
     stored_here: 'ഈ ബ്രൗസറിൽ മാത്രം സേവ് ചെയ്തു.', stored_acct: 'നിങ്ങളുടെ അക്കൗണ്ടിൽ സേവ് ചെയ്തു.', tap_items: 'ഓഫർ കാണാൻ ഹൈലൈറ്റ് ചെയ്ത സാധനത്തിൽ ടാപ്പ് ചെയ്യുക', offer: 'ഓഫർ', more_from: '{store}-ൽ നിന്ന് കൂടുതൽ',
   },
   fil: {
+    nav_compare: "Ihambing", cmp_title: "Paghahambing ng presyo", cmp_home: "Ihambing ang presyo",
     terms: "Mga tuntunin at paalala", rights: "Lahat ng karapatan ay nakalaan. Bawal kopyahin nang walang pahintulot.", disc_short: "Ang impormasyon ay kinokolekta at ina-update mula sa mga pampublikong website, social media page at iba pang mapagkukunan para sa pananaliksik at pag-aaral. Maaaring magbago o magkamali ang mga alok, presyo at paghahambing; hindi mananagot ang Offer Souq. Tiyakin muna sa tindahan bago bumili.", cmp_disc: "Awtomatiko ang paghahambing at batay sa available na datos; maaaring may mali. Tiyakin sa tindahan.",
     deals: 'Mga deal sa produkto', top_picks: 'Top picks', latest: 'Pinakabago', all_uae: 'Buong UAE', n_offers: '{n} alok', categories: 'Mga kategorya', retailers: 'Mga tindahan', home: 'Home', view_offers: 'Tingnan ang mga alok', shop_now: 'Bumili online', off: 'off',
     offers: 'Mga alok', flyers: 'Mga flyer', stores: 'Mga tindahan', coupons: 'Mga kupon', mylist: 'Aking listahan', wallet: 'Wallet', inbox: 'Mga abiso', team: 'Team console',
@@ -1150,7 +1170,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms'];
+const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms', 'compare'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1576,7 +1596,7 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer') + L('services', t('services'), SEG_OF[cur] === 'services') + L('stores', t('stores'), cur === 'stores' || cur === 'store' || cur === 'near') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer') + L('compare', t('nav_compare'), cur === 'compare') + L('services', t('services'), SEG_OF[cur] === 'services') + L('stores', t('stores'), cur === 'stores' || cur === 'store' || cur === 'near') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select>${S.pf.em && (window.AREAS[S.pf.em] || []).length ? `<select id="area" class="areas" aria-label="${esc(t('area_pick'))}"><option value="">${esc(t('area_all', { e: S.pf.em }))}</option>${[...window.AREAS[S.pf.em]].sort((a, b) => areaLabel(a).localeCompare(areaLabel(b))).map((a) => `<option value="${esc(a[0])}" ${areaOf() === a[0] ? 'selected' : ''}>${esc(areaLabel(a))}</option>`).join('')}</select>` : ''}</label><button type="button" class="nearb${S.loc && !S.loc.area ? ' on' : ''}" id="nearbtn" aria-pressed="${!!(S.loc && !S.loc.area)}" aria-label="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
@@ -1587,7 +1607,7 @@ function render(force) {
       + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
       + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer')
       + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits', 'terms'].includes(cur));
+      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits', 'terms', 'compare'].includes(cur));
     const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
@@ -1597,7 +1617,7 @@ function render(force) {
   $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1713,7 +1733,7 @@ function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
-    ${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
+    ${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
 function vTerms() {
@@ -1873,6 +1893,7 @@ function vHome() {
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
+    ${typeof compareStrip === 'function' ? compareStrip() : ''}
     ${rowSection(t('trending'), trending, 'deals')}
     ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
@@ -2146,6 +2167,161 @@ async function shopClick(a, b) {
   if (a === 'bprev' || a === 'bnext') { const el = $('#banners'); if (el) el.scrollBy({ left: (a === 'bnext' ? 1 : -1) * el.clientWidth * (document.documentElement.dir === 'rtl' ? -1 : 1), behavior: 'smooth' }); return true; }
   return false;
 }
+
+</script>
+<script>
+// Price comparison: everyday essentials by unit price, and the same product at different stores.
+// Matching is automatic from offer titles and pack sizes, so results are a guide (see #terms).
+
+const UNIT_RE = '(kg|kgs|g|gm|gms|gr|grams?|ml|l|ltr|litre|liter|lt)';
+function packOf(o) {
+  if (o._pack !== undefined) return o._pack;
+  const s = (String(o.title || '') + ' ' + String(o.unit || '')).toLowerCase().replace(/(\d),(\d)/g, '$1.$2');
+  const per = String(o.per || o.unit || '').toLowerCase();
+  const conv = (n, u) => (/^(kg|kgs)$/.test(u) ? [n, 'kg'] : /^(g|gm|gms|gr|grams?)$/.test(u) ? [n / 1000, 'kg'] : /^ml$/.test(u) ? [n / 1000, 'L'] : [n, 'L']);
+  let r = null, m;
+  if ((m = new RegExp('(\\d+)\\s*[x×]\\s*(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b').exec(s))) { const [q, b] = conv(+m[2], m[3]); r = { q: q * +m[1], b }; }
+  else if ((m = new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b(?:\\s*[x×]\\s*(\\d+))?').exec(s))) {
+    const [q, b] = conv(+m[1], m[2]); let mult = m[3] ? +m[3] : 1;
+    const pk = /pack of (\d+)|(\d+)\s*(?:pack|pcs pack)\b/.exec(s); if (!m[3] && pk) mult = +(pk[1] || pk[2]);
+    r = { q: q * mult, b };
+  } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) r = { q: +m[1], b: 'pc' };
+  else if (/per\s*(kg|kilo)/.test(per) || /per\s*kg/.test(s)) r = { q: 1, b: 'kg' };
+  if (r && (!(r.q > 0) || r.q > 500)) r = null;
+  o._pack = r; return r;
+}
+const unitPrice = (o) => { const p = packOf(o); return p && o.now != null ? o.now / p.q : null; };
+const packTxt = (p) => (!p ? '' : p.b === 'pc' ? `${p.q} pcs` : p.b === 'kg' ? (p.q < 1 ? `${Math.round(p.q * 1000)} g` : `${+p.q.toFixed(2)} kg`) : p.q < 1 ? `${Math.round(p.q * 1000)} ml` : `${+p.q.toFixed(2)} L`);
+const unitTxt = (o) => { const u = unitPrice(o), p = packOf(o); return u == null ? '' : `AED ${u < 1 ? u.toFixed(3) : u.toFixed(2)} / ${p.b === 'pc' ? t('cmp_pc') : p.b}`; };
+
+const STAPLES = [
+  ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer/],
+  ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
+  ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal/],
+  ['milk', 'Milk', 'حليب', /\bmilk\b/, /chocolate|choco|powder|condensed|evaporated|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
+  ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker/],
+  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites/],
+  ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
+  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced/],
+  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate/],
+  ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|bottle$|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath/],
+  ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|maamoul|cake|update/],
+  ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],
+  ['diapers', 'Diapers', 'حفاضات', /diapers?|nappies|baby pants/, /bag|rash|cream|cake|changing|pail/],
+  ['tissues', 'Tissues & toilet rolls', 'مناديل', /tissue|toilet roll|kitchen roll|kitchen towel/, /holder|dispenser|box cover/],
+];
+
+function cmpPool() { return filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card); }
+const NOT_FOOD = /\bcats?\b|kitten|\bdogs?\b|puppy|\bpet\b|churu|reflex|bbq mix|tandoori mix|masala mix|shampoo|conditioner|soap|lotion|body wash|hair|serum|baby (rice|cereal|food)|hero baby|cerelac|protein bar|chocolate|lindt|lindor|piccoli|candy|biscuit|cookie|wafer|snack bar|ma.?amoul|coated|perfume|candle|toy/;
+const COUNT_ONLY = new Set(['eggs', 'diapers', 'tissues']);
+function stapleOffers(st, pool) {
+  const [k, , , inc, exc] = st, food = !['detergent', 'diapers', 'tissues'].includes(k);
+  return pool.filter((o) => { const s = String(o.title).toLowerCase(); return inc.test(s) && !exc.test(s) && !(food && NOT_FOOD.test(s)) && !isRefurb(o); })
+    .map((o) => { if (COUNT_ONLY.has(k)) { const p = countOf(o); o._pack = p; } return o; });
+}
+function countOf(o) {
+  const s = String(o.title || '').toLowerCase(); let m, n = null;
+  if ((m = /(\d+)\s*(?:'s|’s|s\b|pcs|pieces|piece|pc|eggs|diapers|nappies|pants|rolls|count|ct|boxes)\b/.exec(s))) n = +m[1];
+  const pk = /pack of (\d+)/.exec(s);
+  if (n && pk && !new RegExp('pack of ' + n + '\\b').test(s.slice(0, m.index + 20))) n *= +pk[1];
+  else if (!n && pk) n = +pk[1];
+  return n ? { q: n, b: 'pc' } : null;
+}
+let JAC = 0.6;
+function cmpQueryOk(o) {
+  const q = String(S.cq || '').toLowerCase().trim(); if (!q) return true;
+  const s = (o.title + ' ' + (storeOf(o.storeId)?.name || '')).toLowerCase();
+  return q.split(/\s+/).every((w) => s.includes(w));
+}
+// Same product at several stores: titles that share most words, with the same pack and storage size.
+let _grpKey = '', _grp = [];
+function sameProductGroups(pool) {
+  const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;
+  if (key === _grpKey) return _grp;
+  _grpKey = key; _grp = groupNow(pool); return _grp;
+}
+function groupNow(pool) {
+  const items = pool.filter((o) => !o.bb).map((o) => ({ o, tk: new Set(tokens(o.title)), gb: (String(o.title).toLowerCase().match(/\d+\s*(gb|tb|inch|inches|in\b|"|-inch)/g) || []).map((x) => x.replace(/\s/g, '')).sort().join(','), p: packOf(o), r: isRefurb(o) })).filter((x) => x.tk.size >= 2);
+  const par = items.map((_, i) => i), find = (i) => (par[i] === i ? i : (par[i] = find(par[i])));
+  const samePack = (a, b) => (!a.p && !b.p) || (a.p && b.p && a.p.b === b.p.b && Math.abs(a.p.q - b.p.q) <= a.p.q * 0.03);
+  for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+    const a = items[i], b = items[j]; if (a.o.storeId === b.o.storeId || a.r !== b.r || a.gb !== b.gb || !samePack(a, b)) continue;
+    let n = 0; for (const w of a.tk) if (b.tk.has(w)) n++;
+    if (n / (a.tk.size + b.tk.size - n) >= JAC) par[find(i)] = find(j);
+  }
+  const g = new Map(); items.forEach((x, i) => { const k = find(i); if (!g.has(k)) g.set(k, []); g.get(k).push(x.o); });
+  return [...g.values()].map((arr) => {
+    const best = new Map(); for (const o of arr) if (!best.has(o.storeId) || o.now < best.get(o.storeId).now) best.set(o.storeId, o);
+    const rows = [...best.values()].sort((a, b) => a.now - b.now);
+    return { rows, min: rows[0]?.now, max: rows[rows.length - 1]?.now };
+  }).filter((x) => x.rows.length >= 2 && x.max > x.min && x.max / x.min <= 3)
+    .sort((a, b) => (b.max - b.min) / b.max - (a.max - a.min) / a.max);
+}
+
+function cmpTable(rows, unit) {
+  const best = rows[0];
+  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a href="#offer-${esc(o.id)}">${esc(o.title)}</a><div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+}
+
+function stapleBest(st, pool) {
+  const list = stapleOffers(st, pool).filter((o) => unitPrice(o) != null);
+  const cnt = list.reduce((m, o) => ((m[packOf(o).b] = (m[packOf(o).b] || 0) + 1), m), {});
+  const base = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0]?.[0];
+  return { list, top: list.filter((o) => packOf(o).b === base).sort((a, b) => unitPrice(a) - unitPrice(b))[0] };
+}
+function vCompare() {
+  const pool = cmpPool();
+  const sel = STAPLES.find((s) => s[0] === S.cst);
+  const cards = STAPLES.map((st) => {
+    const { list, top } = stapleBest(st, pool);
+    return `<button type="button" class="cmpc${sel === st ? ' on' : ''}" data-cst="${st[0]}" aria-pressed="${sel === st}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b>${top ? `<span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')} · ${esc(t('cmp_offers', { n: list.length }))}</small>` : `<small>${esc(t('cmp_soon'))}</small>`}</button>`;
+  }).join('');
+  return `<div class="pagehead"><h1>${esc(t('cmp_title'))}</h1><p class="sub">${esc(t('cmp_sub'))}</p></div>
+  <div class="cmpq"><input id="cmpq" type="search" autocomplete="off" placeholder="${esc(t('cmp_ph'))}" value="${esc(S.cq || '')}" aria-label="${esc(t('cmp_ph'))}"></div>
+  <section class="sec"><h2>${esc(t('cmp_staples'))}</h2><div class="cmpgrid">${cards}</div></section>
+  <div id="cmpres">${cmpResults(pool)}</div>
+  <p class="note cmpdisc">${esc(t('cmp_disc'))} <a href="#terms">${esc(t('terms'))}</a></p>`;
+}
+
+function cmpResults(pool) {
+  pool = pool || cmpPool();
+  const sel = STAPLES.find((s) => s[0] === S.cst);
+  let out = '';
+  if (sel) {
+    const list = stapleOffers(sel, pool).filter(cmpQueryOk);
+    const withU = list.filter((o) => unitPrice(o) != null), bases = [...new Set(withU.map((o) => packOf(o).b))];
+    const parts = bases.map((b) => withU.filter((o) => packOf(o).b === b).sort((x, y) => unitPrice(x) - unitPrice(y)).slice(0, 40));
+    const noU = list.filter((o) => unitPrice(o) == null).sort((a, b) => a.now - b.now).slice(0, 20);
+    out += `<section class="sec"><div class="sech"><h2>${esc(LANG === 'ar' ? sel[2] : sel[1])}</h2><button class="small" data-cst="">${esc(t('cmp_clear'))}</button></div>${parts.map((r) => cmpTable(r, true)).join('')}${noU.length ? `<h3 class="cmph3">${esc(t('cmp_nosize'))}</h3>${cmpTable(noU, false)}` : ''}${!list.length ? `<div class="empty">${esc(t('cmp_none'))}</div>` : ''}</section>`;
+  }
+  const groups = sameProductGroups(pool).filter((g) => g.rows.some(cmpQueryOk));
+  out += `<section class="sec"><h2>${esc(t('cmp_same'))}</h2>${groups.length ? `<div class="cmpgl">${groups.slice(0, 40).map((g) => { const c = g.rows[0], save = g.max - g.min; return `<details class="cmpg"><summary><div class="grow"><b>${esc(c.title)}</b><div class="note">${esc(t('cmp_stores', { n: g.rows.length }))} · ${esc(t('cmp_best', { p: 'AED ' + money(c.now), s: storeOf(c.storeId)?.name || '' }))}</div></div><span class="cmpsave">${esc(t('cmp_save', { a: money(save), p: Math.round((save / g.max) * 100) }))}</span></summary>${cmpTable(g.rows, !!packOf(c))}</details>`; }).join('')}</div>` : `<div class="empty">${esc(t('cmp_none'))}</div>`}</section>`;
+  return out;
+}
+
+// Home page strip: cheapest essentials by unit price.
+function compareStrip() {
+  const pool = cmpPool(), cards = [];
+  for (const st of STAPLES) {
+    const { list, top } = stapleBest(st, pool); if (list.length < 2 || !top) continue;
+    cards.push(`<a class="cmpc" href="#compare" data-cst="${st[0]}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b><span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')}</small></a>`);
+    if (cards.length >= 8) break;
+  }
+  return cards.length ? `<section class="sec"><div class="sech"><h2>${esc(t('cmp_home'))}</h2><a class="more" href="#compare">${esc(t('see_all'))}</a></div><div class="cmpgrid">${cards.join('')}</div></section>` : '';
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-cst]'); if (!b) return;
+  S.cst = b.dataset.cst === S.cst ? '' : b.dataset.cst;
+  if (b.tagName === 'A') { if (S.route.name === 'compare') { e.preventDefault(); render(true); } return; }
+  e.preventDefault(); render(true);
+  if (S.cst) setTimeout(() => { const r = document.getElementById('cmpres'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+});
+document.addEventListener('input', (e) => {
+  if (e.target.id !== 'cmpq') return;
+  S.cq = e.target.value; clearTimeout(S._cqT);
+  S._cqT = setTimeout(() => { const r = document.getElementById('cmpres'); if (r) r.innerHTML = cmpResults(); }, 200);
+});
 
 </script>
 <script>
