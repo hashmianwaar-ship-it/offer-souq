@@ -1,6 +1,6 @@
 """Download store flyers (PDF or page images) from the stores' own websites and save them as page images.
 Reads scripts/flyer-sources.json, writes flyers/<id>/pN.jpg and flyers-demo.json. Respects robots.txt."""
-import json, os, re, subprocess, sys, urllib.request, urllib.robotparser, urllib.parse, tempfile, shutil, datetime
+import base64, json, os, re, subprocess, sys, urllib.request, urllib.robotparser, urllib.parse, tempfile, shutil, datetime
 UA = 'Mozilla/5.0 (compatible; OfferSouqBot/0.1; +https://hashmianwaar-ship-it.github.io/offer-souq/)'
 def get(url, timeout=60):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*'})
@@ -43,28 +43,42 @@ def watch_links(pages, pattern):
         if not allowed(pg): continue
         try: body, _ = get(pg); html = body.decode('utf-8', 'replace')
         except Exception: continue
-        for l in re.findall(r'''(?:href|src|data-src|data-lazy-src)=["']([^"']+\.(?:pdf|jpe?g|png|webp)(?:\?[^"']*)?)["']''', html, re.I):
+        # 3D-FlipBook pages keep the PDF link in base64 JSON: FB3D_CLIENT_DATA.push('...')
+        for b in re.findall(r"FB3D_CLIENT_DATA\.push\('([A-Za-z0-9+/=]+)'\)", html):
+            try: html += ' ' + ' '.join('src="%s"' % u.replace('\\/', '/') for u in re.findall(r'"guid"\s*:\s*"([^"]+)"', base64.b64decode(b).decode('utf-8', 'replace')))
+            except Exception: pass
+        for l in re.findall(r'''(?:href|src|data-src|data-lazy-src|data-background-image|data-bg|data-pdf-url)=["']([^"']+\.(?:pdf|jpe?g|png|webp)(?:\?[^"']*)?)["']''', html, re.I):
             u = urllib.parse.urljoin(pg, l)
             if re.search(r'logo|icon|favicon|-\d{2,3}x\d{2,3}\.|thumb|avatar|payment|app-?store|google-?play', u, re.I): continue
             if re.search(pattern or FLY, u.split('?')[0].rsplit('/', 1)[-1], re.I): found.append(u)
     found = list(dict.fromkeys(found))
-    return [u for u in found if recent(u)]
+    today = datetime.date.today()
+    def current(u):  # validity dates in the file name win over upload folders and headers
+        dd = dates_from(u, today)
+        return dd[1] >= today if dd else recent(u)
+    return [u for u in found if current(u)]
 class Stale(Exception): pass
 MON = {m: i + 1 for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])}
 def dates_from(url, today):
-    """Validity dates written in a flyer's file name: '02 to 06 Dec', '28 Nov to 04 Dec', or a week number 'WK-492026' (Thursday to Wednesday)."""
+    """Validity dates written in a flyer's file name: '02 to 06 Dec', '28 Nov to 04 Dec', '27th-Nov-6th-Dec', '3-DEC-7AM-to-6-DEC',
+    or a week number 'WK-492026' (Thursday to Wednesday)."""
     n = urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1]).lower()
-    m = re.search(r'(\d{1,2})\s*([a-z]{3})?[a-z]*\s*(?:to|-|till|until)\s*(\d{1,2})\s*([a-z]{3})', n)
-    if m and m.group(4) in MON:
-        m2 = MON[m.group(4)]; m1 = MON.get(m.group(2) or '', m2); y = today.year
-        if today.month == 12 and m2 == 1: y += 1
-        y1 = y - 1 if m1 == 12 and m2 == 1 else y
-        try: return datetime.date(y1, m1, int(m.group(1))), datetime.date(y, m2, int(m.group(3)))
-        except ValueError: return None
     m = re.search(r'wk[-_ ]?(\d{1,2})[-_ ]?(20\d\d)', n)
     if m:
         thu = datetime.date.fromisocalendar(int(m.group(2)), int(m.group(1)), 4)
         return thu, thu + datetime.timedelta(days=6)
+    t = re.sub(r'[-_.]+', ' ', n)
+    t = re.sub(r'\b(\d{1,2})\s*(?:am|pm)\b', ' ', t)          # times such as 7AM
+    t = re.sub(r'\b(\d{1,2})(?:st|nd|rd|th)\b', r'\1', t)      # ordinals: 27th -> 27
+    m = re.search(r'\b(\d{1,2})\s*([a-z]{3})?[a-z]*\s*(?:to|till|until|\s)\s*(\d{1,2})\s*([a-z]{3})', t)
+    if m and m.group(4) in MON and (m.group(2) in MON or m.group(2) is None) and (m.group(2) or re.search(r'\d\s*(?:to|till|until)\s*\d', m.group(0))):
+        m2 = MON[m.group(4)]; m1 = MON.get(m.group(2) or '', m2); y = today.year
+        if today.month == 12 and m2 == 1: y += 1
+        y1 = y - 1 if m1 > m2 else y
+        try:
+            a, b = datetime.date(y1, m1, int(m.group(1))), datetime.date(y, m2, int(m.group(3)))
+            return (a, b) if a <= b and (b - a).days <= 62 else None
+        except ValueError: return None
     return None
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):
     os.makedirs(out_dir, exist_ok=True); tmp = tempfile.mkdtemp()
@@ -117,6 +131,12 @@ def main():
             # Dates: from the file name when it has them, else the source's own dates. A flyer whose dates have passed is dropped,
             # unless the store has put up a different file (a new flyer whose dates are unknown: shown for a week from today).
             dd = dates_from(urls[0], datetime.date.fromisoformat(today))
+            if not dd and s.get('days'):  # start date as DDMMYYYY in the file name (e.g. 1-27112026.webp), valid for `days` days
+                m = re.search(r'(?<!\d)(\d{2})(\d{2})(20\d\d)(?!\d)', urllib.parse.unquote(urls[0].split('?')[0].rsplit('/', 1)[-1]))
+                try:
+                    a = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+                    dd = (a, a + datetime.timedelta(days=s['days']))
+                except Exception: pass
             start, end = (dd[0].isoformat(), dd[1].isoformat()) if dd else (s.get('start', today), s.get('end') or (datetime.date.fromisoformat(s.get('start', today)) + datetime.timedelta(days=6)).isoformat())
             if end < today:
                 old = prev.get('demo-' + fid, {})

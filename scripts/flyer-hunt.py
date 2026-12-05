@@ -21,7 +21,8 @@ def find_site(t):
         h, err = html_of(u)
         if not h: continue
         title = ' '.join(re.findall(r'<title[^>]*>([^<]*)', h, re.I)[:1] + re.findall(r'og:site_name["\'][^>]*content=["\']([^"\']*)', h, re.I)[:1]).lower()
-        if t.get('known') or any(k in title or k in u.lower() for k in t['key']):
+        if re.search(r'slot|casino|judi|togel|gacor|game online|jin\d+|bet\b|domain (?:is )?for sale|parked', title): continue  # hijacked or parked domain
+        if t.get('known') or any(k in title for k in t['key']) or (not title.strip() and any(k in u.lower() for k in t['key'])):
             return u, h, title.strip()[:100]
     return None, None, None
 

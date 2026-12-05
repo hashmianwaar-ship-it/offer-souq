@@ -44,9 +44,7 @@
    "save"
   ],
   "cands": [
-   "https://www.markandsave.com",
-   "https://markandsave.ae",
-   "https://www.marknsave.ae"
+   "https://uae.markandsave.com"
   ],
   "known": false
  },
@@ -190,9 +188,7 @@
    "dream",
    "land"
   ],
-  "cands": [
-   "https://dreamlanduae.com"
-  ],
+  "cands": [],
   "known": false
  },
  {
@@ -227,9 +223,7 @@
    "metro",
    "discount"
   ],
-  "cands": [
-   "https://metrodiscountcenter.com"
-  ],
+  "cands": [],
   "known": false
  },
  {
@@ -239,9 +233,8 @@
    "adil"
   ],
   "cands": [
-   "https://www.adilsupermarket.com",
-   "https://aladiltrading.com",
-   "https://www.aladil.ae"
+   "https://www.adildubai.com",
+   "https://adildubai.net"
   ],
   "known": false
  },
@@ -423,8 +416,7 @@
    "gulf"
   ],
   "cands": [
-   "https://royalgulfhypermarket.com",
-   "https://www.royalgulf.ae"
+   "https://royalgulfhypermarket.com"
   ],
   "known": false
  },
@@ -461,8 +453,7 @@
    "gallery"
   ],
   "cands": [
-   "https://www.ansargallery.ae",
-   "https://ansargallery.com"
+   "https://www.ansargallery.ae"
   ],
   "known": false
  },

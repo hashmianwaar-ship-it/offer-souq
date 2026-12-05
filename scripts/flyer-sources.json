@@ -6,9 +6,7 @@
   "page": "https://myviva.com/promotions/",
   "match": "LEAFLET",
   "take": 1,
-  "maxPages": 16,
-  "start": "2026-11-26",
-  "end": "2026-12-02"
+  "maxPages": 20
  },
  {
   "id": "almaya-bbq",
@@ -115,21 +113,6 @@
   "maxPages": 20,
   "start": "2026-12-02",
   "end": "2026-12-06",
-  "emirates": [
-   "Dubai"
-  ]
- },
- {
-  "id": "grand-gcm",
-  "store": "grand",
-  "title": "Eid Al Etihad offers · branch GCM",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1244501130283dbb496db0",
-  "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796359247888-GCM%20EID%20Al%20Etihad%2003%20to%2004%20Dec.pdf"
-  ],
-  "maxPages": 20,
-  "start": "2026-12-03",
-  "end": "2026-12-04",
   "emirates": [
    "Dubai"
   ]
@@ -247,12 +230,12 @@
   "store": "westzone",
   "title": "Latest flyer",
   "watch": [
-   "https://westzone.com/supermarkets/",
-   "https://westzone.com/news/",
-   "https://westzone.com/"
+   "https://www.newwestzone.com/promotions/",
+   "https://www.newwestzone.com/"
   ],
   "take": 1,
-  "maxPages": 16
+  "maxPages": 16,
+  "match": "\\.pdf$"
  },
  {
   "id": "daytoday-latest",
@@ -261,18 +244,6 @@
   "watch": [
    "https://daytoday.ae/"
   ],
-  "take": 1,
-  "maxPages": 16
- },
- {
-  "id": "bigmart-latest",
-  "store": "big-mart",
-  "title": "Hot offers",
-  "watch": [
-   "https://www.bigmart.ae/promotions.html",
-   "https://www.bigmart.ae/"
-  ],
-  "match": "\\.pdf",
   "take": 1,
   "maxPages": 16
  },
@@ -299,15 +270,16 @@
   "maxPages": 16
  },
  {
-  "id": "geant-latest",
+  "id": "geant-cluster2",
   "store": "geant",
-  "title": "Latest flyer",
+  "title": "Weekly offers (Sahara Centre cluster)",
   "watch": [
-   "https://geantuae.com/",
-   "https://geantuae.com/promotions"
+   "https://geantuae.com/offers/cluster-2/"
   ],
-  "take": 1,
-  "maxPages": 16
+  "take": 30,
+  "maxPages": 1,
+  "match": "^\\d{1,2}-\\d{8}\\.webp$",
+  "days": 13
  },
  {
   "id": "mohebi-latest",
@@ -355,22 +327,22 @@
   "store": "kenz-hypermarket",
   "title": "Latest flyer",
   "watch": [
-   "https://kenzhypermarket.com/offers/",
-   "https://www.kenzhypermarket.com/"
+   "https://kenzhypermarket.com/offers/"
   ],
   "take": 1,
-  "maxPages": 16
+  "maxPages": 24,
+  "match": "\\.pdf$"
  },
  {
   "id": "hashim-latest",
   "store": "hashim-hypermarket",
   "title": "Latest flyer",
   "watch": [
-   "https://hashimhypermarket.com/offers",
-   "https://hashimhypermarket.com/"
+   "https://hashimhypermarket.com/offers"
   ],
   "take": 1,
-  "maxPages": 16
+  "maxPages": 16,
+  "match": "\\.pdf"
  },
  {
   "id": "grandmart-latest",
@@ -415,16 +387,6 @@
   "maxPages": 16
  },
  {
-  "id": "markandsave-latest",
-  "store": "mark-save",
-  "title": "Latest flyer",
-  "watch": [
-   "https://www.markandsave.com/"
-  ],
-  "take": 1,
-  "maxPages": 16
- },
- {
   "id": "gem-latest",
   "store": "grand-emirates-market",
   "title": "Latest flyer",
@@ -443,5 +405,29 @@
   ],
   "take": 1,
   "maxPages": 16
+ },
+ {
+  "id": "markandsave-christmas",
+  "store": "mark-save",
+  "title": "Christmas Wonderland",
+  "page": "https://uae.markandsave.com/promotion/",
+  "pdfs": [
+   "https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf"
+  ],
+  "maxPages": 16,
+  "start": "2026-11-30",
+  "end": "2027-01-03"
+ },
+ {
+  "id": "markandsave-plasto",
+  "store": "mark-save",
+  "title": "Plasto Craze – big sale",
+  "page": "https://uae.markandsave.com/promotion/",
+  "pdfs": [
+   "https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf"
+  ],
+  "maxPages": 16,
+  "start": "2026-11-28",
+  "end": "2026-12-15"
  }
 ]
