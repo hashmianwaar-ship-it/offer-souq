@@ -81060,6 +81060,186 @@
    "on": true,
    "wait": 8000,
    "prices": true
+  },
+  "swissarabian-sale": {
+   "storeId": "swiss-arabian",
+   "title": "Perfume sale",
+   "url": "https://swissarabian.com/collections/sale/products.json?limit=250",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "bodyshop-sale": {
+   "storeId": "the-body-shop",
+   "title": "Body care sale",
+   "url": "https://thebodyshop.ae/collections/sale-25-75-percent-off/products.json?limit=250",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "gnc-sale": {
+   "storeId": "gnc",
+   "title": "Vitamins sale",
+   "url": "https://gnc-mena.com/collections/sale/products.json?limit=250",
+   "cat": "health",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "gnc-deals": {
+   "storeId": "gnc",
+   "title": "Deals & offers",
+   "url": "https://gnc-mena.com/collections/deals-offers/products.json?limit=250",
+   "cat": "health",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "gnc-clearance": {
+   "storeId": "gnc",
+   "title": "Clearance",
+   "url": "https://gnc-mena.com/collections/clearance-sale-final-stock/products.json?limit=250",
+   "cat": "health",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "jashanmal-home": {
+   "storeId": "jashanmal",
+   "title": "Home sale",
+   "url": "https://www.jashanmal.com/collections/home-on-sale/products.json?limit=250",
+   "cat": "home",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "jashanmal-appliances": {
+   "storeId": "jashanmal",
+   "title": "Appliances sale",
+   "url": "https://www.jashanmal.com/collections/appliances-on-sale/products.json?limit=250",
+   "cat": "appl",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "jashanmal-travel": {
+   "storeId": "jashanmal",
+   "title": "Travel sale",
+   "url": "https://www.jashanmal.com/collections/travel-on-sale/products.json?limit=250",
+   "cat": "fash",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "jashanmal-beauty": {
+   "storeId": "jashanmal",
+   "title": "Beauty sale",
+   "url": "https://www.jashanmal.com/collections/beauty-on-sale/products.json?limit=250",
+   "cat": "beau",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "jashanmal-books": {
+   "storeId": "jashanmal",
+   "title": "Books sale",
+   "url": "https://www.jashanmal.com/collections/books-on-sale/products.json?limit=250",
+   "cat": "stat",
+   "campaign": "",
+   "parser": "shopify",
+   "on": true
+  },
+  "organic-offers": {
+   "storeId": "organic-foods-cafe",
+   "title": "Organic offers",
+   "url": "https://organicfoodsandcafe.com/products?offer=1",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "mumzworld-sale": {
+   "storeId": "mumzworld",
+   "title": "Baby & mother sale",
+   "url": "https://www.mumzworld.com/en/c/sale",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "ms-offers": {
+   "storeId": "marks-spencer",
+   "title": "All offers",
+   "url": "https://www.marksandspencer.ae/en/fashion/category/all-offers",
+   "cat": "fash",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "nike-men-shoes": {
+   "storeId": "nike",
+   "title": "Sale: men's shoes",
+   "url": "https://www.nike.ae/en/sale/mens/shoes",
+   "cat": "sports",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "nike-women-shoes": {
+   "storeId": "nike",
+   "title": "Sale: women's shoes",
+   "url": "https://www.nike.ae/en/sale/womens/shoes",
+   "cat": "sports",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "petcorner-sale": {
+   "storeId": "pet-corner",
+   "title": "Pet sale",
+   "url": "https://petcornerdubai.com/sale",
+   "cat": "pets",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "petcorner-deals": {
+   "storeId": "pet-corner",
+   "title": "Hot deals",
+   "url": "https://petcornerdubai.com/category/25-hot-deals",
+   "cat": "pets",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "huawei-phones": {
+   "storeId": "huawei-store",
+   "title": "Smartphone offers",
+   "url": "https://consumer.huawei.com/ae-en/offer/huawei-smartphones/",
+   "cat": "mobile",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "huawei-wearables": {
+   "storeId": "huawei-store",
+   "title": "Wearable offers",
+   "url": "https://consumer.huawei.com/ae-en/offer/huawei-wearables/",
+   "cat": "mobile",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
