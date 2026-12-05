@@ -6,7 +6,7 @@
   "emirates": [
    "Dubai"
   ],
-  "online": "",
+  "online": "https://apps.apple.com/app/id1464895916",
   "perm": "not-asked",
   "branches": [],
   "re": "emirates co-?op",
@@ -1438,7 +1438,7 @@
    "Sharjah",
    "Fujairah"
   ],
-  "online": "https://www.medicina.ae",
+  "online": "https://medicinaonline.ae",
   "perm": "not-asked",
   "createdAt": 1796415115423,
   "local": true,
@@ -2042,7 +2042,7 @@
    "Abu Dhabi",
    "Dubai"
   ],
-  "online": "https://www.mothercarestores.com/ae/en",
+  "online": "https://locations.alshaya.com/mothercare/ae",
   "perm": "not-asked",
   "createdAt": 1796427700648,
   "local": false,
