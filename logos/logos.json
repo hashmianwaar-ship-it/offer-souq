@@ -1,6 +1,6 @@
 {
  "adidas": {
-  "file": "logos/adidas.svg",
+  "file": "logos/adidas.png",
   "from": "https://www.adidas.ae/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/en/dw37fe2eaa/images/adidas_logo_white.svg"
  },
  "adventure-hq": {
@@ -18,10 +18,6 @@
  "build-a-bear": {
   "file": "logos/build-a-bear.png",
   "from": "https://www.buildabear.ae/wp-content/uploads/2023/03/logo-retina.png"
- },
- "crate-barrel": {
-  "file": "logos/crate-barrel.svg",
-  "from": "https://crateandbarrel.me/images/svg/logo-cb2.svg"
  },
  "faces": {
   "file": "logos/faces.svg",
@@ -42,14 +38,6 @@
  "jashanmal": {
   "file": "logos/jashanmal.png",
   "from": "https://www.jashanmal.com/cdn/shop/files/Official_Jashanmal_Logos_01_JDS_Blue_J_White_-_Simple_2.png?v=1786201623&amp;width=600"
- },
- "kinokuniya": {
-  "file": "logos/kinokuniya.png",
-  "from": "https://kinokuniya.ae/cdn/shop/files/theme-logo-sp.webp?v=1777343131&width=1000"
- },
- "lc-waikiki": {
-  "file": "logos/lc-waikiki.png",
-  "from": "https://www.apparelgroup.com/en/wp-content/uploads/2022/07/logo-white.png"
  },
  "lego-store": {
   "file": "logos/lego-store.png",
@@ -99,20 +87,12 @@
   "file": "logos/pets-delight.png",
   "from": "https://www.petsdelight.com/_next/static/media/Pets-Delight-Logo.2q2agydpfibiq.webp"
  },
- "plug-ins": {
-  "file": "logos/plug-ins.png",
-  "from": "https://www.pluginselectronix.com/wp-content/uploads/2017/02/pluginselectronixfavicon-300x300.png"
- },
  "rasasi": {
   "file": "logos/rasasi.png",
   "from": "https://www.rasasi.com/img/logo.png"
  },
- "samsung-store": {
-  "file": "logos/samsung-store.png",
-  "from": "https://resources.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/app_ico.png"
- },
  "shoe-mart": {
-  "file": "logos/shoe-mart.svg",
+  "file": "logos/shoe-mart.png",
   "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_logos_shoemart_ae_en_logo-shoemart?fmt=svg"
  },
  "styli": {

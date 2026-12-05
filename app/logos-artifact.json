@@ -526,5 +526,137 @@
  "optifashion": {
   "file": "logos/optifashion.png",
   "from": "store website"
+ },
+ "adidas": {
+  "file": "logos/adidas.png",
+  "from": "https://www.adidas.ae/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/en/dw37fe2eaa/images/adidas_logo_white.svg"
+ },
+ "adventure-hq": {
+  "file": "logos/adventure-hq.png",
+  "from": "https://adventurehq.ae/cdn/shop/files/AHQ_Dual_AE_cmyk_290x103_c547334e-0480-4a5c-9ecb-681f55fe736b_290x103.png?v=1658898757"
+ },
+ "al-rifai": {
+  "file": "logos/al-rifai.png",
+  "from": "https://i0.wp.com/www.alrifai.com/wp-content/uploads/2023/11/Rifai-Logo.png?fit=924%2C1146&amp;ssl=1"
+ },
+ "arabian-oud": {
+  "file": "logos/arabian-oud.png",
+  "from": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/doPqe/XdgfhIIbvIli1UgPMujV8ZAYnP8asdkgUsoPhJnO.png"
+ },
+ "build-a-bear": {
+  "file": "logos/build-a-bear.png",
+  "from": "https://www.buildabear.ae/wp-content/uploads/2023/03/logo-retina.png"
+ },
+ "faces": {
+  "file": "logos/faces.svg",
+  "from": "https://www.faces.ae/on/demandware.static/Sites-Faces_AE-Site/-/default/dwfc375559/images/logo-green.svg"
+ },
+ "gnc": {
+  "file": "logos/gnc.svg",
+  "from": "https://gnc-mena.com/cdn/shop/files/logo_140x@2x.svg?v=1756895302"
+ },
+ "holland-barrett": {
+  "file": "logos/holland-barrett.svg",
+  "from": "https://www.hollandandbarrett.ae/static/version1796087469/frontend/Binsina/HnB/en_US/images/logo.svg"
+ },
+ "huawei-store": {
+  "file": "logos/huawei-store.svg",
+  "from": "https://consumer.huawei.com/.resources/huawei-cbg-site-lm-basic/webresources/mkt/etc/designs/huawei-cbg-site/clientlib-campaign-v4/common-v4/images/logo.svg"
+ },
+ "jashanmal": {
+  "file": "logos/jashanmal.png",
+  "from": "https://www.jashanmal.com/cdn/shop/files/Official_Jashanmal_Logos_01_JDS_Blue_J_White_-_Simple_2.png?v=1786201623&amp;width=600"
+ },
+ "lego-store": {
+  "file": "logos/lego-store.png",
+  "from": "https://api.lego.me/medias/lego-logo.png?context=bWFzdGVyfGltYWdlc3w4MTAyfGltYWdlL3BuZ3xhR05oTDJnMll5OHhNVFF3TnpFek1EWXlOREF6TUM5c1pXZHZMV3h2WjI4dWNHNW58N2M3MzAzOWJiZWNhZTU5NTcxZGQ2ZWU5YWZhOTE1ZTYwMDZjMTRlZjFkNTUxNDA2YWY0MmQyZmFjMjFjMDhlOA"
+ },
+ "lush": {
+  "file": "logos/lush.png",
+  "from": "https://www.lush.com/cdn-cgi/image/width=640,f=auto/https://res.cloudinary.com/lush/image/upload/v1793199416/lush_com/Logo/gold-v2-logo.png"
+ },
+ "mango-fashion": {
+  "file": "logos/mango-fashion.png",
+  "from": "https://shop.mango.com/_next/static/immutable/media/favicon180x180.1f-odid__pzg-.png"
+ },
+ "marks-spencer": {
+  "file": "logos/marks-spencer.png",
+  "from": "https://dam.alfuttaim.com/dx/api/dam/v1/collections/c5a29a06-c0fd-44db-9731-a69cb0784212/items/d1c833de-dc03-4bd1-abcc-b4afec1afcbe/renditions/44a5ff49-d0da-4bfb-9499-1e9baafcf029?binary=true&amp;mformat=true"
+ },
+ "meat-one": {
+  "file": "logos/meat-one.png",
+  "from": "https://meatone.ae/wp-content/uploads/2024/11/Meat-one-logo.png"
+ },
+ "mumzworld": {
+  "file": "logos/mumzworld.svg",
+  "from": "https://www.mumzworld.com/assets/images/newMumzLogoENIcon.svg"
+ },
+ "nike": {
+  "file": "logos/nike.svg",
+  "from": "https://www.nike.ae/on/demandware.static/-/Library-Sites-NikeSharedLibrary/default/dw7241c1c8/nike%20.svg"
+ },
+ "organic-foods-cafe": {
+  "file": "logos/organic-foods-cafe.svg",
+  "from": "https://organicfoodsandcafe.com/assets/img/logo-text.svg"
+ },
+ "ounass": {
+  "file": "logos/ounass.svg",
+  "from": "https://www.ounass.ae/static/svgs/ounass-logo-en.svg?rv=680d53587"
+ },
+ "patchi": {
+  "file": "logos/patchi.svg",
+  "from": "https://patchi.com/assets/svg/logo.svg"
+ },
+ "pet-corner": {
+  "file": "logos/pet-corner.png",
+  "from": "https://petcornerdubai.com/uploads/Grooming/PC-LOGO-75-253.png"
+ },
+ "pets-delight": {
+  "file": "logos/pets-delight.png",
+  "from": "https://www.petsdelight.com/_next/static/media/Pets-Delight-Logo.2q2agydpfibiq.webp"
+ },
+ "rasasi": {
+  "file": "logos/rasasi.png",
+  "from": "https://www.rasasi.com/img/logo.png"
+ },
+ "shoe-mart": {
+  "file": "logos/shoe-mart.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_logos_shoemart_ae_en_logo-shoemart?fmt=svg"
+ },
+ "styli": {
+  "file": "logos/styli.png",
+  "from": "https://m.stylishop.com/android-icon-192x192.png"
+ },
+ "swiss-arabian": {
+  "file": "logos/swiss-arabian.png",
+  "from": "https://swissarabian.com/cdn/shop/files/online-perfume-store_300x.png?v=1779093586"
+ },
+ "talabat-mart": {
+  "file": "logos/talabat-mart.svg",
+  "from": "https://www.talabat.com/assets/images/remix-logo.svg"
+ },
+ "the-body-shop": {
+  "file": "logos/the-body-shop.png",
+  "from": "https://thebodyshop.ae/cdn/shop/files/50th_logo_horizontal.png?v=1775560495&amp;width=170"
+ },
+ "the-one": {
+  "file": "logos/the-one.png",
+  "from": "https://pictures.kartmax.in/sites/Bb3iKvebayG0XVcN6QEQ/tmp/theme/theone-logo-5bc5168e-a39d-438f-9fb0-d92b09c8f006.jpg"
+ },
+ "wolfis": {
+  "file": "logos/wolfis.png",
+  "from": "https://wolfis.ae/cdn/shop/files/WOLFIS_HOMEPAGE_TOP_LOGO_24_YEARS.png?v=1787554065&width=420"
+ },
+ "xiaomi-store": {
+  "file": "logos/xiaomi-store.png",
+  "from": "https://i01.appmifile.com/webfile/globalimg/logo/pwa-mi/72x72.png"
+ },
+ "zara": {
+  "file": "logos/zara.png",
+  "from": "https://static.zara.net/stdstatic/10.25.0//images/apple-touch-icon.png"
+ },
+ "zara-home": {
+  "file": "logos/zara-home.svg",
+  "from": "https://static.zarahome.net/8/static4/itxwebstandard/images/logos/logo.svg?t=20261205062705"
  }
 }
