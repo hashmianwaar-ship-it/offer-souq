@@ -103545,7 +103545,8 @@
    "cat": "beau",
    "campaign": "",
    "parser": "shopify",
-   "on": true
+   "on": false,
+   "note": "Sale collection has no reduced prices"
   },
   "bodyshop-sale": {
    "storeId": "the-body-shop",
@@ -103572,7 +103573,8 @@
    "cat": "health",
    "campaign": "",
    "parser": "shopify",
-   "on": true
+   "on": false,
+   "note": "No discounts in this collection"
   },
   "gnc-clearance": {
    "storeId": "gnc",
@@ -103635,8 +103637,9 @@
    "cat": "fresh",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "mumzworld-sale": {
    "storeId": "mumzworld",
@@ -103645,8 +103648,9 @@
    "cat": "baby",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "ms-offers": {
    "storeId": "marks-spencer",
@@ -103655,8 +103659,9 @@
    "cat": "fash",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "nike-men-shoes": {
    "storeId": "nike",
@@ -103665,8 +103670,9 @@
    "cat": "sports",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "nike-women-shoes": {
    "storeId": "nike",
@@ -103675,8 +103681,9 @@
    "cat": "sports",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "petcorner-sale": {
    "storeId": "pet-corner",
@@ -103685,8 +103692,9 @@
    "cat": "pets",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "petcorner-deals": {
    "storeId": "pet-corner",
@@ -103695,8 +103703,9 @@
    "cat": "pets",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "huawei-phones": {
    "storeId": "huawei-store",
@@ -103705,8 +103714,9 @@
    "cat": "mobile",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   },
   "huawei-wearables": {
    "storeId": "huawei-store",
@@ -103715,8 +103725,9 @@
    "cat": "mobile",
    "campaign": "",
    "parser": "listing",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
   }
  },
  "meta": {
