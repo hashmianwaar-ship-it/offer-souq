@@ -507,6 +507,7 @@ function vList() {
       : `<div class="empty" style="margin-top:12px"><b>${esc(t('list_empty'))}</b></div>`}
     ${ME.list.length ? `<div class="actions" style="margin-top:12px"><button class="small" data-act="lclear">${esc(t('clear_done'))}</button><button class="small" data-act="copy" data-v="${esc(text)}">${esc(t('copy_link'))}</button><a class="btn small" href="${esc(waLink(t('list_title') + ':\n' + text))}" target="_blank" rel="noopener">${esc(t('share_list'))} · ${esc(t('whatsapp'))}</a></div>` : ''}
   </section><aside>
+    ${typeof quickLists === 'function' ? quickLists() : ''}
     ${b ? `<div class="panel best"><h2>${esc(t('best_store'))}</h2><p>${esc(t('covers', { store: storeOf(b.sid)?.name || '', n: b.n, m: b.m, t: money(Math.round(b.t * 100) / 100) }))}</p><a class="btn small" href="#store-${esc(b.sid)}">${esc(storeOf(b.sid)?.name || '')} ›</a></div>` : ''}
     <div class="panel"><h2>${esc(t('watches'))}</h2><form class="actions" id="watchForm" style="flex-wrap:nowrap"><input id="witem" placeholder="${esc(t('watch_ph'))}" maxlength="60"><button type="submit">${esc(t('watch'))}</button></form>
       <ul class="list" style="margin-top:10px">${ME.watches.map((w) => { const n = filterOffers(liveOffers(), { q: w }).length; return `<li class="row"><a class="grow" href="#home" data-act="wsearch" data-w="${esc(w)}"><b>${esc(w)}</b> <span class="note">${esc(t('matches', { n }))}</span></a><button class="ghost small" data-act="wdel" data-w="${esc(w)}">✕</button></li>`; }).join('')}</ul></div>

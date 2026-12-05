@@ -538,6 +538,18 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
 .cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
 .cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
+/* best basket */
+.bkwrap { padding: 16px; border: 1px solid var(--line, #e3e3e8); border-radius: 14px; background: #fff; }
+.bkbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
+.bkr { display: inline-flex; gap: 6px; align-items: center; font-size: 13.5px; } .bkr input[type=checkbox] { width: 16px; height: 16px; margin: 0; flex: none; }
+.bkr select { padding: 4px 6px; border-radius: 8px; border: 1px solid var(--line, #d9d9de); font: inherit; }
+.bkchips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.bkchip { padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line, #d9d9de); background: #fff; font: inherit; font-size: 13px; cursor: pointer; color: #666; text-decoration: line-through; }
+.bkchip.on { background: #fff4f4; border-color: #d7191f; color: inherit; text-decoration: none; } .bkchip small { opacity: .65; }
+.bkcols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } @media (max-width: 760px) { .bkcols { grid-template-columns: 1fr; } }
+.bks { margin-bottom: 8px; } .bks .list { padding: 4px 12px 8px; } .bks .row { padding: 6px 0; }
+.bktot { flex: none; font-weight: 700; color: #0a7a3d; } .bksum { display: flex; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid var(--line, #eee); font-size: 13.5px; }
+.bkmiss { padding: 0 14px 10px; }
 /* protection + terms */
 img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .fdisc { margin-top: 6px; font-size: 11.5px; line-height: 1.5; opacity: .8; }
@@ -601,6 +613,9 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    cmp_pcs: "pcs",
+    bk_you: "your location", bk_missing_all: "Not on offer at any store in range: {x}",
+    bk_title: "Best basket near me", bk_sub: "Pick a ready-made list or use your own, and see which nearby store gives the lowest total, or the cheapest way to split it across stores.", bk_daily: "Daily essentials", bk_weekly: "Weekly groceries", bk_mine: "My list", bk_within: "Within", bk_online: "Include online stores", bk_best1: "Best single store", bk_split: "Cheapest split across stores", bk_found: "{n} of {m} items", bk_missing: "Not on offer here: {x}", bk_notfound: "Not on offer nearby", bk_near: "Stores within {r} km of {p}.", bk_noloc: "Showing stores in {e}. Set your area or tap Near me to see the stores closest to you.", bk_onl: "Online", bk_scaled: "priced for {q} at {u}", bk_add_list: "Add to my list", bk_added: "{n} items added to your list", bk_note: "Totals use current offers only: an item a store does not have on offer is not priced there. Amounts like 5 kg are priced from the unit price.", bk_none: "No store in range has these items on offer yet. Try a wider distance or include online stores.", bk_empty_mine: "Your list is empty. Add items, or pick Daily essentials or Weekly groceries.", bk_find: "Find the cheapest basket for my list", ql_title: "Ready-made lists", ql_sub: "Add everyday items in one tap, then compare your basket.",
     nav_compare: "Compare", cmp_title: "Price comparison", cmp_sub: "Compare the same product across stores, and everyday essentials by price per kg, litre or piece.", cmp_ph: "Search to compare, e.g. basmati 5kg or iPhone 15", cmp_staples: "Everyday essentials", cmp_same: "Same product, different prices", cmp_cheapest: "Cheapest", cmp_store: "Store", cmp_item: "Product", cmp_pack: "Pack", cmp_price: "Price", cmp_unit: "Unit price", cmp_pc: "piece", cmp_offers: "{n} offers", cmp_soon: "Coming soon", cmp_stores: "{n} stores", cmp_best: "Lowest {p} at {s}", cmp_save: "Save up to AED {a} ({p}%)", cmp_none: "No matching products to compare yet.", cmp_clear: "Close", cmp_nosize: "Pack size not shown", cmp_home: "Compare prices",
     terms: "Terms & disclaimer", rights: "All rights reserved. No copying without permission.", disc_short: "Information is collected and refreshed from publicly available websites, social media pages and other sources for research and study. Offers, prices and comparisons may change or contain errors; Offer Souq is not responsible for them. Check with the store before you buy.", cmp_disc: "Comparison is automatic, based on available data, and may match items that are not identical or miss changes. Check with the store.", copy_note: "Content from Offer Souq. Copying or republishing without written permission is not allowed.",
     ext_fly: 'Flyers on store websites', ext_fly_sub: 'These stores publish their printed flyer on their own site. Their prices also appear in our deals once we have read them.', ext_fly_note: "This week's flyer and branch offers", ext_fly_open: 'Open flyer on {s}',
@@ -642,6 +657,9 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    cmp_pcs: "قطعة",
+    bk_you: "موقعك", bk_missing_all: "غير معروض في أي متجر ضمن المسافة: {x}",
+    bk_title: "أفضل سلة بالقرب مني", bk_sub: "اختر قائمة جاهزة أو قائمتك، واعرف أي متجر قريب يقدم أقل مجموع، أو أرخص طريقة لتوزيعها على المتاجر.", bk_daily: "الأساسيات اليومية", bk_weekly: "مشتريات الأسبوع", bk_mine: "قائمتي", bk_within: "ضمن", bk_online: "تضمين المتاجر الإلكترونية", bk_best1: "أفضل متجر واحد", bk_split: "أرخص توزيع على المتاجر", bk_found: "{n} من {m} منتجات", bk_missing: "غير معروض هنا: {x}", bk_notfound: "غير معروض بالقرب منك", bk_near: "متاجر ضمن {r} كم من {p}.", bk_noloc: "عرض المتاجر في {e}. حدّد منطقتك أو اضغط «بالقرب مني» لرؤية أقرب المتاجر.", bk_onl: "إلكتروني", bk_scaled: "محسوب لـ {q} بسعر {u}", bk_add_list: "أضف إلى قائمتي", bk_added: "تمت إضافة {n} منتجات إلى قائمتك", bk_note: "تعتمد المجاميع على العروض الحالية فقط: المنتج غير المعروض في متجر لا يُحسب له سعر هناك. الكميات مثل 5 كغ محسوبة من سعر الوحدة.", bk_none: "لا يوجد متجر ضمن المسافة لديه هذه المنتجات في العروض بعد. جرّب مسافة أكبر أو ضمّن المتاجر الإلكترونية.", bk_empty_mine: "قائمتك فارغة. أضف منتجات أو اختر الأساسيات اليومية أو مشتريات الأسبوع.", bk_find: "اعثر على أرخص سلة لقائمتي", ql_title: "قوائم جاهزة", ql_sub: "أضف المنتجات اليومية بنقرة واحدة، ثم قارن سلتك.",
     nav_compare: "قارن", cmp_title: "مقارنة الأسعار", cmp_sub: "قارن المنتج نفسه بين المتاجر، والمواد الأساسية حسب السعر لكل كيلو أو لتر أو قطعة.", cmp_ph: "ابحث للمقارنة، مثل: بسمتي 5 كغ أو آيفون 15", cmp_staples: "المواد الأساسية اليومية", cmp_same: "المنتج نفسه بأسعار مختلفة", cmp_cheapest: "الأرخص", cmp_store: "المتجر", cmp_item: "المنتج", cmp_pack: "العبوة", cmp_price: "السعر", cmp_unit: "سعر الوحدة", cmp_pc: "قطعة", cmp_offers: "{n} عرضًا", cmp_soon: "قريبًا", cmp_stores: "{n} متاجر", cmp_best: "الأقل {p} في {s}", cmp_save: "وفّر حتى {a} درهم ({p}%)", cmp_none: "لا توجد منتجات مطابقة للمقارنة بعد.", cmp_clear: "إغلاق", cmp_nosize: "حجم العبوة غير مذكور", cmp_home: "قارن الأسعار",
     terms: "الشروط وإخلاء المسؤولية", rights: "جميع الحقوق محفوظة. يُمنع النسخ دون إذن.", disc_short: "تُجمع المعلومات وتُحدَّث من مواقع إلكترونية وصفحات تواصل اجتماعي ومصادر أخرى متاحة للعامة لأغراض البحث والدراسة. قد تتغير العروض والأسعار والمقارنات أو تحتوي على أخطاء، ولا يتحمل Offer Souq مسؤوليتها. تحقق من المتجر قبل الشراء.", cmp_disc: "المقارنة تلقائية وتعتمد على البيانات المتاحة، وقد تقارن بين منتجات غير متطابقة أو تفوّت تغييرات. تحقق من المتجر.", copy_note: "محتوى من Offer Souq. يُمنع النسخ أو إعادة النشر دون إذن كتابي.",
     ext_fly: 'نشرات على مواقع المتاجر', ext_fly_sub: 'تنشر هذه المتاجر نشرتها المطبوعة على موقعها. تظهر أسعارها أيضاً في عروضنا بعد قراءتها.', ext_fly_note: 'نشرة هذا الأسبوع وعروض الفروع', ext_fly_open: 'افتح النشرة على موقع {s}',
@@ -682,6 +700,7 @@ const STR = {
     stored_here: 'محفوظ في هذا المتصفح فقط.', stored_acct: 'محفوظ في حسابك.', tap_items: 'اضغط على منتج مميز لرؤية عرضه', offer: 'العرض', more_from: 'المزيد من {store}',
   },
   ur: {
+    bk_title: "میرے قریب بہترین ٹوکری", bk_daily: "روزمرہ ضروریات", bk_weekly: "ہفتہ وار سودا",
     nav_compare: "موازنہ", cmp_title: "قیمتوں کا موازنہ", cmp_home: "قیمتوں کا موازنہ",
     terms: "شرائط و دستبرداری", rights: "جملہ حقوق محفوظ ہیں۔ اجازت کے بغیر نقل ممنوع ہے۔", disc_short: "معلومات عوامی ویب سائٹس، سوشل میڈیا صفحات اور دیگر ذرائع سے تحقیق و مطالعہ کے لیے جمع اور تازہ کی جاتی ہیں۔ آفرز، قیمتیں اور موازنے بدل سکتے ہیں یا ان میں غلطی ہو سکتی ہے؛ Offer Souq اس کا ذمہ دار نہیں۔ خریدنے سے پہلے اسٹور سے تصدیق کریں۔", cmp_disc: "موازنہ خودکار ہے اور دستیاب ڈیٹا پر مبنی ہے؛ اس میں غلطی ہو سکتی ہے۔ اسٹور سے تصدیق کریں۔",
     deals: 'پروڈکٹ ڈیلز', top_picks: 'بہترین انتخاب', latest: 'تازہ ترین', all_uae: 'پورا یو اے ای', n_offers: '{n} آفرز', categories: 'زمرے', retailers: 'اسٹورز', home: 'ہوم', view_offers: 'آفرز دیکھیں', shop_now: 'آن لائن خریدیں', off: 'رعایت',
@@ -705,6 +724,7 @@ const STR = {
     stored_here: 'صرف اس براؤزر میں محفوظ۔', stored_acct: 'آپ کے اکاؤنٹ میں محفوظ۔', tap_items: 'آفر دیکھنے کے لیے نمایاں چیز پر ٹیپ کریں', offer: 'آفر', more_from: '{store} سے مزید',
   },
   hi: {
+    bk_title: "मेरे पास सबसे सस्ती टोकरी", bk_daily: "रोज़ की ज़रूरतें", bk_weekly: "हफ़्ते का सामान",
     nav_compare: "तुलना", cmp_title: "दामों की तुलना", cmp_home: "दामों की तुलना",
     terms: "शर्तें और अस्वीकरण", rights: "सर्वाधिकार सुरक्षित। अनुमति के बिना नकल वर्जित।", disc_short: "जानकारी सार्वजनिक वेबसाइटों, सोशल मीडिया पेजों और अन्य स्रोतों से शोध और अध्ययन के लिए एकत्र और अपडेट की जाती है। ऑफ़र, दाम और तुलना बदल सकते हैं या उनमें त्रुटि हो सकती है; Offer Souq इसके लिए ज़िम्मेदार नहीं है। ख़रीदने से पहले स्टोर से पुष्टि करें।", cmp_disc: "तुलना स्वचालित है और उपलब्ध डेटा पर आधारित है; इसमें त्रुटि हो सकती है। स्टोर से पुष्टि करें।",
     deals: 'प्रोडक्ट डील्स', top_picks: 'टॉप पिक्स', latest: 'नवीनतम', all_uae: 'पूरा यूएई', n_offers: '{n} ऑफ़र', categories: 'श्रेणियाँ', retailers: 'स्टोर', home: 'होम', view_offers: 'ऑफ़र देखें', shop_now: 'ऑनलाइन खरीदें', off: 'छूट',
@@ -728,6 +748,7 @@ const STR = {
     stored_here: 'सिर्फ़ इस ब्राउज़र में सेव।', stored_acct: 'आपके खाते में सेव।', tap_items: 'ऑफ़र देखने के लिए हाइलाइट की गई चीज़ पर टैप करें', offer: 'ऑफ़र', more_from: '{store} से और',
   },
   ml: {
+    bk_title: "എന്റെ അടുത്തുള്ള മികച്ച ബാസ്കറ്റ്", bk_daily: "ദിവസേനയുള്ള അവശ്യവസ്തുക്കൾ", bk_weekly: "ആഴ്ചയിലെ പലചരക്ക്",
     nav_compare: "താരതമ്യം", cmp_title: "വില താരതമ്യം", cmp_home: "വില താരതമ്യം",
     terms: "നിബന്ധനകളും നിരാകരണവും", rights: "എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. അനുമതിയില്ലാതെ പകർത്തരുത്.", disc_short: "പൊതുവായി ലഭ്യമായ വെബ്‌സൈറ്റുകൾ, സോഷ്യൽ മീഡിയ പേജുകൾ, മറ്റ് സ്രോതസ്സുകൾ എന്നിവയിൽ നിന്ന് ഗവേഷണത്തിനും പഠനത്തിനുമായി വിവരങ്ങൾ ശേഖരിച്ച് പുതുക്കുന്നു. ഓഫറുകളും വിലകളും താരതമ്യങ്ങളും മാറാം അല്ലെങ്കിൽ തെറ്റാകാം; Offer Souq ഉത്തരവാദിയല്ല. വാങ്ങുന്നതിന് മുമ്പ് സ്റ്റോറിൽ ഉറപ്പാക്കുക.", cmp_disc: "താരതമ്യം സ്വയമേവയുള്ളതും ലഭ്യമായ ഡാറ്റയെ ആശ്രയിച്ചുള്ളതുമാണ്; തെറ്റുകൾ ഉണ്ടാകാം. സ്റ്റോറിൽ ഉറപ്പാക്കുക.",
     deals: 'ഉൽപ്പന്ന ഡീലുകൾ', top_picks: 'മികച്ചവ', latest: 'ഏറ്റവും പുതിയത്', all_uae: 'മുഴുവൻ യുഎഇ', n_offers: '{n} ഓഫറുകൾ', categories: 'വിഭാഗങ്ങൾ', retailers: 'സ്റ്റോറുകൾ', home: 'ഹോം', view_offers: 'ഓഫറുകൾ കാണുക', shop_now: 'ഓൺലൈനായി വാങ്ങുക', off: 'കിഴിവ്',
@@ -751,6 +772,7 @@ const STR = {
     stored_here: 'ഈ ബ്രൗസറിൽ മാത്രം സേവ് ചെയ്തു.', stored_acct: 'നിങ്ങളുടെ അക്കൗണ്ടിൽ സേവ് ചെയ്തു.', tap_items: 'ഓഫർ കാണാൻ ഹൈലൈറ്റ് ചെയ്ത സാധനത്തിൽ ടാപ്പ് ചെയ്യുക', offer: 'ഓഫർ', more_from: '{store}-ൽ നിന്ന് കൂടുതൽ',
   },
   fil: {
+    bk_title: "Pinakamurang basket malapit sa akin", bk_daily: "Pang-araw-araw", bk_weekly: "Lingguhang grocery",
     nav_compare: "Ihambing", cmp_title: "Paghahambing ng presyo", cmp_home: "Ihambing ang presyo",
     terms: "Mga tuntunin at paalala", rights: "Lahat ng karapatan ay nakalaan. Bawal kopyahin nang walang pahintulot.", disc_short: "Ang impormasyon ay kinokolekta at ina-update mula sa mga pampublikong website, social media page at iba pang mapagkukunan para sa pananaliksik at pag-aaral. Maaaring magbago o magkamali ang mga alok, presyo at paghahambing; hindi mananagot ang Offer Souq. Tiyakin muna sa tindahan bago bumili.", cmp_disc: "Awtomatiko ang paghahambing at batay sa available na datos; maaaring may mali. Tiyakin sa tindahan.",
     deals: 'Mga deal sa produkto', top_picks: 'Top picks', latest: 'Pinakabago', all_uae: 'Buong UAE', n_offers: '{n} alok', categories: 'Mga kategorya', retailers: 'Mga tindahan', home: 'Home', view_offers: 'Tingnan ang mga alok', shop_now: 'Bumili online', off: 'off',
@@ -2085,6 +2107,7 @@ function vList() {
       : `<div class="empty" style="margin-top:12px"><b>${esc(t('list_empty'))}</b></div>`}
     ${ME.list.length ? `<div class="actions" style="margin-top:12px"><button class="small" data-act="lclear">${esc(t('clear_done'))}</button><button class="small" data-act="copy" data-v="${esc(text)}">${esc(t('copy_link'))}</button><a class="btn small" href="${esc(waLink(t('list_title') + ':\n' + text))}" target="_blank" rel="noopener">${esc(t('share_list'))} · ${esc(t('whatsapp'))}</a></div>` : ''}
   </section><aside>
+    ${typeof quickLists === 'function' ? quickLists() : ''}
     ${b ? `<div class="panel best"><h2>${esc(t('best_store'))}</h2><p>${esc(t('covers', { store: storeOf(b.sid)?.name || '', n: b.n, m: b.m, t: money(Math.round(b.t * 100) / 100) }))}</p><a class="btn small" href="#store-${esc(b.sid)}">${esc(storeOf(b.sid)?.name || '')} ›</a></div>` : ''}
     <div class="panel"><h2>${esc(t('watches'))}</h2><form class="actions" id="watchForm" style="flex-wrap:nowrap"><input id="witem" placeholder="${esc(t('watch_ph'))}" maxlength="60"><button type="submit">${esc(t('watch'))}</button></form>
       <ul class="list" style="margin-top:10px">${ME.watches.map((w) => { const n = filterOffers(liveOffers(), { q: w }).length; return `<li class="row"><a class="grow" href="#home" data-act="wsearch" data-w="${esc(w)}"><b>${esc(w)}</b> <span class="note">${esc(t('matches', { n }))}</span></a><button class="ghost small" data-act="wdel" data-w="${esc(w)}">✕</button></li>`; }).join('')}</ul></div>
@@ -2277,6 +2300,7 @@ function vCompare() {
     return `<button type="button" class="cmpc${sel === st ? ' on' : ''}" data-cst="${st[0]}" aria-pressed="${sel === st}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b>${top ? `<span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')} · ${esc(t('cmp_offers', { n: list.length }))}</small>` : `<small>${esc(t('cmp_soon'))}</small>`}</button>`;
   }).join('');
   return `<div class="pagehead"><h1>${esc(t('cmp_title'))}</h1><p class="sub">${esc(t('cmp_sub'))}</p></div>
+  ${typeof vBasket === 'function' ? vBasket() : ''}
   <div class="cmpq"><input id="cmpq" type="search" autocomplete="off" placeholder="${esc(t('cmp_ph'))}" value="${esc(S.cq || '')}" aria-label="${esc(t('cmp_ph'))}"></div>
   <section class="sec"><h2>${esc(t('cmp_staples'))}</h2><div class="cmpgrid">${cards}</div></section>
   <div id="cmpres">${cmpResults(pool)}</div>
@@ -2321,6 +2345,149 @@ document.addEventListener('input', (e) => {
   if (e.target.id !== 'cmpq') return;
   S.cq = e.target.value; clearTimeout(S._cqT);
   S._cqT = setTimeout(() => { const r = document.getElementById('cmpres'); if (r) r.innerHTML = cmpResults(); }, 200);
+});
+
+</script>
+<script>
+// Best basket near me: price a list of everyday items at the stores near the shopper and find the cheapest
+// single store and the cheapest split. Also the ready-made daily and weekly item lists.
+// Only current offers are priced (we do not know regular shelf prices), so totals are a guide.
+
+// [key, English, Arabic, include, exclude, amount to price for ({q, b}) or null, list]
+const ITEMS = [
+  ['milk', 'Milk', 'حليب', null, null, { q: 2, b: 'L' }, 'daily'],
+  ['bread', 'Bread', 'خبز', /\bbread\b|\bloaf\b|khubz|\bbuns?\b|paratha|chapati/, /crumb|maker|knife|bin|toaster|stick|pudding/, null, 'daily'],
+  ['eggs', 'Eggs', 'بيض', null, null, { q: 30, b: 'pc' }, 'daily'],
+  ['laban', 'Laban & yoghurt', 'لبن وزبادي', /\blaban\b|yogh?urt|\bcurd\b|\blabneh\b/, /drink mix|maker|frozen|bar|coated|raisins|chocolate/, { q: 1, b: 'kg' }, 'daily'],
+  ['tomatoes', 'Tomatoes', 'طماطم', /\btomato(es)?\b/, /paste|ketchup|sauce|puree|soup|dried|chips|seasoning|canned|peeled/, { q: 1, b: 'kg' }, 'daily'],
+  ['onions', 'Onions', 'بصل', /\bonions?\b/, /powder|rings|fried|chips|soup|seasoning|flakes/, { q: 1, b: 'kg' }, 'daily'],
+  ['bananas', 'Bananas', 'موز', /\bbananas?\b/, /chips|bread|cake|flavou?r|milk|shake|dried/, { q: 1, b: 'kg' }, 'daily'],
+  ['water', 'Drinking water', 'مياه شرب', null, null, { q: 6, b: 'L' }, 'daily'],
+  ['tea', 'Tea', 'شاي', null, null, null, 'daily'],
+  ['rice', 'Rice', 'أرز', null, null, { q: 5, b: 'kg' }, 'weekly'],
+  ['oil', 'Cooking oil', 'زيت طبخ', null, null, { q: 3, b: 'L' }, 'weekly'],
+  ['sugar', 'Sugar', 'سكر', null, null, { q: 2, b: 'kg' }, 'weekly'],
+  ['flour', 'Flour & atta', 'طحين', null, null, { q: 5, b: 'kg' }, 'weekly'],
+  ['chicken', 'Chicken', 'دجاج', null, null, { q: 2, b: 'kg' }, 'weekly'],
+  ['lentils', 'Lentils & dal', 'عدس', /\blentils?\b|\bdal\b|\bdhal\b|masoor|moong|toor|chana/, /soup|chips|snack|noodle/, { q: 1, b: 'kg' }, 'weekly'],
+  ['pasta', 'Pasta', 'معكرونة', /\bpasta\b|spaghetti|macaroni|penne|fusilli|vermicelli/, /sauce|maker|cooker|salad|ready|cup/, { q: 1, b: 'kg' }, 'weekly'],
+  ['cheese', 'Cheese', 'جبن', /\bcheese\b/, /cake|biscuit|cracker|sauce|chips|puffs|flavou?r|snack|grater|knife|burger|pizza|cream cheese spread cookies/, null, 'weekly'],
+  ['butter', 'Butter & ghee', 'زبدة وسمن', /\bbutter\b|\bghee\b/, /peanut|cookie|biscuit|popcorn|chicken|knife|dish|cocoa|shea|body|croissant|pastry|puff|cake|bun|naan|paratha|crackers?/, null, 'weekly'],
+  ['potatoes', 'Potatoes', 'بطاطس', /\bpotato(es)?\b/, /chips|crisps|fries|wedges|starch|flakes|salad|smiles|mash mix/, { q: 1, b: 'kg' }, 'weekly'],
+  ['apples', 'Apples', 'تفاح', /\bapples?\b/, /juice|cider|vinegar|watch|iphone|ipad|mac|airpods|pie|chips|flavou?r|sauce|pencil|tv/, { q: 1, b: 'kg' }, 'weekly'],
+  ['dates', 'Dates', 'تمور', null, null, { q: 1, b: 'kg' }, 'weekly'],
+  ['coffee', 'Coffee', 'قهوة', null, null, null, 'weekly'],
+  ['detergent', 'Laundry detergent', 'منظف غسيل', null, null, null, 'weekly'],
+  ['dishsoap', 'Dishwashing liquid', 'سائل غسيل الصحون', /dish ?wash|washing up liquid|dishwashing|fairy/, /machine|brush|rack|gloves|sponge/, null, 'weekly'],
+  ['tissues', 'Tissues & toilet rolls', 'مناديل', null, null, null, 'weekly'],
+  ['toothpaste', 'Toothpaste', 'معجون أسنان', /toothpaste|tooth paste/, /brush only|holder|travel case/, null, 'weekly'],
+  ['shampoo', 'Shampoo', 'شامبو', /\bshampoo\b/, /carpet|car |pet|dog|cat|dry shampoo brush/, null, 'weekly'],
+];
+const itemName = (it) => (LANG === 'ar' ? it[2] : it[1]);
+// Item matching: items that are also comparison staples reuse that staple's filters.
+function itemOffers(it, pool) {
+  const st = STAPLES.find((s) => s[0] === it[0]);
+  if (st) return stapleOffers(st, pool);
+  const food = !['dishsoap', 'toothpaste', 'shampoo'].includes(it[0]);
+  return pool.filter((o) => { const s = String(o.title).toLowerCase(); return it[3].test(s) && !(it[4] && it[4].test(s)) && !(food && NOT_FOOD.test(s)) && !isRefurb(o); });
+}
+// Cost of covering the item with this offer: for a set amount (e.g. 5 kg rice) use the unit price, else the shelf price.
+function itemCost(it, o) {
+  const want = it[5], p = packOf(o);
+  if (want && p && p.b === want.b) return { cost: (o.now / p.q) * want.q, scaled: true };
+  return { cost: o.now, scaled: false };
+}
+const qtyTxt = (w) => (w.b === 'pc' ? `${w.q} ${t('cmp_pcs')}` : `${w.q} ${w.b}`);
+
+function basketItems() {
+  if (S.bk === 'mine') {
+    return ME.list.filter((i) => !i.done).map((i) => {
+      const txt = String(i.text).toLowerCase();
+      const known = ITEMS.find((it) => { const st = STAPLES.find((s) => s[0] === it[0]); const inc = st ? st[3] : it[3]; return inc && inc.test(txt); });
+      return known ? { it: known, label: i.text } : { text: i.text, label: i.text };
+    });
+  }
+  const list = S.bk === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily');
+  return list.filter((it) => !(S.bkOff || []).includes(it[0])).map((it) => ({ it, label: itemName(it) }));
+}
+// Stores in scope: branches within the radius of the shopper's spot (area or GPS), else in the chosen emirate; online shops optional.
+function basketStores(pool) {
+  const R = Number(S.bkR || 10), ids = [...new Set(pool.map((o) => o.storeId))];
+  return ids.map((id) => storeOf(id)).filter(Boolean).map((st) => {
+    const online = !(st.branches || []).some((b) => b.lat != null);
+    if (online) return S.bkOnline ? { st, online: true } : null;
+    if (S.loc) { const nb = nearestBranch(st); return nb && nb.km <= R ? { st, km: nb.km, branch: nb.b } : null; }
+    if (S.pf.em) return branchesIn(st, S.pf.em) ? { st } : null;
+    return { st };
+  }).filter(Boolean);
+}
+function pickFor(entry, offers) {
+  let best = null;
+  for (const o of offers) {
+    if (o.now == null) continue;
+    const c = entry.it ? itemCost(entry.it, o) : { cost: o.now, scaled: false };
+    if (!best || c.cost < best.cost) best = { o, ...c };
+  }
+  return best;
+}
+function computeBasket() {
+  const pool = cmpPool(), items = basketItems(), stores = basketStores(pool);
+  const inScope = new Set(stores.map((x) => x.st.id));
+  const cands = items.map((e) => (e.it ? itemOffers(e.it, pool) : dealsForText(e.text)).filter((o) => inScope.has(o.storeId)));
+  const perStore = stores.map((x) => {
+    const picks = items.map((e, i) => pickFor(e, cands[i].filter((o) => o.storeId === x.st.id)));
+    const found = picks.filter(Boolean);
+    return { ...x, picks, n: found.length, total: found.reduce((s, p) => s + p.cost, 0) };
+  }).filter((x) => x.n > 0).sort((a, b) => b.n - a.n || a.total - b.total || (a.km ?? 99) - (b.km ?? 99));
+  const split = items.map((e, i) => pickFor(e, cands[i]));
+  return { items, stores, perStore, split };
+}
+
+function vBasket() {
+  const B = computeBasket(), m = B.items.length;
+  const src = (k, l) => `<button type="button" class="tab" data-bk="${k}" aria-pressed="${(S.bk || 'daily') === k}">${esc(t(l))}</button>`;
+  const chips = S.bk === 'mine' ? '' : `<div class="bkchips">${(S.bk === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily')).map((it) => { const on = !(S.bkOff || []).includes(it[0]); return `<button type="button" class="bkchip${on ? ' on' : ''}" data-bkitem="${it[0]}" aria-pressed="${on}">${esc(itemName(it))}${it[5] ? ` <small>${esc(qtyTxt(it[5]))}</small>` : ''}</button>`; }).join('')}</div>`;
+  const where = S.loc ? t('bk_near', { r: S.bkR || 10, p: S.loc.area ? placeLabel() : t('bk_you') }) : t('bk_noloc', { e: S.pf.em || t('all_uae') });
+  const row = (e, p) => `<li class="row"><div class="grow"><b>${esc(e.label)}</b>${p ? `<div class="note"><a href="#offer-${esc(p.o.id)}">${esc(p.o.title)}</a>${p.scaled && e.it ? ` · ${esc(t('bk_scaled', { q: qtyTxt(e.it[5]), u: unitTxt(p.o) }))}` : ''}</div>` : `<div class="note">${esc(t('bk_notfound'))}</div>`}</div>${p ? `<b class="r">AED ${esc(money(Math.round(p.cost * 100) / 100))}</b>` : ''}</li>`;
+  const storeCard = (x, i) => { const miss = B.items.filter((_, k) => !x.picks[k]).map((e) => e.label); return `<details class="cmpg bks"${i === 0 ? ' open' : ''}><summary><div class="grow"><b>${lname(x.st)}</b><div class="note">${x.km != null ? esc(kmTxt(x.km)) + ' · ' : ''}${x.online ? esc(t('bk_onl')) + ' · ' : ''}${esc(t('bk_found', { n: x.n, m }))}</div></div><span class="bktot">AED ${esc(money(Math.round(x.total * 100) / 100))}</span></summary><ul class="list">${B.items.map((e, k) => (x.picks[k] ? row(e, x.picks[k]) : '')).join('')}</ul>${miss.length ? `<p class="note bkmiss">${esc(t('bk_missing', { x: miss.join(', ') }))}</p>` : ''}</details>`; };
+  const sp = B.split.filter(Boolean), spStores = [...new Set(sp.map((p) => p.o.storeId))];
+  const body = !m ? `<div class="empty">${esc(t('bk_empty_mine'))} <a href="#list">${esc(t('mylist'))}</a></div>`
+    : !B.perStore.length ? `<div class="empty">${esc(t('bk_none'))}</div>`
+    : `<div class="bkcols"><section><h3 class="cmph3">${esc(t('bk_best1'))}</h3>${B.perStore.slice(0, 5).map(storeCard).join('')}</section>
+      <section><h3 class="cmph3">${esc(t('bk_split'))}</h3><div class="cmpg bks"><div class="bksum"><span>${esc(t('bk_found', { n: sp.length, m }))} · ${esc(t('cmp_stores', { n: spStores.length }))}</span><span class="bktot">AED ${esc(money(Math.round(sp.reduce((s, p) => s + p.cost, 0) * 100) / 100))}</span></div><ul class="list">${B.items.map((e, k) => { const p = B.split[k]; return p ? row({ ...e, label: e.label + ' · ' + (storeOf(p.o.storeId)?.name || '') }, p) : ''; }).join('')}</ul>${B.items.some((_, k) => !B.split[k]) ? `<p class="note bkmiss">${esc(t('bk_missing_all', { x: B.items.filter((_, k) => !B.split[k]).map((e) => e.label).join(', ') }))}</p>` : ''}</div></section></div>`;
+  return `<section class="sec bkwrap" id="basket"><div class="sech"><h2>${esc(t('bk_title'))}</h2></div><p class="sub">${esc(t('bk_sub'))}</p>
+    <div class="bkbar"><div class="tabs2">${src('daily', 'bk_daily')}${src('weekly', 'bk_weekly')}${src('mine', 'bk_mine')}</div>
+    <label class="bkr">${esc(t('bk_within'))} <select id="bkR">${[3, 5, 10, 20, 50].map((r) => `<option value="${r}" ${Number(S.bkR || 10) === r ? 'selected' : ''}>${r} km</option>`).join('')}</select></label>
+    <label class="bkr"><input type="checkbox" id="bkOnline" ${S.bkOnline ? 'checked' : ''}> ${esc(t('bk_online'))}</label>
+    ${S.bk !== 'mine' ? `<button type="button" class="small" data-bkadd>${esc(t('bk_add_list'))}</button>` : ''}</div>
+    ${chips}<p class="note">${esc(where)} ${!S.loc ? `<button type="button" class="small" data-bknear>${esc(t('near_me'))}</button>` : ''}</p>
+    ${body}<p class="note cmpdisc">${esc(t('bk_note'))} <a href="#terms">${esc(t('terms'))}</a></p></section>`;
+}
+
+// Ready-made lists for the My list page.
+function quickLists() {
+  return `<div class="panel"><h2>${esc(t('ql_title'))}</h2><p class="note">${esc(t('ql_sub'))}</p><div class="actions"><button class="small" data-qladd="daily">+ ${esc(t('bk_daily'))}</button><button class="small" data-qladd="weekly">+ ${esc(t('bk_weekly'))}</button></div><p style="margin-top:10px"><a class="btn small pri" href="#compare" data-bk="mine">${esc(t('bk_find'))}</a></p></div>`;
+}
+function addItemsToList(which) {
+  const list = which === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily');
+  const have = new Set(ME.list.map((i) => String(i.text).toLowerCase()));
+  const add = list.filter((it) => !have.has(itemName(it).toLowerCase())).map((it) => ({ id: uid(), text: itemName(it) + (it[5] ? ' ' + qtyTxt(it[5]) : ''), offerId: null, cat: ['detergent', 'dishsoap', 'tissues'].includes(it[0]) ? 'house' : ['toothpaste', 'shampoo'].includes(it[0]) ? 'beau' : 'groc', done: false }));
+  if (add.length) setMe({ list: [...add, ...ME.list] });
+  toast(t('bk_added', { n: add.length }));
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-bk],[data-bkitem],[data-bkadd],[data-bknear],[data-qladd]'); if (!b) return;
+  if (b.dataset.bk) { S.bk = b.dataset.bk; if (b.tagName === 'A') { if (S.route.name !== 'compare') return; e.preventDefault(); } render(true); return; }
+  e.preventDefault();
+  if (b.dataset.bkitem) { const k = b.dataset.bkitem, off = new Set(S.bkOff || []); off.has(k) ? off.delete(k) : off.add(k); S.bkOff = [...off]; render(true); }
+  else if (b.hasAttribute('data-bkadd')) { addItemsToList(S.bk === 'weekly' ? 'weekly' : 'daily'); }
+  else if (b.hasAttribute('data-bknear')) { askLocation(); }
+  else if (b.dataset.qladd) { addItemsToList(b.dataset.qladd); render(true); }
+});
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'bkR') { S.bkR = Number(e.target.value); render(true); }
+  if (e.target.id === 'bkOnline') { S.bkOnline = e.target.checked; render(true); }
 });
 
 </script>

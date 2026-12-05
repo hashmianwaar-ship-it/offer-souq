@@ -105,6 +105,7 @@ function vCompare() {
     return `<button type="button" class="cmpc${sel === st ? ' on' : ''}" data-cst="${st[0]}" aria-pressed="${sel === st}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b>${top ? `<span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')} · ${esc(t('cmp_offers', { n: list.length }))}</small>` : `<small>${esc(t('cmp_soon'))}</small>`}</button>`;
   }).join('');
   return `<div class="pagehead"><h1>${esc(t('cmp_title'))}</h1><p class="sub">${esc(t('cmp_sub'))}</p></div>
+  ${typeof vBasket === 'function' ? vBasket() : ''}
   <div class="cmpq"><input id="cmpq" type="search" autocomplete="off" placeholder="${esc(t('cmp_ph'))}" value="${esc(S.cq || '')}" aria-label="${esc(t('cmp_ph'))}"></div>
   <section class="sec"><h2>${esc(t('cmp_staples'))}</h2><div class="cmpgrid">${cards}</div></section>
   <div id="cmpres">${cmpResults(pool)}</div>
