@@ -1,0 +1,611 @@
+[
+[
+"RAK Coop",
+"groc",
+"Co-op supermarket",
+"https://www.rakcoop.ae",
+"ras al khaimah co-?op|rak co-?op|rak cooperative"
+],
+[
+"Umm Al Quwain Coop",
+"groc",
+"Co-op supermarket",
+"https://www.uaqcoop.ae",
+"umm al quwain co-?op|uaq co-?op"
+],
+[
+"Fujairah Coop",
+"groc",
+"Co-op supermarket",
+"https://www.fujairahcoop.ae",
+"fujairah co-?op"
+],
+[
+"Al Ain Coop",
+"groc",
+"Co-op supermarket",
+"https://www.alaincoop.ae",
+"al ain co-?op"
+],
+[
+"Hamriyah Coop",
+"groc",
+"Co-op supermarket",
+"https://www.hamriyahcoop.ae",
+"hamriyah co-?op"
+],
+[
+"Talabat Mart",
+"groc",
+"Online grocery (quick delivery)",
+"https://www.talabat.com/uae/talabat-mart",
+""
+],
+[
+"Careem Quik",
+"groc",
+"Online grocery (quick delivery)",
+"https://www.careem.com/en-AE/quik/",
+""
+],
+[
+"elGrocer",
+"groc",
+"Online grocery",
+"https://www.elgrocer.com",
+""
+],
+[
+"Instashop",
+"groc",
+"Online grocery",
+"https://instashop.com",
+""
+],
+[
+"Organic Foods & Café",
+"fresh",
+"Organic supermarket",
+"https://www.organicfoodsandcafe.com",
+"organic foods (and|&) caf"
+],
+[
+"Barakat",
+"fresh",
+"Fruit, vegetables & juices",
+"https://www.barakatfresh.ae",
+"^barakat( fresh| quality plus)?$"
+],
+[
+"Meat One",
+"fresh",
+"Butcher",
+"https://www.meatone.ae",
+"meat ?one"
+],
+[
+"The Butcher Shop & Grill",
+"fresh",
+"Butcher",
+"https://www.thebutchershop.ae",
+"butcher shop (and|&) grill"
+],
+[
+"Bateel",
+"groc",
+"Dates & gourmet",
+"https://www.bateel.com",
+"^bateel"
+],
+[
+"Al Rifai",
+"groc",
+"Nuts & roastery",
+"https://www.alrifai.com",
+"al ?rifai"
+],
+[
+"Siafa Dates",
+"groc",
+"Dates",
+"https://www.siafa.ae",
+"siafa"
+],
+[
+"Patchi",
+"groc",
+"Chocolates",
+"https://www.patchi.com",
+"^patchi"
+],
+[
+"Marks & Spencer",
+"fash",
+"Fashion & food hall",
+"https://www.marksandspencer.ae",
+"marks (and|&) spencer|m&s food"
+],
+[
+"Sephora",
+"beau",
+"Beauty & cosmetics",
+"https://www.sephora.ae",
+"^sephora"
+],
+[
+"Faces",
+"beau",
+"Beauty & fragrance",
+"https://www.faces.com/ae-en",
+"^faces$|^faces beauty"
+],
+[
+"Bath & Body Works",
+"beau",
+"Body care & fragrance",
+"https://www.bathandbodyworks.ae",
+"bath (and|&) body works"
+],
+[
+"The Body Shop",
+"beau",
+"Body care",
+"https://www.thebodyshop.ae",
+"the body shop"
+],
+[
+"KIKO Milano",
+"beau",
+"Cosmetics",
+"https://www.kikocosmetics.com/en-ae/",
+"kiko"
+],
+[
+"Lush",
+"beau",
+"Handmade cosmetics",
+"https://www.lush.ae",
+"^lush"
+],
+[
+"Ajmal Perfumes",
+"beau",
+"Perfumes & oud",
+"https://www.ajmalperfume.com",
+"ajmal"
+],
+[
+"Arabian Oud",
+"beau",
+"Perfumes & oud",
+"https://www.arabianoud.com",
+"arabian oud"
+],
+[
+"Rasasi",
+"beau",
+"Perfumes",
+"https://www.rasasi.com",
+"rasasi"
+],
+[
+"Swiss Arabian",
+"beau",
+"Perfumes",
+"https://www.swissarabian.com",
+"swiss arabian"
+],
+[
+"Mumzworld",
+"baby",
+"Baby & mother (online)",
+"https://www.mumzworld.com",
+""
+],
+[
+"Pottery Barn Kids",
+"baby",
+"Kids furniture & nursery",
+"https://www.potterybarnkids.ae",
+"pottery barn kids"
+],
+[
+"LEGO Store",
+"kids",
+"Toys",
+"https://www.lego.com/en-ae/stores",
+"lego"
+],
+[
+"Build-A-Bear Workshop",
+"kids",
+"Toys",
+"https://www.buildabear.ae",
+"build-?a-?bear"
+],
+[
+"GNC",
+"health",
+"Vitamins & supplements",
+"https://www.gnc.ae",
+"^gnc"
+],
+[
+"Holland & Barrett",
+"health",
+"Health food & vitamins",
+"https://www.hollandandbarrett.ae",
+"holland (and|&) barrett"
+],
+[
+"Sporter",
+"health",
+"Sports nutrition (online)",
+"https://www.sporter.com/en-ae/",
+""
+],
+[
+"Planet Pharmacy",
+"health",
+"Pharmacy",
+"https://www.planetpharmacies.ae",
+"planet pharmac"
+],
+[
+"Bloom Pharmacy",
+"health",
+"Pharmacy",
+"https://www.bloompharmacy.ae",
+"bloom pharmac"
+],
+[
+"Zahrat Al Shefa Pharmacy",
+"health",
+"Pharmacy",
+"https://www.zahratalshefa.com",
+"zahrat al shefa"
+],
+[
+"Axiom Telecom",
+"mobile",
+"Mobiles & accessories",
+"https://www.axiomtelecom.com",
+"axiom"
+],
+[
+"Apple Store",
+"mobile",
+"Phones, computers",
+"https://www.apple.com/ae/retail/",
+"^apple( store)?$"
+],
+[
+"Samsung Experience Store",
+"mobile",
+"Phones & electronics",
+"https://www.samsung.com/ae/",
+"samsung"
+],
+[
+"Huawei Experience Store",
+"mobile",
+"Phones & electronics",
+"https://consumer.huawei.com/ae-en/",
+"huawei"
+],
+[
+"Xiaomi Store",
+"mobile",
+"Phones & electronics",
+"https://www.mi.com/ae/",
+"xiaomi|^mi store"
+],
+[
+"Plug-Ins Electronix",
+"elec",
+"Electronics",
+"https://www.pluginselectronix.com",
+"plug-?ins"
+],
+[
+"Microless",
+"elec",
+"Electronics (online)",
+"https://uae.microless.com",
+""
+],
+[
+"Better Life",
+"appl",
+"Home appliances",
+"https://www.betterlife.ae",
+"^better life"
+],
+[
+"THE One",
+"home",
+"Furniture & decor",
+"https://www.theone.com",
+"^the one$"
+],
+[
+"Pottery Barn",
+"home",
+"Furniture & decor",
+"https://www.potterybarn.ae",
+"^pottery barn$"
+],
+[
+"West Elm",
+"home",
+"Furniture & decor",
+"https://www.westelm.ae",
+"west elm"
+],
+[
+"Crate & Barrel",
+"home",
+"Furniture & kitchenware",
+"https://www.crateandbarrel.ae",
+"crate (and|&) barrel"
+],
+[
+"Zara Home",
+"home",
+"Home textiles & decor",
+"https://www.zarahome.com/ae/",
+"zara home"
+],
+[
+"Ashley HomeStore",
+"home",
+"Furniture",
+"https://www.ashleyhomestore.ae",
+"ashley"
+],
+[
+"Tavola",
+"home",
+"Kitchen & tableware",
+"https://www.tavola.ae",
+"tavola"
+],
+[
+"MUJI",
+"home",
+"Household & stationery",
+"https://www.muji.ae",
+"^muji"
+],
+[
+"Jashanmal",
+"home",
+"Department store & books",
+"https://www.jashanmal.com",
+"jashanmal"
+],
+[
+"Homes 4 Less",
+"home",
+"Furniture & decor (value)",
+"https://www.homes4less.ae",
+"homes ?4 ?less"
+],
+[
+"Dragon Mart",
+"home",
+"Wholesale & household mall",
+"https://www.dragonmart.ae",
+"dragon ?mart"
+],
+[
+"H&M",
+"fash",
+"Fashion",
+"https://ae.hm.com",
+"^h&m$|^h & m$"
+],
+[
+"Zara",
+"fash",
+"Fashion",
+"https://www.zara.com/ae/",
+"^zara$"
+],
+[
+"Mango",
+"fash",
+"Fashion",
+"https://shop.mango.com/ae",
+"^mango$"
+],
+[
+"LC Waikiki",
+"fash",
+"Fashion (value)",
+"https://www.lcwaikiki.ae",
+"lc ?waikiki"
+],
+[
+"DeFacto",
+"fash",
+"Fashion (value)",
+"https://www.defacto.ae",
+"defacto"
+],
+[
+"Shoe Mart",
+"fash",
+"Footwear",
+"https://www.shoemartstores.com/ae/en/",
+"shoe ?mart"
+],
+[
+"6thStreet",
+"fash",
+"Fashion (online)",
+"https://en-ae.6thstreet.com",
+""
+],
+[
+"Ounass",
+"fash",
+"Luxury fashion (online)",
+"https://www.ounass.ae",
+""
+],
+[
+"Styli",
+"fash",
+"Fashion (online)",
+"https://stylishop.com/ae/en",
+""
+],
+[
+"Adventure HQ",
+"sports",
+"Outdoor & camping",
+"https://www.adventurehq.ae",
+"adventure ?hq"
+],
+[
+"Nike",
+"sports",
+"Sportswear",
+"https://www.nike.com/ae/",
+"^nike"
+],
+[
+"Adidas",
+"sports",
+"Sportswear",
+"https://www.adidas.ae",
+"^adidas"
+],
+[
+"Skechers",
+"sports",
+"Footwear",
+"https://www.skechers.ae",
+"skechers"
+],
+[
+"Probike",
+"sports",
+"Bicycles",
+"https://www.probike.ae",
+"probike"
+],
+[
+"Wolfi's Bike Shop",
+"sports",
+"Bicycles",
+"https://www.wolfis.com",
+"wolfi"
+],
+[
+"Sports Corner",
+"sports",
+"Sports equipment",
+"https://www.sportscorner.ae",
+"sports corner"
+],
+[
+"Dubai Pet Food",
+"pets",
+"Pet food & supplies",
+"https://www.dubaipetfood.com",
+"dubai pet food"
+],
+[
+"Petzone",
+"pets",
+"Pet supplies",
+"https://www.petzone.com",
+"pet ?zone"
+],
+[
+"Pet Corner",
+"pets",
+"Pet supplies",
+"https://www.petcornerdubai.com",
+"pet corner"
+],
+[
+"Pets Delight",
+"pets",
+"Pet supplies",
+"https://www.petsdelight.com",
+"pets? delight"
+],
+[
+"Magrudy's",
+"stat",
+"Books & stationery",
+"https://www.magrudy.com",
+"magrudy"
+],
+[
+"Kinokuniya",
+"stat",
+"Books & stationery",
+"https://uae.kinokuniya.com",
+"kinokuniya"
+],
+[
+"WHSmith",
+"stat",
+"Books, magazines & stationery",
+"https://www.whsmith.ae",
+"wh ?smith"
+],
+[
+"Office Depot",
+"stat",
+"Office supplies",
+"https://www.officedepot.ae",
+"office depot"
+],
+[
+"Al Adil Trading",
+"groc",
+"Indian groceries & spices",
+"https://www.aladil.ae",
+"al adil"
+],
+[
+"Lals Supermarket",
+"groc",
+"Supermarket",
+"https://www.lals.ae",
+"^lals"
+],
+[
+"Al Raya Supermarket",
+"groc",
+"Supermarket",
+"",
+"al raya super"
+],
+[
+"SPAR",
+"groc",
+"Supermarket",
+"https://www.spar-uae.com",
+"^spar"
+],
+[
+"Hyper Max",
+"groc",
+"Hypermarket",
+"",
+"hyper ?max"
+],
+[
+"Sunny Supermarket",
+"groc",
+"Supermarket",
+"",
+"sunny super"
+]
+]
