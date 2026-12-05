@@ -1,0 +1,15 @@
+name: Check store website links
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/link-check.py
+        env: { APIFY_TOKEN: '${{ secrets.APIFY_TOKEN }}' }
+      - run: |
+          cd out && git init -q -b links && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "links ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" links
