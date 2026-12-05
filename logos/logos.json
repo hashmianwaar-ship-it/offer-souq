@@ -286,5 +286,33 @@
  "baqer-mohebi": {
   "file": "logos/baqer-mohebi.png",
   "from": "shared by owner"
+ },
+ "brands-for-less": {
+  "file": "logos/brands-for-less.png",
+  "from": "shared by owner"
+ },
+ "ramez": {
+  "file": "logos/ramez.png",
+  "from": "shared by owner"
+ },
+ "kp-mart": {
+  "file": "logos/kp-mart.png",
+  "from": "shared by owner"
+ },
+ "megamart": {
+  "file": "logos/megamart.png",
+  "from": "shared by owner"
+ },
+ "new-era-supermarket": {
+  "file": "logos/new-era-supermarket.png",
+  "from": "shared by owner"
+ },
+ "homes-r-us": {
+  "file": "logos/homes-r-us.png",
+  "from": "shared by owner"
+ },
+ "afcoop-hypermarket": {
+  "file": "logos/afcoop-hypermarket.png",
+  "from": "shared by owner"
  }
 }
