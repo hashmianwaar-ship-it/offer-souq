@@ -470,5 +470,37 @@
  "lucky-center": {
   "file": "logos/lucky-center.png",
   "from": "shared by owner"
+ },
+ "earth-supermarket": {
+  "file": "logos/earth-supermarket.png",
+  "from": "shared by owner"
+ },
+ "safari-hypermarket": {
+  "file": "logos/safari-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "kerala-hypermarket": {
+  "file": "logos/kerala-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "dream-land": {
+  "file": "logos/dream-land.png",
+  "from": "shared by owner"
+ },
+ "night-to-night-department-store": {
+  "file": "logos/night-to-night-department-store.png",
+  "from": "shared by owner"
+ },
+ "al-nadi-hypermarket": {
+  "file": "logos/al-nadi-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "al-safa": {
+  "file": "logos/al-safa.png",
+  "from": "shared by owner"
+ },
+ "day-star-department-store": {
+  "file": "logos/day-star-department-store.png",
+  "from": "shared by owner"
  }
 }
