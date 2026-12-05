@@ -5,8 +5,9 @@
    "id": "demo-viva-weekly",
    "storeId": "viva",
    "title": "Weekly leaflet",
-   "start": "2026-11-26",
-   "end": "2026-12-02",
+   "start": "2026-12-03",
+   "end": "2026-12-09",
+   "file": "https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf",
    "pages": [
     "flyers/viva-weekly/p1.jpg",
     "flyers/viva-weekly/p2.jpg",
@@ -34,6 +35,7 @@
    "title": "BBQ specials",
    "start": "2026-12-02",
    "end": "2026-12-08",
+   "file": "https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf",
    "pages": [
     "flyers/almaya-bbq/p1.jpg",
     "flyers/almaya-bbq/p2.jpg",
@@ -60,6 +62,7 @@
    "title": "National Day offers",
    "start": "2026-11-27",
    "end": "2026-12-10",
+   "file": "https://aswaaq.ae/wp-content/uploads/1-27112026.webp",
    "pages": [
     "flyers/aswaaq-national-day/p1.jpg",
     "flyers/aswaaq-national-day/p2.jpg",
@@ -86,6 +89,7 @@
    "title": "Outdoor living deals",
    "start": "2026-11-18",
    "end": "2027-01-31",
+   "file": "https://aswaaq.ae/wp-content/uploads/1-30112026.webp",
    "pages": [
     "flyers/aswaaq-outdoor/p1.jpg",
     "flyers/aswaaq-outdoor/p2.jpg",
@@ -112,6 +116,7 @@
    "title": "55th UAE National Day",
    "start": "2026-12-01",
    "end": "2026-12-06",
+   "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf",
    "pages": [
     "flyers/nesto-national-day/p1.jpg",
     "flyers/nesto-national-day/p2.jpg",
@@ -146,6 +151,7 @@
    "title": "Camp Vibe offers",
    "start": "2026-11-20",
    "end": "2026-12-06",
+   "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf",
    "pages": [
     "flyers/nesto-camp-vibe/p1.jpg",
     "flyers/nesto-camp-vibe/p2.jpg",
@@ -177,6 +183,7 @@
    "title": "Eid Al Etihad offers \u00b7 branch GMJ",
    "start": "2026-12-02",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-gmj/p1.jpg",
     "flyers/grand-gmj/p2.jpg",
@@ -206,28 +213,12 @@
    "fetched": "2026-12-05"
   },
   {
-   "id": "demo-grand-gcm",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GCM",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "pages": [
-    "flyers/grand-gcm/p1.jpg",
-    "flyers/grand-gcm/p2.jpg",
-    "flyers/grand-gcm/p3.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b1244501130283dbb496db0",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-05"
-  },
-  {
    "id": "demo-grand-gcm2",
    "storeId": "grand",
    "title": "Eid Al Etihad offers \u00b7 branch GCM",
    "start": "2026-12-02",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-gcm2/p1.jpg",
     "flyers/grand-gcm2/p2.jpg",
@@ -262,6 +253,7 @@
    "title": "Eid Al Etihad offers \u00b7 branch GSJ",
    "start": "2026-12-01",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-gsj/p1.jpg",
     "flyers/grand-gsj/p2.jpg",
@@ -295,6 +287,7 @@
    "title": "Eid Al Etihad offers \u00b7 branch GHW",
    "start": "2026-12-01",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-ghw/p1.jpg",
     "flyers/grand-ghw/p2.jpg",
@@ -322,6 +315,7 @@
    "title": "Eid Al Etihad offers \u00b7 branch GMS",
    "start": "2026-12-01",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-gms/p1.jpg",
     "flyers/grand-gms/p2.jpg",
@@ -356,6 +350,7 @@
    "title": "Eid Al Etihad offers \u00b7 branch GHB",
    "start": "2026-12-02",
    "end": "2026-12-06",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
    "pages": [
     "flyers/grand-ghb/p1.jpg",
     "flyers/grand-ghb/p2.jpg",
@@ -390,6 +385,7 @@
    "title": "Winter Dreams: spend AED 1, win prizes (AED 500,000 vouchers)",
    "start": "2026-11-06",
    "end": "2027-01-31",
+   "file": "https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png",
    "pages": [
     "flyers/almadina-winter/p1.jpg"
    ],

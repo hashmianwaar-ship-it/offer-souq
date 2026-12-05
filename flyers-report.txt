@@ -5,7 +5,7 @@ OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-3011
 OK   nesto-national-day: 20 pages from ['https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf']
 OK   nesto-camp-vibe: 20 pages from ['https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf']
 OK   grand-gmj: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
-OK   grand-gcm: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796359247888-GCM%20EID%20Al%20Etihad%2003%20to%2004%20Dec.pdf']
+FAIL grand-gcm: flyer ended 2026-12-04: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796359247888-GCM%20EID%20Al%20Etihad%2003%20to%2004%20Dec.pdf
 OK   grand-gcm2: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
 OK   grand-gsj: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
 OK   grand-ghw: 13 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
@@ -23,7 +23,7 @@ FAIL geant-latest: no new flyer on https://geantuae.com/, https://geantuae.com/p
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL emiratescoop-latest: no new flyer on http://www.emiratescoop.ae/, http://www.emiratescoop.ae/promotions
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
-OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
+FAIL afcoop-month: flyer file not updated in the last 14 days: https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF
 FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/, https://www.kenzhypermarket.com/
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers, https://hashimhypermarket.com/
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
