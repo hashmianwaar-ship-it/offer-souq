@@ -20,7 +20,7 @@ async function fetchPage(url, format, wait) {
   const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
   if (wait) q.set('wait', String(wait)); // render in a browser for pages that load products with scripts
   for (let attempt = 1; attempt <= 2; attempt++) {
-    const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(230000) });
+    const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(150000) });
     if (r.ok) return await r.text();
     if (attempt === 2 || r.status < 500) throw new Error(`Apify answered HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
     await new Promise((res) => setTimeout(res, 3000));
@@ -36,10 +36,10 @@ async function allowed(url) {
 const promoOf = (it) => (it.was ? `${Math.round((1 - it.now / it.was) * 100)}% OFF` : `${it.pct}% OFF`) + (it.promo ? ` · ${it.promo}` : '');
 const results = [];
 const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean); // manual runs: only these source ids (prefixes)
-for (const [id, src] of Object.entries(D.sources || {})) {
-  if (ONLY.length && !ONLY.some((p) => id.startsWith(p))) continue;
-  if (src.on === false) continue;
+const STARTED = Date.now(), BUDGET = 38 * 60e3; // stop starting new pages after 38 minutes so the run always saves
+async function doSource(id, src) {
   const row = { id, title: src.title };
+  if (Date.now() - STARTED > BUDGET) { Object.assign(row, { ok: false, err: 'skipped: time budget used up (offers kept from last run)' }); console.log(`… ${row.title}: ${row.err}`); results.push(row); return; }
   try {
     const st = D.stores[src.storeId]; if (!st) throw new Error('store missing');
     if (!(await allowed(src.url))) throw new Error("robots.txt does not allow this page");
@@ -73,6 +73,8 @@ for (const [id, src] of Object.entries(D.sources || {})) {
   console.log(row.ok ? `✓ ${row.title}: ${row.found} offers, ${row.added} new, ${row.changed} changed, ${row.drops} drops, ${row.gone} ended` : `✗ ${row.title}: ${row.err}`);
   results.push(row);
 }
+const queue = Object.entries(D.sources || {}).filter(([id, src]) => src.on !== false && (!ONLY.length || ONLY.some((p) => id.startsWith(p))));
+await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const [id, src] = queue.shift(); await doSource(id, src); } }));
 // Drop offers that ended more than 30 days ago to keep the file small.
 for (const [k, o] of Object.entries(D.offers)) if (o.end && o.end < addDays(T, -30)) delete D.offers[k];
 const ok = results.filter((r) => r.ok).length;
