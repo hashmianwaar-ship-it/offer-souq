@@ -442,5 +442,33 @@
  "everyday-center": {
   "file": "logos/everyday-center.png",
   "from": "shared by owner"
+ },
+ "gulf-hypermarket": {
+  "file": "logos/gulf-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "united-hypermarket": {
+  "file": "logos/united-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "ansar-gallery": {
+  "file": "logos/ansar-gallery.png",
+  "from": "shared by owner"
+ },
+ "home-style-furniture-homeware": {
+  "file": "logos/home-style-furniture-homeware.png",
+  "from": "shared by owner"
+ },
+ "ainas-al-madina-hypermarket": {
+  "file": "logos/ainas-al-madina-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "hashim-hypermarket": {
+  "file": "logos/hashim-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "lucky-center": {
+  "file": "logos/lucky-center.png",
+  "from": "shared by owner"
  }
 }
