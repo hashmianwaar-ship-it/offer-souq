@@ -1,23 +1,27 @@
-OK   2xl: https://2xlhome.com/media/wysiwyg/Sougha/sougha-logo-white-new.png
-FAIL al-hoot: no website
-OK   chemist-warehouse: https://www.chemistwarehouse.ae/cdn/shop/files/Chemist_Warehouse_logo_-_We_beat_lockup_3.svg?v=1757418451&amp;width=250
-FAIL community-pharmacy: no website
-FAIL ecity: no website
-OK   firstcry-ae: https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png
+OK   al-jaber-optical: https://cdn.aljaberoptical.com/mobile/images/white-al-logo.svg
+OK   amazon-ae: https://m.media-amazon.com/images/I/21yZBkljSsL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo
+OK   aster-opticals: https://asteropticsprodmedia.azureedge.net/logo/stores/1/Aster_Opticals_Logo_1.png
+OK   barakat-optical: https://www.barakatoptical.com/assets/images/new-bo-logo-2026-white-250x250.png
+OK   dubai-optical: https://dubaioptical.com/cdn/shop/files/Gucci-Logo.wine.webp?v=1768866991&amp;width=480
 FAIL fun-city: no logo found
-OK   geekay: https://www.geekay.com/static/version1795489970/frontend/Geekay/default/en_US/images/logo.svg
-OK   grandiose: https://www.grandiose.ae/media/logo/stores/1/196-x-63....png
-OK   hamleys: https://www.hamleys.com/media/logo/websites/1/logo.png?quality=80&amp;format=webp
-OK   istyle: https://istyle.ae/cdn/shop/files/download_-_2025-04-21T110041.008.png?v=1745222452
+FAIL hylomart: HTTP Error 502: Bad Gateway
+FAIL kibsons: The read operation timed out
+OK   lenskart: https://assets.lenskart.com/images/2026/01/14/Vector-3.svg
+FAIL lifestyle: HTTP Error 404: Not Found
 FAIL magic-planet: HTTP Error 502: Bad Gateway
-OK   mamas-papas: https://mamasandpapas.ae/on/demandware.static/Sites-MnP_AE-Site/-/default/dw674d2a98/images/logo.svg
-FAIL mothercare: HTTP Error 404: Not Found
+OK   mothercare: https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png
+FAIL namshi: no logo found
+OK   optifashion: https://www.optifashion.com/media/wysiwyg/logo_cookies.png
+FAIL optivision: no logo found
+FAIL owndays: no logo found
 FAIL pan-emirates: The read operation timed out
+FAIL platable: no logo found
+OK   poco-optics: https://pocooptics.com/wp-content/uploads/2021/02/Pocooptics-logo-dark.svg
 FAIL randb: no logo found
-OK   redtag: https://cdn.shopify.com/s/files/1/0604/1151/1030/files/RT_Logo_App_Logo_EN.png?v=1794555286
-FAIL royal-furniture: no website
-FAIL sava: no website
-FAIL toys-r-us: no website
+FAIL renewed-ae: no logo found
+OK   rivoli-eyezone: https://res.cloudinary.com/rivoli-eyezone/image/upload/c_limit,w_3840/f_webp/q_auto/v1/p/prod/i/253664001/product_image/en_US/rivoli_eyezone_ecommerce/253664001_0.jpg?_a=BAVT+OE80
+OK   yateem-optician: https://yateem.com/images/splash/yateem-glass.svg
+FAIL zoom: no logo found
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd

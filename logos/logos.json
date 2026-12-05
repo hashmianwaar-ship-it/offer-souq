@@ -1,4 +1,48 @@
 {
+ "al-jaber-optical": {
+  "file": "logos/al-jaber-optical.svg",
+  "from": "https://cdn.aljaberoptical.com/mobile/images/white-al-logo.svg"
+ },
+ "amazon-ae": {
+  "file": "logos/amazon-ae.png",
+  "from": "https://m.media-amazon.com/images/I/21yZBkljSsL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo"
+ },
+ "aster-opticals": {
+  "file": "logos/aster-opticals.png",
+  "from": "https://asteropticsprodmedia.azureedge.net/logo/stores/1/Aster_Opticals_Logo_1.png"
+ },
+ "barakat-optical": {
+  "file": "logos/barakat-optical.png",
+  "from": "https://www.barakatoptical.com/assets/images/new-bo-logo-2026-white-250x250.png"
+ },
+ "dubai-optical": {
+  "file": "logos/dubai-optical.png",
+  "from": "https://dubaioptical.com/cdn/shop/files/Gucci-Logo.wine.webp?v=1768866991&amp;width=480"
+ },
+ "lenskart": {
+  "file": "logos/lenskart.svg",
+  "from": "https://assets.lenskart.com/images/2026/01/14/Vector-3.svg"
+ },
+ "mothercare": {
+  "file": "logos/mothercare.png",
+  "from": "https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png"
+ },
+ "optifashion": {
+  "file": "logos/optifashion.png",
+  "from": "https://www.optifashion.com/media/wysiwyg/logo_cookies.png"
+ },
+ "poco-optics": {
+  "file": "logos/poco-optics.svg",
+  "from": "https://pocooptics.com/wp-content/uploads/2021/02/Pocooptics-logo-dark.svg"
+ },
+ "rivoli-eyezone": {
+  "file": "logos/rivoli-eyezone.png",
+  "from": "https://res.cloudinary.com/rivoli-eyezone/image/upload/c_limit,w_3840/f_webp/q_auto/v1/p/prod/i/253664001/product_image/en_US/rivoli_eyezone_ecommerce/253664001_0.jpg?_a=BAVT+OE80"
+ },
+ "yateem-optician": {
+  "file": "logos/yateem-optician.svg",
+  "from": "https://yateem.com/images/splash/yateem-glass.svg"
+ },
  "chemist-warehouse": {
   "file": "logos/chemist-warehouse.png",
   "from": "https://www.chemistwarehouse.ae/cdn/shop/files/Chemist_Warehouse_logo_-_We_beat_lockup_3.svg?v=1757418451&amp;width=250"
