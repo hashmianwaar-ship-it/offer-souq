@@ -1801,7 +1801,7 @@ function flyerCard(f) {
   const top = liveOffers().filter((o) => o.flyerId === f.id && o.now != null).sort((a, b) => promoPct(b) - promoPct(a)).slice(0, 3);
   const cover = pg ? `<img alt="" src="${esc(pageSrc(f.pages[0]))}" loading="lazy">`
     : `<span class="mini" style="--k:${k}"><span class="mband"><b>${esc(st?.name || '')}</b><span>${esc(f.title || '')}</span></span>${top.map((o) => `<span class="mrow"><span class="mic" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}</span><span class="mtxt"><span class="mname">${esc(o.title)}</span><b class="shelf sm"><small>AED</small>${esc(money(o.now))}</b></span></span>`).join('')}</span>`;
-  return `<a class="fcard" href="#fly-${esc(f.id)}"><span class="fcov">${cover}<span class="fbadges"><span class="fb">${pg ? esc(t('pages', { n: pg })) : esc(t('n_offers', { n: f.count || 0 }))}</span>${d <= 1 ? `<span class="fb hotb">${esc(endsTxt(f.end))}</span>` : ''}</span>${f.campaign && CAMPAIGNS[f.campaign] ? `<span class="camp">${esc(CAMPAIGNS[f.campaign])}</span>` : ''}</span>
+  return `<a class="fcard" href="#fly-${esc(f.id)}"><span class="fcov">${cover}<span class="fbadges"><span class="fb">${pg ? esc(t('pages', { n: pg })) : esc(t('n_offers', { n: f.count || 0 }))}</span>${d <= 1 ? `<span class="fb hotb">${esc(endsTxt(f.end))}</span>` : ''}</span>${f.campaign && CAMPAIGNS[f.campaign] && d > 1 ? `<span class="camp">${esc(CAMPAIGNS[f.campaign])}</span>` : ''}</span>
   <span class="fcb"><span class="st"><i style="--k:${k}">${mark(st)}</i><b>${esc(st?.name || '')}</b></span><span class="ft">${esc(f.title || '')}</span><span class="fd">${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}${d > 1 ? ' · ' + esc(endsTxt(f.end)) : ''}</span></span></a>`;
 }
 function filters(hide = []) {
@@ -3548,7 +3548,7 @@ route();
   const c = window.claude;
   if (!c || !c.use) { S.ready = true; render(true); return; }
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
-  fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
+  fetch('app/stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
   fetch('areas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.ems) { window.AREAS = j.ems; if (ME.area && !S.loc) setArea(ME.area); render(true); } }).catch(() => {});
   fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = v.file; render(true); } }).catch(() => {});
   fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});

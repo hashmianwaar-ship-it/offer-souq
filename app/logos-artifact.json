@@ -346,5 +346,29 @@
  "istanbul-supermarket": {
   "file": "logos/istanbul-supermarket.png",
   "from": "shared by owner"
+ },
+ "chemist-warehouse": {
+  "file": "logos/chemist-warehouse.png",
+  "from": "https://www.chemistwarehouse.ae/cdn/shop/files/Chemist_Warehouse_logo_-_We_beat_lockup_3.svg?v=1757418451&amp;width=250"
+ },
+ "geekay": {
+  "file": "logos/geekay.png",
+  "from": "https://www.geekay.com/static/version1795489970/frontend/Geekay/default/en_US/images/logo.svg"
+ },
+ "mamas-papas": {
+  "file": "logos/mamas-papas.png",
+  "from": "https://mamasandpapas.ae/on/demandware.static/Sites-MnP_AE-Site/-/default/dw674d2a98/images/logo.svg"
+ },
+ "redtag": {
+  "file": "logos/redtag.png",
+  "from": "https://cdn.shopify.com/s/files/1/0604/1151/1030/files/RT_Logo_App_Logo_EN.png?v=1794555286"
+ },
+ "istyle": {
+  "file": "logos/istyle.png",
+  "from": "https://istyle.ae/cdn/shop/files/download_-_2025-04-21T110041.008.png?v=1745222452"
+ },
+ "firstcry-ae": {
+  "file": "logos/firstcry-ae.png",
+  "from": "https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png"
  }
 }

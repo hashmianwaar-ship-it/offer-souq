@@ -37,7 +37,10 @@
   },
   "skip": [
     "adnoc-oasis",
-    "splash"
+    "splash",
+    "2xl",
+    "grandiose",
+    "hamleys"
   ],
   "keep": [
     "abudhabicoop",
@@ -74,7 +77,13 @@
     "miniso",
     "emirates-co-op",
     "azhar-al-madina-hypermarket",
-    "istanbul-supermarket"
+    "istanbul-supermarket",
+    "chemist-warehouse",
+    "geekay",
+    "mamas-papas",
+    "redtag",
+    "istyle",
+    "firstcry-ae"
   ],
   "banks": {
     "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
@@ -82,5 +91,6 @@
     "enbd": "https://lifestyle.emiratesnbd.com/assets/image/logo.svg",
     "ei": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg",
     "rak": "https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png"
-  }
+  },
+  "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it."
 }
