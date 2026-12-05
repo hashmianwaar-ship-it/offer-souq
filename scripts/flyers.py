@@ -50,6 +50,22 @@ def watch_links(pages, pattern):
     found = list(dict.fromkeys(found))
     return [u for u in found if recent(u)]
 class Stale(Exception): pass
+MON = {m: i + 1 for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])}
+def dates_from(url, today):
+    """Validity dates written in a flyer's file name: '02 to 06 Dec', '28 Nov to 04 Dec', or a week number 'WK-492026' (Thursday to Wednesday)."""
+    n = urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1]).lower()
+    m = re.search(r'(\d{1,2})\s*([a-z]{3})?[a-z]*\s*(?:to|-|till|until)\s*(\d{1,2})\s*([a-z]{3})', n)
+    if m and m.group(4) in MON:
+        m2 = MON[m.group(4)]; m1 = MON.get(m.group(2) or '', m2); y = today.year
+        if today.month == 12 and m2 == 1: y += 1
+        y1 = y - 1 if m1 == 12 and m2 == 1 else y
+        try: return datetime.date(y1, m1, int(m.group(1))), datetime.date(y, m2, int(m.group(3)))
+        except ValueError: return None
+    m = re.search(r'wk[-_ ]?(\d{1,2})[-_ ]?(20\d\d)', n)
+    if m:
+        thu = datetime.date.fromisocalendar(int(m.group(2)), int(m.group(1)), 4)
+        return thu, thu + datetime.timedelta(days=6)
+    return None
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):
     os.makedirs(out_dir, exist_ok=True); tmp = tempfile.mkdtemp()
     try:
@@ -98,12 +114,25 @@ def main():
                 for g in got:
                     dst = f'{d}/p{len(pages) + 1}.jpg'; os.replace(g, dst); pages.append(dst)
                 shutil.rmtree(d + f'/tmp{k}', ignore_errors=True)
-            out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': s.get('start', today), 'end': s.get('end') or (datetime.date.fromisoformat(s.get('start', today)) + datetime.timedelta(days=6)).isoformat(),
+            # Dates: from the file name when it has them, else the source's own dates. A flyer whose dates have passed is dropped,
+            # unless the store has put up a different file (a new flyer whose dates are unknown: shown for a week from today).
+            dd = dates_from(urls[0], datetime.date.fromisoformat(today))
+            start, end = (dd[0].isoformat(), dd[1].isoformat()) if dd else (s.get('start', today), s.get('end') or (datetime.date.fromisoformat(s.get('start', today)) + datetime.timedelta(days=6)).isoformat())
+            if end < today:
+                old = prev.get('demo-' + fid, {})
+                if dd or (s.get('pdfs') or s.get('images')) or old.get('file') in (None, urls[0]):
+                    shutil.rmtree(d, ignore_errors=True); raise Stale(f'flyer ended {end}: {urls[0]}')
+                start, end = today, (datetime.date.fromisoformat(today) + datetime.timedelta(days=6)).isoformat()
+            out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': start, 'end': end, 'file': urls[0],
                         'pages': pages, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
         except Exception as e:
             report.append(f'FAIL {fid}: {e}')
             if ('demo-' + fid) in prev and not isinstance(e, Stale): out.append(prev['demo-' + fid])
+    out = [f for f in out if f['end'] >= today]  # never keep an ended flyer
+    keep = {f['id'][5:] for f in out}
+    for k in os.listdir('flyers') if os.path.isdir('flyers') else []:
+        if k not in keep: shutil.rmtree(os.path.join('flyers', k), ignore_errors=True); report.append(f'DEL  {k}: ended or no longer available')
     for f in out:
         if not f.get('emirates'): f.pop('emirates', None)
     json.dump({ 'note': 'Demo flyers taken from each store\'s own website. Remove a store here if it asks.', 'flyers': out }, open('flyers-demo.json', 'w'), indent=1)
