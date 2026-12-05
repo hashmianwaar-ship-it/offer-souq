@@ -314,5 +314,37 @@
  "afcoop-hypermarket": {
   "file": "logos/afcoop-hypermarket.png",
   "from": "shared by owner"
+ },
+ "madhoor-supermarket": {
+  "file": "logos/madhoor-supermarket.png",
+  "from": "shared by owner"
+ },
+ "plus-mart": {
+  "file": "logos/plus-mart.png",
+  "from": "shared by owner"
+ },
+ "safa-hyper-safa-express": {
+  "file": "logos/safa-hyper-safa-express.png",
+  "from": "shared by owner"
+ },
+ "smart-baby": {
+  "file": "logos/smart-baby.png",
+  "from": "shared by owner"
+ },
+ "miniso": {
+  "file": "logos/miniso.png",
+  "from": "shared by owner"
+ },
+ "emirates-co-op": {
+  "file": "logos/emirates-co-op.png",
+  "from": "shared by owner"
+ },
+ "azhar-al-madina-hypermarket": {
+  "file": "logos/azhar-al-madina-hypermarket.png",
+  "from": "shared by owner"
+ },
+ "istanbul-supermarket": {
+  "file": "logos/istanbul-supermarket.png",
+  "from": "shared by owner"
  }
 }
