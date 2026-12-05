@@ -240,9 +240,25 @@ function catRail(active) {
 }
 function dealsPage(title, extra = {}, activeCat = '') {
   const r = filterOffers(liveOffers(), { ...S.pf, ...extra });
+  if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
     <div class="phead"><h1>${esc(title)}</h1>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
-    ${catRail(activeCat)}${filters(['cat'])}${grid(r, liveOffers().length ? '' : t('nothing_yet'))}</div></div>`;
+    ${catRail(activeCat)}${filters(['cat'])}${S.pf.q ? searchExtras(S.pf.q) : ''}${grid(r, liveOffers().length ? (S.pf.q ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
+}
+// Search also finds stores (by name or type) and their current flyers, so a store with no product deals still shows up.
+function searchExtras(q) {
+  const words = wordRes(q); if (!words.length) return '';
+  const cnt = new Map(); for (const o of liveOffers()) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
+  const fl = liveFlyers();
+  const sts = S.stores.filter((s) => !s.hidden && words.every((w) => w.test(s.name + ' ' + s.id.replace(/-/g, ' ') + ' ' + (STYPES[s.type] || ''))))
+    .filter((s) => !S.pf.em || (s.emirates || []).includes(S.pf.em) || !(s.branches || []).length)
+    .sort((a, b) => (cnt.get(b.id) || 0) - (cnt.get(a.id) || 0) || (b.branches || []).length - (a.branches || []).length).slice(0, 12);
+  const fls = fl.filter((f) => words.every((w) => w.test((storeOf(f.storeId)?.name || f.storeName || '') + ' ' + (f.title || '')))).slice(0, 8);
+  if (!sts.length && !fls.length) return '';
+  const tile = (s) => { const n = cnt.get(s.id) || 0, nf = fl.filter((f) => f.storeId === s.id).length, nb = (s.branches || []).length;
+    const bits = [n ? t('live_offers', { n }) : '', nf ? t('srch_flyers', { n: nf }) : '', nb ? t('srch_branches', { n: nb }) : '', S.loc && nearestBranch(s) ? kmTxt(nearestBranch(s).km) : ''].filter(Boolean);
+    return `<a class="stile" href="#store-${esc(s.id)}"><span class="stl">${mark(s)}</span><b>${esc(s.name)}</b><span>${esc(bits.join(' · ') || STYPES[s.type] || '')}</span></a>`; };
+  return `${sts.length ? `<section class="sec"><div class="sech"><h2>${esc(t('srch_stores'))} <span class="note">${sts.length}</span></h2></div><div class="stiles">${sts.map(tile).join('')}</div></section>` : ''}${fls.length ? `<section class="sec"><div class="sech"><h2>${esc(t('srch_flyers_h'))} <span class="note">${fls.length}</span></h2></div><div class="grid">${fls.map(flyerCard).join('')}</div></section>` : ''}`;
 }
 function vDeals() { return dealsPage(t('deals')); }
 function vBulk() {

@@ -5,6 +5,8 @@ const LANGS = [
 const RTL = ['ar', 'ur'];
 const STR = {
   en: {
+    srch_title: "Search results for “{q}”",
+    srch_stores: "Stores", srch_flyers_h: "Flyers", srch_flyers: "{n} flyers", srch_branches: "{n} branches", srch_none_deals: "No product deals match right now. The stores and flyers above may still have offers.",
     cmp_pcs: "pcs",
     bk_you: "your location", bk_missing_all: "Not on offer at any store in range: {x}",
     bk_title: "Best basket near me", bk_sub: "Pick a ready-made list or use your own, and see which nearby store gives the lowest total, or the cheapest way to split it across stores.", bk_daily: "Daily essentials", bk_weekly: "Weekly groceries", bk_mine: "My list", bk_within: "Within", bk_online: "Include online stores", bk_best1: "Best single store", bk_split: "Cheapest split across stores", bk_found: "{n} of {m} items", bk_missing: "Not on offer here: {x}", bk_notfound: "Not on offer nearby", bk_near: "Stores within {r} km of {p}.", bk_noloc: "Showing stores in {e}. Set your area or tap Near me to see the stores closest to you.", bk_onl: "Online", bk_scaled: "priced for {q} at {u}", bk_add_list: "Add to my list", bk_added: "{n} items added to your list", bk_note: "Totals use current offers only: an item a store does not have on offer is not priced there. Amounts like 5 kg are priced from the unit price.", bk_none: "No store in range has these items on offer yet. Try a wider distance or include online stores.", bk_empty_mine: "Your list is empty. Add items, or pick Daily essentials or Weekly groceries.", bk_find: "Find the cheapest basket for my list", ql_title: "Ready-made lists", ql_sub: "Add everyday items in one tap, then compare your basket.",
@@ -48,6 +50,8 @@ const STR = {
     stored_here: 'Saved in this browser only.', stored_acct: 'Saved to your account.', tap_items: 'Tap a highlighted product to see its offer', offer: 'Offer', more_from: 'More from {store}',
   },
   ar: {
+    srch_title: "نتائج البحث عن «{q}»",
+    srch_stores: "المتاجر", srch_flyers_h: "النشرات", srch_flyers: "{n} نشرات", srch_branches: "{n} فروع", srch_none_deals: "لا توجد عروض منتجات مطابقة حاليًا. قد تكون لدى المتاجر والنشرات أعلاه عروض.",
     cmp_pcs: "قطعة",
     bk_you: "موقعك", bk_missing_all: "غير معروض في أي متجر ضمن المسافة: {x}",
     bk_title: "أفضل سلة بالقرب مني", bk_sub: "اختر قائمة جاهزة أو قائمتك، واعرف أي متجر قريب يقدم أقل مجموع، أو أرخص طريقة لتوزيعها على المتاجر.", bk_daily: "الأساسيات اليومية", bk_weekly: "مشتريات الأسبوع", bk_mine: "قائمتي", bk_within: "ضمن", bk_online: "تضمين المتاجر الإلكترونية", bk_best1: "أفضل متجر واحد", bk_split: "أرخص توزيع على المتاجر", bk_found: "{n} من {m} منتجات", bk_missing: "غير معروض هنا: {x}", bk_notfound: "غير معروض بالقرب منك", bk_near: "متاجر ضمن {r} كم من {p}.", bk_noloc: "عرض المتاجر في {e}. حدّد منطقتك أو اضغط «بالقرب مني» لرؤية أقرب المتاجر.", bk_onl: "إلكتروني", bk_scaled: "محسوب لـ {q} بسعر {u}", bk_add_list: "أضف إلى قائمتي", bk_added: "تمت إضافة {n} منتجات إلى قائمتك", bk_note: "تعتمد المجاميع على العروض الحالية فقط: المنتج غير المعروض في متجر لا يُحسب له سعر هناك. الكميات مثل 5 كغ محسوبة من سعر الوحدة.", bk_none: "لا يوجد متجر ضمن المسافة لديه هذه المنتجات في العروض بعد. جرّب مسافة أكبر أو ضمّن المتاجر الإلكترونية.", bk_empty_mine: "قائمتك فارغة. أضف منتجات أو اختر الأساسيات اليومية أو مشتريات الأسبوع.", bk_find: "اعثر على أرخص سلة لقائمتي", ql_title: "قوائم جاهزة", ql_sub: "أضف المنتجات اليومية بنقرة واحدة، ثم قارن سلتك.",

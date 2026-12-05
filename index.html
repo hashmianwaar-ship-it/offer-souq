@@ -613,6 +613,8 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    srch_title: "Search results for “{q}”",
+    srch_stores: "Stores", srch_flyers_h: "Flyers", srch_flyers: "{n} flyers", srch_branches: "{n} branches", srch_none_deals: "No product deals match right now. The stores and flyers above may still have offers.",
     cmp_pcs: "pcs",
     bk_you: "your location", bk_missing_all: "Not on offer at any store in range: {x}",
     bk_title: "Best basket near me", bk_sub: "Pick a ready-made list or use your own, and see which nearby store gives the lowest total, or the cheapest way to split it across stores.", bk_daily: "Daily essentials", bk_weekly: "Weekly groceries", bk_mine: "My list", bk_within: "Within", bk_online: "Include online stores", bk_best1: "Best single store", bk_split: "Cheapest split across stores", bk_found: "{n} of {m} items", bk_missing: "Not on offer here: {x}", bk_notfound: "Not on offer nearby", bk_near: "Stores within {r} km of {p}.", bk_noloc: "Showing stores in {e}. Set your area or tap Near me to see the stores closest to you.", bk_onl: "Online", bk_scaled: "priced for {q} at {u}", bk_add_list: "Add to my list", bk_added: "{n} items added to your list", bk_note: "Totals use current offers only: an item a store does not have on offer is not priced there. Amounts like 5 kg are priced from the unit price.", bk_none: "No store in range has these items on offer yet. Try a wider distance or include online stores.", bk_empty_mine: "Your list is empty. Add items, or pick Daily essentials or Weekly groceries.", bk_find: "Find the cheapest basket for my list", ql_title: "Ready-made lists", ql_sub: "Add everyday items in one tap, then compare your basket.",
@@ -657,6 +659,8 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    srch_title: "نتائج البحث عن «{q}»",
+    srch_stores: "المتاجر", srch_flyers_h: "النشرات", srch_flyers: "{n} نشرات", srch_branches: "{n} فروع", srch_none_deals: "لا توجد عروض منتجات مطابقة حاليًا. قد تكون لدى المتاجر والنشرات أعلاه عروض.",
     cmp_pcs: "قطعة",
     bk_you: "موقعك", bk_missing_all: "غير معروض في أي متجر ضمن المسافة: {x}",
     bk_title: "أفضل سلة بالقرب مني", bk_sub: "اختر قائمة جاهزة أو قائمتك، واعرف أي متجر قريب يقدم أقل مجموع، أو أرخص طريقة لتوزيعها على المتاجر.", bk_daily: "الأساسيات اليومية", bk_weekly: "مشتريات الأسبوع", bk_mine: "قائمتي", bk_within: "ضمن", bk_online: "تضمين المتاجر الإلكترونية", bk_best1: "أفضل متجر واحد", bk_split: "أرخص توزيع على المتاجر", bk_found: "{n} من {m} منتجات", bk_missing: "غير معروض هنا: {x}", bk_notfound: "غير معروض بالقرب منك", bk_near: "متاجر ضمن {r} كم من {p}.", bk_noloc: "عرض المتاجر في {e}. حدّد منطقتك أو اضغط «بالقرب مني» لرؤية أقرب المتاجر.", bk_onl: "إلكتروني", bk_scaled: "محسوب لـ {q} بسعر {u}", bk_add_list: "أضف إلى قائمتي", bk_added: "تمت إضافة {n} منتجات إلى قائمتك", bk_note: "تعتمد المجاميع على العروض الحالية فقط: المنتج غير المعروض في متجر لا يُحسب له سعر هناك. الكميات مثل 5 كغ محسوبة من سعر الوحدة.", bk_none: "لا يوجد متجر ضمن المسافة لديه هذه المنتجات في العروض بعد. جرّب مسافة أكبر أو ضمّن المتاجر الإلكترونية.", bk_empty_mine: "قائمتك فارغة. أضف منتجات أو اختر الأساسيات اليومية أو مشتريات الأسبوع.", bk_find: "اعثر على أرخص سلة لقائمتي", ql_title: "قوائم جاهزة", ql_sub: "أضف المنتجات اليومية بنقرة واحدة، ثم قارن سلتك.",
@@ -1840,9 +1844,25 @@ function catRail(active) {
 }
 function dealsPage(title, extra = {}, activeCat = '') {
   const r = filterOffers(liveOffers(), { ...S.pf, ...extra });
+  if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
     <div class="phead"><h1>${esc(title)}</h1>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
-    ${catRail(activeCat)}${filters(['cat'])}${grid(r, liveOffers().length ? '' : t('nothing_yet'))}</div></div>`;
+    ${catRail(activeCat)}${filters(['cat'])}${S.pf.q ? searchExtras(S.pf.q) : ''}${grid(r, liveOffers().length ? (S.pf.q ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
+}
+// Search also finds stores (by name or type) and their current flyers, so a store with no product deals still shows up.
+function searchExtras(q) {
+  const words = wordRes(q); if (!words.length) return '';
+  const cnt = new Map(); for (const o of liveOffers()) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
+  const fl = liveFlyers();
+  const sts = S.stores.filter((s) => !s.hidden && words.every((w) => w.test(s.name + ' ' + s.id.replace(/-/g, ' ') + ' ' + (STYPES[s.type] || ''))))
+    .filter((s) => !S.pf.em || (s.emirates || []).includes(S.pf.em) || !(s.branches || []).length)
+    .sort((a, b) => (cnt.get(b.id) || 0) - (cnt.get(a.id) || 0) || (b.branches || []).length - (a.branches || []).length).slice(0, 12);
+  const fls = fl.filter((f) => words.every((w) => w.test((storeOf(f.storeId)?.name || f.storeName || '') + ' ' + (f.title || '')))).slice(0, 8);
+  if (!sts.length && !fls.length) return '';
+  const tile = (s) => { const n = cnt.get(s.id) || 0, nf = fl.filter((f) => f.storeId === s.id).length, nb = (s.branches || []).length;
+    const bits = [n ? t('live_offers', { n }) : '', nf ? t('srch_flyers', { n: nf }) : '', nb ? t('srch_branches', { n: nb }) : '', S.loc && nearestBranch(s) ? kmTxt(nearestBranch(s).km) : ''].filter(Boolean);
+    return `<a class="stile" href="#store-${esc(s.id)}"><span class="stl">${mark(s)}</span><b>${esc(s.name)}</b><span>${esc(bits.join(' · ') || STYPES[s.type] || '')}</span></a>`; };
+  return `${sts.length ? `<section class="sec"><div class="sech"><h2>${esc(t('srch_stores'))} <span class="note">${sts.length}</span></h2></div><div class="stiles">${sts.map(tile).join('')}</div></section>` : ''}${fls.length ? `<section class="sec"><div class="sech"><h2>${esc(t('srch_flyers_h'))} <span class="note">${fls.length}</span></h2></div><div class="grid">${fls.map(flyerCard).join('')}</div></section>` : ''}`;
 }
 function vDeals() { return dealsPage(t('deals')); }
 function vBulk() {
