@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noai, noimageai">
+<meta name="copyright" content="© 2026 Offer Souq. All rights reserved.">
 <meta name="robots" content="noindex, nofollow">
 <title>Offer Souq</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -522,6 +524,11 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .stile b{font-size:13.5px;font-weight:600;line-height:1.25}
 .stile span:last-child{font-size:12px;color:var(--grn,#0f8a4a)}
 @media(max-width:600px){.stiles{grid-template-columns:repeat(2,minmax(0,1fr))}.segs{margin-top:12px}}
+/* protection + terms */
+img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.fdisc { margin-top: 6px; font-size: 11.5px; line-height: 1.5; opacity: .8; }
+.cmpdisc { margin-top: 8px; font-size: 12px; }
+.terms { max-width: 760px; } .terms h2 { font-size: 15px; font-weight: 600; margin: 18px 0 6px; } .terms h2:first-child { margin-top: 0; } .terms p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -580,6 +587,7 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    terms: "Terms & disclaimer", rights: "All rights reserved. No copying without permission.", disc_short: "Information is collected and refreshed from publicly available websites, social media pages and other sources for research and study. Offers, prices and comparisons may change or contain errors; Offer Souq is not responsible for them. Check with the store before you buy.", cmp_disc: "Comparison is automatic, based on available data, and may match items that are not identical or miss changes. Check with the store.", copy_note: "Content from Offer Souq. Copying or republishing without written permission is not allowed.",
     ext_fly: 'Flyers on store websites', ext_fly_sub: 'These stores publish their printed flyer on their own site. Their prices also appear in our deals once we have read them.', ext_fly_note: "This week's flyer and branch offers", ext_fly_open: 'Open flyer on {s}',
     ck_food: 'Restaurants & cafés', ck_shop: 'Shopping', ck_salon: 'Spas & salons', ck_clinic: 'Clinics & hospitals', ck_aesthetic: 'Aesthetics', ck_gym: 'Gyms', ck_laundry: 'Laundry', ck_vet: 'Pet care', ck_optical: 'Eyewear', ck_fun: 'Fun & attractions', ck_hotel: 'Hotels & staycations', ck_travel: 'Travel', card_offers: 'Card offers', card_sub: '{n} discounts and cashback offers that {b} UAE banks give their cardholders at restaurants, shops, spas, clinics and more.', card_bank: 'Bank', all_banks: 'All banks', card_terms: 'Pay with the named bank\'s card to get the discount. Each bank\'s terms apply; check the offer page before you go.', cat_eye_short: 'Eyewear',
     card_where: '{b} card offer · {e}', card_note: 'At the venue in {e}. Pay with an {b} card to get the discount; the bank\'s terms apply.', card_src: 'Offer on {b} site',
@@ -619,6 +627,7 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    terms: "الشروط وإخلاء المسؤولية", rights: "جميع الحقوق محفوظة. يُمنع النسخ دون إذن.", disc_short: "تُجمع المعلومات وتُحدَّث من مواقع إلكترونية وصفحات تواصل اجتماعي ومصادر أخرى متاحة للعامة لأغراض البحث والدراسة. قد تتغير العروض والأسعار والمقارنات أو تحتوي على أخطاء، ولا يتحمل Offer Souq مسؤوليتها. تحقق من المتجر قبل الشراء.", cmp_disc: "المقارنة تلقائية وتعتمد على البيانات المتاحة، وقد تقارن بين منتجات غير متطابقة أو تفوّت تغييرات. تحقق من المتجر.", copy_note: "محتوى من Offer Souq. يُمنع النسخ أو إعادة النشر دون إذن كتابي.",
     ext_fly: 'نشرات على مواقع المتاجر', ext_fly_sub: 'تنشر هذه المتاجر نشرتها المطبوعة على موقعها. تظهر أسعارها أيضاً في عروضنا بعد قراءتها.', ext_fly_note: 'نشرة هذا الأسبوع وعروض الفروع', ext_fly_open: 'افتح النشرة على موقع {s}',
     ck_food: 'مطاعم ومقاهٍ', ck_shop: 'تسوق', ck_salon: 'سبا وصالونات', ck_clinic: 'عيادات ومستشفيات', ck_aesthetic: 'تجميل', ck_gym: 'نوادٍ رياضية', ck_laundry: 'مغاسل', ck_vet: 'رعاية الحيوانات', ck_optical: 'نظارات', ck_fun: 'ترفيه', ck_hotel: 'فنادق وإقامات', ck_travel: 'سفر', card_offers: 'عروض البطاقات', card_sub: '{n} خصماً تقدمها {b} بنوك إماراتية لحاملي بطاقاتها في المطاعم والسبا والعيادات والمتاجر.', card_bank: 'البنك', all_banks: 'كل البنوك', card_terms: 'ادفع ببطاقة البنك المذكور لتحصل على الخصم. تطبق شروط كل بنك؛ راجع صفحة العرض قبل الذهاب.', cat_eye_short: 'نظارات',
     card_where: 'عرض بطاقة {b} · {e}', card_note: 'في المكان في {e}. ادفع ببطاقة {b} لتحصل على الخصم؛ تطبق شروط البنك.', card_src: 'العرض على موقع {b}',
@@ -657,6 +666,7 @@ const STR = {
     stored_here: 'محفوظ في هذا المتصفح فقط.', stored_acct: 'محفوظ في حسابك.', tap_items: 'اضغط على منتج مميز لرؤية عرضه', offer: 'العرض', more_from: 'المزيد من {store}',
   },
   ur: {
+    terms: "شرائط و دستبرداری", rights: "جملہ حقوق محفوظ ہیں۔ اجازت کے بغیر نقل ممنوع ہے۔", disc_short: "معلومات عوامی ویب سائٹس، سوشل میڈیا صفحات اور دیگر ذرائع سے تحقیق و مطالعہ کے لیے جمع اور تازہ کی جاتی ہیں۔ آفرز، قیمتیں اور موازنے بدل سکتے ہیں یا ان میں غلطی ہو سکتی ہے؛ Offer Souq اس کا ذمہ دار نہیں۔ خریدنے سے پہلے اسٹور سے تصدیق کریں۔", cmp_disc: "موازنہ خودکار ہے اور دستیاب ڈیٹا پر مبنی ہے؛ اس میں غلطی ہو سکتی ہے۔ اسٹور سے تصدیق کریں۔",
     deals: 'پروڈکٹ ڈیلز', top_picks: 'بہترین انتخاب', latest: 'تازہ ترین', all_uae: 'پورا یو اے ای', n_offers: '{n} آفرز', categories: 'زمرے', retailers: 'اسٹورز', home: 'ہوم', view_offers: 'آفرز دیکھیں', shop_now: 'آن لائن خریدیں', off: 'رعایت',
     offers: 'آفرز', flyers: 'فلائرز', stores: 'اسٹورز', coupons: 'کوپن', mylist: 'میری فہرست', wallet: 'والٹ', inbox: 'اطلاعات', team: 'ٹیم کنسول',
     search_ph: 'چاول، ٹی وی، عبایا تلاش کریں…', all_cat: 'تمام زمرے', all_em: 'تمام امارات', all_types: 'تمام اسٹور اقسام', sort_disc: 'سب سے زیادہ رعایت', sort_end: 'جلد ختم ہونے والے', sort_price: 'کم ترین قیمت', sort_new: 'نئے', search: 'تلاش', min_disc: 'کم از کم رعایت', all: 'سب', clear: 'صاف کریں',
@@ -678,6 +688,7 @@ const STR = {
     stored_here: 'صرف اس براؤزر میں محفوظ۔', stored_acct: 'آپ کے اکاؤنٹ میں محفوظ۔', tap_items: 'آفر دیکھنے کے لیے نمایاں چیز پر ٹیپ کریں', offer: 'آفر', more_from: '{store} سے مزید',
   },
   hi: {
+    terms: "शर्तें और अस्वीकरण", rights: "सर्वाधिकार सुरक्षित। अनुमति के बिना नकल वर्जित।", disc_short: "जानकारी सार्वजनिक वेबसाइटों, सोशल मीडिया पेजों और अन्य स्रोतों से शोध और अध्ययन के लिए एकत्र और अपडेट की जाती है। ऑफ़र, दाम और तुलना बदल सकते हैं या उनमें त्रुटि हो सकती है; Offer Souq इसके लिए ज़िम्मेदार नहीं है। ख़रीदने से पहले स्टोर से पुष्टि करें।", cmp_disc: "तुलना स्वचालित है और उपलब्ध डेटा पर आधारित है; इसमें त्रुटि हो सकती है। स्टोर से पुष्टि करें।",
     deals: 'प्रोडक्ट डील्स', top_picks: 'टॉप पिक्स', latest: 'नवीनतम', all_uae: 'पूरा यूएई', n_offers: '{n} ऑफ़र', categories: 'श्रेणियाँ', retailers: 'स्टोर', home: 'होम', view_offers: 'ऑफ़र देखें', shop_now: 'ऑनलाइन खरीदें', off: 'छूट',
     offers: 'ऑफ़र', flyers: 'फ़्लायर', stores: 'स्टोर', coupons: 'कूपन', mylist: 'मेरी सूची', wallet: 'वॉलेट', inbox: 'सूचनाएँ', team: 'टीम कंसोल',
     search_ph: 'चावल, टीवी, अबाया खोजें…', all_cat: 'सभी श्रेणियाँ', all_em: 'सभी अमीरात', all_types: 'सभी स्टोर प्रकार', sort_disc: 'सबसे बड़ी छूट', sort_end: 'जल्द ख़त्म', sort_price: 'सबसे कम दाम', sort_new: 'नए', search: 'खोजें', min_disc: 'न्यूनतम छूट', all: 'सभी', clear: 'हटाएँ',
@@ -699,6 +710,7 @@ const STR = {
     stored_here: 'सिर्फ़ इस ब्राउज़र में सेव।', stored_acct: 'आपके खाते में सेव।', tap_items: 'ऑफ़र देखने के लिए हाइलाइट की गई चीज़ पर टैप करें', offer: 'ऑफ़र', more_from: '{store} से और',
   },
   ml: {
+    terms: "നിബന്ധനകളും നിരാകരണവും", rights: "എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. അനുമതിയില്ലാതെ പകർത്തരുത്.", disc_short: "പൊതുവായി ലഭ്യമായ വെബ്‌സൈറ്റുകൾ, സോഷ്യൽ മീഡിയ പേജുകൾ, മറ്റ് സ്രോതസ്സുകൾ എന്നിവയിൽ നിന്ന് ഗവേഷണത്തിനും പഠനത്തിനുമായി വിവരങ്ങൾ ശേഖരിച്ച് പുതുക്കുന്നു. ഓഫറുകളും വിലകളും താരതമ്യങ്ങളും മാറാം അല്ലെങ്കിൽ തെറ്റാകാം; Offer Souq ഉത്തരവാദിയല്ല. വാങ്ങുന്നതിന് മുമ്പ് സ്റ്റോറിൽ ഉറപ്പാക്കുക.", cmp_disc: "താരതമ്യം സ്വയമേവയുള്ളതും ലഭ്യമായ ഡാറ്റയെ ആശ്രയിച്ചുള്ളതുമാണ്; തെറ്റുകൾ ഉണ്ടാകാം. സ്റ്റോറിൽ ഉറപ്പാക്കുക.",
     deals: 'ഉൽപ്പന്ന ഡീലുകൾ', top_picks: 'മികച്ചവ', latest: 'ഏറ്റവും പുതിയത്', all_uae: 'മുഴുവൻ യുഎഇ', n_offers: '{n} ഓഫറുകൾ', categories: 'വിഭാഗങ്ങൾ', retailers: 'സ്റ്റോറുകൾ', home: 'ഹോം', view_offers: 'ഓഫറുകൾ കാണുക', shop_now: 'ഓൺലൈനായി വാങ്ങുക', off: 'കിഴിവ്',
     offers: 'ഓഫറുകൾ', flyers: 'ഫ്ലയറുകൾ', stores: 'സ്റ്റോറുകൾ', coupons: 'കൂപ്പണുകൾ', mylist: 'എന്റെ ലിസ്റ്റ്', wallet: 'വാലറ്റ്', inbox: 'അറിയിപ്പുകൾ', team: 'ടീം കൺസോൾ',
     search_ph: 'അരി, ടിവി, അബായ തിരയുക…', all_cat: 'എല്ലാ വിഭാഗങ്ങളും', all_em: 'എല്ലാ എമിറേറ്റുകളും', all_types: 'എല്ലാ സ്റ്റോർ തരങ്ങളും', sort_disc: 'ഏറ്റവും വലിയ കിഴിവ്', sort_end: 'ഉടൻ അവസാനിക്കുന്നവ', sort_price: 'കുറഞ്ഞ വില', sort_new: 'പുതിയവ', search: 'തിരയുക', min_disc: 'കുറഞ്ഞ കിഴിവ്', all: 'എല്ലാം', clear: 'മായ്ക്കുക',
@@ -720,6 +732,7 @@ const STR = {
     stored_here: 'ഈ ബ്രൗസറിൽ മാത്രം സേവ് ചെയ്തു.', stored_acct: 'നിങ്ങളുടെ അക്കൗണ്ടിൽ സേവ് ചെയ്തു.', tap_items: 'ഓഫർ കാണാൻ ഹൈലൈറ്റ് ചെയ്ത സാധനത്തിൽ ടാപ്പ് ചെയ്യുക', offer: 'ഓഫർ', more_from: '{store}-ൽ നിന്ന് കൂടുതൽ',
   },
   fil: {
+    terms: "Mga tuntunin at paalala", rights: "Lahat ng karapatan ay nakalaan. Bawal kopyahin nang walang pahintulot.", disc_short: "Ang impormasyon ay kinokolekta at ina-update mula sa mga pampublikong website, social media page at iba pang mapagkukunan para sa pananaliksik at pag-aaral. Maaaring magbago o magkamali ang mga alok, presyo at paghahambing; hindi mananagot ang Offer Souq. Tiyakin muna sa tindahan bago bumili.", cmp_disc: "Awtomatiko ang paghahambing at batay sa available na datos; maaaring may mali. Tiyakin sa tindahan.",
     deals: 'Mga deal sa produkto', top_picks: 'Top picks', latest: 'Pinakabago', all_uae: 'Buong UAE', n_offers: '{n} alok', categories: 'Mga kategorya', retailers: 'Mga tindahan', home: 'Home', view_offers: 'Tingnan ang mga alok', shop_now: 'Bumili online', off: 'off',
     offers: 'Mga alok', flyers: 'Mga flyer', stores: 'Mga tindahan', coupons: 'Mga kupon', mylist: 'Aking listahan', wallet: 'Wallet', inbox: 'Mga abiso', team: 'Team console',
     search_ph: 'Hanapin ang bigas, TV, abaya…', all_cat: 'Lahat ng kategorya', all_em: 'Lahat ng emirate', all_types: 'Lahat ng uri ng tindahan', sort_disc: 'Pinakamalaking diskwento', sort_end: 'Malapit nang matapos', sort_price: 'Pinakamurang presyo', sort_new: 'Pinakabago', search: 'Hanapin', min_disc: 'Min. diskwento', all: 'Lahat', clear: 'Burahin',
@@ -749,6 +762,104 @@ const CAT_NAMES = {
   ml: { eye: 'കണ്ണടകൾ', groc: 'പലചരക്ക്', fresh: 'പുതിയ ഭക്ഷണം', bev: 'പാനീയങ്ങൾ', house: 'വീട്ടുപയോഗം', beau: 'സൗന്ദര്യവും പരിചരണവും', baby: 'അമ്മയും കുഞ്ഞും', health: 'ആരോഗ്യവും ഫാർമസിയും', elec: 'ഇലക്ട്രോണിക്സ്', mobile: 'മൊബൈലും ടാബ്‌ലെറ്റും', appl: 'ഗൃഹോപകരണങ്ങൾ', home: 'വീടും അടുക്കളയും', fash: 'ഫാഷൻ', kids: 'കളിപ്പാട്ടങ്ങൾ', sports: 'സ്പോർട്സ്', pets: 'വളർത്തുമൃഗങ്ങൾ', stat: 'സ്റ്റേഷനറിയും പുസ്തകങ്ങളും' },
   fil: { eye: 'Salamin sa mata', groc: 'Grocery', fresh: 'Sariwang pagkain', bev: 'Inumin', house: 'Panlinis sa bahay', beau: 'Pampaganda at pangangalaga', baby: 'Nanay at sanggol', health: 'Kalusugan at botika', elec: 'Electronics', mobile: 'Mobile at tablet', appl: 'Kasangkapan sa bahay', home: 'Bahay at kusina', fash: 'Fashion', kids: 'Laruan at bata', sports: 'Palakasan', pets: 'Alagang hayop', stat: 'Stationery at libro' },
 };
+
+</script>
+<script>
+// Terms of use and disclaimer shown at #terms. English and Arabic; other languages show English.
+window.TERMS_UPDATED = '2026-12-05';
+window.TERMS = {
+  en: {
+    title: 'Terms of use and disclaimer',
+    sub: 'Please read these terms before using Offer Souq. By using this site or app you agree to them.',
+    sections: [
+      ['1. About Offer Souq', [
+        'Offer Souq is an information service that lists promotions, flyers, prices and offers from stores and service providers in the United Arab Emirates, so that shoppers can find and compare them in one place.',
+        'Offer Souq is independent. Unless a store page says otherwise, we are not affiliated with, sponsored by or endorsed by the stores, banks, brands or apps whose information appears here.',
+      ]],
+      ['2. Where our information comes from', [
+        'The information on Offer Souq has been obtained, and is refreshed regularly, from publicly available sources: stores’ own websites and published flyers, stores’ public social media pages, banks’ published card offers, open map data and open product databases, and other public sources. Some stores also send us their offers directly.',
+        'We collect and present this information for the purpose of research and study, and to inform shoppers.',
+        'Store names, logos, trademarks, flyers and product images belong to their respective owners and are shown only to identify the store or offer. Map data © OpenStreetMap contributors (ODbL). Other photos are credited on the Photo credits page.',
+        'If you own any content shown here and want it corrected or removed, contact us and we will act on your request promptly.',
+      ]],
+      ['3. Disclaimer: offers, prices and comparisons', [
+        'Offers, prices, dates and availability are shown as they appeared in the source at the time we read it. Stores can change or end an offer at any time, and prices can differ by branch, stock, membership or payment method.',
+        'Our search and price comparison engine matches products automatically from the available data. It can pair items that are not exactly the same (for example in size, brand or variant), miss cheaper offers, or read a flyer incorrectly. Comparisons are a guide only.',
+        'Always confirm the price and terms with the store or provider before you buy. Card offers are subject to the bank’s own terms. Nothing on Offer Souq is financial advice.',
+        'All information is provided “as is” and “as available”, without any warranty of accuracy, completeness or timeliness. Offer Souq accepts no responsibility or liability for any loss, cost or inconvenience arising from any change, error or omission in the information, or from the results of our search and comparison engine.',
+      ]],
+      ['4. What you may do', [
+        'You may use Offer Souq for your own personal, non-commercial shopping: browse, search, save lists, and share a link to an individual page with friends and family.',
+      ]],
+      ['5. What you may not do without our written permission', [
+        'Copy, reproduce, republish, redistribute, sell, rent, license, frame or mirror any part of Offer Souq, including its offer listings, compiled data, comparisons, pictures, illustrations, design and source code.',
+        'Use robots, scrapers, crawlers or any automated means to extract, collect or monitor content or data from Offer Souq, or use our content to build another service or a database, or to train or improve artificial intelligence or machine learning systems.',
+        'Copy or hotlink our pictures and illustrations, or copy our lists of links and sources, for use elsewhere.',
+        'Remove or hide any copyright, credit or source notice, or present Offer Souq content as your own.',
+        'Requests for permission can be sent to us; any permission must be given in writing.',
+      ]],
+      ['6. Ownership', [
+        'The Offer Souq name, site design, illustrations, source code, and the selection, arrangement and compilation of the information are © 2026 Offer Souq. All rights reserved.',
+        'Third-party content remains the property of its owners, as described in section 2.',
+      ]],
+      ['7. Links to other sites', [
+        'Offer Souq links to stores’ websites, social media pages and other services. We do not control those sites and are not responsible for their content, offers or practices.',
+      ]],
+      ['8. Changes and governing law', [
+        'We may update these terms at any time; the date of the latest version is shown below. Continued use of Offer Souq means you accept the updated terms.',
+        'These terms are governed by the laws of the United Arab Emirates.',
+      ]],
+    ],
+    updated: 'Last updated {d}',
+    contact: 'Contact',
+  },
+  ar: {
+    title: 'شروط الاستخدام وإخلاء المسؤولية',
+    sub: 'يرجى قراءة هذه الشروط قبل استخدام Offer Souq. باستخدامك هذا الموقع أو التطبيق فإنك توافق عليها.',
+    sections: [
+      ['1. عن Offer Souq', [
+        'Offer Souq خدمة معلومات تعرض العروض والنشرات والأسعار من المتاجر ومقدمي الخدمات في دولة الإمارات العربية المتحدة، ليتمكن المتسوقون من إيجادها ومقارنتها في مكان واحد.',
+        'Offer Souq جهة مستقلة. ما لم تذكر صفحة المتجر خلاف ذلك، فنحن غير تابعين للمتاجر أو البنوك أو العلامات التجارية أو التطبيقات التي تظهر معلوماتها هنا، ولا نحظى برعايتها أو تأييدها.',
+      ]],
+      ['2. مصادر معلوماتنا', [
+        'تم الحصول على المعلومات في Offer Souq، ويتم تحديثها بانتظام، من مصادر متاحة للعامة: المواقع الإلكترونية للمتاجر ونشراتها المنشورة، وصفحات المتاجر العامة على وسائل التواصل الاجتماعي، وعروض البطاقات التي تنشرها البنوك، وبيانات الخرائط المفتوحة وقواعد بيانات المنتجات المفتوحة، ومصادر عامة أخرى. كما ترسل لنا بعض المتاجر عروضها مباشرة.',
+        'نجمع هذه المعلومات ونعرضها لأغراض البحث والدراسة، ولإفادة المتسوقين.',
+        'أسماء المتاجر وشعاراتها وعلاماتها التجارية ونشراتها وصور منتجاتها ملك لأصحابها، وتُعرض فقط للتعريف بالمتجر أو العرض. بيانات الخرائط © مساهمو OpenStreetMap (ODbL). وتُذكر حقوق الصور الأخرى في صفحة حقوق الصور.',
+        'إذا كنت مالكًا لأي محتوى معروض هنا وترغب في تصحيحه أو إزالته، تواصل معنا وسنتعامل مع طلبك بسرعة.',
+      ]],
+      ['3. إخلاء المسؤولية: العروض والأسعار والمقارنات', [
+        'تُعرض العروض والأسعار والتواريخ والتوفر كما ظهرت في المصدر وقت قراءتنا له. يمكن للمتاجر تغيير العرض أو إنهاؤه في أي وقت، وقد تختلف الأسعار حسب الفرع أو المخزون أو العضوية أو طريقة الدفع.',
+        'يطابق محرك البحث ومقارنة الأسعار لدينا المنتجات تلقائيًا من البيانات المتاحة. وقد يقارن بين منتجات غير متطابقة تمامًا (مثل الحجم أو العلامة أو النوع)، أو يفوّت عروضًا أرخص، أو يقرأ النشرة بشكل غير صحيح. المقارنات للاسترشاد فقط.',
+        'تأكد دائمًا من السعر والشروط مع المتجر أو مقدم الخدمة قبل الشراء. تخضع عروض البطاقات لشروط البنك. لا يُعد أي محتوى في Offer Souq نصيحة مالية.',
+        'تُقدَّم جميع المعلومات «كما هي» و«حسب توفرها» دون أي ضمان لدقتها أو اكتمالها أو حداثتها. لا يتحمل Offer Souq أي مسؤولية عن أي خسارة أو تكلفة أو إزعاج ينشأ عن أي تغيير أو خطأ أو سهو في المعلومات، أو عن نتائج محرك البحث والمقارنة لدينا.',
+      ]],
+      ['4. ما يُسمح لك به', [
+        'يمكنك استخدام Offer Souq لتسوقك الشخصي غير التجاري: التصفح والبحث وحفظ القوائم ومشاركة رابط صفحة واحدة مع الأصدقاء والعائلة.',
+      ]],
+      ['5. ما لا يُسمح به دون إذن كتابي منا', [
+        'نسخ أي جزء من Offer Souq أو إعادة إنتاجه أو إعادة نشره أو توزيعه أو بيعه أو تأجيره أو ترخيصه أو تضمينه في إطار أو إنشاء نسخة مطابقة منه، بما في ذلك قوائم العروض والبيانات المجمعة والمقارنات والصور والرسوم والتصميم والشيفرة المصدرية.',
+        'استخدام الروبوتات أو أدوات الاستخراج أو الزحف أو أي وسيلة آلية لاستخراج المحتوى أو البيانات من Offer Souq أو جمعها أو مراقبتها، أو استخدام محتوانا لبناء خدمة أخرى أو قاعدة بيانات، أو لتدريب أنظمة الذكاء الاصطناعي أو التعلم الآلي أو تحسينها.',
+        'نسخ صورنا ورسومنا أو ربطها مباشرة، أو نسخ قوائم الروابط والمصادر لدينا لاستخدامها في مكان آخر.',
+        'إزالة أي إشعار لحقوق النشر أو الحقوق أو المصدر أو إخفاؤه، أو تقديم محتوى Offer Souq على أنه محتواك.',
+        'يمكن إرسال طلبات الإذن إلينا، ويجب أن يكون أي إذن مكتوبًا.',
+      ]],
+      ['6. الملكية', [
+        'اسم Offer Souq وتصميم الموقع والرسوم والشيفرة المصدرية واختيار المعلومات وترتيبها وتجميعها © 2026 Offer Souq. جميع الحقوق محفوظة.',
+        'يظل محتوى الأطراف الأخرى ملكًا لأصحابه كما هو موضح في البند 2.',
+      ]],
+      ['7. الروابط إلى مواقع أخرى', [
+        'يحتوي Offer Souq على روابط لمواقع المتاجر وصفحاتها على وسائل التواصل الاجتماعي وخدمات أخرى. لا نتحكم في تلك المواقع ولسنا مسؤولين عن محتواها أو عروضها أو ممارساتها.',
+      ]],
+      ['8. التعديلات والقانون الحاكم', [
+        'قد نحدّث هذه الشروط في أي وقت، ويظهر تاريخ آخر نسخة أدناه. استمرارك في استخدام Offer Souq يعني قبولك للشروط المحدثة.',
+        'تخضع هذه الشروط لقوانين دولة الإمارات العربية المتحدة.',
+      ]],
+    ],
+    updated: 'آخر تحديث {d}',
+    contact: 'تواصل معنا',
+  },
+};
+window.CONTACT_EMAIL = '';
 
 </script>
 <script>
@@ -1039,7 +1150,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner'];
+const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1476,17 +1587,17 @@ function render(force) {
       + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
       + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer')
       + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits'].includes(cur));
+      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits', 'terms'].includes(cur));
     const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
   $('.foot').style.display = con ? 'none' : '';
   document.body.classList.toggle('con', con);
-  $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
+  $('#foottext').innerHTML = window.__STATIC ? `${esc(t('static_note', { d: window.__UPDATED ? fmtD(window.__UPDATED) : '…' }))} · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>` : `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -1603,7 +1714,12 @@ function vMore() {
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
     ${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
-    ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
+    ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
+}
+function vTerms() {
+  const T = (window.TERMS || {})[LANG] || (window.TERMS || {}).en; if (!T) return notFound();
+  const mail = window.CONTACT_EMAIL ? `<a href="mailto:${esc(window.CONTACT_EMAIL)}">${esc(window.CONTACT_EMAIL)}</a>` : `<a href="https://github.com/hashmianwaar-ship-it/offer-souq/issues" target="_blank" rel="noopener">GitHub</a>`;
+  return `<div class="pagehead"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.sub)}</p></div><section class="panel terms">${T.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}<p class="note">${esc(T.contact)}: ${mail}</p><p class="note">${esc(T.updated.replace('{d}', window.TERMS_UPDATED || ''))}</p></section>`;
 }
 function vCredits() {
   const rows = Object.entries(window.KIND_PHOTOS || {}).map(([k, c]) => `<li class="row"><img src="img/kinds/${esc(k)}.jpg" alt="" style="width:56px;height:56px;object-fit:cover;border-radius:8px"><div class="grow"><b>${esc(k.replace(/-/g, ' '))}</b><div class="note"><a href="${esc(safeUrl(c.p) || '#')}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</div></div></li>`).join('');
@@ -1902,7 +2018,7 @@ function vOffer() {
     ${src ? `<tr><th>${esc(o.card ? t('card_src', { b: o.card }) : t('source'))}</th><td><a href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(t('open'))} ↗</a></td></tr>` : ''}
     ${on ? `<tr><th>${esc(t('shop_online'))}</th><td><a href="${esc(on)}" target="_blank" rel="noopener">${esc(st.name)} ↗</a></td></tr>` : ''}
   </tbody></table>${rep}</div></div>
-  ${elsewhere.length ? `<section class="sec"><h2>${esc(t('compare'))}</h2><div class="tbl"><table class="t"><tbody>${elsewhere.map((x) => `<tr><td><a href="#offer-${esc(x.id)}"><b>${esc(x.title)}</b></a><div class="note">${lname(storeOf(x.storeId))} · ${esc(endsTxt(x.end))}</div></td><td class="r"><b>AED ${esc(money(x.now))}</b>${o.now != null ? `<div class="note ${x.now < o.now ? 'okc' : ''}">${x.now < o.now ? '−' : x.now > o.now ? '+' : ''}${esc(money(Math.abs(x.now - o.now)))}</div>` : ''}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
+  ${elsewhere.length ? `<section class="sec"><h2>${esc(t('compare'))}</h2><div class="tbl"><table class="t"><tbody>${elsewhere.map((x) => `<tr><td><a href="#offer-${esc(x.id)}"><b>${esc(x.title)}</b></a><div class="note">${lname(storeOf(x.storeId))} · ${esc(endsTxt(x.end))}</div></td><td class="r"><b>AED ${esc(money(x.now))}</b>${o.now != null ? `<div class="note ${x.now < o.now ? 'okc' : ''}">${x.now < o.now ? '−' : x.now > o.now ? '+' : ''}${esc(money(Math.abs(x.now - o.now)))}</div>` : ''}</td></tr>`).join('')}</tbody></table></div><p class="note cmpdisc">${esc(t('cmp_disc'))} <a href="#terms">${esc(t('terms'))}</a></p></section>` : ''}
   ${hist.length > 1 ? `<section class="sec"><h2>${esc(t('history'))}</h2><div class="hist">${hist.map((x) => { const max = Math.max(...hist.map((h) => h.now)); return `<div class="hrowb"><span>${esc(fmtD(x.start))}</span><span class="bar"><i style="width:${Math.round((x.now / max) * 100)}%;${x.id === o.id ? 'background:var(--red)' : ''}"></i></span><b>AED ${esc(money(x.now))}</b></div>`; }).join('')}</div></section>` : ''}
   ${more.length ? `<section class="sec"><h2>${esc(t('more_from', { store: st.name }))}</h2><div class="hrow">${more.map(card).join('')}</div></section>` : ''}`;
 }
@@ -3141,6 +3257,14 @@ route();
   if (sm) { S.sample = sm; S.limits = await sm.limits().catch(() => null); if (!S.limits?.images) S.sample = null; }
   render();
 })();
+
+// Discourage copying: no right-click/drag on pictures and flyers, and copied text carries a notice.
+document.addEventListener('contextmenu', (e) => { if (e.target.closest('img, svg, .tile, .vw, .stile, .logo')) e.preventDefault(); });
+document.addEventListener('dragstart', (e) => { if (e.target.closest('img, svg, a')) e.preventDefault(); });
+document.addEventListener('copy', (e) => {
+  const sel = String(window.getSelection() || ''); if (sel.length < 40 || e.target.closest?.('input, textarea')) return;
+  e.preventDefault(); e.clipboardData.setData('text/plain', sel + '\n\n' + t('copy_note') + ' © 2026 Offer Souq');
+});
 
 </script>
 </body>
