@@ -1,4 +1,40 @@
 {
+ "2xl": {
+  "file": "logos/2xl.png",
+  "from": "https://2xlhome.com/media/wysiwyg/Sougha/sougha-logo-white-new.png"
+ },
+ "chemist-warehouse": {
+  "file": "logos/chemist-warehouse.svg",
+  "from": "https://www.chemistwarehouse.ae/cdn/shop/files/Chemist_Warehouse_logo_-_We_beat_lockup_3.svg?v=1757418451&amp;width=250"
+ },
+ "firstcry-ae": {
+  "file": "logos/firstcry-ae.png",
+  "from": "https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png"
+ },
+ "geekay": {
+  "file": "logos/geekay.svg",
+  "from": "https://www.geekay.com/static/version1795489970/frontend/Geekay/default/en_US/images/logo.svg"
+ },
+ "grandiose": {
+  "file": "logos/grandiose.png",
+  "from": "https://www.grandiose.ae/media/logo/stores/1/196-x-63....png"
+ },
+ "hamleys": {
+  "file": "logos/hamleys.png",
+  "from": "https://www.hamleys.com/media/logo/websites/1/logo.png?quality=80&amp;format=webp"
+ },
+ "istyle": {
+  "file": "logos/istyle.png",
+  "from": "https://istyle.ae/cdn/shop/files/download_-_2025-04-21T110041.008.png?v=1745222452"
+ },
+ "mamas-papas": {
+  "file": "logos/mamas-papas.svg",
+  "from": "https://mamasandpapas.ae/on/demandware.static/Sites-MnP_AE-Site/-/default/dw674d2a98/images/logo.svg"
+ },
+ "redtag": {
+  "file": "logos/redtag.png",
+  "from": "https://cdn.shopify.com/s/files/1/0604/1151/1030/files/RT_Logo_App_Logo_EN.png?v=1794555286"
+ },
  "babyshop": {
   "file": "logos/babyshop.svg",
   "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_babyshop_ae_en_logo-babyshop?fmt=svg"

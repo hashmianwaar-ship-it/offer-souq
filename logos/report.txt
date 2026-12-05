@@ -1,21 +1,23 @@
-OK   adnoc-oasis: https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786
-FAIL amazon-ae: no logo found
-OK   babyshop: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_babyshop_ae_en_logo-babyshop?fmt=svg
-OK   booba: https://booba.ae/wp-content/uploads/2019/08/image1.png
-OK   centrepoint: https://lmg.a.bigcontent.io/v1/static/website_images_logos_centrepoint_ae_en_logo-centrepoint?fmt=svg
-OK   decathlon: https://decathlon.ae/cdn/shop/t/27/assets/logo.png?v=180814178483981050711759851725
-OK   eros-digital-home: https://www.eros.ae/media/logo/stores/1/Eros_Logo.svg
-OK   ikea: https://www.ikea.com/global/assets/logos/brand/ikea.svg
-FAIL kibsons: HTTP Error 502: Bad Gateway
-FAIL lifestyle: HTTP Error 404: Not Found
-OK   marina-home: https://www.marinahomeinteriors.com/marina-assets/icons/favicon.jpg
-OK   max-fashion: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_max_ae_en_logo-max?fmt=svg
+OK   2xl: https://2xlhome.com/media/wysiwyg/Sougha/sougha-logo-white-new.png
+FAIL al-hoot: no website
+OK   chemist-warehouse: https://www.chemistwarehouse.ae/cdn/shop/files/Chemist_Warehouse_logo_-_We_beat_lockup_3.svg?v=1757418451&amp;width=250
+FAIL community-pharmacy: no website
+FAIL ecity: no website
+OK   firstcry-ae: https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png
+FAIL fun-city: no logo found
+OK   geekay: https://www.geekay.com/static/version1795489970/frontend/Geekay/default/en_US/images/logo.svg
+OK   grandiose: https://www.grandiose.ae/media/logo/stores/1/196-x-63....png
+OK   hamleys: https://www.hamleys.com/media/logo/websites/1/logo.png?quality=80&amp;format=webp
+OK   istyle: https://istyle.ae/cdn/shop/files/download_-_2025-04-21T110041.008.png?v=1745222452
+FAIL magic-planet: HTTP Error 502: Bad Gateway
+OK   mamas-papas: https://mamasandpapas.ae/on/demandware.static/Sites-MnP_AE-Site/-/default/dw674d2a98/images/logo.svg
 FAIL mothercare: HTTP Error 404: Not Found
-FAIL namshi: no logo found
-OK   noon: https://f.nooncdn.com/s/app/com/noon/design-system/logos/revamp-logo-en-smaller.svg
-OK   splash: https://lmg.a.bigcontent.io/v1/static/website_images_brand3_logos_splash_ae_en_logo-splash?fmt=svg
-OK   sun-and-sand-sports: https://en-ae.sssports.com/on/demandware.static/Sites-UAE-Site/-/default/dw4ed14d12/images/logo.svg
-FAIL zoom: no logo found
+FAIL pan-emirates: The read operation timed out
+FAIL randb: no logo found
+OK   redtag: https://cdn.shopify.com/s/files/1/0604/1151/1030/files/RT_Logo_App_Logo_EN.png?v=1794555286
+FAIL royal-furniture: no website
+FAIL sava: no website
+FAIL toys-r-us: no website
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
