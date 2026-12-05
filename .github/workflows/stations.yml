@@ -1,0 +1,15 @@
+name: Map petrol stations
+# Manual helper: UAE petrol stations and what is at each one, from OpenStreetMap. Output on the "stations" branch.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/stations.py
+      - run: |
+          cd out && git init -q -b stations && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "stations ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stations
