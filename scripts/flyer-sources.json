@@ -347,7 +347,8 @@
   "page": "https://www.afcoop.ae/",
   "match": "MonthPromo",
   "take": 1,
-  "maxPages": 16
+  "maxPages": 16,
+  "fresh": 14
  },
  {
   "id": "kenz-latest",

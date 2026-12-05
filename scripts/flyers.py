@@ -49,6 +49,7 @@ def watch_links(pages, pattern):
             if re.search(pattern or FLY, u.split('?')[0].rsplit('/', 1)[-1], re.I): found.append(u)
     found = list(dict.fromkeys(found))
     return [u for u in found if recent(u)]
+class Stale(Exception): pass
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):
     os.makedirs(out_dir, exist_ok=True); tmp = tempfile.mkdtemp()
     try:
@@ -84,6 +85,8 @@ def main():
             if not urls: raise Exception('no flyer file found')
             for u in urls:
                 if not allowed(u): raise Exception('robots.txt disallows ' + u)
+            if s.get('fresh') and not recent(urls[0], s['fresh']):
+                raise Stale(f'flyer file not updated in the last {s["fresh"]} days: {urls[0]}')
             d = f'flyers/{fid}'; shutil.rmtree(d, ignore_errors=True); pages = []
             for n, u in enumerate(urls):
                 try: body, ct = get(u, 120)
@@ -100,7 +103,7 @@ def main():
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
         except Exception as e:
             report.append(f'FAIL {fid}: {e}')
-            if ('demo-' + fid) in prev: out.append(prev['demo-' + fid])
+            if ('demo-' + fid) in prev and not isinstance(e, Stale): out.append(prev['demo-' + fid])
     for f in out:
         if not f.get('emirates'): f.pop('emirates', None)
     json.dump({ 'note': 'Demo flyers taken from each store\'s own website. Remove a store here if it asks.', 'flyers': out }, open('flyers-demo.json', 'w'), indent=1)

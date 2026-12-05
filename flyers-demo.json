@@ -395,21 +395,6 @@
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
    "fetched": "2026-12-05"
-  },
-  {
-   "id": "demo-afcoop-month",
-   "storeId": "afcoop-hypermarket",
-   "title": "This month's promotion",
-   "start": "2026-12-05",
-   "end": "2026-12-11",
-   "pages": [
-    "flyers/afcoop-month/p1.jpg",
-    "flyers/afcoop-month/p2.jpg",
-    "flyers/afcoop-month/p3.jpg",
-    "flyers/afcoop-month/p4.jpg"
-   ],
-   "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-05"
   }
  ]
 }
