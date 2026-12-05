@@ -1,0 +1,14 @@
+# Production only. Every other build (dev, qa, local) ships src/robots/blocked/robots.txt.
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /profile
+Disallow: /repay/
+Disallow: /public/passwordrecovery/
+Disallow: /cms
+
+# /api must stay crawlable: the app loads its page data from it, and Google
+# renders pages with that data. Scripts and styles are not blocked either.
+# Add "Sitemap: https://<site>/sitemap.xml" here once the sitemap is live.
+
+Sitemap: https://www.choithrams.com/sitemap.xml
