@@ -292,17 +292,6 @@
   "maxPages": 16
  },
  {
-  "id": "emiratescoop-latest",
-  "store": "emirates-co-op",
-  "title": "Latest promotion",
-  "watch": [
-   "http://www.emiratescoop.ae/",
-   "http://www.emiratescoop.ae/promotions"
-  ],
-  "take": 1,
-  "maxPages": 16
- },
- {
   "id": "shaklan-latest",
   "store": "shaklan",
   "title": "Latest flyer",
