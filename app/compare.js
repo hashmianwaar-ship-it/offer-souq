@@ -15,6 +15,7 @@ function packOf(o) {
     r = { q: q * mult, b };
   } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) r = { q: +m[1], b: 'pc' };
   else if (/per\s*(kg|kilo)/.test(per) || /per\s*kg/.test(s)) r = { q: 1, b: 'kg' };
+  if (r && r.b !== 'pc' && (m = new RegExp('\\+\\s*(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\s*(?:free|extra)?\\b').exec(s))) { const [q, b] = conv(+m[1], m[2]); if (b === r.b) r.q += q; }  // '2 kg + 1 kg' bonus packs
   if (r && (!(r.q > 0) || r.q > 500)) r = null;
   o._pack = r; return r;
 }
