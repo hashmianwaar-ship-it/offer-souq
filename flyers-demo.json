@@ -24,7 +24,11 @@
     "flyers/viva-weekly/p13.jpg",
     "flyers/viva-weekly/p14.jpg",
     "flyers/viva-weekly/p15.jpg",
-    "flyers/viva-weekly/p16.jpg"
+    "flyers/viva-weekly/p16.jpg",
+    "flyers/viva-weekly/p17.jpg",
+    "flyers/viva-weekly/p18.jpg",
+    "flyers/viva-weekly/p19.jpg",
+    "flyers/viva-weekly/p20.jpg"
    ],
    "sourceUrl": "https://myviva.com/promotions/",
    "fetched": "2026-12-05"
@@ -390,6 +394,91 @@
     "flyers/almadina-winter/p1.jpg"
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
+   "fetched": "2026-12-05"
+  },
+  {
+   "id": "demo-westzone-latest",
+   "storeId": "westzone",
+   "title": "Latest flyer",
+   "start": "2026-12-05",
+   "end": "2026-12-11",
+   "file": "https://www.newwestzone.com/wp-content/uploads/2026/11/28th-30th-Nov-FnV-Promotion-Final-OL.pdf",
+   "pages": [
+    "flyers/westzone-latest/p1.jpg",
+    "flyers/westzone-latest/p2.jpg",
+    "flyers/westzone-latest/p3.jpg"
+   ],
+   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/11/28th-30th-Nov-FnV-Promotion-Final-OL.pdf",
+   "fetched": "2026-12-05"
+  },
+  {
+   "id": "demo-kenz-latest",
+   "storeId": "kenz-hypermarket",
+   "title": "Latest flyer",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "file": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf",
+   "pages": [
+    "flyers/kenz-latest/p1.jpg",
+    "flyers/kenz-latest/p2.jpg",
+    "flyers/kenz-latest/p3.jpg",
+    "flyers/kenz-latest/p4.jpg",
+    "flyers/kenz-latest/p5.jpg",
+    "flyers/kenz-latest/p6.jpg",
+    "flyers/kenz-latest/p7.jpg",
+    "flyers/kenz-latest/p8.jpg",
+    "flyers/kenz-latest/p9.jpg",
+    "flyers/kenz-latest/p10.jpg",
+    "flyers/kenz-latest/p11.jpg",
+    "flyers/kenz-latest/p12.jpg",
+    "flyers/kenz-latest/p13.jpg",
+    "flyers/kenz-latest/p14.jpg",
+    "flyers/kenz-latest/p15.jpg",
+    "flyers/kenz-latest/p16.jpg",
+    "flyers/kenz-latest/p17.jpg",
+    "flyers/kenz-latest/p18.jpg",
+    "flyers/kenz-latest/p19.jpg",
+    "flyers/kenz-latest/p20.jpg",
+    "flyers/kenz-latest/p21.jpg",
+    "flyers/kenz-latest/p22.jpg",
+    "flyers/kenz-latest/p23.jpg",
+    "flyers/kenz-latest/p24.jpg"
+   ],
+   "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf",
+   "fetched": "2026-12-05"
+  },
+  {
+   "id": "demo-markandsave-christmas",
+   "storeId": "mark-save",
+   "title": "Christmas Wonderland",
+   "start": "2026-11-30",
+   "end": "2027-01-03",
+   "file": "https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf",
+   "pages": [
+    "flyers/markandsave-christmas/p1.jpg",
+    "flyers/markandsave-christmas/p2.jpg",
+    "flyers/markandsave-christmas/p3.jpg",
+    "flyers/markandsave-christmas/p4.jpg",
+    "flyers/markandsave-christmas/p5.jpg",
+    "flyers/markandsave-christmas/p6.jpg"
+   ],
+   "sourceUrl": "https://uae.markandsave.com/promotion/",
+   "fetched": "2026-12-05"
+  },
+  {
+   "id": "demo-markandsave-plasto",
+   "storeId": "mark-save",
+   "title": "Plasto Craze \u2013 big sale",
+   "start": "2026-11-28",
+   "end": "2026-12-15",
+   "file": "https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf",
+   "pages": [
+    "flyers/markandsave-plasto/p1.jpg",
+    "flyers/markandsave-plasto/p2.jpg",
+    "flyers/markandsave-plasto/p3.jpg",
+    "flyers/markandsave-plasto/p4.jpg"
+   ],
+   "sourceUrl": "https://uae.markandsave.com/promotion/",
    "fetched": "2026-12-05"
   }
  ]
