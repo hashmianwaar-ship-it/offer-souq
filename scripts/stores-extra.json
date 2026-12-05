@@ -20922,5 +20922,169 @@
     "address": ""
    }
   ]
+ },
+ "dubai-optical": {
+  "name": "Dubai Optical",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://www.dubaioptical.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "rivoli-eyezone": {
+  "name": "Rivoli EyeZone",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.rivolieyezone.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "lenskart": {
+  "name": "Lenskart",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://www.lenskart.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "al-jaber-optical": {
+  "name": "Al Jaber Optical",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.aljaberoptical.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "yateem-optician": {
+  "name": "Yateem Optician",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.yateemoptician.com/ae-en",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "aster-opticals": {
+  "name": "Aster Opticals",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://www.asteropticals.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "owndays": {
+  "name": "OWNDAYS",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.owndays.com/ae/en",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "barakat-optical": {
+  "name": "Barakat Optical",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.barakatoptical.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "poco-optics": {
+  "name": "POCO Optics",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.pocooptics.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "optifashion": {
+  "name": "Optifashion",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.optifashion.com/uae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "optivision": {
+  "name": "Optivision",
+  "type": "optical",
+  "cat": "eye",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.optivision.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796469789665,
+  "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
  }
 }

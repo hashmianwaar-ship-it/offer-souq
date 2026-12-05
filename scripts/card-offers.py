@@ -13,6 +13,15 @@ ENBD_PAGE = {'food': 'bon-appetit', 'salon': 'live-well', 'clinic': 'live-well',
 TITLE = {'food': '{p}% off the bill', 'salon': '{p}% off treatments', 'clinic': '{p}% off', 'gym': '{p}% off memberships', 'aesthetic': 'Up to {p}% off aesthetic treatments',
          'optical': 'Up to {p}% off eyewear', 'laundry': '{p}% off laundry', 'vet': '{p}% off pet care', 'shop': '{p}% off', 'fun': '{p}% off tickets', 'play': '{p}% off play', 'hotel': '{p}% off', 'travel': '{p}% off'}
 CAT = {'optical': 'eye', 'shop': 'fash', 'fun': 'toys', 'play': 'toys', 'hotel': 'home', 'travel': 'home'}
+# Offers for a store we already list (by id or name) attach to that store instead of a separate 'svc-' copy.
+try:
+    _D = json.load(open('data.json'))['stores']
+except Exception:
+    _D = {}
+def _sl(x): return re.sub(r'[^a-z0-9]+', '-', str(x).lower()).strip('-')
+REAL = {}
+for _k, _v in _D.items(): REAL[_sl(_k)] = _k; REAL[_sl(_v.get('name', ''))] = _k
+def store_id(name): return REAL.get(_sl(name)) or 'svc-' + slug(name)
 EMS = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah']
 ERX = [('Dubai', r'dubai|mirdif|jumeirah|deira|business bay|jbr|difc|festival city|mina seyahi|barsha|jaddaf|al seef|umm hurair|mankhool|habtoor|sheikh zayed|ibn battuta|wasl|healthcare city|oasis center'),
        ('Abu Dhabi', r'abu dhabi|yas mall|al marina|al maqta|electra|al ain'), ('Sharjah', r'sharjah'), ('Ajman', r'ajman'),
@@ -38,7 +47,7 @@ for path in sorted(glob.glob('scripts/card-offers-*.tsv')):
         hay = name + ' ' + area
         ems = EMS[:] if re.search(r'\buae\b|online', area, re.I) else ([e for e, rx in ERX if re.search(rx, hay, re.I)] or ['Dubai'])
         link = url or (f"{base}/{ENBD_PAGE.get(kind, '')}" if key == 'enbd' else base)
-        sid = 'svc-' + slug(name)
+        sid = store_id(name)
         st = out['stores'].setdefault(sid, {'name': name, 'type': kind, 'cat': CAT.get(kind, kind), 'emirates': [], 'branches': [], 'online': '', 'perm': 'not-asked', 'cardOffer': bank})
         st['emirates'] = sorted(set(st['emirates']) | set(ems), key=EMS.index)
         fid = f'card-{bid}-{kind}'
@@ -75,7 +84,7 @@ for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):
         num = lambda x: float(x) if re.fullmatch(r'\d+(\.\d+)?', x or '') else None
         n, w = num(now), num(was)
         if w is not None and n is not None and w <= n: w = None
-        sid = 'svc-' + slug(prov)
+        sid = store_id(prov)
         st = out['stores'].setdefault(sid, {'name': prov, 'type': kind, 'cat': SCAT.get(kind, kind), 'emirates': [], 'branches': [], 'online': home, 'perm': 'not-asked'})
         st['online'] = st.get('online') or home
         if st.get('cardOffer') and kind: st['type'] = kind
