@@ -9,7 +9,7 @@ const ITEMS = [
   ['eggs', 'Eggs', 'بيض', null, null, { q: 30, b: 'pc' }, 'daily'],
   ['laban', 'Laban & yoghurt', 'لبن وزبادي', /\blaban\b|yogh?urt|\bcurd\b|\blabneh\b/, /drink mix|maker|frozen|bar|coated|raisins|chocolate/, { q: 1, b: 'kg' }, 'daily'],
   ['tomatoes', 'Tomatoes', 'طماطم', /\btomato(es)?\b/, /paste|ketchup|sauce|puree|soup|dried|chips|seasoning|canned|peeled/, { q: 1, b: 'kg' }, 'daily'],
-  ['onions', 'Onions', 'بصل', /\bonions?\b/, /powder|rings|fried|chips|soup|seasoning|flakes/, { q: 1, b: 'kg' }, 'daily'],
+  ['onions', 'Onions', 'بصل', /\bonions?\b/, /powder|rings|fried|chips|soup|seasoning|flakes|spring|leaves|leek|green onion|chives/, { q: 1, b: 'kg' }, 'daily'],
   ['bananas', 'Bananas', 'موز', /\bbananas?\b/, /chips|bread|cake|flavou?r|milk|shake|dried/, { q: 1, b: 'kg' }, 'daily'],
   ['water', 'Drinking water', 'مياه شرب', null, null, { q: 6, b: 'L' }, 'daily'],
   ['tea', 'Tea', 'شاي', null, null, null, 'daily'],
@@ -43,7 +43,9 @@ function itemOffers(it, pool) {
 // Cost of covering the item with this offer: for a set amount (e.g. 5 kg rice) use the unit price, else the shelf price.
 function itemCost(it, o) {
   const want = it[5], p = packOf(o);
-  if (want && p && p.b === want.b) return { cost: (o.now / p.q) * want.q, scaled: true };
+  const same = p && want && (p.b === want.b || (it[0] === 'laban' && ((p.b === 'L' && want.b === 'kg') || (p.b === 'kg' && want.b === 'L')))); // laban/yoghurt: litres ≈ kilos
+  if (same) return { cost: (o.now / p.q) * want.q, scaled: true };
+  if (want) return null; // a set amount (e.g. 1 kg onions) needs a known pack size, or the price is not comparable
   return { cost: o.now, scaled: false };
 }
 const qtyTxt = (w) => (w.b === 'pc' ? `${w.q} ${t('cmp_pcs')}` : `${w.q} ${w.b}`);
@@ -75,6 +77,7 @@ function pickFor(entry, offers) {
   for (const o of offers) {
     if (o.now == null) continue;
     const c = entry.it ? itemCost(entry.it, o) : { cost: o.now, scaled: false };
+    if (!c) continue;
     if (!best || c.cost < best.cost) best = { o, ...c };
   }
   return best;

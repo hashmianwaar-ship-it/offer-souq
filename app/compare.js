@@ -27,7 +27,7 @@ const STAPLES = [
   ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer/],
   ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
   ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal/],
-  ['milk', 'Milk', 'حليب', /\bmilk\b/, /chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
+  ['milk', 'Milk', 'حليب', /\bmilk\b/, /bread|\bbuns?\b|rolls?\b|toast|loaf|rusk|chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
   ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker/],
   ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
