@@ -232,7 +232,19 @@ function parseChoithrams(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa }, choithrams: { fmt: 'markdown', fn: parseChoithrams } };
+// Yateem Optician (rendered, yateem.com/ae-en): "[Ray Ban 0RB3947 004/4E AED628AED78520% OFF](…/product/…)". The old price and the
+// percent run together ("78520% OFF" = AED 785, 20% off), so the split is the one where old price × (1 − %) matches the new price.
+function parseYateem(md) {
+  const imgs = new Map(); for (const m of md.matchAll(/\[!\[[^\]]*\]\((https:\/\/yateem\.com\/_next\/image\?url=[^)\s]+)\)\]\((https:\/\/yateem\.com\/ae-en\/product\/[^)\s]+)\)/g)) if (!imgs.has(m[2])) imgs.set(m[2], m[1]);
+  const out = new Map();
+  for (const m of md.matchAll(/\[([^\[\]]{3,160}?) AED([\d,]+(?:\.\d+)?)AED([\d,]+(?:\.\d+)?)% OFF\]\((https:\/\/yateem\.com\/ae-en\/product\/[^)\s]+)\)/g)) {
+    const now = n2(m[2]), tail = m[3].replace(/,/g, ''); let was = null, pct = 0;
+    for (let k = 1; k <= 2 && !was; k++) { const p = Number(tail.slice(-k)), w = Number(tail.slice(0, -k)); if (p > 0 && p < 90 && w > now && Math.abs(w * (1 - p / 100) - now) <= Math.max(2, w * 0.02)) { was = w; pct = p; } }
+    if (now && !out.has(m[4])) out.set(m[4], { title: m[1].trim(), url: m[4], now, was, pct: was ? 0 : pct, img: imgs.get(m[4]) || '' });
+  }
+  return [...out.values()];
+}
+const PARSERS = { yateem: { fmt: 'markdown', fn: parseYateem }, shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa }, choithrams: { fmt: 'markdown', fn: parseChoithrams } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
@@ -266,4 +278,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { parseShopify, robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { parseYateem, parseShopify, robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };

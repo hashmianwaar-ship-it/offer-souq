@@ -22250,7 +22250,7 @@
     "Ras Al Khaimah",
     "Sharjah"
    ],
-   "online": "https://www.yateemoptician.com/ae-en",
+   "online": "https://yateem.com/ae-en",
    "perm": "not-asked",
    "branches": [
     {
@@ -77063,13 +77063,13 @@
   },
   "yateem-sale": {
    "storeId": "yateem-optician",
-   "title": "Eyewear sale",
-   "url": "https://www.yateemoptician.com/ae-en/products/sale",
    "cat": "eye",
    "campaign": "",
-   "parser": "listing",
+   "parser": "yateem",
    "on": true,
-   "wait": 8000
+   "wait": 5000,
+   "title": "Sale",
+   "url": "https://yateem.com/ae-en/products/sale"
   },
   "aster-optical-sale": {
    "storeId": "aster-opticals",
@@ -77090,6 +77090,36 @@
    "parser": "listing",
    "on": true,
    "wait": 6000
+  },
+  "yateem-sunglasses": {
+   "storeId": "yateem-optician",
+   "cat": "eye",
+   "campaign": "",
+   "parser": "yateem",
+   "on": true,
+   "wait": 5000,
+   "title": "Sunglasses offers",
+   "url": "https://yateem.com/ae-en/products/sunglasses"
+  },
+  "yateem-eyeglasses": {
+   "storeId": "yateem-optician",
+   "cat": "eye",
+   "campaign": "",
+   "parser": "yateem",
+   "on": true,
+   "wait": 5000,
+   "title": "Eyeglasses offers",
+   "url": "https://yateem.com/ae-en/products/eyeglasses"
+  },
+  "yateem-lenses": {
+   "storeId": "yateem-optician",
+   "cat": "eye",
+   "campaign": "",
+   "parser": "yateem",
+   "on": true,
+   "wait": 5000,
+   "title": "Contact lens offers",
+   "url": "https://yateem.com/ae-en/products/contact-lens"
   }
  },
  "meta": {
