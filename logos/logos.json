@@ -1,4 +1,12 @@
 {
+ "adnoc": {
+  "file": "logos/adnoc.svg",
+  "from": "https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786"
+ },
+ "emarat": {
+  "file": "logos/emarat.svg",
+  "from": "https://www.emarat.ae/media/l31apyym/logo.svg"
+ },
  "adidas": {
   "file": "logos/adidas.png",
   "from": "https://www.adidas.ae/on/demandware.static/-/Library-Sites-AdidasSharedLibrary/en/dw37fe2eaa/images/adidas_logo_white.svg"
