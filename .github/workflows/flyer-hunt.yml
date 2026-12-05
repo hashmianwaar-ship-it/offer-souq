@@ -1,0 +1,14 @@
+name: Look for flyers on store sites
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/flyer-hunt.py
+      - run: |
+          cd out && git init -q -b hunt && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "hunt ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" hunt
