@@ -658,5 +658,13 @@
  "zara-home": {
   "file": "logos/zara-home.svg",
   "from": "https://static.zarahome.net/8/static4/itxwebstandard/images/logos/logo.svg?t=20261205062705"
+ },
+ "adnoc": {
+  "file": "logos/adnoc.png",
+  "from": "https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786"
+ },
+ "emarat": {
+  "file": "logos/emarat.svg",
+  "from": "https://www.emarat.ae/media/l31apyym/logo.svg"
  }
 }
