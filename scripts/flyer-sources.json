@@ -339,5 +339,108 @@
   ],
   "take": 1,
   "maxPages": 16
+ },
+ {
+  "id": "afcoop-month",
+  "store": "afcoop-hypermarket",
+  "title": "This month's promotion",
+  "page": "https://www.afcoop.ae/",
+  "match": "MonthPromo",
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "kenz-latest",
+  "store": "kenz-hypermarket",
+  "title": "Latest flyer",
+  "watch": [
+   "https://kenzhypermarket.com/offers/",
+   "https://www.kenzhypermarket.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "hashim-latest",
+  "store": "hashim-hypermarket",
+  "title": "Latest flyer",
+  "watch": [
+   "https://hashimhypermarket.com/offers",
+   "https://hashimhypermarket.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "grandmart-latest",
+  "store": "grand-mart-supermarket",
+  "title": "Latest flyer",
+  "watch": [
+   "https://www.grandmart.ae/promotions"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "ajmancoop-latest",
+  "store": "ajmancoop",
+  "title": "Latest flyer",
+  "watch": [
+   "https://ajmancoop.ae/promotion/",
+   "https://www.ajmancoop.ae/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "daystar-latest",
+  "store": "day-star-department-store",
+  "title": "Latest offer",
+  "watch": [
+   "https://daystaruae.com/offers",
+   "https://daystaruae.com/"
+  ],
+  "take": 1,
+  "maxPages": 8
+ },
+ {
+  "id": "mango-latest",
+  "store": "mango-hypermarket",
+  "title": "Latest flyer",
+  "watch": [
+   "https://www.mangohypermarket.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "markandsave-latest",
+  "store": "mark-save",
+  "title": "Latest flyer",
+  "watch": [
+   "https://www.markandsave.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "gem-latest",
+  "store": "grand-emirates-market",
+  "title": "Latest flyer",
+  "watch": [
+   "https://grandemiratesmarket.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
+ },
+ {
+  "id": "baniyas-latest",
+  "store": "baniyas-spike",
+  "title": "Latest flyer",
+  "watch": [
+   "https://www.baniyasspike.com/"
+  ],
+  "take": 1,
+  "maxPages": 16
  }
 ]
