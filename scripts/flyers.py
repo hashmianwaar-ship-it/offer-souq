@@ -105,4 +105,4 @@ def main():
         if not f.get('emirates'): f.pop('emirates', None)
     json.dump({ 'note': 'Demo flyers taken from each store\'s own website. Remove a store here if it asks.', 'flyers': out }, open('flyers-demo.json', 'w'), indent=1)
     print('\n'.join(report))
-main()
+if __name__ == '__main__': main()
