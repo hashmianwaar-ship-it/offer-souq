@@ -1,0 +1,6277 @@
+{
+ "at": "2026-12-05T11:43:41.311Z",
+ "branches": {
+  "carrefour": [
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47497,
+    "lng": 54.32175,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/565499364"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.333,
+    "lng": 54.52302,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/953558274"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.24396,
+    "lng": 55.72664,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2334382917"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20453,
+    "lng": 55.76177,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2335291278"
+   },
+   {
+    "name": "Carrefour Supemarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.40064,
+    "lng": 54.57542,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3183448589"
+   },
+   {
+    "name": "Carrefour Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52455,
+    "lng": 54.67164,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3186769470"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4495,
+    "lng": 54.60482,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/3387058783"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43567,
+    "lng": 54.45574,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3772782010"
+   },
+   {
+    "name": "Carrefour Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41969,
+    "lng": 54.44302,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3880731693"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4997,
+    "lng": 54.40491,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5326666297"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.473,
+    "lng": 54.34933,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5860776695"
+   },
+   {
+    "name": "Carrefour Hypermarket Yas",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48862,
+    "lng": 54.60918,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/7635611163"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.42949,
+    "lng": 54.62025,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9629804073"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49875,
+    "lng": 54.41188,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9808971938"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.53849,
+    "lng": 54.41196,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10009153319"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3319,
+    "lng": 54.62551,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13351425479"
+   },
+   {
+    "name": "Carrefour Mall",
+    "emirate": "Abu Dhabi",
+    "lat": 24.42326,
+    "lng": 54.45203,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/76355212"
+   },
+   {
+    "name": "Carrefour Hypermarket Yas",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48847,
+    "lng": 54.60878,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "way/522889864"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Sharjah",
+    "lat": 25.32542,
+    "lng": 55.39289,
+    "address": "Al Wahda Street",
+    "shop": "supermarket",
+    "osm": "node/1276136303"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Sharjah",
+    "lat": 25.3657,
+    "lng": 55.40328,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4438541558"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Sharjah",
+    "lat": 25.38802,
+    "lng": 55.42166,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4537609806"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Sharjah",
+    "lat": 25.32377,
+    "lng": 55.38226,
+    "address": "شارع الشهيد علاء محفوظ",
+    "shop": "supermarket",
+    "osm": "node/4595529100"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Sharjah",
+    "lat": 25.3019,
+    "lng": 55.37185,
+    "address": "15 Street",
+    "shop": "supermarket",
+    "osm": "node/4927219698"
+   },
+   {
+    "name": "Carrefour Makret",
+    "emirate": "Sharjah",
+    "lat": 25.32891,
+    "lng": 55.37477,
+    "address": "Al Khan Street",
+    "shop": "supermarket",
+    "osm": "node/4929487911"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Sharjah",
+    "lat": 25.35253,
+    "lng": 55.452,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13655235776"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Sharjah",
+    "lat": 25.31813,
+    "lng": 55.45534,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1121707320"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Ajman",
+    "lat": 25.4,
+    "lng": 55.47929,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/942927412"
+   },
+   {
+    "name": "Carrefour Market",
+    "emirate": "Ajman",
+    "lat": 25.38977,
+    "lng": 55.45825,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4934423862"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.78333,
+    "lng": 55.96558,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1517919027"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Fujairah",
+    "lat": 25.12543,
+    "lng": 56.3025,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5188391105"
+   },
+   {
+    "name": "Carrefour",
+    "emirate": "Fujairah",
+    "lat": 25.15735,
+    "lng": 56.34887,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5374846212"
+   }
+  ],
+  "spinneys": [
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46546,
+    "lng": 54.33457,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/769861678"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4657,
+    "lng": 54.33426,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/1394625306"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.39326,
+    "lng": 54.49378,
+    "address": "Abu Dhabi Gate Ciy",
+    "shop": "supermarket",
+    "osm": "node/2146138023"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47307,
+    "lng": 54.37739,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2568284440"
+   },
+   {
+    "name": "Spinneys Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45015,
+    "lng": 54.60096,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3177604705"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45112,
+    "lng": 54.60119,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/3177646838"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45444,
+    "lng": 54.72329,
+    "address": "Al Falah New Community",
+    "shop": "supermarket",
+    "osm": "node/3837406181"
+   },
+   {
+    "name": "Spinneys Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41347,
+    "lng": 54.46311,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3848385006"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48979,
+    "lng": 54.37177,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/4269921596"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49327,
+    "lng": 54.36916,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/4523487595"
+   },
+   {
+    "name": "spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.32706,
+    "lng": 54.53365,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4688851389"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48736,
+    "lng": 54.35754,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4725062810"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.40369,
+    "lng": 54.54963,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5189327621"
+   },
+   {
+    "name": "Spinneys Al Forsan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.40406,
+    "lng": 54.54883,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5207894623"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47323,
+    "lng": 54.3771,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/5489703322"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.53826,
+    "lng": 54.42494,
+    "address": "St. Regis Saadiyat, St. Regis Saadiyat Island, أبو ظبي",
+    "shop": "alcohol",
+    "osm": "node/7598031614"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.53838,
+    "lng": 54.42507,
+    "address": "St. Regis Saadiyat, St. Regis Saadiyat Island, أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/7598031615"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.34913,
+    "lng": 54.49188,
+    "address": "شارع 11",
+    "shop": "alcohol",
+    "osm": "node/7608953147"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.38034,
+    "lng": 54.5072,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/7608975116"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.50299,
+    "lng": 54.39039,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/7609021476"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48814,
+    "lng": 54.40198,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/10886119654"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4075,
+    "lng": 54.52593,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144798"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4423,
+    "lng": 54.60796,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144799"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41905,
+    "lng": 54.46405,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144800"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49331,
+    "lng": 54.58661,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144801"
+   },
+   {
+    "name": "Spinneys Liquor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33077,
+    "lng": 54.62286,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/11868950482"
+   },
+   {
+    "name": "Spinneys Liquor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49047,
+    "lng": 54.36509,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/11868950483"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Abu Dhabi",
+    "lat": 24.2364,
+    "lng": 55.63811,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11868955363"
+   },
+   {
+    "name": "Spinneys Liquor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.36749,
+    "lng": 54.52116,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/11876183895"
+   },
+   {
+    "name": "Spinneys Liquor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49728,
+    "lng": 54.40864,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/12084955740"
+   },
+   {
+    "name": "Spinneys Liquor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41755,
+    "lng": 54.43784,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/12488404985"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Sharjah",
+    "lat": 25.34273,
+    "lng": 55.38724,
+    "address": "King Faisal Street, Sharjah",
+    "shop": "supermarket",
+    "osm": "node/2377716739"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Sharjah",
+    "lat": 25.24731,
+    "lng": 55.59061,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144810"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Sharjah",
+    "lat": 25.29048,
+    "lng": 55.49667,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144820"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Sharjah",
+    "lat": 25.31972,
+    "lng": 55.48118,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11868955365"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Ajman",
+    "lat": 25.41739,
+    "lng": 55.48721,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11807144805"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.68177,
+    "lng": 55.7803,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1608980948"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.79165,
+    "lng": 55.96642,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3456903831"
+   },
+   {
+    "name": "Spinneys",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.68173,
+    "lng": 55.78003,
+    "address": "",
+    "shop": "alcohol",
+    "osm": "node/5906360188"
+   }
+  ],
+  "toys-r-us": [
+   {
+    "name": "Toys 'R' Us",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52085,
+    "lng": 54.3734,
+    "address": "",
+    "shop": "toys",
+    "osm": "node/931484838"
+   },
+   {
+    "name": "Toys R Us",
+    "emirate": "Sharjah",
+    "lat": 25.29719,
+    "lng": 55.37234,
+    "address": "",
+    "shop": "toys",
+    "osm": "node/13063643651"
+   }
+  ],
+  "abudhabicoop": [
+   {
+    "name": "Abu Dhabi Cooperative - Muroor",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4336,
+    "lng": 54.43956,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/1115070511"
+   },
+   {
+    "name": "Abu Dhabi Cooperative",
+    "emirate": "Abu Dhabi",
+    "lat": 24.51959,
+    "lng": 54.37147,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1802381603"
+   },
+   {
+    "name": "Abu Dhabi Cooperative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47695,
+    "lng": 54.35289,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5143672434"
+   },
+   {
+    "name": "Abu Dhabi Co-operative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46206,
+    "lng": 54.35979,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/79959422"
+   },
+   {
+    "name": "Abu Dhabi Coop",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41435,
+    "lng": 54.49935,
+    "address": "",
+    "shop": "yes",
+    "osm": "way/1081393119"
+   }
+  ],
+  "lulu": [
+   {
+    "name": "Lulu Center",
+    "emirate": "Abu Dhabi",
+    "lat": 24.21931,
+    "lng": 55.77553,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1187227971"
+   },
+   {
+    "name": "Lulu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.37306,
+    "lng": 54.53761,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1927319801"
+   },
+   {
+    "name": "Lulu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46528,
+    "lng": 54.38652,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2147468552"
+   },
+   {
+    "name": "Lulu",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47036,
+    "lng": 54.37254,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2308349915"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.07515,
+    "lng": 52.67207,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3216035260"
+   },
+   {
+    "name": "Lulu Electro Shop",
+    "emirate": "Abu Dhabi",
+    "lat": 24.076,
+    "lng": 52.67207,
+    "address": "",
+    "shop": "radiotechnics",
+    "osm": "node/3216035366"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48281,
+    "lng": 54.36582,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3960817321"
+   },
+   {
+    "name": "Lulu Xpress",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48951,
+    "lng": 54.36891,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3995568417"
+   },
+   {
+    "name": "Lulu Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49104,
+    "lng": 54.36454,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4029323538"
+   },
+   {
+    "name": "LuLu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49399,
+    "lng": 54.37007,
+    "address": "Hamdan Bin Mohammed Street",
+    "shop": "supermarket",
+    "osm": "node/4130053392"
+   },
+   {
+    "name": "Lulu Center Salam Street",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49822,
+    "lng": 54.37059,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4375568524"
+   },
+   {
+    "name": "lulu hypermarket banyas",
+    "emirate": "Abu Dhabi",
+    "lat": 24.29623,
+    "lng": 54.63613,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4428343192"
+   },
+   {
+    "name": "Lulu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45583,
+    "lng": 54.39581,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4547651289"
+   },
+   {
+    "name": "LuLu hypermarket hili mall",
+    "emirate": "Abu Dhabi",
+    "lat": 24.27404,
+    "lng": 55.77907,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4681825312"
+   },
+   {
+    "name": "Lulu Optik",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22401,
+    "lng": 55.76886,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4746348917"
+   },
+   {
+    "name": "Lulu City",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48583,
+    "lng": 54.36046,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4749835369"
+   },
+   {
+    "name": "lulu al bahar laundry",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33684,
+    "lng": 54.53548,
+    "address": "",
+    "shop": "laundry",
+    "osm": "node/4769351623"
+   },
+   {
+    "name": "Lulu international travel & tourism",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4722,
+    "lng": 54.37762,
+    "address": "",
+    "shop": "travel_agency",
+    "osm": "node/4855498822"
+   },
+   {
+    "name": "Lulu Typing Service Office",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49516,
+    "lng": 54.37297,
+    "address": "",
+    "shop": "copyshop",
+    "osm": "node/4949102227"
+   },
+   {
+    "name": "LuLu",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48955,
+    "lng": 54.35579,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5892724087"
+   },
+   {
+    "name": "LuLu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.51062,
+    "lng": 54.40922,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7398081723"
+   },
+   {
+    "name": "LuLu Hypermarket Capital Mall",
+    "emirate": "Abu Dhabi",
+    "lat": 24.37521,
+    "lng": 54.53062,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7835230185"
+   },
+   {
+    "name": "LuLu Xpress Freshmarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41752,
+    "lng": 54.44227,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11333245984"
+   },
+   {
+    "name": "Lulu Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45177,
+    "lng": 54.60922,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13098774227"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.23537,
+    "lng": 55.7207,
+    "address": "العين",
+    "shop": "supermarket",
+    "osm": "node/13856201189"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20036,
+    "lng": 55.74711,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13856201190"
+   },
+   {
+    "name": "Lulu Hypermarket - MBZ City",
+    "emirate": "Abu Dhabi",
+    "lat": 24.30082,
+    "lng": 54.56656,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/14211865301"
+   },
+   {
+    "name": "LuLu Hypermarket & Department Store, Saniyah-Al Ain",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20308,
+    "lng": 55.76178,
+    "address": "شارع حصة بنت محمد, المنطقة الصناعية, العين",
+    "shop": "supermarket",
+    "osm": "way/223572977"
+   },
+   {
+    "name": "Lulu Xpress",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43977,
+    "lng": 54.41297,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/419436892"
+   },
+   {
+    "name": "Lulu Market (Hidd al Saadiyat)",
+    "emirate": "Abu Dhabi",
+    "lat": 24.57009,
+    "lng": 54.46387,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "way/804347434"
+   },
+   {
+    "name": "Lulu Hypermarket Sharjah maysaloon",
+    "emirate": "Sharjah",
+    "lat": 25.35952,
+    "lng": 55.40582,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4597661011"
+   },
+   {
+    "name": "Al Reem & Al Lulu Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36479,
+    "lng": 55.40008,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "node/4926896535"
+   },
+   {
+    "name": "Al Lulu Al Arabi Grocery",
+    "emirate": "Sharjah",
+    "lat": 25.30783,
+    "lng": 55.37809,
+    "address": "Gernata Street",
+    "shop": "convenience",
+    "osm": "node/4927385863"
+   },
+   {
+    "name": "Habat Al Lulu Ladies Salon",
+    "emirate": "Sharjah",
+    "lat": 25.34124,
+    "lng": 55.38621,
+    "address": "Al Jabarti Street",
+    "shop": "beauty",
+    "osm": "node/4938517229"
+   },
+   {
+    "name": "Al Lulu Bicycles",
+    "emirate": "Sharjah",
+    "lat": 25.35467,
+    "lng": 55.38805,
+    "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+    "shop": "bicycle",
+    "osm": "node/4938581256"
+   },
+   {
+    "name": "LuLu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30183,
+    "lng": 55.38277,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7333645485"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32225,
+    "lng": 55.38146,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/12118477103"
+   },
+   {
+    "name": "Sahal Al Lulu Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.35478,
+    "lng": 55.39673,
+    "address": "",
+    "shop": "grocery",
+    "osm": "node/13390748731"
+   },
+   {
+    "name": "LuLu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30329,
+    "lng": 55.37416,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/415320541"
+   },
+   {
+    "name": "Lulu Center shj rolla",
+    "emirate": "Sharjah",
+    "lat": 25.36446,
+    "lng": 55.39222,
+    "address": "Al Sharq St.",
+    "shop": "supermarket",
+    "osm": "way/502112114"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.37418,
+    "lng": 55.42139,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/533931443"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.33898,
+    "lng": 55.38826,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1104585062"
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30451,
+    "lng": 55.45006,
+    "address": "Sheikh Khalifa Bin Zayed Al Nahyan Rd - Industrial Area, Muwailih Commercial - Sharjah",
+    "shop": "supermarket",
+    "osm": "way/1119367197"
+   },
+   {
+    "name": "LuLu",
+    "emirate": "Ajman",
+    "lat": 25.4041,
+    "lng": 55.44044,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "optician",
+    "osm": "node/4929164344"
+   },
+   {
+    "name": "Lulu Opticals",
+    "emirate": "Ajman",
+    "lat": 25.39522,
+    "lng": 55.49015,
+    "address": "Sheikh Maktoom Bin Rashid Al Maktoom Street",
+    "shop": "optician",
+    "osm": "node/4937555331"
+   },
+   {
+    "name": "Lulu Opticals",
+    "emirate": "Ajman",
+    "lat": 25.41134,
+    "lng": 55.44361,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "optician",
+    "osm": "node/4941156410"
+   },
+   {
+    "name": "lulu hypermarket umm alquwain",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.52213,
+    "lng": 55.54541,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5621232021"
+   },
+   {
+    "name": "Lulu hypermarket Rak",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.77228,
+    "lng": 55.95911,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4699675889"
+   },
+   {
+    "name": "Lulu Center",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.79185,
+    "lng": 55.9707,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/344963171"
+   },
+   {
+    "name": "LULU super market",
+    "emirate": "Fujairah",
+    "lat": 25.28287,
+    "lng": 56.35697,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4698266190"
+   },
+   {
+    "name": "LuLu Hypermarket",
+    "emirate": "Fujairah",
+    "lat": 25.12008,
+    "lng": 56.32809,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5270842854"
+   },
+   {
+    "name": "LuLu Mall",
+    "emirate": "Fujairah",
+    "lat": 25.11929,
+    "lng": 56.32833,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/315470866"
+   }
+  ],
+  "adnoc-oasis": [
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52729,
+    "lng": 54.6774,
+    "address": "New Shahama",
+    "shop": "convenience",
+    "osm": "node/1472812002"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4395,
+    "lng": 54.41353,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/1827029220"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.09644,
+    "lng": 52.74558,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/1930261852"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45819,
+    "lng": 54.34892,
+    "address": "Al Ghadeer Street",
+    "shop": "convenience",
+    "osm": "node/3272329579"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4298,
+    "lng": 54.39388,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3799885181"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.42295,
+    "lng": 54.45674,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/3903667881"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48959,
+    "lng": 54.37094,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/3959019780"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46862,
+    "lng": 54.3413,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4003595950"
+   },
+   {
+    "name": "ADNOC Oasis 365",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47163,
+    "lng": 54.34082,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4003628848"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46635,
+    "lng": 54.33304,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4015827973"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49273,
+    "lng": 54.36933,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4204353093"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43652,
+    "lng": 54.40243,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4273924592"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49297,
+    "lng": 54.37727,
+    "address": "Um Suqeim Street",
+    "shop": "convenience",
+    "osm": "node/4295954294"
+   },
+   {
+    "name": "ADNOC OASIS",
+    "emirate": "Abu Dhabi",
+    "lat": 23.65778,
+    "lng": 53.70355,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4304899212"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.39857,
+    "lng": 54.69024,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4415282913"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46475,
+    "lng": 54.37527,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4510695397"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47586,
+    "lng": 54.38065,
+    "address": "Tawi Shouf Street",
+    "shop": "convenience",
+    "osm": "node/4526609990"
+   },
+   {
+    "name": "Adnoc oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.69766,
+    "lng": 55.63116,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4594455542"
+   },
+   {
+    "name": "ADNOC Oasis 365",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47161,
+    "lng": 54.37451,
+    "address": "Ahmed Bin Khalaf Al Otaiba Street",
+    "shop": "convenience",
+    "osm": "node/4720797943"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52142,
+    "lng": 54.66953,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5431967925"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.74096,
+    "lng": 54.82994,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5501545021"
+   },
+   {
+    "name": "adnoc oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.818,
+    "lng": 54.98226,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5758312223"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.21829,
+    "lng": 55.68426,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9204387693"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.17947,
+    "lng": 55.18067,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/13355765751"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.19049,
+    "lng": 54.99367,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/14369210101"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.40405,
+    "lng": 54.61227,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/62271390"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.32199,
+    "lng": 54.58859,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/90768148"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.66962,
+    "lng": 54.76242,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/110401857"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.67065,
+    "lng": 54.7594,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/110401867"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.86942,
+    "lng": 54.91941,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/110402716"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.87151,
+    "lng": 54.91517,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/110402717"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45707,
+    "lng": 54.35673,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/141607691"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.42979,
+    "lng": 54.39388,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/152954962"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.39719,
+    "lng": 54.51144,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/168402886"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.39584,
+    "lng": 54.50945,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/168402888"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43187,
+    "lng": 54.43916,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/169138600"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43532,
+    "lng": 54.425,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/169192632"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43449,
+    "lng": 54.42453,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/169194117"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.42869,
+    "lng": 54.4317,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/169194556"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.50083,
+    "lng": 54.37151,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/170292402"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20913,
+    "lng": 55.69232,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/226336667"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48219,
+    "lng": 54.3753,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/287048622"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49815,
+    "lng": 54.37233,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/289212949"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47488,
+    "lng": 54.36679,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/413011808"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4631,
+    "lng": 54.36198,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/417375547"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22182,
+    "lng": 55.76114,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/421469786"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48884,
+    "lng": 54.37066,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/456324848"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.44798,
+    "lng": 54.39883,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/456645217"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4769,
+    "lng": 54.35148,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/474869151"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47639,
+    "lng": 54.37192,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/478347353"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4654,
+    "lng": 54.37592,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/478913254"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.18361,
+    "lng": 55.62768,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/480960673"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22054,
+    "lng": 55.73938,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/480963614"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22522,
+    "lng": 55.73661,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/481665261"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22164,
+    "lng": 55.77816,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/482126379"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.14899,
+    "lng": 55.87927,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5207962934"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 24.9238,
+    "lng": 55.76019,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7942515630"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.32403,
+    "lng": 55.45658,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/9217709553"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.31136,
+    "lng": 55.45862,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9555396501"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 24.99723,
+    "lng": 55.86366,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/10813281243"
+   },
+   {
+    "name": "Adnoc Oasis Petrol Station",
+    "emirate": "Sharjah",
+    "lat": 25.31243,
+    "lng": 55.39398,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13437615127"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.2897,
+    "lng": 55.42997,
+    "address": "Sheikh Mohammed bin Zayed Road, Sharjah",
+    "shop": "convenience",
+    "osm": "way/304650632"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.31694,
+    "lng": 55.42715,
+    "address": "Third Industrial Street",
+    "shop": "convenience",
+    "osm": "way/319384242"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.18363,
+    "lng": 55.71964,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/457091729"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.38184,
+    "lng": 55.4029,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/463599456"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.3704,
+    "lng": 55.41318,
+    "address": "Sheikh Mohammed bin Saqr Al Qasimi Street",
+    "shop": "convenience",
+    "osm": "way/501802464"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.38812,
+    "lng": 55.4195,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/502781846"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.35082,
+    "lng": 55.39439,
+    "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+    "shop": "convenience",
+    "osm": "way/503604155"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.35952,
+    "lng": 55.39919,
+    "address": "Sheikh Zayed Street",
+    "shop": "convenience",
+    "osm": "way/503838983"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.35416,
+    "lng": 55.40794,
+    "address": "Sheikh Zayed Street",
+    "shop": "convenience",
+    "osm": "way/505307225"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.31254,
+    "lng": 55.44826,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1000976284"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.28583,
+    "lng": 55.66167,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1077753318"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.35298,
+    "lng": 55.45164,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1090913489"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.37222,
+    "lng": 55.39836,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1090919368"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.33562,
+    "lng": 55.37228,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1099225026"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.3268,
+    "lng": 55.37581,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1102516830"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.39023,
+    "lng": 55.41675,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1105689977"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.30277,
+    "lng": 55.38313,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1108985987"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.33166,
+    "lng": 55.42219,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1257155194"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.30326,
+    "lng": 55.37061,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1419367426"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.35554,
+    "lng": 55.37891,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1421555659"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.36629,
+    "lng": 55.44972,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1489803954"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.2542,
+    "lng": 55.57594,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1513457303"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.2343,
+    "lng": 55.57426,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1513457314"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.34127,
+    "lng": 55.418,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1526901926"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Sharjah",
+    "lat": 25.33253,
+    "lng": 55.37132,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1539575210"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Ajman",
+    "lat": 25.4041,
+    "lng": 55.50523,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/9271248831"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Ajman",
+    "lat": 25.42913,
+    "lng": 55.50382,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/9281931487"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ajman",
+    "lat": 25.39817,
+    "lng": 55.43121,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/195940242"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ajman",
+    "lat": 25.41965,
+    "lng": 55.44846,
+    "address": "Mohammed Salim Bu Khamis Street",
+    "shop": "convenience",
+    "osm": "way/503657218"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.47491,
+    "lng": 55.69719,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5694317125"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.54644,
+    "lng": 55.55703,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9553256178"
+   },
+   {
+    "name": "Adnoc Oasis",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.55396,
+    "lng": 55.54092,
+    "address": "Maidan Street",
+    "shop": "convenience",
+    "osm": "way/503825840"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.62581,
+    "lng": 55.80829,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/3941260939"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.7473,
+    "lng": 55.92459,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/8326390886"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.72321,
+    "lng": 55.87129,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/136731445"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.7885,
+    "lng": 55.96402,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/138438599"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Fujairah",
+    "lat": 25.51207,
+    "lng": 55.99933,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5909288052"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Fujairah",
+    "lat": 25.58236,
+    "lng": 56.2639,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/176949987"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Fujairah",
+    "lat": 25.59422,
+    "lng": 56.27653,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/176949988"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Fujairah",
+    "lat": 25.12332,
+    "lng": 56.28729,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/744116552"
+   },
+   {
+    "name": "ADNOC Oasis",
+    "emirate": "Fujairah",
+    "lat": 25.16145,
+    "lng": 56.3504,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1523082772"
+   }
+  ],
+  "safa-hyper-safa-express": [
+   {
+    "name": "Al Safa Express",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43188,
+    "lng": 54.56663,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1718154477"
+   },
+   {
+    "name": "SAFA Express Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47831,
+    "lng": 54.35322,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4510168190"
+   },
+   {
+    "name": "Safa Express Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49098,
+    "lng": 54.35919,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4738824110"
+   },
+   {
+    "name": "SAFA express supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47301,
+    "lng": 54.34782,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5813992254"
+   }
+  ],
+  "waitrose": [
+   {
+    "name": "Waitrose",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49564,
+    "lng": 54.40722,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/1925359933"
+   },
+   {
+    "name": "Waitrose Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45705,
+    "lng": 54.61559,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3177722109"
+   },
+   {
+    "name": "Waitrose",
+    "emirate": "Abu Dhabi",
+    "lat": 24.44615,
+    "lng": 54.43904,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3953417636"
+   },
+   {
+    "name": "Waitrose",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45902,
+    "lng": 54.32182,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9208498040"
+   },
+   {
+    "name": "Waitrose",
+    "emirate": "Abu Dhabi",
+    "lat": 24.54955,
+    "lng": 54.4505,
+    "address": "Saadiyat Island, Abu Dhabi",
+    "shop": "supermarket",
+    "osm": "way/412957093"
+   }
+  ],
+  "kmtrading": [
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48601,
+    "lng": 54.36408,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/2361293103"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47462,
+    "lng": 54.34991,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/2361293910"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48907,
+    "lng": 54.35714,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/2361294470"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48489,
+    "lng": 54.36034,
+    "address": "",
+    "shop": "hifi",
+    "osm": "node/2361297180"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.34685,
+    "lng": 54.51515,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3926521219"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48211,
+    "lng": 54.36192,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4331992795"
+   },
+   {
+    "name": "KM Trading Co",
+    "emirate": "Abu Dhabi",
+    "lat": 24.2228,
+    "lng": 55.76476,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4746334800"
+   },
+   {
+    "name": "K.M. Trading Dept. Sore",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49743,
+    "lng": 54.37173,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/11246875891"
+   },
+   {
+    "name": "K M Trading Centre",
+    "emirate": "Sharjah",
+    "lat": 25.35567,
+    "lng": 55.38751,
+    "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+    "shop": "mall",
+    "osm": "way/501844805"
+   },
+   {
+    "name": "KM Trading",
+    "emirate": "Fujairah",
+    "lat": 25.1294,
+    "lng": 56.32759,
+    "address": "",
+    "shop": "yes",
+    "osm": "way/195268204"
+   }
+  ],
+  "grand-emirates-market": [
+   {
+    "name": "Grand Emirates Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47423,
+    "lng": 54.37413,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/2703696544"
+   },
+   {
+    "name": "Grand Emirates Market",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49692,
+    "lng": 54.3805,
+    "address": "",
+    "shop": "department_store",
+    "osm": "way/418029378"
+   }
+  ],
+  "geant": [
+   {
+    "name": "geant",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49108,
+    "lng": 54.39422,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2810828953"
+   },
+   {
+    "name": "Géant Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49373,
+    "lng": 54.40912,
+    "address": "Rabat Street, Abu Dhabi",
+    "shop": "supermarket",
+    "osm": "node/12252231702"
+   },
+   {
+    "name": "Geant",
+    "emirate": "Sharjah",
+    "lat": 25.25556,
+    "lng": 55.57231,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/6180330607"
+   }
+  ],
+  "sharaf-dg": [
+   {
+    "name": "Sharaf DG",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49638,
+    "lng": 54.38308,
+    "address": "أبو ظبي",
+    "shop": "electronics",
+    "osm": "node/3863175770"
+   },
+   {
+    "name": "Sharaf DG",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4347,
+    "lng": 54.41373,
+    "address": "",
+    "shop": "computer",
+    "osm": "node/4107305789"
+   },
+   {
+    "name": "Sharaf DG",
+    "emirate": "Sharjah",
+    "lat": 25.34468,
+    "lng": 55.39851,
+    "address": "Khubaib Bin Esaf Street",
+    "shop": "yes",
+    "osm": "node/4927376237"
+   }
+  ],
+  "almaya": [
+   {
+    "name": "Al Maya Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.51049,
+    "lng": 54.40646,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3919952556"
+   },
+   {
+    "name": "Almaya Supermarkets",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49102,
+    "lng": 54.38299,
+    "address": "Al Daqayiq Street",
+    "shop": "supermarket",
+    "osm": "node/4745885076"
+   },
+   {
+    "name": "Almaya",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49247,
+    "lng": 54.37147,
+    "address": "Humaid Alhasm Al Rumaithi Street",
+    "shop": "yes",
+    "osm": "node/4749164540"
+   },
+   {
+    "name": "Almaya Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.44586,
+    "lng": 54.72955,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4760312314"
+   },
+   {
+    "name": "Almaya Supermaket",
+    "emirate": "Sharjah",
+    "lat": 25.3573,
+    "lng": 55.39286,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "node/4931546618"
+   },
+   {
+    "name": "Almaya Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3571,
+    "lng": 55.39295,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "node/4937273258"
+   },
+   {
+    "name": "Al Maya Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.39152,
+    "lng": 55.43526,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2467550279"
+   },
+   {
+    "name": "Almaya",
+    "emirate": "Ajman",
+    "lat": 25.40981,
+    "lng": 55.43418,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4944565293"
+   },
+   {
+    "name": "Almaya",
+    "emirate": "Ajman",
+    "lat": 25.40144,
+    "lng": 55.44402,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/504253959"
+   },
+   {
+    "name": "Al Maya Supermarket",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.69459,
+    "lng": 55.79785,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10716421693"
+   }
+  ],
+  "ace-hardware": [
+   {
+    "name": "Ace Hardware",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52065,
+    "lng": 54.37359,
+    "address": "",
+    "shop": "doityourself",
+    "osm": "node/3937919464"
+   },
+   {
+    "name": "Ace Hardware",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49199,
+    "lng": 54.61257,
+    "address": "أبو ظبي",
+    "shop": "doityourself",
+    "osm": "way/238956556"
+   },
+   {
+    "name": "Ace Hardware",
+    "emirate": "Sharjah",
+    "lat": 25.33153,
+    "lng": 55.39776,
+    "address": "Wahda St., Sharjah",
+    "shop": "hardware",
+    "osm": "way/501776521"
+   }
+  ],
+  "mothercare": [
+   {
+    "name": "Mothercare",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43539,
+    "lng": 54.45567,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/3998914014"
+   },
+   {
+    "name": "Mother Care",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48725,
+    "lng": 54.60855,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/5042743313"
+   }
+  ],
+  "al-jaber-optical": [
+   {
+    "name": "Al Jaber Optical",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43542,
+    "lng": 54.4556,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/3999015657"
+   },
+   {
+    "name": "Al Jaber Optical",
+    "emirate": "Sharjah",
+    "lat": 25.29806,
+    "lng": 55.37364,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/12498810700"
+   },
+   {
+    "name": "Al Jaber Optical",
+    "emirate": "Sharjah",
+    "lat": 25.29729,
+    "lng": 55.37156,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/12498810746"
+   }
+  ],
+  "virgin": [
+   {
+    "name": "Virgin Megastore",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48946,
+    "lng": 54.60796,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4054576521"
+   },
+   {
+    "name": "Virgin MEGASTORE",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46995,
+    "lng": 54.37415,
+    "address": "",
+    "shop": "computer",
+    "osm": "node/5763821853"
+   }
+  ],
+  "emax": [
+   {
+    "name": "EMax",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48965,
+    "lng": 54.60796,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4054576522"
+   },
+   {
+    "name": "EMAX",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49385,
+    "lng": 54.3696,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4130065197"
+   },
+   {
+    "name": "Emax",
+    "emirate": "Sharjah",
+    "lat": 25.36606,
+    "lng": 55.40265,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4438541564"
+   }
+  ],
+  "alam-supermarket": [
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43413,
+    "lng": 54.43447,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4066165473"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.45236,
+    "lng": 54.38647,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/4135718690"
+   },
+   {
+    "name": "ALAM Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48025,
+    "lng": 54.36579,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4261111991"
+   },
+   {
+    "name": "Alam supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.37385,
+    "lng": 54.51002,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4577165489"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.32716,
+    "lng": 54.53639,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/4751559671"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22261,
+    "lng": 55.77436,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4755059729"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.37242,
+    "lng": 54.50661,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4938217421"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36011,
+    "lng": 55.38909,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4929584306"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.35882,
+    "lng": 55.39453,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "node/4937312952"
+   },
+   {
+    "name": "Alam Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.40579,
+    "lng": 55.43736,
+    "address": "Street 47",
+    "shop": "supermarket",
+    "osm": "node/4942381247"
+   }
+  ],
+  "aster-opticals": [
+   {
+    "name": "Grand Optics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48953,
+    "lng": 54.60912,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4077708098"
+   },
+   {
+    "name": "Grand Optics",
+    "emirate": "Sharjah",
+    "lat": 25.38848,
+    "lng": 55.42133,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4537609800"
+   }
+  ],
+  "brands-for-less": [
+   {
+    "name": "Brands For Less",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47077,
+    "lng": 54.35097,
+    "address": "",
+    "shop": "clothes",
+    "osm": "node/4109661895"
+   },
+   {
+    "name": "Brands for Less",
+    "emirate": "Sharjah",
+    "lat": 25.33248,
+    "lng": 55.39769,
+    "address": "22 Street",
+    "shop": "clothes",
+    "osm": "node/4924971546"
+   },
+   {
+    "name": "Brands for Less",
+    "emirate": "Sharjah",
+    "lat": 25.3164,
+    "lng": 55.38353,
+    "address": "Al Wahda Street",
+    "shop": "clothes",
+    "osm": "node/4925230846"
+   },
+   {
+    "name": "Brands for Less",
+    "emirate": "Sharjah",
+    "lat": 25.32432,
+    "lng": 55.3745,
+    "address": "Al Khan Street",
+    "shop": "yes",
+    "osm": "node/4931542851"
+   },
+   {
+    "name": "brands for less",
+    "emirate": "Sharjah",
+    "lat": 25.32191,
+    "lng": 55.38562,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/5919365219"
+   },
+   {
+    "name": "Brands For Less",
+    "emirate": "Sharjah",
+    "lat": 25.29812,
+    "lng": 55.37598,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12294449614"
+   }
+  ],
+  "yateem-optician": [
+   {
+    "name": "Yateem Optician",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49322,
+    "lng": 54.36878,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4149209589"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49191,
+    "lng": 54.36058,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4530314590"
+   },
+   {
+    "name": "Yateem Optics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48795,
+    "lng": 54.60697,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/4935270323"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43377,
+    "lng": 54.41277,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553071"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43914,
+    "lng": 54.57492,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553072"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22196,
+    "lng": 55.76762,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553073"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.07518,
+    "lng": 52.67186,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553076"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47013,
+    "lng": 54.37241,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553077"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22208,
+    "lng": 55.78183,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553078"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Abu Dhabi",
+    "lat": 24.40863,
+    "lng": 54.49127,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553079"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.50197,
+    "lng": 54.39087,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553080"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47581,
+    "lng": 54.32217,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553085"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49586,
+    "lng": 54.38268,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553087"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.31303,
+    "lng": 54.62075,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553089"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33279,
+    "lng": 54.52428,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553090"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46998,
+    "lng": 54.3521,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553094"
+   },
+   {
+    "name": "Yateem Optics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4899,
+    "lng": 54.60916,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706601177"
+   },
+   {
+    "name": "Yateem Optics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33442,
+    "lng": 54.52434,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706601181"
+   },
+   {
+    "name": "Yateem Optics",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3983,
+    "lng": 54.56014,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706601182"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Abu Dhabi",
+    "lat": 24.41059,
+    "lng": 54.5657,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/10230913219"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Sharjah",
+    "lat": 25.31709,
+    "lng": 55.45479,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553074"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Sharjah",
+    "lat": 25.32535,
+    "lng": 55.39369,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553084"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Sharjah",
+    "lat": 25.29764,
+    "lng": 55.37142,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553086"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Sharjah",
+    "lat": 25.32374,
+    "lng": 55.38191,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553101"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Sharjah",
+    "lat": 25.29773,
+    "lng": 55.37519,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/13063643632"
+   },
+   {
+    "name": "Yateem Optician",
+    "emirate": "Ajman",
+    "lat": 25.40652,
+    "lng": 55.44388,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553097"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.78398,
+    "lng": 55.96537,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553081"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.77236,
+    "lng": 55.95959,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553100"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Fujairah",
+    "lat": 25.12143,
+    "lng": 56.33105,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553075"
+   },
+   {
+    "name": "Yateem",
+    "emirate": "Fujairah",
+    "lat": 25.12319,
+    "lng": 56.31637,
+    "address": "",
+    "shop": "optician",
+    "osm": "node/8706553092"
+   }
+  ],
+  "early-learning-centre": [
+   {
+    "name": "early learning centre",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43418,
+    "lng": 54.41294,
+    "address": "",
+    "shop": "toys",
+    "osm": "node/4398733489"
+   },
+   {
+    "name": "Early Learning Center",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48986,
+    "lng": 54.60898,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/5042298622"
+   }
+  ],
+  "grand": [
+   {
+    "name": "Royal Grand Hypermarket LLC",
+    "emirate": "Abu Dhabi",
+    "lat": 24.365,
+    "lng": 54.5176,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4562290136"
+   },
+   {
+    "name": "Grand Mart Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.18429,
+    "lng": 55.62891,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4915536442"
+   },
+   {
+    "name": "Grand Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.28034,
+    "lng": 55.7314,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/501002059"
+   }
+  ],
+  "almadina": [
+   {
+    "name": "Al Madina Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.252,
+    "lng": 54.62702,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4584229490"
+   },
+   {
+    "name": "Alam Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.36208,
+    "lng": 54.51702,
+    "address": "شارع 17",
+    "shop": "supermarket",
+    "osm": "node/4751084466"
+   },
+   {
+    "name": "Express Al Madina Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35394,
+    "lng": 54.49001,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4796502525"
+   },
+   {
+    "name": "Express Al Madina Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35227,
+    "lng": 54.4904,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5013425649"
+   },
+   {
+    "name": "Wafa Al Madina Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35475,
+    "lng": 54.52159,
+    "address": "14th Street",
+    "shop": "supermarket",
+    "osm": "way/483123048"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.15043,
+    "lng": 55.82886,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/483258794"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32082,
+    "lng": 55.38692,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4291516792"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34582,
+    "lng": 55.39282,
+    "address": "Khabab Bin Al Arat Street",
+    "shop": "supermarket",
+    "osm": "node/4320571690"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.31244,
+    "lng": 55.37597,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4336604156"
+   },
+   {
+    "name": "Al Madina Supermarket LLC",
+    "emirate": "Sharjah",
+    "lat": 25.37582,
+    "lng": 55.40323,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4476171827"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30793,
+    "lng": 55.37413,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4924527561"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.31232,
+    "lng": 55.37832,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4924527567"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36351,
+    "lng": 55.38969,
+    "address": "Arabian Gulf Street",
+    "shop": "supermarket",
+    "osm": "node/4927040790"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30107,
+    "lng": 55.37284,
+    "address": "Malaka Street",
+    "shop": "supermarket",
+    "osm": "node/4927219690"
+   },
+   {
+    "name": "Al Madina Super Market",
+    "emirate": "Sharjah",
+    "lat": 25.32289,
+    "lng": 55.40425,
+    "address": "1st Industrial Road",
+    "shop": "supermarket",
+    "osm": "node/4929561479"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.35536,
+    "lng": 55.38111,
+    "address": "Al Maraija Street",
+    "shop": "supermarket",
+    "osm": "node/4929564920"
+   },
+   {
+    "name": "Bawabat Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34036,
+    "lng": 55.3737,
+    "address": "Street 110",
+    "shop": "convenience",
+    "osm": "node/4931297965"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.31893,
+    "lng": 55.375,
+    "address": "Al Taawun Street",
+    "shop": "supermarket",
+    "osm": "node/4931523185"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3577,
+    "lng": 55.39068,
+    "address": "16 Street",
+    "shop": "supermarket",
+    "osm": "node/4931547237"
+   },
+   {
+    "name": "Farhat Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3236,
+    "lng": 55.38027,
+    "address": "29 Street",
+    "shop": "supermarket",
+    "osm": "node/4931636700"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32855,
+    "lng": 55.37642,
+    "address": "17 Street",
+    "shop": "supermarket",
+    "osm": "node/4932506537"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32802,
+    "lng": 55.3762,
+    "address": "17 Street",
+    "shop": "convenience",
+    "osm": "node/4932652244"
+   },
+   {
+    "name": "Al Madina Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32181,
+    "lng": 55.38417,
+    "address": "Omar Abu Reesheh Street",
+    "shop": "supermarket",
+    "osm": "node/4937255784"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.33802,
+    "lng": 55.3883,
+    "address": "Al Ezz Bin Abdulsalam Street",
+    "shop": "supermarket",
+    "osm": "node/4937468911"
+   },
+   {
+    "name": "Hilal Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.31483,
+    "lng": 55.42551,
+    "address": "Third Industrial Street",
+    "shop": "supermarket",
+    "osm": "node/4941118439"
+   },
+   {
+    "name": "Najm Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.31386,
+    "lng": 55.42474,
+    "address": "Third Industrial Street",
+    "shop": "convenience",
+    "osm": "node/4941118451"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34973,
+    "lng": 55.4004,
+    "address": "Hateb Bin Abi Balata'ah Street",
+    "shop": "supermarket",
+    "osm": "node/4944653850"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.35154,
+    "lng": 55.38941,
+    "address": "4 Street",
+    "shop": "supermarket",
+    "osm": "node/4952956245"
+   },
+   {
+    "name": "Ghazal Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34883,
+    "lng": 55.39093,
+    "address": "Al Miqdad Bin Amr Street",
+    "shop": "supermarket",
+    "osm": "node/4953101552"
+   },
+   {
+    "name": "Shuaa Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34809,
+    "lng": 55.39408,
+    "address": "Al Hussain Bin Al Hareth Street",
+    "shop": "supermarket",
+    "osm": "node/4953615338"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36976,
+    "lng": 55.40146,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4969920142"
+   },
+   {
+    "name": "Shabab Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30383,
+    "lng": 55.37942,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13655235614"
+   },
+   {
+    "name": "Al Madina Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36442,
+    "lng": 55.39428,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/458013161"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.33204,
+    "lng": 55.39169,
+    "address": "49 Street",
+    "shop": "supermarket",
+    "osm": "way/503422581"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34682,
+    "lng": 55.39095,
+    "address": "King Abdul Aziz Street",
+    "shop": "supermarket",
+    "osm": "way/503457029"
+   },
+   {
+    "name": "Rabie Al Madina Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30795,
+    "lng": 55.40465,
+    "address": "Second Industrial Street",
+    "shop": "supermarket",
+    "osm": "way/505417800"
+   },
+   {
+    "name": "Almadina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.43886,
+    "lng": 55.54759,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4906707407"
+   },
+   {
+    "name": "Al Madina Super Market",
+    "emirate": "Ajman",
+    "lat": 25.43299,
+    "lng": 55.56375,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4906707418"
+   },
+   {
+    "name": "Soor Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.43288,
+    "lng": 55.56504,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4911702398"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.40488,
+    "lng": 55.49974,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4927406588"
+   },
+   {
+    "name": "Zwad Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.39689,
+    "lng": 55.54064,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4937383371"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.40554,
+    "lng": 55.43327,
+    "address": "Al Zaher Street",
+    "shop": "supermarket",
+    "osm": "node/4940908516"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.41023,
+    "lng": 55.44934,
+    "address": "68 Street",
+    "shop": "supermarket",
+    "osm": "node/4941014544"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.43847,
+    "lng": 55.54945,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4962301918"
+   },
+   {
+    "name": "Al madina super market",
+    "emirate": "Ajman",
+    "lat": 25.37588,
+    "lng": 55.47627,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5142648225"
+   },
+   {
+    "name": "New Al Madina Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.39037,
+    "lng": 55.57157,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9917150282"
+   },
+   {
+    "name": "HELAL AL MADINA SUPERMARKET",
+    "emirate": "Ajman",
+    "lat": 25.38783,
+    "lng": 55.45918,
+    "address": "شارع الكويت, النعيمية",
+    "shop": "supermarket",
+    "osm": "node/10101337633"
+   },
+   {
+    "name": "Metro Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.43673,
+    "lng": 55.53939,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/499999757"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.40561,
+    "lng": 55.50099,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/502484756"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.43785,
+    "lng": 55.51314,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/503432869"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.41985,
+    "lng": 55.45029,
+    "address": "69 Street",
+    "shop": "supermarket",
+    "osm": "way/503624856"
+   },
+   {
+    "name": "Al Madina Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.39235,
+    "lng": 55.46725,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/503863321"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.41117,
+    "lng": 55.44108,
+    "address": "Abu Bakr Al Siddiq Street",
+    "shop": "supermarket",
+    "osm": "way/504237243"
+   },
+   {
+    "name": "Al Madina supermarket",
+    "emirate": "Fujairah",
+    "lat": 25.12502,
+    "lng": 56.35415,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5396197413"
+   },
+   {
+    "name": "Al Madina Supermarket",
+    "emirate": "Fujairah",
+    "lat": 25.15763,
+    "lng": 56.34586,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7489120402"
+   },
+   {
+    "name": "Al Madina supermarket",
+    "emirate": "Fujairah",
+    "lat": 25.13814,
+    "lng": 56.35082,
+    "address": "طريق الملك فيصل",
+    "shop": "supermarket",
+    "osm": "node/8106047717"
+   }
+  ],
+  "express-al-madeena-hypermarket": [
+   {
+    "name": "Abrar Al Madeena Studio",
+    "emirate": "Abu Dhabi",
+    "lat": 24.44738,
+    "lng": 54.39126,
+    "address": "",
+    "shop": "copyshop",
+    "osm": "node/4622136292"
+   },
+   {
+    "name": "AL Madinah Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33597,
+    "lng": 54.53311,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4749927387"
+   },
+   {
+    "name": "Rabee Al Madeena Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3544,
+    "lng": 54.48635,
+    "address": "14th Street",
+    "shop": "supermarket",
+    "osm": "node/4758467895"
+   },
+   {
+    "name": "Al Madeena Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49519,
+    "lng": 54.37981,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5323318226"
+   },
+   {
+    "name": "Saqer Al Madeena",
+    "emirate": "Sharjah",
+    "lat": 25.3032,
+    "lng": 55.37116,
+    "address": "Gernata Street",
+    "shop": "supermarket",
+    "osm": "node/4167030813"
+   },
+   {
+    "name": "Njmat Al Madeena Hairdressing Salon",
+    "emirate": "Sharjah",
+    "lat": 25.29769,
+    "lng": 55.36759,
+    "address": "13 Street",
+    "shop": "hairdresser",
+    "osm": "node/4929303670"
+   },
+   {
+    "name": "Shatee Al Madeena",
+    "emirate": "Sharjah",
+    "lat": 25.33629,
+    "lng": 55.39729,
+    "address": "Suraqah Bin Ka'eb Street",
+    "shop": "electrical",
+    "osm": "node/4929607470"
+   },
+   {
+    "name": "Al Madeena Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36139,
+    "lng": 55.38863,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4931052544"
+   },
+   {
+    "name": "Rukn Al Madeenah",
+    "emirate": "Sharjah",
+    "lat": 25.32341,
+    "lng": 55.38427,
+    "address": "1 Street",
+    "shop": "convenience",
+    "osm": "node/4937069045"
+   },
+   {
+    "name": "Al Madeena Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3365,
+    "lng": 55.38912,
+    "address": "Al Ezz Bin Abdulsalam Street",
+    "shop": "supermarket",
+    "osm": "node/4937369621"
+   },
+   {
+    "name": "Marsharif Al Madeena",
+    "emirate": "Sharjah",
+    "lat": 25.3387,
+    "lng": 55.39015,
+    "address": "Abdullah Bin Rawaha Street",
+    "shop": "convenience",
+    "osm": "node/4937555369"
+   },
+   {
+    "name": "Shatee Al Madeena Grocery",
+    "emirate": "Sharjah",
+    "lat": 25.34015,
+    "lng": 55.38688,
+    "address": "Ahmad Bin Majid Street",
+    "shop": "convenience",
+    "osm": "node/4937642056"
+   },
+   {
+    "name": "Al Madeena Al Qadeema Tailoring & Embroidery",
+    "emirate": "Sharjah",
+    "lat": 25.35367,
+    "lng": 55.38767,
+    "address": "Abdulrahman Bin Oaf Street",
+    "shop": "tailor",
+    "osm": "node/4938731335"
+   },
+   {
+    "name": "Musbah Al Madeena",
+    "emirate": "Sharjah",
+    "lat": 25.34505,
+    "lng": 55.38939,
+    "address": "Abdullah Bin Suhail Street",
+    "shop": "supermarket",
+    "osm": "node/4940824191"
+   },
+   {
+    "name": "Shams Al Madeena Party Services",
+    "emirate": "Sharjah",
+    "lat": 25.34475,
+    "lng": 55.40335,
+    "address": "University City Road",
+    "shop": "yes",
+    "osm": "node/4942989160"
+   },
+   {
+    "name": "Durat Al Madeena Gents Salon",
+    "emirate": "Sharjah",
+    "lat": 25.34737,
+    "lng": 55.39183,
+    "address": "Anas Bin Muath Street",
+    "shop": "hairdresser",
+    "osm": "node/4953182253"
+   },
+   {
+    "name": "Ramz Al Madeena",
+    "emirate": "Sharjah",
+    "lat": 25.32466,
+    "lng": 55.37521,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5726287712"
+   },
+   {
+    "name": "Khat Al Madeena Supermarket - Um Altarafa Branch",
+    "emirate": "Sharjah",
+    "lat": 25.35346,
+    "lng": 55.38686,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13431600033"
+   },
+   {
+    "name": "Safa Al Madeena Foodstuff Trading",
+    "emirate": "Ajman",
+    "lat": 25.40357,
+    "lng": 55.51891,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4931589885"
+   },
+   {
+    "name": "Saif Al Madeena",
+    "emirate": "Ajman",
+    "lat": 25.39295,
+    "lng": 55.4576,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4940959136"
+   },
+   {
+    "name": "Badar Al Madeena",
+    "emirate": "Ajman",
+    "lat": 25.39709,
+    "lng": 55.44952,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4941071130"
+   },
+   {
+    "name": "Al Madeena",
+    "emirate": "Ajman",
+    "lat": 25.40017,
+    "lng": 55.44613,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4941098545"
+   },
+   {
+    "name": "Al Madeena Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.39131,
+    "lng": 55.43713,
+    "address": "Abad bin Bashar Street",
+    "shop": "supermarket",
+    "osm": "node/4952681112"
+   },
+   {
+    "name": "Al Madeena Trading",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.58551,
+    "lng": 55.57625,
+    "address": "Al Goub Street",
+    "shop": "yes",
+    "osm": "node/4937278910"
+   },
+   {
+    "name": "Al Madeena Car Upholstery",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.80638,
+    "lng": 55.98056,
+    "address": "Sheikh Saqr Bin Mohammad Al Qasimi Road",
+    "shop": "car",
+    "osm": "node/4254738290"
+   },
+   {
+    "name": "Al Madeena grocery",
+    "emirate": "Fujairah",
+    "lat": 25.12218,
+    "lng": 56.34976,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/5396197428"
+   }
+  ],
+  "big-mart": [
+   {
+    "name": "Big mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35667,
+    "lng": 54.49998,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4646630695"
+   },
+   {
+    "name": "Big Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3275,
+    "lng": 54.53261,
+    "address": "أبو ظبي",
+    "shop": "department_store",
+    "osm": "node/4765941828"
+   },
+   {
+    "name": "Big Mart Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49155,
+    "lng": 54.37189,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11759124270"
+   },
+   {
+    "name": "BIG Mart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3567,
+    "lng": 54.5013,
+    "address": "13th Street",
+    "shop": "supermarket",
+    "osm": "way/482764449"
+   },
+   {
+    "name": "BIG MART",
+    "emirate": "Ajman",
+    "lat": 25.38813,
+    "lng": 55.46091,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1094102361"
+   }
+  ],
+  "ramez": [
+   {
+    "name": "RAMEZ",
+    "emirate": "Abu Dhabi",
+    "lat": 24.54504,
+    "lng": 54.67586,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4663294195"
+   },
+   {
+    "name": "ramez mart",
+    "emirate": "Sharjah",
+    "lat": 25.30679,
+    "lng": 55.44263,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4109652297"
+   },
+   {
+    "name": "Ramez Mall",
+    "emirate": "Sharjah",
+    "lat": 25.33548,
+    "lng": 55.41539,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4634421392"
+   },
+   {
+    "name": "Ramez",
+    "emirate": "Sharjah",
+    "lat": 25.30566,
+    "lng": 55.44291,
+    "address": "Sheikh Mohammed Bin Zayed Road",
+    "shop": "supermarket",
+    "osm": "node/4926955350"
+   },
+   {
+    "name": "Ramez Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30278,
+    "lng": 55.366,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1113553023"
+   },
+   {
+    "name": "Ramez Shopping Centre",
+    "emirate": "Ajman",
+    "lat": 25.37893,
+    "lng": 55.45976,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/247093067"
+   }
+  ],
+  "safeer-market": [
+   {
+    "name": "Safeer",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49387,
+    "lng": 54.38342,
+    "address": "Ahmed Bin Hamed Al Hamed Street",
+    "shop": "department_store",
+    "osm": "node/4723035683"
+   },
+   {
+    "name": "Safeer Flowers",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47547,
+    "lng": 54.351,
+    "address": "",
+    "shop": "florist",
+    "osm": "node/4758943925"
+   },
+   {
+    "name": "Safeer mall",
+    "emirate": "Abu Dhabi",
+    "lat": 24.27074,
+    "lng": 55.74699,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/224383269"
+   },
+   {
+    "name": "Safeer Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.24213,
+    "lng": 55.74655,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/225780087"
+   },
+   {
+    "name": "Al Safeer",
+    "emirate": "Sharjah",
+    "lat": 25.33252,
+    "lng": 55.3923,
+    "address": "King Faisal St.",
+    "shop": "supermarket",
+    "osm": "node/4183796910"
+   },
+   {
+    "name": "Safeer Market",
+    "emirate": "Sharjah",
+    "lat": 25.32555,
+    "lng": 55.37737,
+    "address": "Al Khan Street",
+    "shop": "supermarket",
+    "osm": "node/4929474222"
+   },
+   {
+    "name": "Al Safeer Laundry",
+    "emirate": "Sharjah",
+    "lat": 25.3256,
+    "lng": 55.37912,
+    "address": "Al Qasba'a Street",
+    "shop": "laundry",
+    "osm": "node/4932493471"
+   },
+   {
+    "name": "Al Safeer",
+    "emirate": "Sharjah",
+    "lat": 25.34335,
+    "lng": 55.39562,
+    "address": "King Abdul Aziz Street",
+    "shop": "optician",
+    "osm": "node/4937250075"
+   },
+   {
+    "name": "Al Safeer Flour Mill",
+    "emirate": "Sharjah",
+    "lat": 25.32542,
+    "lng": 55.43319,
+    "address": "Third Industrial Street",
+    "shop": "yes",
+    "osm": "node/4941080937"
+   },
+   {
+    "name": "Al Safeer Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.28808,
+    "lng": 55.89512,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/230825088"
+   },
+   {
+    "name": "Al Safeer Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.36144,
+    "lng": 55.39201,
+    "address": "Arabian Gulf Street",
+    "shop": "supermarket",
+    "osm": "way/502167328"
+   },
+   {
+    "name": "Safeer Mall",
+    "emirate": "Ajman",
+    "lat": 25.39011,
+    "lng": 55.44485,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/167290465"
+   },
+   {
+    "name": "Safeer Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.39321,
+    "lng": 55.45572,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/246510984"
+   },
+   {
+    "name": "Safeer Hyper Market",
+    "emirate": "Ajman",
+    "lat": 25.39941,
+    "lng": 55.50273,
+    "address": "شارع الشيخ مكتوم بن راشد المكتوم",
+    "shop": "mall",
+    "osm": "way/397799929"
+   },
+   {
+    "name": "Safeer Market",
+    "emirate": "Fujairah",
+    "lat": 25.12726,
+    "lng": 56.33525,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/195274657"
+   },
+   {
+    "name": "Safeer",
+    "emirate": "Fujairah",
+    "lat": 25.60023,
+    "lng": 56.26902,
+    "address": "",
+    "shop": "yes",
+    "osm": "way/586026820"
+   }
+  ],
+  "homes-r-us": [
+   {
+    "name": "Homes R Us",
+    "emirate": "Abu Dhabi",
+    "lat": 24.5244,
+    "lng": 54.67206,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/4735487670"
+   },
+   {
+    "name": "Homes R Us",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22524,
+    "lng": 55.7386,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/5244698821"
+   },
+   {
+    "name": "Homes R Us AAN",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22533,
+    "lng": 55.7387,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/5279456922"
+   },
+   {
+    "name": "Homes r Us",
+    "emirate": "Ajman",
+    "lat": 25.3908,
+    "lng": 55.4685,
+    "address": "Sheikh Khalifa Bin Zayed Street",
+    "shop": "furniture",
+    "osm": "node/4102866017"
+   },
+   {
+    "name": "homes r us",
+    "emirate": "Fujairah",
+    "lat": 25.12641,
+    "lng": 56.32188,
+    "address": "",
+    "shop": "furniture",
+    "osm": "way/540412290"
+   }
+  ],
+  "pan-home": [
+   {
+    "name": "Pan Emirates Furniture",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22752,
+    "lng": 55.73877,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/4740038696"
+   },
+   {
+    "name": "Pan Home",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52411,
+    "lng": 54.67167,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/11149740788"
+   },
+   {
+    "name": "PAN Home",
+    "emirate": "Abu Dhabi",
+    "lat": 24.4781,
+    "lng": 54.32184,
+    "address": "",
+    "shop": "furniture",
+    "osm": "way/225764886"
+   },
+   {
+    "name": "Pan Home",
+    "emirate": "Sharjah",
+    "lat": 25.3319,
+    "lng": 55.4026,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/11149740787"
+   },
+   {
+    "name": "Pan Home",
+    "emirate": "Sharjah",
+    "lat": 25.3216,
+    "lng": 55.45754,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/12273417534"
+   },
+   {
+    "name": "Pan Home",
+    "emirate": "Fujairah",
+    "lat": 25.12667,
+    "lng": 56.29624,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/10065111219"
+   }
+  ],
+  "daiso": [
+   {
+    "name": "Daiso",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22455,
+    "lng": 55.76892,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4746348913"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.52365,
+    "lng": 54.67148,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356603"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.24426,
+    "lng": 55.72565,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356607"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.16194,
+    "lng": 55.80642,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356615"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.07571,
+    "lng": 52.67212,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872383218"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22212,
+    "lng": 55.78217,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872383220"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49587,
+    "lng": 54.38293,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872383222"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.34375,
+    "lng": 55.79309,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872383223"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47035,
+    "lng": 54.37355,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872383224"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33098,
+    "lng": 54.52414,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/8872383225"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.46973,
+    "lng": 54.35239,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/10230913230"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.3116,
+    "lng": 54.6209,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/10230913233"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48229,
+    "lng": 54.36689,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/10230913234"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.43476,
+    "lng": 54.41294,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/10230913235"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48864,
+    "lng": 54.61035,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/10230913236"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "lat": 25.32514,
+    "lng": 55.39394,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356602"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "lat": 25.29781,
+    "lng": 55.37565,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356605"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Sharjah",
+    "lat": 25.31723,
+    "lng": 55.45471,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356611"
+   },
+   {
+    "name": "Daiso",
+    "emirate": "Sharjah",
+    "lat": 25.34483,
+    "lng": 55.3984,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12330950253"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Ajman",
+    "lat": 25.3847,
+    "lng": 55.47633,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356616"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Ajman",
+    "lat": 25.40075,
+    "lng": 55.47964,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8944217580"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.78569,
+    "lng": 55.96494,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356600"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.72854,
+    "lng": 55.91988,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/8872356613"
+   },
+   {
+    "name": "Daiso",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.78896,
+    "lng": 55.96868,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "way/338580033"
+   },
+   {
+    "name": "Daiso Japan",
+    "emirate": "Fujairah",
+    "lat": 25.11954,
+    "lng": 56.32895,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/8872356612"
+   },
+   {
+    "name": "Daiso",
+    "emirate": "Fujairah",
+    "lat": 25.12828,
+    "lng": 56.32423,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "way/539899910"
+   }
+  ],
+  "seven-emirates-supermarket": [
+   {
+    "name": "Seven Emirates Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49883,
+    "lng": 54.37225,
+    "address": "Al Fakhr Street",
+    "shop": "supermarket",
+    "osm": "node/4749077285"
+   },
+   {
+    "name": "Seven Emirates Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.49183,
+    "lng": 54.37054,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/9665694618"
+   }
+  ],
+  "megamart": [
+   {
+    "name": "Megamart",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22191,
+    "lng": 55.78044,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4749974051"
+   },
+   {
+    "name": "jahli megamart ميغامارت",
+    "emirate": "Abu Dhabi",
+    "lat": 24.21264,
+    "lng": 55.75232,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/499370320"
+   },
+   {
+    "name": "Mega Mart",
+    "emirate": "Sharjah",
+    "lat": 25.34213,
+    "lng": 55.39052,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4212690494"
+   },
+   {
+    "name": "Megamart",
+    "emirate": "Sharjah",
+    "lat": 25.31761,
+    "lng": 55.38145,
+    "address": "Abdul Salam Arif",
+    "shop": "supermarket",
+    "osm": "node/4937266518"
+   },
+   {
+    "name": "Megamart",
+    "emirate": "Sharjah",
+    "lat": 25.34019,
+    "lng": 55.39057,
+    "address": "Zayd Bin Wadi'ah Street",
+    "shop": "supermarket",
+    "osm": "node/4937555352"
+   },
+   {
+    "name": "Mega Mart",
+    "emirate": "Sharjah",
+    "lat": 25.34462,
+    "lng": 55.39848,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/12330950262"
+   }
+  ],
+  "supercare-pharmacy": [
+   {
+    "name": "Super Care",
+    "emirate": "Abu Dhabi",
+    "lat": 24.32197,
+    "lng": 54.53655,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4758502427"
+   },
+   {
+    "name": "Super care laundry",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35344,
+    "lng": 54.49748,
+    "address": "",
+    "shop": "laundry",
+    "osm": "node/5091941221"
+   }
+  ],
+  "baniyas-spike": [
+   {
+    "name": "Baniyas Spike",
+    "emirate": "Abu Dhabi",
+    "lat": 24.32386,
+    "lng": 54.53458,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4758563700"
+   }
+  ],
+  "royal-gulf-hypermarket": [
+   {
+    "name": "Baniyas",
+    "emirate": "Abu Dhabi",
+    "lat": 23.66175,
+    "lng": 53.72888,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4904496823"
+   }
+  ],
+  "afcoop-hypermarket": [
+   {
+    "name": "Al Ain Co-op Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20371,
+    "lng": 55.58451,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4917073413"
+   },
+   {
+    "name": "Al Ain Co-operative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.22044,
+    "lng": 55.77018,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/102804945"
+   },
+   {
+    "name": "Al Ain Cooperative Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.03991,
+    "lng": 55.84457,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/483468762"
+   },
+   {
+    "name": "Al Ain Co-op Society",
+    "emirate": "Abu Dhabi",
+    "lat": 24.20725,
+    "lng": 55.71984,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/500255189"
+   }
+  ],
+  "home-style-furniture-homeware": [
+   {
+    "name": "Home Style",
+    "emirate": "Abu Dhabi",
+    "lat": 24.23411,
+    "lng": 55.71997,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/4917663290"
+   }
+  ],
+  "ikea": [
+   {
+    "name": "IKEA",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48947,
+    "lng": 54.61351,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/5038938433"
+   },
+   {
+    "name": "Ikea",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47028,
+    "lng": 54.37304,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/9914381617"
+   },
+   {
+    "name": "IKEA",
+    "emirate": "Abu Dhabi",
+    "lat": 24.16406,
+    "lng": 55.8083,
+    "address": "",
+    "shop": "furniture",
+    "osm": "way/483052841"
+   }
+  ],
+  "viva": [
+   {
+    "name": "Viva Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47672,
+    "lng": 54.36602,
+    "address": "أبو ظبي",
+    "shop": "supermarket",
+    "osm": "node/5250216222"
+   },
+   {
+    "name": "Viva Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.26496,
+    "lng": 55.73962,
+    "address": "العين",
+    "shop": "supermarket",
+    "osm": "way/1118326707"
+   },
+   {
+    "name": "Viva Supermarket",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.78182,
+    "lng": 55.94118,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1332870939"
+   }
+  ],
+  "home-box": [
+   {
+    "name": "Home Box",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48761,
+    "lng": 54.36103,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/5358573222"
+   },
+   {
+    "name": "Home Box",
+    "emirate": "Sharjah",
+    "lat": 25.3403,
+    "lng": 55.41138,
+    "address": "",
+    "shop": "furniture",
+    "osm": "way/1526901928"
+   }
+  ],
+  "danube-home": [
+   {
+    "name": "Danube Home",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35698,
+    "lng": 54.52359,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/5710072822"
+   },
+   {
+    "name": "Danube Home",
+    "emirate": "Abu Dhabi",
+    "lat": 24.24697,
+    "lng": 55.72767,
+    "address": "",
+    "shop": "furniture",
+    "osm": "node/12384403779"
+   },
+   {
+    "name": "Danube Home",
+    "emirate": "Fujairah",
+    "lat": 25.12603,
+    "lng": 56.32142,
+    "address": "",
+    "shop": "furniture",
+    "osm": "way/540412292"
+   }
+  ],
+  "adil-supermarket": [
+   {
+    "name": "Al Adil Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33673,
+    "lng": 54.53795,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/6267465307"
+   },
+   {
+    "name": "Al Adil Al Thahabi Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.3617,
+    "lng": 55.3927,
+    "address": "Arabian Gulf Street",
+    "shop": "supermarket",
+    "osm": "node/4937442576"
+   },
+   {
+    "name": "Al Adil International General Trading",
+    "emirate": "Sharjah",
+    "lat": 25.35378,
+    "lng": 55.38729,
+    "address": "Mohammed Al Khamis Street",
+    "shop": "yes",
+    "osm": "node/4938731343"
+   },
+   {
+    "name": "Al Adil Hairdressing Salon",
+    "emirate": "Sharjah",
+    "lat": 25.3451,
+    "lng": 55.40362,
+    "address": "Atteyah Bin Nuwayrah Street",
+    "shop": "hairdresser",
+    "osm": "node/4944752632"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Sharjah",
+    "lat": 25.30453,
+    "lng": 55.38353,
+    "address": "",
+    "shop": "spices",
+    "osm": "node/13041415657"
+   },
+   {
+    "name": "Al Adil Trading",
+    "emirate": "Ajman",
+    "lat": 25.41248,
+    "lng": 55.44365,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/2471549962"
+   },
+   {
+    "name": "Al Adil",
+    "emirate": "Ajman",
+    "lat": 25.41215,
+    "lng": 55.44373,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "yes",
+    "osm": "node/4941209115"
+   }
+  ],
+  "life-pharmacy": [
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Abu Dhabi",
+    "lat": 24.53622,
+    "lng": 54.69216,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/10827124516"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Abu Dhabi",
+    "lat": 24.47483,
+    "lng": 54.37356,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/11848699567"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Abu Dhabi",
+    "lat": 24.48978,
+    "lng": 54.36932,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/12334230347"
+   },
+   {
+    "name": "Life Pharmacy MBZ Z7",
+    "emirate": "Abu Dhabi",
+    "lat": 24.35372,
+    "lng": 54.55921,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/14254111579"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.33657,
+    "lng": 55.3897,
+    "address": "37 Street",
+    "shop": "pharmacy",
+    "osm": "node/4171789648"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.33668,
+    "lng": 55.38994,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/4184957089"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.30378,
+    "lng": 55.37116,
+    "address": "Al Ittihad Road",
+    "shop": "pharmacy",
+    "osm": "node/4212629618"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.30904,
+    "lng": 55.37803,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/4212701290"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.36158,
+    "lng": 55.39302,
+    "address": "Arabian Gulf Street",
+    "shop": "pharmacy",
+    "osm": "node/4542477576"
+   },
+   {
+    "name": "Life Pharmacy Hala",
+    "emirate": "Sharjah",
+    "lat": 25.35476,
+    "lng": 55.38615,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/4544488719"
+   },
+   {
+    "name": "Golden Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.31743,
+    "lng": 55.37668,
+    "address": "Al Taawun Street",
+    "shop": "pharmacy",
+    "osm": "node/4924736593"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.32367,
+    "lng": 55.38182,
+    "address": "Martyr Alaa Muhfuz Street",
+    "shop": "pharmacy",
+    "osm": "node/4931636688"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.31986,
+    "lng": 55.38533,
+    "address": "Jamal Abdul Naser Street",
+    "shop": "pharmacy",
+    "osm": "node/4937164522"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.3422,
+    "lng": 55.38756,
+    "address": "5 Street",
+    "shop": "pharmacy",
+    "osm": "node/4937468961"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.36558,
+    "lng": 55.4032,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/5253638566"
+   },
+   {
+    "name": "life pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.33252,
+    "lng": 55.37583,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/5990598231"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.29891,
+    "lng": 55.36852,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/12294191803"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.34515,
+    "lng": 55.39917,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/12330950266"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.29783,
+    "lng": 55.3715,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/12498810730"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.30246,
+    "lng": 55.36928,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/13655198591"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.30408,
+    "lng": 55.37477,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/13655235610"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.34867,
+    "lng": 55.46082,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/13655235837"
+   },
+   {
+    "name": "life pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.38652,
+    "lng": 55.41396,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/13978455660"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.37426,
+    "lng": 55.40578,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "way/445871120"
+   },
+   {
+    "name": "Life Pharmacy",
+    "emirate": "Ajman",
+    "lat": 25.40668,
+    "lng": 55.44259,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "pharmacy",
+    "osm": "node/4942336419"
+   },
+   {
+    "name": "LIFE PHARMACY",
+    "emirate": "Ajman",
+    "lat": 25.38649,
+    "lng": 55.45853,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/10102935312"
+   }
+  ],
+  "earth-supermarket": [
+   {
+    "name": "Earth Supermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.33269,
+    "lng": 54.56699,
+    "address": "342 Al Qa-Id St - Mohamed Bin Zayed City - Z12 - Abu Dhabi",
+    "shop": "supermarket",
+    "osm": "node/11406041785"
+   }
+  ],
+  "gulf-hypermarket": [
+   {
+    "name": "Royal Gulf Hypermarket",
+    "emirate": "Abu Dhabi",
+    "lat": 24.37436,
+    "lng": 54.64844,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13821225510"
+   }
+  ],
+  "al-manara-pharmacy": [
+   {
+    "name": "Al Manara Pharmacy",
+    "emirate": "Abu Dhabi",
+    "lat": 24.54941,
+    "lng": 54.45086,
+    "address": "",
+    "shop": "chemist",
+    "osm": "way/1455983762"
+   }
+  ],
+  "choithrams": [
+   {
+    "name": "Choithram's Super Market",
+    "emirate": "Sharjah",
+    "lat": 25.33528,
+    "lng": 55.39139,
+    "address": "King Faisal Street",
+    "shop": "supermarket",
+    "osm": "node/1467809583"
+   },
+   {
+    "name": "Choithram",
+    "emirate": "Ajman",
+    "lat": 25.41019,
+    "lng": 55.44348,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "supermarket",
+    "osm": "node/4941252737"
+   },
+   {
+    "name": "Choithrams",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.71727,
+    "lng": 55.8405,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/3442498341"
+   }
+  ],
+  "daytoday": [
+   {
+    "name": "Day to Day",
+    "emirate": "Sharjah",
+    "lat": 25.35864,
+    "lng": 55.38883,
+    "address": "Al Arouba Street",
+    "shop": "convenience",
+    "osm": "node/2140056660"
+   },
+   {
+    "name": "Day to day",
+    "emirate": "Sharjah",
+    "lat": 25.33578,
+    "lng": 55.39106,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5429907723"
+   },
+   {
+    "name": "Day to Day",
+    "emirate": "Sharjah",
+    "lat": 25.34738,
+    "lng": 55.38981,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12320691062"
+   },
+   {
+    "name": "Day to Day Centre",
+    "emirate": "Sharjah",
+    "lat": 25.30425,
+    "lng": 55.38619,
+    "address": "1st Industrial Road",
+    "shop": "department_store",
+    "osm": "way/502124179"
+   },
+   {
+    "name": "Day To Day",
+    "emirate": "Ajman",
+    "lat": 25.40968,
+    "lng": 55.4439,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "yes",
+    "osm": "node/4929241460"
+   },
+   {
+    "name": "Day to day",
+    "emirate": "Ajman",
+    "lat": 25.38007,
+    "lng": 55.46218,
+    "address": "شارع حافظ إبراهيم",
+    "shop": "department_store",
+    "osm": "node/13084589801"
+   }
+  ],
+  "sharjahcoop": [
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.38862,
+    "lng": 55.43472,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2467550292"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.31393,
+    "lng": 55.37377,
+    "address": "Al Taawun Street",
+    "shop": "supermarket",
+    "osm": "node/4273789190"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.29108,
+    "lng": 55.50054,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4394516391"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.33194,
+    "lng": 55.39604,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4609268293"
+   },
+   {
+    "name": "al waha sharjah coop 10",
+    "emirate": "Sharjah",
+    "lat": 25.31389,
+    "lng": 55.37369,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4879004824"
+   },
+   {
+    "name": "Ajman face sharjah coop 3",
+    "emirate": "Sharjah",
+    "lat": 25.38861,
+    "lng": 55.43473,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4879006424"
+   },
+   {
+    "name": "qarain sharjah coop 6",
+    "emirate": "Sharjah",
+    "lat": 25.29106,
+    "lng": 55.50058,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4879006427"
+   },
+   {
+    "name": "abu shagara sharjah coop 7",
+    "emirate": "Sharjah",
+    "lat": 25.33197,
+    "lng": 55.39586,
+    "address": "",
+    "shop": "department_store",
+    "osm": "node/4879006429"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.31719,
+    "lng": 55.37529,
+    "address": "Al Taawun Street, Sharjah",
+    "shop": "supermarket",
+    "osm": "node/4879030822"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.22231,
+    "lng": 55.61427,
+    "address": "شراع مليحة",
+    "shop": "supermarket",
+    "osm": "node/7412059885"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.34716,
+    "lng": 56.30857,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540131573"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 24.96964,
+    "lng": 55.77701,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540156546"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.61361,
+    "lng": 56.2755,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540170977"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29614,
+    "lng": 55.46265,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540215160"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.28873,
+    "lng": 56.24869,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540244261"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.2755,
+    "lng": 55.73657,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540278800"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.48331,
+    "lng": 55.53219,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540304218"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.35818,
+    "lng": 55.40835,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540363532"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.33003,
+    "lng": 55.59895,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540421153"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.13465,
+    "lng": 55.88356,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540421759"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.31032,
+    "lng": 55.4559,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540452409"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.28052,
+    "lng": 55.87303,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540466136"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.39221,
+    "lng": 56.35156,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540473951"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.01412,
+    "lng": 55.87548,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540496573"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.30841,
+    "lng": 55.49385,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540505167"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29148,
+    "lng": 55.48019,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540556804"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.28287,
+    "lng": 55.47732,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540574464"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.30938,
+    "lng": 55.48991,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/7540594019"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.30938,
+    "lng": 55.49576,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/8944241259"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.01903,
+    "lng": 56.36002,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/8944241268"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29154,
+    "lng": 55.48014,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/8944241269"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.31335,
+    "lng": 55.36903,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10020070369"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.30326,
+    "lng": 55.58658,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10020070370"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29567,
+    "lng": 55.41989,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10020070371"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29989,
+    "lng": 55.48847,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10020070372"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.29993,
+    "lng": 55.4688,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/11012454842"
+   },
+   {
+    "name": "Sharjah Co-Op Society",
+    "emirate": "Sharjah",
+    "lat": 25.37032,
+    "lng": 55.4267,
+    "address": "Sheikh Khalid bin Mohammed al Qasimi Street",
+    "shop": "supermarket",
+    "osm": "way/196688960"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.29118,
+    "lng": 55.50072,
+    "address": "Sharjah 131 Street (Al Juraina 1 1 Sharjah Cooperative Society, Al Juraina, Sharjah",
+    "shop": "supermarket",
+    "osm": "way/204360071"
+   },
+   {
+    "name": "Sharjah Co-op",
+    "emirate": "Sharjah",
+    "lat": 25.3483,
+    "lng": 55.46112,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/209353333"
+   },
+   {
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "lat": 25.37363,
+    "lng": 55.39946,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/461839093"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.05293,
+    "lng": 56.34847,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/576880957"
+   },
+   {
+    "name": "Sharjah Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.33175,
+    "lng": 55.39597,
+    "address": "Saad Bin Abi Waqas Street, Sharjah",
+    "shop": "supermarket",
+    "osm": "way/615600396"
+   }
+  ],
+  "jumbo": [
+   {
+    "name": "Jumbo Electronics",
+    "emirate": "Sharjah",
+    "lat": 25.29844,
+    "lng": 55.37533,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4173773637"
+   }
+  ],
+  "mark-save": [
+   {
+    "name": "Mark and Save Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32013,
+    "lng": 55.38617,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4291516791"
+   },
+   {
+    "name": "Mark and Save",
+    "emirate": "Sharjah",
+    "lat": 25.31968,
+    "lng": 55.3867,
+    "address": "Al Wahda Street",
+    "shop": "supermarket",
+    "osm": "node/4925210862"
+   }
+  ],
+  "al-douri-mart": [
+   {
+    "name": "Al Douri Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.34618,
+    "lng": 55.3908,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4320571691"
+   },
+   {
+    "name": "Al Douri Mart",
+    "emirate": "Sharjah",
+    "lat": 25.31681,
+    "lng": 55.38396,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4925216036"
+   },
+   {
+    "name": "Al Douri Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.38924,
+    "lng": 55.46287,
+    "address": "Sheikh Khalifa bin Zayed Street, Ajman",
+    "shop": "supermarket",
+    "osm": "node/2490069980"
+   }
+  ],
+  "sun-and-sand-sports": [
+   {
+    "name": "Sun and Sand Sports",
+    "emirate": "Sharjah",
+    "lat": 25.36577,
+    "lng": 55.4028,
+    "address": "",
+    "shop": "yes",
+    "osm": "node/4438541551"
+   },
+   {
+    "name": "Sun & Sand Sports",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.68362,
+    "lng": 55.78269,
+    "address": "",
+    "shop": "clothes",
+    "osm": "node/12422221210"
+   }
+  ],
+  "ecity": [
+   {
+    "name": "E-City",
+    "emirate": "Sharjah",
+    "lat": 25.38838,
+    "lng": 55.42142,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/4537609802"
+   },
+   {
+    "name": "E-City",
+    "emirate": "Sharjah",
+    "lat": 25.29846,
+    "lng": 55.37553,
+    "address": "",
+    "shop": "electronics",
+    "osm": "node/12294449608"
+   }
+  ],
+  "al-manama-supermarket": [
+   {
+    "name": "Al Manama Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.35494,
+    "lng": 55.38629,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4544488705"
+   },
+   {
+    "name": "dawar al manama supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32319,
+    "lng": 55.38625,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5920024130"
+   },
+   {
+    "name": "Al Manama Hypermarket Ajman",
+    "emirate": "Ajman",
+    "lat": 25.40651,
+    "lng": 55.44249,
+    "address": "Sheikh Rashid bin Humaid Al Nuaimi Street",
+    "shop": "supermarket",
+    "osm": "node/2471549963"
+   },
+   {
+    "name": "Al Manama Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.39432,
+    "lng": 55.42763,
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "shop": "supermarket",
+    "osm": "node/4938712665"
+   }
+  ],
+  "nesto": [
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.29993,
+    "lng": 55.45512,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/4611910689"
+   },
+   {
+    "name": "NestO Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30879,
+    "lng": 55.36933,
+    "address": "Al Taawun Street",
+    "shop": "supermarket",
+    "osm": "node/4753147023"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.27861,
+    "lng": 55.4595,
+    "address": "Sharjah",
+    "shop": "supermarket",
+    "osm": "node/4984758922"
+   },
+   {
+    "name": "Nesto Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.29511,
+    "lng": 55.44038,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5373554021"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.29923,
+    "lng": 55.36816,
+    "address": "شارع بخارى",
+    "shop": "department_store",
+    "osm": "node/12294192001"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "lat": 25.37076,
+    "lng": 55.4048,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "way/431217251"
+   },
+   {
+    "name": "Nesto Mia Mall",
+    "emirate": "Sharjah",
+    "lat": 25.29921,
+    "lng": 55.36817,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/1113625959"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.37831,
+    "lng": 55.46347,
+    "address": "Sanaya",
+    "shop": "supermarket",
+    "osm": "node/2468437552"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.40085,
+    "lng": 55.50499,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4102885196"
+   },
+   {
+    "name": "Nesto supermarket Head office",
+    "emirate": "Ajman",
+    "lat": 25.38911,
+    "lng": 55.4631,
+    "address": "Ajman corniche road",
+    "shop": "supermarket",
+    "osm": "node/4236714590"
+   },
+   {
+    "name": "Nesto",
+    "emirate": "Ajman",
+    "lat": 25.39592,
+    "lng": 55.43005,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4932642237"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.39804,
+    "lng": 55.54935,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4937598871"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Ajman",
+    "lat": 25.39645,
+    "lng": 55.45317,
+    "address": "Sheikh Rashid Bin Abdul Aziz Street",
+    "shop": "supermarket",
+    "osm": "way/390028553"
+   },
+   {
+    "name": "Nesto Supermarket",
+    "emirate": "Ajman",
+    "lat": 25.37712,
+    "lng": 55.45624,
+    "address": "Ajman Ring Road",
+    "shop": "supermarket",
+    "osm": "way/504253790"
+   },
+   {
+    "name": "Nesto Hypermarket",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.50293,
+    "lng": 55.5507,
+    "address": "طريق الملك فيصل",
+    "shop": "supermarket",
+    "osm": "way/302782643"
+   },
+   {
+    "name": "Nesto Hypermarket - UAQ 2",
+    "emirate": "Umm Al Quwain",
+    "lat": 25.54163,
+    "lng": 55.73324,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1085753805"
+   },
+   {
+    "name": "Nesto",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.79548,
+    "lng": 55.97491,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/2699455022"
+   },
+   {
+    "name": "Nesto",
+    "emirate": "Fujairah",
+    "lat": 25.12353,
+    "lng": 56.31481,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4636587590"
+   }
+  ],
+  "baqer-mohebi": [
+   {
+    "name": "Baqer Mohebi",
+    "emirate": "Sharjah",
+    "lat": 25.3026,
+    "lng": 55.383,
+    "address": "Bukhara Street",
+    "shop": "supermarket",
+    "osm": "node/4925239195"
+   }
+  ],
+  "istanbul-supermarket": [
+   {
+    "name": "Istanbul Super Market",
+    "emirate": "Sharjah",
+    "lat": 25.37149,
+    "lng": 55.40655,
+    "address": "Al Zahra'a Street",
+    "shop": "supermarket",
+    "osm": "node/4927279090"
+   },
+   {
+    "name": "Istanbul Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32607,
+    "lng": 55.37841,
+    "address": "Al Qasba'a Street",
+    "shop": "supermarket",
+    "osm": "node/4932620240"
+   }
+  ],
+  "madhoor-supermarket": [
+   {
+    "name": "Madhoor",
+    "emirate": "Sharjah",
+    "lat": 25.33499,
+    "lng": 55.3983,
+    "address": "Sa'ad Bin Abi Waqas Street",
+    "shop": "yes",
+    "osm": "node/4931128127"
+   }
+  ],
+  "plus-mart": [
+   {
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "lat": 25.33488,
+    "lng": 55.39861,
+    "address": "Sa'ad Bin Abi Waqas Street",
+    "shop": "convenience",
+    "osm": "node/4931381820"
+   },
+   {
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "lat": 25.33279,
+    "lng": 55.37187,
+    "address": "Al Safia Street",
+    "shop": "supermarket",
+    "osm": "node/4932652258"
+   },
+   {
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "lat": 25.35214,
+    "lng": 55.38965,
+    "address": "Ibrahm Mohammed Al Medfa'a Street",
+    "shop": "supermarket",
+    "osm": "node/4938668415"
+   },
+   {
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "lat": 25.35014,
+    "lng": 55.39313,
+    "address": "Al Zubair Bin Al Awam Street",
+    "shop": "supermarket",
+    "osm": "node/4953138697"
+   }
+  ],
+  "al-hoot": [
+   {
+    "name": "Al Hoot",
+    "emirate": "Sharjah",
+    "lat": 25.33446,
+    "lng": 55.39343,
+    "address": "Iben Dhubai'ah Street",
+    "shop": "laundry",
+    "osm": "node/4931602126"
+   },
+   {
+    "name": "Al Hoot",
+    "emirate": "Sharjah",
+    "lat": 25.3345,
+    "lng": 55.3945,
+    "address": "Salamah Bin Salamah Street",
+    "shop": "laundry",
+    "osm": "node/4932510387"
+   }
+  ],
+  "coppins": [
+   {
+    "name": "Coppins Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32326,
+    "lng": 55.38628,
+    "address": "Al Majaz Southern Part Street",
+    "shop": "supermarket",
+    "osm": "node/4937020464"
+   },
+   {
+    "name": "coppins supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.32289,
+    "lng": 55.38588,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5920024128"
+   }
+  ],
+  "binsina-pharmacy": [
+   {
+    "name": "BinSina Pharmacy;the Bedroom by Intercoil",
+    "emirate": "Sharjah",
+    "lat": 25.34486,
+    "lng": 55.38614,
+    "address": "Corniche Street",
+    "shop": "bed",
+    "osm": "node/4937654686"
+   }
+  ],
+  "unioncoop": [
+   {
+    "name": "Union Cooperative Society",
+    "emirate": "Sharjah",
+    "lat": 25.37382,
+    "lng": 55.3998,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4950760224"
+   }
+  ],
+  "docib-pharmacy": [
+   {
+    "name": "DocIB Pharmacy",
+    "emirate": "Sharjah",
+    "lat": 25.37455,
+    "lng": 55.42128,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/5413581727"
+   }
+  ],
+  "al-nahdi-pharmacy": [
+   {
+    "name": "Pharmacy nahdi",
+    "emirate": "Sharjah",
+    "lat": 25.33293,
+    "lng": 55.38972,
+    "address": "",
+    "shop": "pharmacy",
+    "osm": "node/12320887238"
+   }
+  ],
+  "mumuso": [
+   {
+    "name": "Mumuso",
+    "emirate": "Sharjah",
+    "lat": 25.34527,
+    "lng": 55.39924,
+    "address": "",
+    "shop": "gift",
+    "osm": "node/12330950265"
+   },
+   {
+    "name": "Mumuso",
+    "emirate": "Sharjah",
+    "lat": 25.29781,
+    "lng": 55.37077,
+    "address": "",
+    "shop": "houseware",
+    "osm": "node/13063643677"
+   },
+   {
+    "name": "MUMUSO",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.6837,
+    "lng": 55.78282,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12422221213"
+   }
+  ],
+  "miniso": [
+   {
+    "name": "Miniso",
+    "emirate": "Sharjah",
+    "lat": 25.34489,
+    "lng": 55.39899,
+    "address": "",
+    "shop": "gift",
+    "osm": "node/12330950268"
+   },
+   {
+    "name": "Miniso",
+    "emirate": "Sharjah",
+    "lat": 25.29733,
+    "lng": 55.37148,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12498810732"
+   },
+   {
+    "name": "Miniso",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.68247,
+    "lng": 55.78096,
+    "address": "",
+    "shop": "variety_store",
+    "osm": "node/12422221208"
+   }
+  ],
+  "smart-baby": [
+   {
+    "name": "Smart Baby",
+    "emirate": "Sharjah",
+    "lat": 25.29729,
+    "lng": 55.37132,
+    "address": "",
+    "shop": "clothes",
+    "osm": "node/13063643669"
+   },
+   {
+    "name": "Smart Baby",
+    "emirate": "Sharjah",
+    "lat": 25.34091,
+    "lng": 55.41027,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "way/360439639"
+   },
+   {
+    "name": "Smart Baby",
+    "emirate": "Fujairah",
+    "lat": 25.15758,
+    "lng": 56.35021,
+    "address": "",
+    "shop": "baby_goods",
+    "osm": "node/5374846214"
+   }
+  ],
+  "gala-supermarket": [
+   {
+    "name": "Gala Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.30285,
+    "lng": 55.37089,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13655198592"
+   },
+   {
+    "name": "Gala Supermarket",
+    "emirate": "Sharjah",
+    "lat": 25.33333,
+    "lng": 55.39054,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/1103415823"
+   }
+  ],
+  "al-nahda-gifts-center": [
+   {
+    "name": "Al Nahda Gifts Center",
+    "emirate": "Sharjah",
+    "lat": 25.30449,
+    "lng": 55.37475,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "way/684722015"
+   }
+  ],
+  "freshplus": [
+   {
+    "name": "Freshplus",
+    "emirate": "Sharjah",
+    "lat": 25.12284,
+    "lng": 55.93863,
+    "address": "",
+    "shop": "convenience",
+    "osm": "way/1058096395"
+   },
+   {
+    "name": "Freshplus",
+    "emirate": "Ajman",
+    "lat": 25.41449,
+    "lng": 55.48473,
+    "address": "",
+    "shop": "convenience",
+    "osm": "node/9307709807"
+   }
+  ],
+  "everyday-center": [
+   {
+    "name": "Everyday Center",
+    "emirate": "Sharjah",
+    "lat": 25.34975,
+    "lng": 55.39666,
+    "address": "Sheikh Saqr Bin Khalid Al Qasimi, Sharjah",
+    "shop": "department_store",
+    "osm": "way/1104564757"
+   }
+  ],
+  "kenz-hypermarket": [
+   {
+    "name": "Kenz Hyper Market",
+    "emirate": "Ajman",
+    "lat": 25.39813,
+    "lng": 55.51972,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/4931614757"
+   },
+   {
+    "name": "Kenz Hyper Market",
+    "emirate": "Ajman",
+    "lat": 25.39797,
+    "lng": 55.5194,
+    "address": "",
+    "shop": "mall",
+    "osm": "way/390028537"
+   }
+  ],
+  "last-chance": [
+   {
+    "name": "Last chance whole sale market Ajman",
+    "emirate": "Ajman",
+    "lat": 25.42787,
+    "lng": 55.52041,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/5274984521"
+   }
+  ],
+  "talal-market": [
+   {
+    "name": "TALAL HYPERMARKAT",
+    "emirate": "Ajman",
+    "lat": 25.38689,
+    "lng": 55.45861,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/10102935310"
+   }
+  ],
+  "aswaaq": [
+   {
+    "name": "Aswaaq Mart",
+    "emirate": "Ajman",
+    "lat": 25.40832,
+    "lng": 55.52591,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/12323023001"
+   }
+  ],
+  "ajmancoop": [
+   {
+    "name": "Ajman cooperative society",
+    "emirate": "Ajman",
+    "lat": 25.39401,
+    "lng": 55.45482,
+    "address": "شارع الشيخ راشد بن عبد العزيز, الراشدية",
+    "shop": "supermarket",
+    "osm": "node/12751927993"
+   },
+   {
+    "name": "Ajman Coop - Al Jurf Branch",
+    "emirate": "Ajman",
+    "lat": 25.42542,
+    "lng": 55.5013,
+    "address": "Sheikh Maktoum Bin Rashid Al Maktoum Street, ajman",
+    "shop": "supermarket",
+    "osm": "way/205436402"
+   },
+   {
+    "name": "Ajman Coop - Al Rumailah Branch",
+    "emirate": "Ajman",
+    "lat": 25.40051,
+    "lng": 55.4334,
+    "address": "شارع الشيخ راشد بن حميد النعيمي, الرميلة",
+    "shop": "supermarket",
+    "osm": "way/332496913"
+   },
+   {
+    "name": "Ajman Coop - Al Hamidiyah Branch",
+    "emirate": "Ajman",
+    "lat": 25.39785,
+    "lng": 55.52554,
+    "address": "شارع الحميدية, ajman",
+    "shop": "supermarket",
+    "osm": "way/1377039332"
+   }
+  ],
+  "mango-hypermarket": [
+   {
+    "name": "Mango Supermarket - City Life Mall",
+    "emirate": "Ajman",
+    "lat": 25.41532,
+    "lng": 55.50397,
+    "address": "",
+    "shop": "supermarket",
+    "osm": "node/13458263749"
+   }
+  ],
+  "babyshop": [
+   {
+    "name": "Centrepoint",
+    "emirate": "Ajman",
+    "lat": 25.4009,
+    "lng": 55.47954,
+    "address": "",
+    "shop": "clothes",
+    "osm": "node/13900185181"
+   }
+  ],
+  "leptis-hypermarket": [
+   {
+    "name": "Leptis Shopping Center",
+    "emirate": "Ras Al Khaimah",
+    "lat": 25.67341,
+    "lng": 55.79065,
+    "address": "Al Hamra, Ras Al Khaimah",
+    "shop": "mall",
+    "osm": "node/12043003989"
+   }
+  ]
+ },
+ "sites": {
+  "spinneys": {
+   "https://www.spinneys.com": 16,
+   "https://spinneysauh.com/": 10,
+   "https://spinneysauh.com": 5
+  },
+  "safa-hyper-safa-express": {
+   "https://www.kmtrading.com/": 1,
+   "http://www.safaexpress.com": 1
+  },
+  "lulu": {
+   "https://www.luluhypermarket.com": 1,
+   "https://www.luluhypermarket.com/en-ae/": 2,
+   "https://www.luluhypermarket.com/en-ae": 2,
+   "https://luluhypermarket.com/en-ae": 1,
+   "https://gcc.luluhypermarket.com": 1
+  },
+  "kmtrading": {
+   "https://www.kmtrading.com": 1,
+   "https://www.kmtrading.com/": 3
+  },
+  "yateem-optician": {
+   "https://www.yateemgroup.com/": 24,
+   "https://yateemgroup.com": 3,
+   "https://www.ajmanded.ae/": 1
+  },
+  "pan-home": {
+   "https://www.panhomestores.com": 6
+  },
+  "royal-gulf-hypermarket": {
+   "https://www.royalgulftents.com": 1
+  },
+  "daiso": {
+   "https://www.daisome.com/": 13,
+   "https://daisome.com/": 8,
+   "https://www.daisome.com": 3
+  },
+  "earth-supermarket": {
+   "https://earthretail.ae": 1
+  },
+  "danube-home": {
+   "https://www.danubehome.com/ae": 1
+  },
+  "waitrose": {
+   "https://www.waitrose.ae": 1
+  },
+  "viva": {
+   "https://myviva.com/": 1
+  },
+  "sharjahcoop": {
+   "https://www.sharjahcoop.ae": 34,
+   "https://shjcoop.ae/": 1,
+   "https://www.sharjahcoop.ae/": 1
+  },
+  "life-pharmacy": {
+   "https://lifepharmacy.com": 1
+  },
+  "nesto": {
+   "https://nestogroup.com": 1,
+   "https://nestogroup.com/": 1,
+   "http://www.nestogroup.com\nwww.inaamrewards.com": 1
+  },
+  "express-al-madeena-hypermarket": {
+   "https://masakn.ae/": 1,
+   "https://www.fb.com/almadinacarupholstery": 1
+  },
+  "daytoday": {
+   "https://daytodayuae.com/": 1
+  },
+  "safeer-market": {
+   "https://www.safeerplus.ae/": 1
+  },
+  "almaya": {
+   "https://almaya.ae": 1
+  }
+ }
+}
