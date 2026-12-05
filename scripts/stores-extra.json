@@ -20163,5 +20163,764 @@
     "osm": ""
    }
   ]
+ },
+ "grandiose": {
+  "name": "Grandiose Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://www.grandiose.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^grandiose",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Grandiose Souk Madinat",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Grandiose Mirdif Avenue",
+    "emirate": "Dubai",
+    "address": "Mirdif"
+   },
+   {
+    "id": "b3",
+    "name": "Grandiose Marina Walk",
+    "emirate": "Dubai",
+    "address": "Dubai Marina"
+   },
+   {
+    "id": "b4",
+    "name": "Grandiose Murjan JBR",
+    "emirate": "Dubai",
+    "address": "JBR"
+   },
+   {
+    "id": "b5",
+    "name": "Grandiose Yas Avenue",
+    "emirate": "Abu Dhabi",
+    "address": "Yas Island"
+   },
+   {
+    "id": "b6",
+    "name": "Grandiose Al Qana",
+    "emirate": "Abu Dhabi",
+    "address": "Al Qana"
+   },
+   {
+    "id": "b7",
+    "name": "Grandiose Al Jimi Avenue",
+    "emirate": "Abu Dhabi",
+    "address": "Al Ain"
+   },
+   {
+    "id": "b8",
+    "name": "Grandiose Suyoh Centre",
+    "emirate": "Sharjah",
+    "address": "Suyoh"
+   }
+  ]
+ },
+ "sava": {
+  "name": "SAVA",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^sava( market| supermarket)?$",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "SAVA Al Muteena",
+    "emirate": "Dubai",
+    "address": "Al Muteena, Deira"
+   },
+   {
+    "id": "b2",
+    "name": "SAVA Murjan Tower",
+    "emirate": "Dubai",
+    "address": "Murjan Tower, JBR"
+   },
+   {
+    "id": "b3",
+    "name": "SAVA Dahan",
+    "emirate": "Ras Al Khaimah",
+    "address": "Dahan"
+   },
+   {
+    "id": "b4",
+    "name": "SAVA Al Mutarid",
+    "emirate": "Abu Dhabi",
+    "address": "Al Mutarid, Al Ain"
+   }
+  ]
+ },
+ "chemist-warehouse": {
+  "name": "Chemist Warehouse",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.chemistwarehouse.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "chemist warehouse",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Al Ghurair Centre",
+    "emirate": "Dubai",
+    "address": "Shop 39, Al Ghurair Centre, Deira"
+   },
+   {
+    "id": "b2",
+    "name": "BurJuman",
+    "emirate": "Dubai",
+    "address": "BurJuman"
+   },
+   {
+    "id": "b3",
+    "name": "Abu Dhabi Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Abu Dhabi Mall"
+   },
+   {
+    "id": "b4",
+    "name": "Sahara Centre",
+    "emirate": "Sharjah",
+    "address": "Sahara Centre"
+   },
+   {
+    "id": "b5",
+    "name": "Lulu Mall Fujairah",
+    "emirate": "Fujairah",
+    "address": "Ground floor, next to Lulu Hypermarket"
+   }
+  ]
+ },
+ "istyle": {
+  "name": "iSTYLE",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://istyle.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^istyle",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Deira City Centre",
+    "emirate": "Dubai",
+    "address": "2nd floor"
+   },
+   {
+    "id": "b2",
+    "name": "Dubai Hills Mall",
+    "emirate": "Dubai",
+    "address": "First floor"
+   },
+   {
+    "id": "b3",
+    "name": "Dubai Festival City Mall",
+    "emirate": "Dubai",
+    "address": "1st floor"
+   },
+   {
+    "id": "b4",
+    "name": "Ibn Battuta Mall",
+    "emirate": "Dubai",
+    "address": "Egypt Court"
+   },
+   {
+    "id": "b5",
+    "name": "Mirdif City Centre",
+    "emirate": "Dubai",
+    "address": "Level 1"
+   },
+   {
+    "id": "b6",
+    "name": "City Walk",
+    "emirate": "Dubai",
+    "address": "Al Wasl"
+   },
+   {
+    "id": "b7",
+    "name": "Sahara Centre",
+    "emirate": "Sharjah",
+    "address": "East Atrium"
+   },
+   {
+    "id": "b8",
+    "name": "City Centre Al Zahia",
+    "emirate": "Sharjah",
+    "address": "3rd floor"
+   },
+   {
+    "id": "b9",
+    "name": "Abu Dhabi Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Third floor"
+   },
+   {
+    "id": "b10",
+    "name": "Al Wahda Mall",
+    "emirate": "Abu Dhabi",
+    "address": "3rd floor"
+   },
+   {
+    "id": "b11",
+    "name": "Bawadi Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Al Ain"
+   },
+   {
+    "id": "b12",
+    "name": "Manar Mall",
+    "emirate": "Ras Al Khaimah",
+    "address": ""
+   },
+   {
+    "id": "b13",
+    "name": "Al Hamra Mall",
+    "emirate": "Ras Al Khaimah",
+    "address": ""
+   }
+  ]
+ },
+ "geekay": {
+  "name": "Geekay Games",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.geekay.com/en",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^geekay",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": "Ground floor"
+   },
+   {
+    "id": "b2",
+    "name": "Reem Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Reem Mall"
+   }
+  ]
+ },
+ "pan-emirates": {
+  "name": "PAN Emirates Home Furnishings",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.panemirates.com/uae/en/",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^pan emirates",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Cityland Mall",
+    "emirate": "Dubai",
+    "address": "Wadi Al Safa 4"
+   },
+   {
+    "id": "b2",
+    "name": "Festival Plaza",
+    "emirate": "Dubai",
+    "address": "Jebel Ali"
+   },
+   {
+    "id": "b3",
+    "name": "BurJuman Centre",
+    "emirate": "Dubai",
+    "address": "Bur Dubai"
+   },
+   {
+    "id": "b4",
+    "name": "Al Barsha",
+    "emirate": "Dubai",
+    "address": "Umm Suqeim Road"
+   },
+   {
+    "id": "b5",
+    "name": "Dubai Festival City",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "The Mall at World Trade Center",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   }
+  ]
+ },
+ "2xl": {
+  "name": "2XL Furniture & Home Decor",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://2xlhome.com/ae-en/",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^2 ?xl",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Marina Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Basement level"
+   },
+   {
+    "id": "b2",
+    "name": "Dalma Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Ground floor"
+   },
+   {
+    "id": "b3",
+    "name": "The Galleria Al Maryah Island",
+    "emirate": "Abu Dhabi",
+    "address": "Level 2"
+   },
+   {
+    "id": "b4",
+    "name": "Al Ain Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Al Ain"
+   },
+   {
+    "id": "b5",
+    "name": "Al Wasl Road",
+    "emirate": "Dubai",
+    "address": "Jumeirah"
+   },
+   {
+    "id": "b6",
+    "name": "Al Barsha",
+    "emirate": "Dubai",
+    "address": "Umm Suqeim Street"
+   },
+   {
+    "id": "b7",
+    "name": "Park Centre Mirdif",
+    "emirate": "Dubai",
+    "address": "Mirdif"
+   },
+   {
+    "id": "b8",
+    "name": "2XL Building",
+    "emirate": "Sharjah",
+    "address": "Beside Mega Mall"
+   },
+   {
+    "id": "b9",
+    "name": "City Centre Al Zahia",
+    "emirate": "Sharjah",
+    "address": "Level 3"
+   },
+   {
+    "id": "b10",
+    "name": "2XL Home Outlet Sajaa",
+    "emirate": "Sharjah",
+    "address": "Al Sajaa Industrial"
+   },
+   {
+    "id": "b11",
+    "name": "Al Muntasir Road",
+    "emirate": "Ras Al Khaimah",
+    "address": "Al Qusaidat"
+   }
+  ]
+ },
+ "randb": {
+  "name": "R&B Fashion",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.randbfashion.com/en-ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^r ?& ?b\\b|^r and b\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "City Centre Mirdif",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "BurJuman",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "Ibn Battuta Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "Al Ghurair Centre",
+    "emirate": "Dubai",
+    "address": "Deira"
+   },
+   {
+    "id": "b5",
+    "name": "Mazyad Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Mussafah"
+   }
+  ]
+ },
+ "redtag": {
+  "name": "REDTAG",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ajman"
+  ],
+  "online": "https://ae.redtagfashion.com",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^red ?tag",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "City Centre Deira",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Ibn Battuta Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "City Centre Al Zahia",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "Mazyad Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Mussafah"
+   },
+   {
+    "id": "b5",
+    "name": "Najda Street",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "Yasmin Mall",
+    "emirate": "Ajman",
+    "address": ""
+   }
+  ]
+ },
+ "hamleys": {
+  "name": "Hamleys",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.hamleys.com",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^hamleys",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "The Dubai Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "City Centre Mirdif",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "Hamleys Play, Dubai Hills Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "Yas Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Yas Island"
+   }
+  ]
+ },
+ "mamas-papas": {
+  "name": "Mamas & Papas",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://mamasandpapas.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "mamas ?(&|and) ?papas",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Dubai Hills Mall",
+    "emirate": "Dubai",
+    "address": "First floor"
+   },
+   {
+    "id": "b2",
+    "name": "The Dubai Mall",
+    "emirate": "Dubai",
+    "address": "Level 2"
+   },
+   {
+    "id": "b3",
+    "name": "City Centre Mirdif",
+    "emirate": "Dubai",
+    "address": "Ground floor"
+   }
+  ]
+ },
+ "firstcry-ae": {
+  "name": "FirstCry UAE",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.firstcry.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "re": "",
+  "branches": []
+ },
+ "magic-planet": {
+  "name": "Magic Planet",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.magicplanetmena.com/en-ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^magic planet",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "City Centre Deira",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "BurJuman",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "City Centre Mirdif",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "Wafi City",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "City Centre Me'aisem",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "City Centre Al Zahia",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b7",
+    "name": "City Centre Sharjah",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b8",
+    "name": "City Centre Ajman",
+    "emirate": "Ajman",
+    "address": ""
+   }
+  ]
+ },
+ "fun-city": {
+  "name": "Fun City",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://funcity.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^fun city",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Abu Dhabi Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Dalma Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Mussafah"
+   },
+   {
+    "id": "b3",
+    "name": "Bawadi Mall",
+    "emirate": "Abu Dhabi",
+    "address": "Al Ain"
+   },
+   {
+    "id": "b4",
+    "name": "Oasis Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "Mercato Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "Safeer Mall",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b7",
+    "name": "Safeer Mall",
+    "emirate": "Ajman",
+    "address": "Al Nuaimiya"
+   },
+   {
+    "id": "b8",
+    "name": "Century Mall",
+    "emirate": "Fujairah",
+    "address": ""
+   }
+  ]
  }
 }

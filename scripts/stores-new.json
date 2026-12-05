@@ -2156,5 +2156,233 @@
   "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
   "branches": [],
   "re": "^medon"
+ },
+ "grandiose": {
+  "name": "Grandiose Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://www.grandiose.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^grandiose"
+ },
+ "sava": {
+  "name": "SAVA",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^sava( market| supermarket)?$"
+ },
+ "chemist-warehouse": {
+  "name": "Chemist Warehouse",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Fujairah"
+  ],
+  "online": "https://www.chemistwarehouse.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "chemist warehouse"
+ },
+ "istyle": {
+  "name": "iSTYLE",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://istyle.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^istyle"
+ },
+ "geekay": {
+  "name": "Geekay Games",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.geekay.com/en",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^geekay"
+ },
+ "pan-emirates": {
+  "name": "PAN Emirates Home Furnishings",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.panemirates.com/uae/en/",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^pan emirates"
+ },
+ "2xl": {
+  "name": "2XL Furniture & Home Decor",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://2xlhome.com/ae-en/",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^2 ?xl"
+ },
+ "randb": {
+  "name": "R&B Fashion",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.randbfashion.com/en-ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^r ?& ?b\\b|^r and b\\b"
+ },
+ "redtag": {
+  "name": "REDTAG",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ajman"
+  ],
+  "online": "https://ae.redtagfashion.com",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^red ?tag"
+ },
+ "hamleys": {
+  "name": "Hamleys",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.hamleys.com",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^hamleys"
+ },
+ "mamas-papas": {
+  "name": "Mamas & Papas",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://mamasandpapas.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "mamas ?(&|and) ?papas"
+ },
+ "firstcry-ae": {
+  "name": "FirstCry UAE",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.firstcry.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Online store delivering across the UAE.",
+  "re": ""
+ },
+ "magic-planet": {
+  "name": "Magic Planet",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.magicplanetmena.com/en-ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^magic planet"
+ },
+ "fun-city": {
+  "name": "Fun City",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://funcity.ae",
+  "perm": "not-asked",
+  "createdAt": 1796450789778,
+  "local": false,
+  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "re": "^fun city"
  }
 }
