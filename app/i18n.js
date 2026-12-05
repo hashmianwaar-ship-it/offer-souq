@@ -5,6 +5,8 @@ const LANGS = [
 const RTL = ['ar', 'ur'];
 const STR = {
   en: {
+    sgs_deals: "Deals", sgs_bulk: "Bulk", sgs_expiry: "Near expiry", sgs_flyers: "Flyers", sg_k_bank: "Bank",
+    sg_deals: "Deals", sg_bulk: "Bulk", sg_expiry: "Near expiry", sg_flyers: "Flyers", sg_k_store: "Store", sg_k_cat: "Category", sg_k_brand: "Brand",
     srch_compare: "Compare prices for “{q}” across stores",
     srch_title: "Search results for “{q}”",
     srch_stores: "Stores", srch_flyers_h: "Flyers", srch_flyers: "{n} flyers", srch_branches: "{n} branches", srch_none_deals: "No product deals match right now. The stores and flyers above may still have offers.",
@@ -51,6 +53,8 @@ const STR = {
     stored_here: 'Saved in this browser only.', stored_acct: 'Saved to your account.', tap_items: 'Tap a highlighted product to see its offer', offer: 'Offer', more_from: 'More from {store}',
   },
   ar: {
+    sgs_deals: "العروض", sgs_bulk: "بالجملة", sgs_expiry: "قرب الانتهاء", sgs_flyers: "النشرات", sg_k_bank: "بنك",
+    sg_deals: "العروض", sg_bulk: "بالجملة", sg_expiry: "قرب الانتهاء", sg_flyers: "النشرات", sg_k_store: "متجر", sg_k_cat: "فئة", sg_k_brand: "علامة تجارية",
     srch_compare: "قارن أسعار «{q}» بين المتاجر",
     srch_title: "نتائج البحث عن «{q}»",
     srch_stores: "المتاجر", srch_flyers_h: "النشرات", srch_flyers: "{n} نشرات", srch_branches: "{n} فروع", srch_none_deals: "لا توجد عروض منتجات مطابقة حاليًا. قد تكون لدى المتاجر والنشرات أعلاه عروض.",

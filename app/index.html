@@ -537,6 +537,16 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
 .cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
 .cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
+/* search suggestions */
+.sgbox { position: fixed; z-index: 60; background: var(--bg, #fff); border: 1px solid var(--line, #e3e3e8); border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.14); padding: 6px; max-height: min(70vh, 520px); overflow-y: auto; }
+.sgi { display: flex; gap: 10px; align-items: flex-start; justify-content: flex-start; margin: 0; min-height: 0; height: auto; width: 100%; padding: 9px 10px; border: 0; border-radius: 10px; background: none; text-align: start; font: inherit; color: inherit; cursor: pointer; }
+.sgi:hover, .sgi.on { background: #fff1f1; }
+.sgic { flex: none; width: 30px; height: 30px; display: grid; place-items: center; font-size: 17px; border-radius: 8px; overflow: hidden; background: #f4f4f6; font-size: 11px; font-weight: 600; }
+.sgic .slogo { width: 30px; height: 30px; object-fit: contain; background: #fff; }
+.sgt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.sgl { font-size: 14.5px; } .sgl b { font-weight: 700; } .sgl small { color: var(--mut, #6b7280); font-size: 12px; margin-inline-start: 4px; }
+.sgs { display: flex; flex-wrap: wrap; gap: 4px; }
+.sgs span { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: #f1f5f9; color: #334155; } .sgs i { font-style: normal; font-weight: 600; }
 /* best basket */
 .bkwrap { padding: 16px; border: 1px solid var(--line, #e3e3e8); border-radius: 14px; background: #fff; }
 .bkbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
@@ -602,6 +612,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 <script src="shop.js"></script>
 <script src="compare.js"></script>
 <script src="basket.js"></script>
+<script src="suggest.js"></script>
 <script src="console.js"></script>
 <script src="collect.js"></script>
 <script src="partner.js"></script>

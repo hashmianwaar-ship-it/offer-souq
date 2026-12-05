@@ -538,6 +538,16 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
 .cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
 .cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
+/* search suggestions */
+.sgbox { position: fixed; z-index: 60; background: var(--bg, #fff); border: 1px solid var(--line, #e3e3e8); border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.14); padding: 6px; max-height: min(70vh, 520px); overflow-y: auto; }
+.sgi { display: flex; gap: 10px; align-items: flex-start; justify-content: flex-start; margin: 0; min-height: 0; height: auto; width: 100%; padding: 9px 10px; border: 0; border-radius: 10px; background: none; text-align: start; font: inherit; color: inherit; cursor: pointer; }
+.sgi:hover, .sgi.on { background: #fff1f1; }
+.sgic { flex: none; width: 30px; height: 30px; display: grid; place-items: center; font-size: 17px; border-radius: 8px; overflow: hidden; background: #f4f4f6; font-size: 11px; font-weight: 600; }
+.sgic .slogo { width: 30px; height: 30px; object-fit: contain; background: #fff; }
+.sgt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.sgl { font-size: 14.5px; } .sgl b { font-weight: 700; } .sgl small { color: var(--mut, #6b7280); font-size: 12px; margin-inline-start: 4px; }
+.sgs { display: flex; flex-wrap: wrap; gap: 4px; }
+.sgs span { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: #f1f5f9; color: #334155; } .sgs i { font-style: normal; font-weight: 600; }
 /* best basket */
 .bkwrap { padding: 16px; border: 1px solid var(--line, #e3e3e8); border-radius: 14px; background: #fff; }
 .bkbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
@@ -613,6 +623,8 @@ const RTL = ['ar', 'ur'];
 const STR = {
   en: {
     static_note: 'Prices are read every morning from each store\'s own website (last update {d}). Check in store before you buy. Your lists are kept in this browser.',
+    sgs_deals: "Deals", sgs_bulk: "Bulk", sgs_expiry: "Near expiry", sgs_flyers: "Flyers", sg_k_bank: "Bank",
+    sg_deals: "Deals", sg_bulk: "Bulk", sg_expiry: "Near expiry", sg_flyers: "Flyers", sg_k_store: "Store", sg_k_cat: "Category", sg_k_brand: "Brand",
     srch_compare: "Compare prices for “{q}” across stores",
     srch_title: "Search results for “{q}”",
     srch_stores: "Stores", srch_flyers_h: "Flyers", srch_flyers: "{n} flyers", srch_branches: "{n} branches", srch_none_deals: "No product deals match right now. The stores and flyers above may still have offers.",
@@ -660,6 +672,8 @@ const STR = {
   },
   ar: {
     static_note: 'تُقرأ الأسعار كل صباح من موقع كل متجر (آخر تحديث {d}). تحقق في المتجر قبل الشراء. تُحفظ قوائمك في هذا المتصفح.',
+    sgs_deals: "العروض", sgs_bulk: "بالجملة", sgs_expiry: "قرب الانتهاء", sgs_flyers: "النشرات", sg_k_bank: "بنك",
+    sg_deals: "العروض", sg_bulk: "بالجملة", sg_expiry: "قرب الانتهاء", sg_flyers: "النشرات", sg_k_store: "متجر", sg_k_cat: "فئة", sg_k_brand: "علامة تجارية",
     srch_compare: "قارن أسعار «{q}» بين المتاجر",
     srch_title: "نتائج البحث عن «{q}»",
     srch_stores: "المتاجر", srch_flyers_h: "النشرات", srch_flyers: "{n} نشرات", srch_branches: "{n} فروع", srch_none_deals: "لا توجد عروض منتجات مطابقة حاليًا. قد تكون لدى المتاجر والنشرات أعلاه عروض.",
@@ -2528,6 +2542,110 @@ document.addEventListener('change', (e) => {
   if (e.target.id === 'bkR') { S.bkR = Number(e.target.value); render(true); }
   if (e.target.id === 'bkOnline') { S.bkOnline = e.target.checked; render(true); }
 });
+
+</script>
+<script>
+// Search suggestions: as the shopper types, predict what they mean from what is on the page (stores, brands,
+// products, categories, services, everyday staples, banks) and show which sections each one appears in.
+
+const SG = { el: null, items: [], idx: -1, idxKey: '', terms: null };
+const sgNorm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9؀-ۿ&+.' -]+/g, ' ').replace(/\s+/g, ' ').trim();
+const SG_STOP = new Set(['the', 'and', 'for', 'with', 'pack', 'pcs', 'piece', 'pieces', 'free', 'new', 'off', 'per', 'each', 'buy', 'get', 'save', 'aed', 'from', 'only', 'set', 'size', 'assorted', 'offer', 'deal', 'value', 'x']);
+
+// Product words and two-word phrases from live offers, with how often they appear (built once per data change).
+function sgTerms() {
+  const key = (typeof _liveKey !== 'undefined' ? _liveKey : '') + '|' + S.offers.length;
+  if (SG.terms && SG.idxKey === key) return SG.terms;
+  const uni = new Map(), bi = new Map();
+  for (const o of liveOffers().concat(liveServiceOffers(), liveCardOffers())) {
+    const w = sgNorm(o.title).split(' ').filter((x) => x.length >= 3 && !SG_STOP.has(x) && !/^\d/.test(x));
+    const seen = new Set();
+    w.forEach((x, i) => { if (!seen.has(x)) { seen.add(x); uni.set(x, (uni.get(x) || 0) + 1); } if (w[i + 1]) { const p = x + ' ' + w[i + 1]; if (!seen.has(p)) { seen.add(p); bi.set(p, (bi.get(p) || 0) + 1); } } });
+  }
+  SG.terms = { uni: [...uni].filter(([, n]) => n >= 2), bi: [...bi].filter(([, n]) => n >= 2) }; SG.idxKey = key;
+  return SG.terms;
+}
+
+// Which sections a search would land in, with counts (what the results page will show).
+function sgSegments(q, storeId) {
+  const words = wordRes(q), ok = (o) => (storeId ? o.storeId === storeId : words.every((w) => w.test(hay(o) + ' ' + (o.card || '') + ' ' + (o.unit || ''))));
+  const L = liveOffers().filter(ok), segs = [];
+  const bb = L.filter((o) => o.bb).length, rf = L.filter((o) => isRefurb(o)).length, bk = L.filter((o) => !o.bb && !isRefurb(o) && isBulk(o)).length, dl = L.length - bb - rf - bk;
+  if (dl) segs.push([t('sgs_deals'), dl, '#deals']); if (rf) segs.push([t('refurb'), rf, '#refurb']); if (bk) segs.push([t('sgs_bulk'), bk, '#bulk']); if (bb) segs.push([t('sgs_expiry'), bb, '#expiry']);
+  const fl = liveFlyers().filter((f) => !f.card && !String(f.id).startsWith('svc-') && (storeId ? f.storeId === storeId : words.every((w) => w.test((storeOf(f.storeId)?.name || '') + ' ' + (f.title || ''))))).length;
+  if (fl) segs.push([t('sgs_flyers'), fl, '#flyers']);
+  const sv = liveServiceOffers().filter(ok).length; if (sv) segs.push([t('services'), sv, '#services']);
+  const cd = liveCardOffers().filter(ok).length; if (cd) segs.push([t('card_offers'), cd, '#cards']);
+  const cp = S.coupons.filter((c) => (!c.expires || left(c.expires) >= 0) && (storeId ? c.storeId === storeId : words.every((w) => w.test((storeOf(c.storeId)?.name || '') + ' ' + (c.title || ''))))).length;
+  if (cp) segs.push([t('coupons_title'), cp, '#coupons']);
+  return segs;
+}
+
+function sgBuild(raw) {
+  const q = sgNorm(raw); if (q.length < 2) return [];
+  const parts = q.split(' '), last = parts[parts.length - 1], head = parts.slice(0, -1).join(' ');
+  const starts = (s) => { const n = sgNorm(s); return n.startsWith(q) || n.split(' ').some((w) => w.startsWith(q)) || (head && n.includes(head) && n.split(' ').some((w) => w.startsWith(last))); };
+  const out = [], have = new Set(), add = (it) => { const k = (it.q ? 'q' : it.kind) + '|' + sgNorm(it.label).replace(/-/g, ' '); if (!have.has(k)) { have.add(k); out.push(it); } };
+  const cnt = new Map(); for (const o of liveOffers().concat(liveServiceOffers(), liveCardOffers())) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
+  // Stores
+  const srank = (s) => (sgNorm(s.name).startsWith(q) ? 300 : 0) + (String(s.id).startsWith('svc-') ? 0 : 200) + Math.min(cnt.get(s.id) || 0, 60) + Math.min((s.branches || []).length, 40);
+  const sts = S.stores.filter((s) => !s.hidden && starts(s.name)).sort((a, b) => srank(b) - srank(a));
+  sts.filter((s) => !String(s.id).startsWith('svc-')).slice(0, 4).concat(sts.filter((s) => String(s.id).startsWith('svc-')).slice(0, 2))
+    .forEach((s) => add({ kind: 'store', label: s.name, href: '#store-' + s.id, store: s, rank: 1000 + srank(s) }));
+  // Categories and service kinds
+  CATKEYS.filter((k) => starts(catName(k))).forEach((k) => add({ kind: 'cat', label: catName(k), href: '#category-' + k, rank: 900 }));
+  SVC_KEYS.filter((k) => starts(svcName(k))).forEach((k) => add({ kind: 'svc', label: svcName(k), href: '#svc-' + k, rank: 880 }));
+  // Everyday staples (go to the comparison)
+  if (typeof STAPLES !== 'undefined') STAPLES.filter((s) => starts(s[1]) || starts(s[2])).forEach((s) => add({ kind: 'staple', label: LANG === 'ar' ? s[2] : s[1], cst: s[0], href: '#compare', rank: 860 }));
+  // Banks with card offers
+  [...new Set(liveCardOffers().map((o) => o.card).filter(Boolean))].filter((b) => starts(b)).forEach((b) => add({ kind: 'bank', label: b, q: b, rank: 850 }));
+  // Brands and product words/phrases (not the ones that just repeat a store already suggested)
+  const storeWords = new Set(out.filter((it) => it.kind === 'store').flatMap((it) => [sgNorm(it.label), sgNorm(it.label).split(' ')[0]]));
+  const addQ = (it) => { if (!storeWords.has(sgNorm(it.label))) add(it); };
+  const br = new Map(); for (const o of liveOffers()) if (o.brand && o.brand.length >= 3 && !SG_STOP.has(sgNorm(o.brand))) br.set(o.brand, (br.get(o.brand) || 0) + 1);
+  [...br].filter(([b]) => starts(b)).sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([b, n]) => addQ({ kind: 'brand', label: b, q: b, rank: 500 + n }));
+  const T = sgTerms();
+  const phr = T.bi.filter(([p]) => p.startsWith(q) || (head ? p.startsWith(head + ' ' + last) : p.split(' ').some((w) => w.startsWith(q)))).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const uni = head ? [] : T.uni.filter(([w]) => w.startsWith(q)).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  uni.concat(phr).sort((a, b) => b[1] - a[1]).forEach(([p, n]) => addQ({ kind: 'term', label: p, q: p, rank: 300 + n }));
+  return out.sort((a, b) => b.rank - a.rank).slice(0, 8).map((it) => ({ ...it, segs: it.kind === 'store' ? sgSegments('', it.store.id) : it.kind === 'cat' || it.kind === 'svc' || it.kind === 'staple' ? [] : sgSegments(it.q || it.label) }))
+    .filter((it) => it.kind !== 'term' && it.kind !== 'brand' && it.kind !== 'bank' || it.segs.length);
+}
+
+const SG_ICON = { store: '🏬', cat: '🗂️', svc: '🛎️', staple: '⚖️', bank: '💳', brand: '🏷️', term: '🔎' };
+function sgLabel(it) { return { store: t('sg_k_store'), cat: t('sg_k_cat'), svc: t('services'), staple: t('nav_compare'), bank: t('sg_k_bank'), brand: t('sg_k_brand'), term: '' }[it.kind]; }
+function sgHi(label, q) { const i = label.toLowerCase().indexOf(q.toLowerCase().trim()); return i < 0 ? esc(label) : esc(label.slice(0, i)) + '<b>' + esc(label.slice(i, i + q.trim().length)) + '</b>' + esc(label.slice(i + q.trim().length)); }
+
+function sgShow(raw) {
+  const inp = document.getElementById('gq'); if (!inp) return;
+  SG.items = sgBuild(raw); SG.idx = -1;
+  if (!SG.el) { SG.el = document.createElement('div'); SG.el.className = 'sgbox'; SG.el.setAttribute('role', 'listbox'); SG.el.id = 'sgbox'; document.body.appendChild(SG.el); }
+  if (!SG.items.length) { sgHide(); return; }
+  const r = inp.closest('form').getBoundingClientRect();
+  Object.assign(SG.el.style, { top: r.bottom + 6 + 'px', left: Math.max(8, r.left) + 'px', width: Math.min(r.width, innerWidth - 16) + 'px' });
+  SG.el.innerHTML = SG.items.map((it, i) => `<button type="button" class="sgi" role="option" data-sg="${i}" id="sg-${i}"><span class="sgic" aria-hidden="true">${it.kind === 'store' ? mark(it.store) : SG_ICON[it.kind]}</span><span class="sgt"><span class="sgl">${sgHi(it.label, raw)}${sgLabel(it) ? ` <small>${esc(sgLabel(it))}</small>` : ''}</span>${it.segs.length ? `<span class="sgs">${it.segs.map(([n, c]) => `<span>${esc(n)} <i>${c}</i></span>`).join('')}</span>` : ''}</span></button>`).join('');
+  SG.el.hidden = false; inp.setAttribute('aria-expanded', 'true'); inp.setAttribute('aria-controls', 'sgbox');
+}
+function sgHide() { if (SG.el) SG.el.hidden = true; SG.idx = -1; const inp = document.getElementById('gq'); if (inp) { inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); } }
+function sgPick(i) {
+  const it = SG.items[i]; if (!it) return; sgHide();
+  const inp = document.getElementById('gq');
+  if (it.href) { if (it.cst) { S.cst = it.cst; S.cq = ''; } S.pf.q = ''; if (inp) inp.value = ''; if (location.hash === it.href) render(true); else location.hash = it.href.slice(1); return; }
+  if (inp) inp.value = it.q; const f = document.getElementById('gsearch'); if (f) f.requestSubmit ? f.requestSubmit() : f.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+}
+document.addEventListener('input', (e) => { if (e.target.id !== 'gq') return; clearTimeout(SG.t); const v = e.target.value; SG.t = setTimeout(() => (v.trim().length >= 2 ? sgShow(v) : sgHide()), 120); });
+document.addEventListener('focusin', (e) => { if (e.target.id === 'gq' && e.target.value.trim().length >= 2) sgShow(e.target.value); });
+document.addEventListener('keydown', (e) => {
+  if (e.target.id !== 'gq' || !SG.el || SG.el.hidden) return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const n = SG.items.length; SG.idx = e.key === 'ArrowDown' ? (SG.idx + 1 >= n ? -1 : SG.idx + 1) : (SG.idx - 1 < -1 ? n - 1 : SG.idx - 1);
+    SG.el.querySelectorAll('.sgi').forEach((b, i) => b.classList.toggle('on', i === SG.idx)); e.target.setAttribute('aria-activedescendant', SG.idx >= 0 ? 'sg-' + SG.idx : ''); }
+  else if (e.key === 'Enter' && SG.idx >= 0) { e.preventDefault(); sgPick(SG.idx); }
+  else if (e.key === 'Escape') sgHide();
+});
+document.addEventListener('mousedown', (e) => { const b = e.target.closest('[data-sg]'); if (b) { e.preventDefault(); sgPick(Number(b.dataset.sg)); } else if (SG.el && !SG.el.hidden && !e.target.closest('#gsearch')) sgHide(); });
+document.addEventListener('submit', (e) => { if (e.target.id === 'gsearch') sgHide(); }, true);
+addEventListener('resize', () => { if (SG.el && !SG.el.hidden) sgHide(); });
+addEventListener('hashchange', sgHide);
 
 </script>
 <script>
