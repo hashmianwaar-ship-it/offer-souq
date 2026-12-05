@@ -5281,5 +5281,77 @@
   "createdAt": 1796500545621,
   "notes": "Books and stationery. Offers come from its own website.",
   "re": "magrudy"
+ },
+ "adnoc": {
+  "name": "ADNOC Distribution",
+  "type": "fuel",
+  "cat": "fuel",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.adnocdistribution.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796506913071,
+  "notes": "UAE's largest fuel retailer. Stations have ADNOC Oasis stores, car wash and lube change at many sites; ADNOC Rewards points on fuel, shop, car wash and oil change. Station locations and services are from OpenStreetMap.",
+  "re": "adnoc"
+ },
+ "enoc": {
+  "name": "ENOC",
+  "type": "fuel",
+  "cat": "fuel",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.enoc.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796506913071,
+  "notes": "Dubai-based fuel retailer. Stations have ZOOM stores, AutoPro, car wash and Tasjeel at many sites; YES Rewards points across them. Station locations and services are from OpenStreetMap.",
+  "re": "^enoc"
+ },
+ "eppco": {
+  "name": "EPPCO",
+  "type": "fuel",
+  "cat": "fuel",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.enoc.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796506913071,
+  "notes": "Part of the ENOC group, with ZOOM stores. Station locations and services are from OpenStreetMap.",
+  "re": "eppco"
+ },
+ "emarat": {
+  "name": "Emarat",
+  "type": "fuel",
+  "cat": "fuel",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Fujairah"
+  ],
+  "online": "https://www.emarat.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796506913071,
+  "notes": "Fuel retailer in Dubai and the Northern Emirates. Stations have Freshplus / Emarat Plus stores, Bakeria, Café Arabica, car wash and Lube Express at many sites. Station locations and services are from OpenStreetMap.",
+  "re": "emarat"
  }
 }

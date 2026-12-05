@@ -39,7 +39,7 @@ function render(force) {
   $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, fuel: vFuel, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -155,7 +155,7 @@ function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
-    ${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
+    ${it('fuel', '⛽', 'fu_title')}${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
 function vTerms() {
@@ -366,7 +366,7 @@ function vHome() {
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
-    ${typeof compareStrip === 'function' ? compareStrip() : ''}
+    ${typeof fuelHomeStrip === 'function' ? fuelHomeStrip() : ''}${typeof compareStrip === 'function' ? compareStrip() : ''}
     ${rowSection(t('trending'), trending, 'deals')}
     ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}
@@ -400,7 +400,7 @@ function vHomeOld() {
 }
 function vTrending() { const tc = trendingCounts(); const r = liveOffers().slice().sort((a, b) => (tc.get(b.id) || 0) - (tc.get(a.id) || 0) || pct(b) - pct(a)); return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('trending'))}</h1></div>${grid(r)}`; }
 function vNew() { const r = liveOffers().slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)); return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(t('new_week'))}</h1></div>${grid(r)}`; }
-function vCategory() { const k = S.route.id; if (!CATKEYS.includes(k)) return notFound(); return dealsPage(catName(k), { cat: k }, k); }
+function vCategory() { const k = S.route.id; if (!CATKEYS.includes(k)) return notFound(); if (k === 'fuel') return vFuel(); return dealsPage(catName(k), { cat: k }, k); }
 function vEmirate() { const e = EM.find((x) => slug(x) === S.route.id); if (!e) return notFound(); return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(e)}</h1></div>${filters(['em'])}${results({ em: e })}`; }
 function vCampaign() { const c = S.route.id; if (!CAMPAIGNS[c]) return notFound(); const fl = liveFlyers().filter((f) => f.campaign === c); return `<div class="pagehead"><div class="crumbs"><a href="#home">${esc(t('offers'))}</a></div><h1>${esc(CAMPAIGNS[c])}</h1></div>${fl.length ? `<div class="hrow" style="margin-bottom:16px">${fl.map(flyerCard).join('')}</div>` : ''}${grid(filterOffers(liveOffers(), { campaign: c }))}`; }
 function notFound() { return `<div class="pagehead"><h1>${esc(t('no_match'))}</h1><p class="sub"><a href="#home">${esc(t('offers'))}</a></p></div>`; }

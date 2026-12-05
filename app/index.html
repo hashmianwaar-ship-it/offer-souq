@@ -537,6 +537,17 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .cmpg[open] summary { border-bottom: 1px solid var(--line, #eee); } .cmpg .tbl { padding: 6px 10px 10px; }
 .cmpsave { flex: none; padding: 3px 9px; border-radius: 999px; background: #fff1e6; color: #b54708; font-size: 12px; font-weight: 600; }
 .cmph3 { font-size: 13.5px; font-weight: 600; margin: 14px 0 6px; }
+/* petrol stations */
+.fuelp .fpgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.fp { border: 1px solid var(--line, #e5e7eb); border-radius: 12px; padding: 12px 14px; }
+.fpn { font-size: 13px; color: var(--mut, #6b7280); } .fpv { font-size: 15px; } .fpv b { font-size: 26px; } .fpv small { color: var(--mut, #6b7280); margin-inline-start: 2px; }
+.fpd { font-size: 12.5px; margin-top: 2px; } .fpd.down { color: #15803d; } .fpd.up { color: #b42318; }
+.fuelstrip { display: flex; align-items: center; gap: 12px; padding: 12px 16px; margin: 0 0 18px; border-radius: 14px; background: #fff7ed; border: 1px solid #fed7aa; color: inherit; text-decoration: none; font-size: 14.5px; }
+.fuelstrip span:first-child { font-size: 22px; } .fuelstrip span:nth-child(2) { flex: 1; } .fuelstrip b { color: #b45309; white-space: nowrap; }
+ul.fuel .frow { display: flex; gap: 12px; align-items: flex-start; }
+.fmark { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line, #e5e7eb); }
+.fmark .slogo { width: 42px; height: 42px; object-fit: contain; }
+.fsvc { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; } .fsvc span { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: #f1f5f9; }
 /* store portal: tick-box rows and price-sheet preview */
 label.chk { display: flex !important; flex-direction: row !important; align-items: flex-start; gap: 10px; font-weight: 400; }
 label.chk input[type=checkbox] { width: 18px !important; height: 18px; min-height: 0 !important; flex: none; margin: 2px 0 0; padding: 0; }
@@ -618,6 +629,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 <script src="compare.js"></script>
 <script src="basket.js"></script>
 <script src="suggest.js"></script>
+<script src="fuel.js"></script>
 <script src="analytics.js"></script>
 <script src="console.js"></script>
 <script src="collect.js"></script>

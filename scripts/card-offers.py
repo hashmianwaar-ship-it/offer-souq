@@ -11,8 +11,8 @@ BANKS = {  # file key -> (bank name, offers page, bank id for the logo)
 }
 ENBD_PAGE = {'food': 'bon-appetit', 'salon': 'live-well', 'clinic': 'live-well', 'gym': 'live-well', 'aesthetic': 'live-well'}
 TITLE = {'food': '{p}% off the bill', 'salon': '{p}% off treatments', 'clinic': '{p}% off', 'gym': '{p}% off memberships', 'aesthetic': 'Up to {p}% off aesthetic treatments',
-         'optical': 'Up to {p}% off eyewear', 'laundry': '{p}% off laundry', 'vet': '{p}% off pet care', 'shop': '{p}% off', 'fun': '{p}% off tickets', 'play': '{p}% off play', 'hotel': '{p}% off', 'travel': '{p}% off'}
-CAT = {'optical': 'eye', 'shop': 'fash', 'fun': 'toys', 'play': 'toys', 'hotel': 'home', 'travel': 'home'}
+         'optical': 'Up to {p}% off eyewear', 'laundry': '{p}% off laundry', 'vet': '{p}% off pet care', 'shop': '{p}% off', 'fun': '{p}% off tickets', 'play': '{p}% off play', 'hotel': '{p}% off', 'travel': '{p}% off', 'carwash': '{p}% back on fuel and car care'}
+CAT = {'carwash': 'fuel', 'optical': 'eye', 'shop': 'fash', 'fun': 'toys', 'play': 'toys', 'hotel': 'home', 'travel': 'home'}
 # Offers for a store we already list (by id or name) attach to that store instead of a separate 'svc-' copy.
 try:
     _D = json.load(open('data.json'))['stores']

@@ -25256,6 +25256,10294 @@
    "branches": [],
    "createdAt": 1796500545621,
    "notes": "Books and stationery. Offers come from its own website."
+  },
+  "adnoc": {
+   "name": "ADNOC Distribution",
+   "type": "fuel",
+   "cat": "fuel",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://www.adnocdistribution.ae",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "s0",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Liwa",
+     "lat": 23.14181,
+     "lng": 53.7965,
+     "services": [
+      "Car wash"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s1",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.04127,
+     "lng": 53.89988,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Bon Food"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s2",
+     "name": "ADNOC Zayed Stadium (914)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.42278,
+     "lng": 54.45694,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Burger King",
+      "Adnoc Oasis",
+      "ADNOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s3",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.67118,
+     "lng": 54.75975,
+     "services": [
+      "ATM",
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "AutoPro",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s4",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.8696,
+     "lng": 54.91926,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "SFC plus - SOUTHERN FRIED Chicken",
+      "SUBWAY",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s5",
+     "name": "ADNOC Al Khalidiya (922)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47148,
+     "lng": 54.34471,
+     "services": [
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Mansour Restaurant And Grill",
+      "Nail Couch",
+      "ADNOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s6",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.69098,
+     "lng": 55.63305,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s7",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47145,
+     "lng": 55.34083,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s8",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.87137,
+     "lng": 54.91537,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s9",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.25013,
+     "lng": 55.754,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Burger King, Al Jimi Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s10",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.2177,
+     "lng": 54.8528,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Bonfood"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s11",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.40398,
+     "lng": 54.61192,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s12",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.21046,
+     "lng": 55.77949,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s13",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "أبو ظبي",
+     "lat": 24.36409,
+     "lng": 54.52356,
+     "services": [
+      "Food"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s14",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.35546,
+     "lng": 54.64482,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s15",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.19075,
+     "lng": 54.99366,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "SFC Southern Fried Chicken",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s16",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.66909,
+     "lng": 54.76194,
+     "services": [
+      "ATM",
+      "Air",
+      "Café",
+      "Car wash",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "AutoPro",
+      "Havana Internet Cafe",
+      "Dominos Pizza",
+      "Bon Food",
+      "Starbucks",
+      "McDonald's",
+      "RAKBANK"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s17",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.21986,
+     "lng": 54.85551,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "Tim Hortons"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s18",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.17933,
+     "lng": 55.18098,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "SFC Southern Fried Chicken",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s19",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.21915,
+     "lng": 55.63861,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s20",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.74162,
+     "lng": 55.80066,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s21",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "أبو ظبي",
+     "lat": 24.55711,
+     "lng": 54.69451,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s22",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.55393,
+     "lng": 54.84183,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s23",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.03319,
+     "lng": 52.44564,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s24",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.06347,
+     "lng": 53.4184,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s25",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.78442,
+     "lng": 52.58129,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s26",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43583,
+     "lng": 54.83254,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s27",
+     "name": "ADNOC Al Khaleej Al Arabi (796)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.42696,
+     "lng": 54.39799,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s28",
+     "name": "New ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.65021,
+     "lng": 54.40143,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s29",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22675,
+     "lng": 54.65689,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s30",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.09624,
+     "lng": 52.74598,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Fried Chicken",
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s31",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47993,
+     "lng": 52.32152,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s32",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.32324,
+     "lng": 54.51634,
+     "services": [
+      "Car wash"
+     ],
+     "shops": [
+      "ADNOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s33",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.21826,
+     "lng": 55.68454,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Al Khaf Cafeteria",
+      "Adnoc Oasis",
+      "Burger King",
+      "Al Mattar Car Service Station"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s34",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.26797,
+     "lng": 55.74086,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s35",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.33859,
+     "lng": 55.80685,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s36",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22583,
+     "lng": 55.55771,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s37",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.20974,
+     "lng": 55.51749,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s38",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.38687,
+     "lng": 54.6643,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s39",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.84723,
+     "lng": 52.80983,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s40",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.38036,
+     "lng": 54.47803,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s41",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.50987,
+     "lng": 54.3705,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s42",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.58198,
+     "lng": 55.73326,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s43",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.03525,
+     "lng": 53.89182,
+     "services": [
+      "ATM",
+      "Food"
+     ],
+     "shops": [
+      "Southern Fried Chicken SFC",
+      "Islamic Bank, ADIB"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s44",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.20529,
+     "lng": 55.38838,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s45",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.06134,
+     "lng": 53.41939,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s46",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.50688,
+     "lng": 55.07541,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s47",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.51812,
+     "lng": 55.51487,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s48",
+     "name": "ADNOC Al Mushrif (971)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.42965,
+     "lng": 54.3942,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Automatic Car Wash",
+      "Manual Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s49",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.60463,
+     "lng": 54.52329,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s50",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.01996,
+     "lng": 51.76148,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s51",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.06396,
+     "lng": 51.76197,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s52",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.65755,
+     "lng": 53.70366,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC OASIS"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s53",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.08678,
+     "lng": 53.48577,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s54",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.31092,
+     "lng": 54.51001,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s55",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.29094,
+     "lng": 54.632,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s56",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "baynoona",
+     "lat": 24.07178,
+     "lng": 53.10275,
+     "services": [
+      "EV charging"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s57",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.29662,
+     "lng": 54.54102,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s58",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.34316,
+     "lng": 54.49877,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s59",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.69712,
+     "lng": 55.63151,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc oasis",
+      "House of Tea"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s60",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.52122,
+     "lng": 54.66938,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s61",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.39664,
+     "lng": 54.55549,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s62",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.08683,
+     "lng": 55.83257,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s63",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.34145,
+     "lng": 54.49434,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s64",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "19th Street",
+     "lat": 24.30507,
+     "lng": 54.53324,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "ADNOC Lube",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s65",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.58266,
+     "lng": 54.68783,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "House of Tea"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s66",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.35291,
+     "lng": 54.52392,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s67",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.39645,
+     "lng": 54.55566,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s68",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.54163,
+     "lng": 54.63685,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s69",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.33864,
+     "lng": 54.92578,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s70",
+     "name": "ADNOC Distribution",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.31118,
+     "lng": 54.51844,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s71",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.36265,
+     "lng": 54.56169,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s72",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "E22",
+     "lat": 24.33944,
+     "lng": 54.57966,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s73",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.94103,
+     "lng": 52.16161,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s74",
+     "name": "ADNOC Al Zahiyah (137)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48386,
+     "lng": 54.38049,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s75",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.07557,
+     "lng": 53.10368,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s76",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.81833,
+     "lng": 54.98234,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "adnoc oasis",
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s77",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.31668,
+     "lng": 54.67755,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s78",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.61457,
+     "lng": 53.71794,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s79",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Ahl al sidq street",
+     "lat": 24.42918,
+     "lng": 54.73539,
+     "services": [
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Adnoc"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s80",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.08849,
+     "lng": 53.60621,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s81",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.08019,
+     "lng": 54.01462,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s82",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 22.94712,
+     "lng": 54.28861,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s83",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.39844,
+     "lng": 55.42285,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s84",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "شارع 63",
+     "lat": 24.34773,
+     "lng": 54.55619,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s85",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.06946,
+     "lng": 51.78644,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s86",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.33236,
+     "lng": 54.55565,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s87",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.44096,
+     "lng": 54.60316,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s88",
+     "name": "ADNOC Gas Station",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.25667,
+     "lng": 54.70554,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s89",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49568,
+     "lng": 54.61832,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s90",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.44926,
+     "lng": 54.70853,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s91",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.59738,
+     "lng": 54.88048,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s92",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.7265,
+     "lng": 54.74829,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s93",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.79417,
+     "lng": 54.96924,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "McDonald's",
+      "Popeyes"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s94",
+     "name": "ADNOC Service Station Hafeet South (739)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.19707,
+     "lng": 55.8769,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s95",
+     "name": "ADNOC Service Station Hafeet South (737)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.1987,
+     "lng": 55.87718,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s96",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47235,
+     "lng": 55.33755,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s97",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "E22",
+     "lat": 24.32228,
+     "lng": 54.58839,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s98",
+     "name": "Adnoc Fuel Station, Shwaib",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.74159,
+     "lng": 55.80063,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s99",
+     "name": "ADNOC Al Manasir (970)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.45693,
+     "lng": 54.3565,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Automatic Car Wash",
+      "Manual car wash",
+      "Liberty Tyre Center",
+      "ADNOC Oasis",
+      "ADNOC Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s100",
+     "name": "ADNOC Airwing (974)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43192,
+     "lng": 54.43893,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s101",
+     "name": "ADNOC Embassies Area (782)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.42858,
+     "lng": 54.43196,
+     "services": [
+      "ATM",
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "ADNOC Lube",
+      "ADNOC",
+      "ADNOC Car Wash",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s102",
+     "name": "ADNOC Lube Al Dhafrah (930)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47181,
+     "lng": 54.36979,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "FiESTA"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s103",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Al Maqta' Street",
+     "lat": 24.39713,
+     "lng": 54.51178,
+     "services": [
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "ADNOC Oasis",
+      "ADNOC"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s104",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.39584,
+     "lng": 54.50907,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "ADNOC Oasis",
+      "Burger King"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s105",
+     "name": "ADNOC Police College (794)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43521,
+     "lng": 54.4254,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Subway",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s106",
+     "name": "ADNOC Al Etihad (786)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43456,
+     "lng": 54.42427,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s107",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.80597,
+     "lng": 55.07015,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Creek Restaurant"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s108",
+     "name": "ADNOC Al Bateen (968)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4624,
+     "lng": 54.33942,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s109",
+     "name": "ADNOC Al Maha (924)",
+     "emirate": "Abu Dhabi",
+     "address": "أبو ظبي",
+     "lat": 24.50113,
+     "lng": 54.3717,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Automatic Car Wash",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s110",
+     "name": "ADNOC Al Dana (966)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43941,
+     "lng": 54.41372,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "ADNOC Oasis",
+      "Umm Al Zamoul Refreshments",
+      "Sky Line Office Supplies"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s111",
+     "name": "ADNOC Al Nasser (928)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47708,
+     "lng": 54.35171,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Medicina Pharmacy",
+      "Broccoli Pizza & Pasta",
+      "Manual Wash",
+      "Auto Wash",
+      "A Plus",
+      "ADNOC Oasis",
+      "ADNOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s112",
+     "name": "ADNOC Al Ta'awun (919)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4648,
+     "lng": 54.37514,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Black & White DRY CLEANING L.L.C."
+     ],
+     "h24": false
+    },
+    {
+     "id": "s113",
+     "name": "ADNOC Al Cornich (933)",
+     "emirate": "Abu Dhabi",
+     "address": "6th Street",
+     "lat": 24.46665,
+     "lng": 54.33323,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Car Wash",
+      "ADNOC Oasis",
+      "Dunkin' Donuts",
+      "Forty Fruity",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s114",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48201,
+     "lng": 54.60905,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s115",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "شارع حصة بنت محمد, العين",
+     "lat": 24.19888,
+     "lng": 55.76204,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s116",
+     "name": "ADNOC Al Zaab (795)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.46334,
+     "lng": 54.36231,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s117",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22524,
+     "lng": 55.73691,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Pizza Hut",
+      "ADNOC",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s118",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.24541,
+     "lng": 55.72009,
+     "services": [
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Fresh Drink Juice",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s119",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Khalid Bin Sultan Street",
+     "lat": 24.20663,
+     "lng": 55.73356,
+     "services": [
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "Pizza Felice",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s120",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Dubai - Al Ain Road",
+     "lat": 24.4011,
+     "lng": 55.79704,
+     "services": [
+      "ATM",
+      "Oil change"
+     ],
+     "shops": [
+      "Adnoc Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s121",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.28692,
+     "lng": 55.76879,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s122",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.20903,
+     "lng": 55.69202,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s123",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.84721,
+     "lng": 52.8097,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s124",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Sheikh Khalifa Bin Zayed Highway, Yas Island, Abu Dhabi",
+     "lat": 24.5018,
+     "lng": 54.58846,
+     "services": [
+      "Café",
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "Tim Hortons",
+      "Popeyes"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s125",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Sheikh Khalifa Bin Zayed Highway, Yas Island, Abu Dhabi",
+     "lat": 24.49955,
+     "lng": 54.58827,
+     "services": [
+      "Air",
+      "Café",
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "Tim Hortons",
+      "Mamak",
+      "Popeyes",
+      "Broccoli"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s126",
+     "name": "ADNOC Al Jawazath (921)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48227,
+     "lng": 54.37516,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Lifeline Scientific",
+      "Baqala",
+      "Emirates Marathon Sport's Equipment",
+      "ADNOC Oasis",
+      "ADNOC Lube",
+      "ADNOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s127",
+     "name": "ADNOC Al Salam (915)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.498,
+     "lng": 54.37254,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Halaa Al Sham Restaurant & Cafe",
+      "ADNOC Oasis",
+      "ADNOC Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s128",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.12524,
+     "lng": 55.82316,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s129",
+     "name": "ADNOC Al Jazeera (927)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48944,
+     "lng": 54.37115,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Ka'ekology",
+      "Moon Light Electrical and Sanitary Ware"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s130",
+     "name": "ADNOC Souq Al Bateen (969)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.45801,
+     "lng": 54.3492,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "McDonald's",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s131",
+     "name": "ADNOC Al Yasat (926)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48905,
+     "lng": 54.37047,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Focus Gent Saloon",
+      "ADNOC Lube",
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s132",
+     "name": "ADNOC Al Hosn (912)",
+     "emirate": "Abu Dhabi",
+     "address": "أبو ظبي",
+     "lat": 24.47414,
+     "lng": 54.36627,
+     "services": [],
+     "shops": [
+      "Building 28"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s133",
+     "name": "ADNOC Al Saada (918)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.46526,
+     "lng": 54.37584,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Emirates NBD",
+      "Milano Furniture",
+      "Top Foam Restaurant",
+      "Mister Baker",
+      "AL SHALEELAH PALACE CURTAIN & DECOR LLC",
+      "Salt Mango Restaurant",
+      "ADNOC Oasis",
+      "ADNOC Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s134",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.09064,
+     "lng": 52.65129,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s135",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.09055,
+     "lng": 52.65109,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s136",
+     "name": "ADNOC Service Station",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.17307,
+     "lng": 52.63215,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s137",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43358,
+     "lng": 54.83266,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s138",
+     "name": "ADNOC Al Madina (929)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49276,
+     "lng": 54.37476,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC",
+      "Awtar Mobile Phone",
+      "COOP",
+      "Marrybrown",
+      "Adnoc"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s139",
+     "name": "ADNOC Rabadan (162)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43632,
+     "lng": 54.40261,
+     "services": [
+      "ATM",
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Starbucks",
+      "Pizza Hut",
+      "Lebanese Automatic",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s140",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.35706,
+     "lng": 54.47383,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s141",
+     "name": "ADNOC Al Manhal (911)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47474,
+     "lng": 54.36695,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Cheap Bicycles",
+      "Arab Udupi restaurant",
+      "Lawa Star Cafeteria",
+      "Awashi Bicycles Trading",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s142",
+     "name": "ADNOC Oasis",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4631,
+     "lng": 54.36198,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s143",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22164,
+     "lng": 55.76116,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Al Ain Express Travel",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s144",
+     "name": "ADNOC Al Falah (931)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47652,
+     "lng": 54.3717,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "Baqala",
+      "Vape Queen",
+      "ADNOC Car Wash",
+      "Noa Massage Spa Abu Dhabi",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s145",
+     "name": "ADNOC Madinat Zayed (999)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.48498,
+     "lng": 54.36686,
+     "services": [
+      "Convenience store",
+      "Tyres"
+     ],
+     "shops": [
+      "Bridgestone"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s146",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.65781,
+     "lng": 53.70397,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s147",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "8th Street, أبو ظبي",
+     "lat": 24.37267,
+     "lng": 54.5201,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s148",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.74103,
+     "lng": 54.82519,
+     "services": [
+      "Café",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Subway",
+      "Gran Coffee",
+      "Forty Fruity",
+      "ADNOC lube"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s149",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.74076,
+     "lng": 54.82975,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Tim Hortons",
+      "ADNOC Oasis",
+      "Subway",
+      "ADNOC lube"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s150",
+     "name": "ADNOC Al Zaafarana (973)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.44817,
+     "lng": 54.39866,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Tyres"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s151",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.29144,
+     "lng": 54.63232,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s152",
+     "name": "ADNOC Al Rowdah (138)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4489,
+     "lng": 54.35923,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s153",
+     "name": "ADNOC Al Khalidiya (913)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.46854,
+     "lng": 54.34138,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "Asian Gulf Travel",
+      "Papa John's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s154",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.27074,
+     "lng": 54.66447,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s155",
+     "name": "ADNOC Al Khubeirah (136)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.45864,
+     "lng": 54.33333,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s156",
+     "name": "ADNOC Al Maqta (140)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4158,
+     "lng": 54.467,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s157",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.29772,
+     "lng": 54.62743,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s158",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.3037,
+     "lng": 54.62211,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s159",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.2942,
+     "lng": 54.63899,
+     "services": [],
+     "shops": [
+      "Lgymat and Rgag"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s160",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.18373,
+     "lng": 55.628,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Burger King",
+      "Adnoc Lube",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s161",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22056,
+     "lng": 55.73903,
+     "services": [
+      "ATM",
+      "Convenience store"
+     ],
+     "shops": [
+      "Emirates NBD",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s162",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Othman Ibn Affan Street",
+     "lat": 24.22179,
+     "lng": 55.77843,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Sea shell",
+      "Gaya cafe",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s163",
+     "name": "ADNOC Al Qurm (139)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.44043,
+     "lng": 54.45134,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s164",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.43298,
+     "lng": 54.56441,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s165",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.37108,
+     "lng": 54.53549,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Kfc"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s166",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.38474,
+     "lng": 54.64763,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s167",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4061,
+     "lng": 54.60395,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [
+      "Adnoc Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s168",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.40164,
+     "lng": 54.65486,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s169",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.36832,
+     "lng": 54.62579,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s170",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4068,
+     "lng": 54.50472,
+     "services": [],
+     "shops": [
+      "Jumaira Laundry",
+      "Soft Touch Laundry"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s171",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.39865,
+     "lng": 54.69051,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Adnoc Oasis",
+      "Broccoli"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s172",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "شارع حمد البادي الظاهري, العين",
+     "lat": 24.20475,
+     "lng": 55.79246,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Al Ain City Centre"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s173",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.03024,
+     "lng": 55.84489,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Picasso"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s174",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.12285,
+     "lng": 55.71351,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [
+      "Adnoc Lube",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s175",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.17155,
+     "lng": 55.71015,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [
+      "Adnoc Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s176",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 23.98458,
+     "lng": 55.55759,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s177",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.79428,
+     "lng": 54.96994,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s178",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.32969,
+     "lng": 54.53009,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s179",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "Al Dhiba Street, Abu Dhabi",
+     "lat": 24.54501,
+     "lng": 54.45072,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s180",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.04125,
+     "lng": 53.89991,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Broccoli Pizza & Pasta"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s181",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.12614,
+     "lng": 51.63128,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s182",
+     "name": "ADNOC Tamouh (486)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49215,
+     "lng": 54.39882,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "McDonald's",
+      "Pizza Hut",
+      "ADNOC OASIS",
+      "Oil Change & Lube",
+      "Tire Shop"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s183",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "New Shahama",
+     "lat": 24.52709,
+     "lng": 54.67725,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s184",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.52772,
+     "lng": 54.67766,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s185",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.41196,
+     "lng": 54.50426,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s186",
+     "name": "ADNOC Al Zafarana East Xpress (143)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4379,
+     "lng": 54.43094,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s187",
+     "name": "ADNOC Al Karamah (671)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47015,
+     "lng": 54.35898,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s188",
+     "name": "ADNOC Zayed Port (672)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.53174,
+     "lng": 54.37914,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s189",
+     "name": "ADNOC Al Mina (925)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.51625,
+     "lng": 54.38377,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s190",
+     "name": "ADNOC Al Reem (524)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.5096,
+     "lng": 54.41023,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s191",
+     "name": "ADNOC Shams (310)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.50322,
+     "lng": 54.41039,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s192",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.04127,
+     "lng": 53.89988,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s193",
+     "name": "ADNOC Zayed Stadium (914)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.42278,
+     "lng": 54.45694,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s194",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.25013,
+     "lng": 55.754,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s195",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.2177,
+     "lng": 54.8528,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s196",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.19075,
+     "lng": 54.99366,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s197",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.21986,
+     "lng": 54.85551,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s198",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.81833,
+     "lng": 54.98234,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s199",
+     "name": "ADNOC Service Station Hafeet South (739)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.19707,
+     "lng": 55.8769,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s200",
+     "name": "ADNOC Lube Al Dhafrah (930)",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.47181,
+     "lng": 54.36979,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s201",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.80597,
+     "lng": 55.07015,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s202",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.09064,
+     "lng": 52.65129,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s203",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.09055,
+     "lng": 52.65109,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s204",
+     "name": "ADNOC Oasis",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4631,
+     "lng": 54.36198,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s205",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.03024,
+     "lng": 55.84489,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s206",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.04125,
+     "lng": 53.89991,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s207",
+     "name": "ADNOC",
+     "emirate": "Abu Dhabi",
+     "address": "New Shahama",
+     "lat": 24.52709,
+     "lng": 54.67725,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s208",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.86354,
+     "lng": 55.55942,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s209",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16427,
+     "lng": 55.2458,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s210",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.91422,
+     "lng": 54.96248,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s211",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.22447,
+     "lng": 55.26585,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s212",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.07708,
+     "lng": 55.22523,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s213",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16074,
+     "lng": 55.22041,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s214",
+     "name": "Adnoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.19829,
+     "lng": 55.43261,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s215",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.14117,
+     "lng": 55.31658,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s216",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.08874,
+     "lng": 55.35535,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s217",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.13774,
+     "lng": 55.21816,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s218",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "دبي",
+     "lat": 24.85012,
+     "lng": 55.34508,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "Trek",
+      "Geant at ADNOC"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s219",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.00079,
+     "lng": 55.14979,
+     "services": [
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "KFC",
+      "DEWA EV Green Charging"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s220",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.00256,
+     "lng": 55.14786,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis Geant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s221",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18363,
+     "lng": 55.50339,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s222",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18463,
+     "lng": 55.49281,
+     "services": [
+      "EV charging"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s223",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16608,
+     "lng": 55.47725,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Geant Express"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s224",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.86327,
+     "lng": 55.5596,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s225",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.12996,
+     "lng": 55.26034,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "fasttrack"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s226",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.13709,
+     "lng": 55.21888,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [
+      "Al Nabooda Automobiles"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s227",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.06817,
+     "lng": 55.40673,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s228",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.01289,
+     "lng": 55.22138,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s229",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.98883,
+     "lng": 55.36602,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s230",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15406,
+     "lng": 55.2022,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Donas Dum Dum 2x1",
+      "Fereshtagan Grocery",
+      "High Tex Furniture",
+      "Beach Road Gents Salon",
+      "Al Qouz Sky Trading"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s231",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28224,
+     "lng": 55.39517,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Géant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s232",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26997,
+     "lng": 55.41634,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "Burger King",
+      "ADNOC Oasis",
+      "ADNOC Oasis Cafe",
+      "Auto Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s233",
+     "name": "ADNOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.19975,
+     "lng": 55.4101,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Auto Wash",
+      "ADNOC Lube",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s234",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.13666,
+     "lng": 55.8845,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s235",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.44966,
+     "lng": 55.50934,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s236",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.34959,
+     "lng": 56.34809,
+     "services": [
+      "ATM",
+      "Café"
+     ],
+     "shops": [
+      "Al Fouj"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s237",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.34605,
+     "lng": 56.34803,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s238",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.37298,
+     "lng": 56.34835,
+     "services": [
+      "Food",
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s239",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28873,
+     "lng": 55.99891,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s240",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.4492,
+     "lng": 55.51085,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s241",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33749,
+     "lng": 55.41638,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s242",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.34031,
+     "lng": 55.41001,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s243",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.34155,
+     "lng": 55.40924,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Wadi Raidan Mandi",
+      "Al Saah Supermarket"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s244",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Wasit Street",
+     "lat": 25.34494,
+     "lng": 55.43262,
+     "services": [
+      "Pharmacy"
+     ],
+     "shops": [
+      "Rizan Pharmacy"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s245",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29729,
+     "lng": 55.40505,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s246",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.27208,
+     "lng": 55.47565,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s247",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.18352,
+     "lng": 55.71994,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s248",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35443,
+     "lng": 55.40752,
+     "services": [
+      "Pharmacy"
+     ],
+     "shops": [
+      "Al Hibah Mobile Phone Trading",
+      "Cherocky Hairdressing Saloon",
+      "Thumbay Pharmacy",
+      "Kerala Thattukada",
+      "Touq Al Yasmeen",
+      "Emco Express Laundry",
+      "Al Rahah Hairdressing Salon",
+      "Husn Al Aroos Ladies Salon"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s249",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.06037,
+     "lng": 56.35442,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s250",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28747,
+     "lng": 55.88924,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Al Dhaid Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s251",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.95843,
+     "lng": 55.71109,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s252",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.27438,
+     "lng": 55.46289,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s253",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sharjah",
+     "lat": 25.29362,
+     "lng": 55.46027,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s254",
+     "name": "Adnoc Gas Station",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.15079,
+     "lng": 56.00251,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s255",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33556,
+     "lng": 55.37225,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Al Khalidah Car Wash & Lubricants Station",
+      "Tareeq al Khalidiah Auto Accessories",
+      "SEAMTYRE - Ruayet Al Mustaqbal Tyres and Batteries",
+      "Sharjah Co-operative Society",
+      "Al Mutnawi Cafeteria",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s256",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31134,
+     "lng": 55.45873,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc Oasis",
+      "Zushi"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s257",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.32409,
+     "lng": 55.45675,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s258",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.32093,
+     "lng": 55.50804,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s259",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31911,
+     "lng": 55.50744,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s260",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.99068,
+     "lng": 55.79099,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s261",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.00737,
+     "lng": 56.34949,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s262",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.00738,
+     "lng": 56.34945,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s263",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.02792,
+     "lng": 56.34969,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s264",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.02789,
+     "lng": 56.34949,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s265",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.0843,
+     "lng": 56.35755,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Hash one"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s266",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.3533,
+     "lng": 55.41295,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Hardee's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s267",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28111,
+     "lng": 55.87376,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Ahmed Al Maghribi",
+      "Starbucks"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s268",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "King Faisal Street, Sharjah",
+     "lat": 25.33978,
+     "lng": 55.38818,
+     "services": [
+      "Café",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Aster Pharmacy",
+      "Al Bahar Al Safi Restaurant",
+      "Rukn al Madinah Optic Trading",
+      "Al Mahashi Restaurant",
+      "Shahd Al Malekah Sweets",
+      "Warsan Mandi Restaurant",
+      "Al Dejaj Al Shahi"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s269",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29702,
+     "lng": 55.60996,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s270",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.27983,
+     "lng": 55.7341,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s271",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28109,
+     "lng": 55.85786,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s272",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28731,
+     "lng": 55.88934,
+     "services": [
+      "Food"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s273",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28592,
+     "lng": 55.88018,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s274",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36956,
+     "lng": 55.46362,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s275",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31376,
+     "lng": 55.45038,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s276",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Third Industrial Street",
+     "lat": 25.3151,
+     "lng": 55.42493,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Hilal Al Madina Supermarket",
+      "Al Matar Auto Spare Parts"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s277",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Third Industrial Street",
+     "lat": 25.31678,
+     "lng": 55.42702,
+     "services": [
+      "Convenience store",
+      "Tyres"
+     ],
+     "shops": [
+      "تشليح عراقي",
+      "Tyre Service Center",
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s278",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.3461,
+     "lng": 55.47486,
+     "services": [
+      "Air",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s279",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Khalid bin Mohammed al Qassimi Street",
+     "lat": 25.38465,
+     "lng": 55.44171,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Al Doha Cars Accessories Trading",
+      "Zayed Furniture",
+      "Expo"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s280",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.37363,
+     "lng": 55.42001,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s281",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Sharq Street",
+     "lat": 25.38939,
+     "lng": 55.42061,
+     "services": [
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Al Ishraq Service Station",
+      "Shatee Al Heera Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s282",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "شارع الشرق",
+     "lat": 25.38796,
+     "lng": 55.41923,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Burger King",
+      "KFC",
+      "ANDOC Lube",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s283",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Mohammed bin Zayed Road, Sharjah",
+     "lat": 25.28992,
+     "lng": 55.42998,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Al Mubashir Cafeteria",
+      "Al Habib Jaan Grocery",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s284",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Ittihad Road",
+     "lat": 25.31057,
+     "lng": 55.37931,
+     "services": [
+      "Car wash",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Hot Cup",
+      "Albaddad"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s285",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Taawun Street",
+     "lat": 25.30626,
+     "lng": 55.36683,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Food Basket",
+      "Al Shahama Optics",
+      "Shams Al Madina Grocery",
+      "Burger King"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s286",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Taawun Street",
+     "lat": 25.30766,
+     "lng": 55.36771,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Subway",
+      "Swiss Arabian Perfumes Group",
+      "Alfain Stationery"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s287",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Ettihad Road",
+     "lat": 25.30692,
+     "lng": 55.37411,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Dunkin' Donuts"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s288",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33258,
+     "lng": 55.3712,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Al Areej Computer",
+      "Al Hadaf Al Thahabi Cafeteria",
+      "Zahrat Damashq Hairdressing Salon",
+      "Expirence Typing",
+      "Barj Dubai Bakery",
+      "Al Buhaira Gents Tailoring",
+      "Al Sabenat Laundry",
+      "Qalat Alsham Cafeteria"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s289",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Zahra'a Street",
+     "lat": 25.3695,
+     "lng": 55.405,
+     "services": [
+      "Café",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Al Azeemah cafe",
+      "Al Usrah Modern Pharmacy",
+      "Al Safeer Restaurant",
+      "Al Basma Pharmacy"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s290",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36427,
+     "lng": 55.40436,
+     "services": [
+      "ATM",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s291",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.3817,
+     "lng": 55.40279,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Heba Burger",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s292",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31279,
+     "lng": 55.44841,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s293",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Khan Street",
+     "lat": 25.31732,
+     "lng": 55.38003,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Najam Al Dhaid",
+      "Lamsat Al Gharb Tailoring",
+      "Broasted Chicken",
+      "Burj Milad Auto Accessories",
+      "Saeed Almuhairi Lighting Equiptment",
+      "Al Hassan Textile Trading",
+      "Najmat Al Taeif",
+      "Al Wareeth Grocery"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s294",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Mohammed bin Saqr Al Qasimi Street",
+     "lat": 25.37025,
+     "lng": 55.41338,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s295",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35681,
+     "lng": 55.44087,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s296",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36635,
+     "lng": 55.44963,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s297",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "1st Industrial Road",
+     "lat": 25.32537,
+     "lng": 55.4054,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s298",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Sharq Street",
+     "lat": 25.39238,
+     "lng": 55.42621,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Day Night",
+      "Al Amoor",
+      "Al Siyabi Omanian Sweets",
+      "Al Shawerma",
+      "Falafel Al Tamani"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s299",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "1st Industrial Road",
+     "lat": 25.31262,
+     "lng": 55.39411,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Shabab alduha",
+      "Al Saqaya Auto Spare Parts",
+      "National Paints",
+      "Adnoc Oasis Petrol Station"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s300",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Rashid Bin Saqr Al Qasimi Street",
+     "lat": 25.34107,
+     "lng": 55.41777,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Gazebo",
+      "Hardee's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s301",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "1st Industrial Road",
+     "lat": 25.31415,
+     "lng": 55.39641,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Road Stars Auto Spare Parts Trading"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s302",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Khan Street",
+     "lat": 25.327,
+     "lng": 55.37562,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Iba al Nafees Pharmacy",
+      "Al Shay Al Hiloo Cafeteria",
+      "AL Mabeel Laundry",
+      "Nadia Pharmacy",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s303",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+     "lat": 25.35074,
+     "lng": 55.39461,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Al Yemen Restaurant",
+      "Al Bahr Al Ahmar Restaurant",
+      "Dar Al Salheen Bookshop",
+      "Al Mezan Pharmacy",
+      "Philippine Palace Restaurant",
+      "ميغامول شارقه",
+      "Adnoc Auto Wash",
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s304",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Muntazah Street",
+     "lat": 25.39004,
+     "lng": 55.41654,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Hardee's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s305",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+     "lat": 25.3493,
+     "lng": 55.39593,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Al Shahabi Cafeteria",
+      "Milano Mobile Phone",
+      "Zahrat Al Mawafjah Gents Salon",
+      "Al Kalimah Cafeteria",
+      "Eshraqat Bint Al Balad Ladies Saloon",
+      "Saif Al Madina Grocery"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s306",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Zayed Street",
+     "lat": 25.35958,
+     "lng": 55.39926,
+     "services": [
+      "Convenience store",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Darussalam Bookstore",
+      "Al Hijaz Pharmacy",
+      "Adnoc Oasis",
+      "Dar Aloulum Bookshop"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s307",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Zayed Street",
+     "lat": 25.35433,
+     "lng": 55.40769,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s308",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Wahda Street",
+     "lat": 25.34493,
+     "lng": 55.4056,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Nefertiti Jewellery",
+      "Pizza Hut"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s309",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Zahra'a Street",
+     "lat": 25.35022,
+     "lng": 55.3895,
+     "services": [],
+     "shops": [
+      "Al Naser Computer",
+      "Farhat Al Omur",
+      "Preethi Ladies Saloon"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s310",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Second Industrial Street",
+     "lat": 25.3108,
+     "lng": 55.4073,
+     "services": [
+      "Convenience store",
+      "Oil change",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Al Halah Grocery",
+      "Al Sharah Laundry",
+      "Bilal Pharmacy",
+      "Star Tech Spare Parts Co."
+     ],
+     "h24": false
+    },
+    {
+     "id": "s311",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.23434,
+     "lng": 55.57408,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Dubai Islamic Bank",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s312",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.14913,
+     "lng": 55.87905,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s313",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28892,
+     "lng": 55.99131,
+     "services": [
+      "Café"
+     ],
+     "shops": [
+      "Joolan Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s314",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.91274,
+     "lng": 55.77801,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s315",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.92409,
+     "lng": 55.7599,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc Oasis",
+      "Apple Pie"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s316",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.28586,
+     "lng": 55.66144,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "ADNOC Lube"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s317",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.27422,
+     "lng": 55.62408,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s318",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.48465,
+     "lng": 55.53301,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s319",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.99687,
+     "lng": 55.8635,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s320",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35563,
+     "lng": 55.37872,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s321",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35293,
+     "lng": 55.45145,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "Ahmed Al Maghribi",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s322",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.25572,
+     "lng": 55.57226,
+     "services": [
+      "ATM",
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Grano Caffe",
+      "Dubai Islamic Bank",
+      "Broccoli Pizza & Pasta",
+      "Geant",
+      "SFC plus"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s323",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.25428,
+     "lng": 55.57614,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "ADNOC Lube"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s324",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Second Industrial Street",
+     "lat": 25.33192,
+     "lng": 55.42224,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Al Atabah",
+      "Al Nezami",
+      "Sharjah Club Cafeteria",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s325",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.30292,
+     "lng": 55.38317,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Baqer Mohebi",
+      "Najmat Al Nahdah Laundry",
+      "Wisam Al Neel Gents Salon",
+      "Aleyon Al Jathabah Ladies Salon",
+      "Al Amer Studio",
+      "Noor Al Nahdah Pharmacy",
+      "Baker Supermarket",
+      "Abu Dhabi Commercial Bank"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s326",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.30334,
+     "lng": 55.37064,
+     "services": [
+      "ATM",
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Saqer Al Madeena",
+      "Red Crown Gents Salon",
+      "Puranmal Restaurant",
+      "Gala Supermarket",
+      "Noon Fulfilment",
+      "Al-Futtaim auto centers",
+      "ADNOC Lube",
+      "Auto Wash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s327",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Sharq Street",
+     "lat": 25.37254,
+     "lng": 55.39849,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Eco Clean",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s328",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36908,
+     "lng": 55.43688,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s329",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Sharq Street",
+     "lat": 25.38447,
+     "lng": 55.40987,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Zeez"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s330",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Khalid bin Mohammed al Qassimi Street",
+     "lat": 25.38465,
+     "lng": 55.44171,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s331",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Sheikh Mohammed bin Zayed Road, Sharjah",
+     "lat": 25.28992,
+     "lng": 55.42998,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s332",
+     "name": "ADNOC",
+     "emirate": "Sharjah",
+     "address": "Al Sharq Street",
+     "lat": 25.38447,
+     "lng": 55.40987,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s333",
+     "name": "Adnoc petrol station",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.38886,
+     "lng": 55.45822,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "RAK Ceramics",
+      "Marwa Tailoring",
+      "Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s334",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.38071,
+     "lng": 55.57657,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s335",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "Sheikh Maktoom Bin Rashid Al Maktoom Street",
+     "lat": 25.39728,
+     "lng": 55.49511,
+     "services": [
+      "Air",
+      "Café",
+      "Food"
+     ],
+     "shops": [
+      "Saeed",
+      "Karak",
+      "Sadiqi Building Materials Trading",
+      "Rajab Cafeteria",
+      "Shai Cafeteria",
+      "Al Banafsaj",
+      "Dunia Al Sham",
+      "Melassem Restaurant"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s336",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.38938,
+     "lng": 55.45326,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s337",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "Sheikh Khalifa bin Zayed Street, Ajman",
+     "lat": 25.38965,
+     "lng": 55.4607,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Layali Rotana"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s338",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 24.83732,
+     "lng": 56.05707,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s339",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.38675,
+     "lng": 55.55313,
+     "services": [
+      "Air",
+      "Food"
+     ],
+     "shops": [
+      "McDonalds",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s340",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.4027,
+     "lng": 55.44779,
+     "services": [
+      "Café",
+      "Food",
+      "Oil change",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Al Meera",
+      "Naja'a",
+      "Tagline",
+      "Sama",
+      "Adnoc Lube",
+      "Salma",
+      "Alsada",
+      "Computer Trading"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s341",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.38696,
+     "lng": 55.55294,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s342",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.39817,
+     "lng": 55.43126,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "ITL World",
+      "Al Safina Travel & Tourism",
+      "Al Mrablie Computer",
+      "ADNOC Oasis",
+      "ADNOC Lube",
+      "Pizza Hut"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s343",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.37711,
+     "lng": 55.45812,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s344",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.35805,
+     "lng": 55.50152,
+     "services": [
+      "Food"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s345",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "Sheikh Abdullah Bin Humaid Street",
+     "lat": 25.41973,
+     "lng": 55.44839,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Tyres"
+     ],
+     "shops": [
+      "Hena General Trading",
+      "Majelian Sports Marine & Diving Center",
+      "Maxxis",
+      "Darb Al Sahaia",
+      "Al Asfar FoodStuff",
+      "Eastern Design Decoration",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s346",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "Sheikh Rashid bin Saeed Al Maktoom Street",
+     "lat": 25.40193,
+     "lng": 55.45304,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Ajman Society for Fishermen - Ice Factory"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s347",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "Sheikh Rashid bin Saeed Al Maktoum Street",
+     "lat": 25.40194,
+     "lng": 55.45304,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Alfain Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s348",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.32388,
+     "lng": 56.00983,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s349",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.40426,
+     "lng": 55.50543,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc Oasis",
+      "Chicken Hut",
+      "Koukh Al Shay Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s350",
+     "name": "ADNOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.42897,
+     "lng": 55.50352,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Adnoc Oasis",
+      "Domino's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s351",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.42889,
+     "lng": 55.73307,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s352",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.49459,
+     "lng": 55.55153,
+     "services": [
+      "Café",
+      "Tyres"
+     ],
+     "shops": [
+      "Tyre Express - Maqam",
+      "Balqees Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s353",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "Al Ittihad Road",
+     "lat": 25.50083,
+     "lng": 55.57442,
+     "services": [
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "hot burger",
+      "car washers"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s354",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.44383,
+     "lng": 55.62695,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s355",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "Emirates Road",
+     "lat": 25.45049,
+     "lng": 55.66714,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s356",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.47513,
+     "lng": 55.69761,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s357",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.54194,
+     "lng": 55.54053,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s358",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.61711,
+     "lng": 55.69978,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s359",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.36777,
+     "lng": 55.85265,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s360",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.50225,
+     "lng": 55.69492,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s361",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.5858,
+     "lng": 55.57636,
+     "services": [
+      "Convenience store",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Samsung",
+      "Al Roaya Opticals",
+      "Zam Zam Pharmacy",
+      "Al Madeena Trading",
+      "Al Khaleej Library",
+      "Shabana Tailor",
+      "Al Manama Saloon",
+      "Al Safa Textiles"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s362",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.58535,
+     "lng": 55.56538,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s363",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "Maidan Street",
+     "lat": 25.55404,
+     "lng": 55.54102,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s364",
+     "name": "ADNOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.54668,
+     "lng": 55.55727,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Adnoc Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s365",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.73769,
+     "lng": 55.89048,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s366",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.74745,
+     "lng": 55.92445,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s367",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.87175,
+     "lng": 56.02389,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s368",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.7071,
+     "lng": 55.81274,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Jabal Hafeet Cafeteria & Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s369",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.70725,
+     "lng": 55.97028,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s370",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.70992,
+     "lng": 55.96947,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s371",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.61357,
+     "lng": 55.97044,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s372",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.66748,
+     "lng": 55.97063,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s373",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.72264,
+     "lng": 55.86903,
+     "services": [],
+     "shops": [
+      "Al Tayer Motors, Lincoln",
+      "Al Tayer Motors, Land Rover"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s374",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.71766,
+     "lng": 55.98027,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s375",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.81922,
+     "lng": 55.96537,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s376",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "رأس الخيمة",
+     "lat": 25.78149,
+     "lng": 55.98434,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s377",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 26.02282,
+     "lng": 56.08846,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s378",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.76653,
+     "lng": 55.93473,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s379",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.96413,
+     "lng": 56.05953,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s380",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.99808,
+     "lng": 56.07383,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s381",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.88165,
+     "lng": 56.03258,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s382",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.75093,
+     "lng": 55.97542,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s383",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.74302,
+     "lng": 55.93413,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s384",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.84119,
+     "lng": 56.10672,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s385",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.52772,
+     "lng": 55.96448,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s386",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.46512,
+     "lng": 55.97963,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s387",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.6627,
+     "lng": 55.93128,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s388",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.72302,
+     "lng": 55.87114,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s389",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 26.01543,
+     "lng": 56.08432,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s390",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.76514,
+     "lng": 55.91907,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s391",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.79102,
+     "lng": 55.94536,
+     "services": [
+      "Food"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s392",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.77652,
+     "lng": 55.93694,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s393",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.7719,
+     "lng": 55.95657,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s394",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.78856,
+     "lng": 55.96426,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Subway",
+      "McDonald's",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s395",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.81681,
+     "lng": 55.96938,
+     "services": [
+      "ATM",
+      "Food"
+     ],
+     "shops": [
+      "Al Hurariah Fish Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s396",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.80082,
+     "lng": 55.9734,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Rak Palace",
+      "Al- Manama"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s397",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.82846,
+     "lng": 55.98961,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s398",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 24.88406,
+     "lng": 56.1696,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s399",
+     "name": "ADNOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.626,
+     "lng": 55.80858,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ADNOC Oasis",
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s400",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.28996,
+     "lng": 56.36155,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s401",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.13564,
+     "lng": 56.28826,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s402",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.13584,
+     "lng": 56.28873,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s403",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.51083,
+     "lng": 56.36192,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s404",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.32342,
+     "lng": 56.1692,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s405",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.58257,
+     "lng": 56.26409,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s406",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.29215,
+     "lng": 56.11777,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s407",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.27921,
+     "lng": 56.36115,
+     "services": [
+      "Café"
+     ],
+     "shops": [
+      "Adil Cafetria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s408",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "Al Tawian",
+     "lat": 25.55092,
+     "lng": 56.07089,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s409",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12234,
+     "lng": 56.34851,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [
+      "Al Hasani Electronics",
+      "Fasttrack"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s410",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.48263,
+     "lng": 56.19184,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s411",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.26469,
+     "lng": 56.36832,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s412",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.51198,
+     "lng": 55.99895,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s413",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.14872,
+     "lng": 56.33858,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s414",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.60724,
+     "lng": 56.29269,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s415",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.59404,
+     "lng": 56.27635,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s416",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.52801,
+     "lng": 56.35597,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s417",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.42687,
+     "lng": 56.35097,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s418",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.10083,
+     "lng": 56.3587,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s419",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.13365,
+     "lng": 56.35573,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Sadaf Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s420",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12254,
+     "lng": 56.3394,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s421",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.11153,
+     "lng": 56.28768,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s422",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.16174,
+     "lng": 56.35029,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Texas Chicken",
+      "ADNOC Lube",
+      "ADNOC Oasis"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s423",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12394,
+     "lng": 56.27731,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s424",
+     "name": "ADNOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12336,
+     "lng": 56.28754,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Tim Hortons",
+      "ADNOC Oasis"
+     ],
+     "h24": false
+    }
+   ],
+   "createdAt": 1796506913071,
+   "notes": "UAE's largest fuel retailer. Stations have ADNOC Oasis stores, car wash and lube change at many sites; ADNOC Rewards points on fuel, shop, car wash and oil change. Station locations and services are from OpenStreetMap."
+  },
+  "enoc": {
+   "name": "ENOC",
+   "type": "fuel",
+   "cat": "fuel",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://www.enoc.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "s0",
+     "name": "ENOC",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.46226,
+     "lng": 54.6726,
+     "services": [
+      "Air",
+      "Café",
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom",
+      "Starbucks",
+      "ProWash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s1",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Umm Suqeim Street",
+     "lat": 25.11823,
+     "lng": 55.20803,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Hardee's",
+      "Pizza Hut",
+      "Wheel To Wheel",
+      "Zoom",
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s2",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03984,
+     "lng": 55.11528,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Shawarma Station",
+      "Pizza Hut",
+      "Subway",
+      "Dukkan Falafel",
+      "Mashakeek",
+      "Aster Pharmacy",
+      "McDonald's",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s3",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Oud Metha Road",
+     "lat": 25.21957,
+     "lng": 55.3139,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s4",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Awir Road",
+     "lat": 25.17355,
+     "lng": 55.43591,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "McDonald's",
+      "Zoom",
+      "Paavo's Pizza",
+      "autopro"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s5",
+     "name": "Enoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21122,
+     "lng": 55.25967,
+     "services": [
+      "Café"
+     ],
+     "shops": [
+      "Dukkan Al Wasl"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s6",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29423,
+     "lng": 55.37088,
+     "services": [
+      "Car wash"
+     ],
+     "shops": [
+      "ENOC Car Wash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s7",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27374,
+     "lng": 55.36639,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "ZOOM",
+      "Pizza Hut",
+      "KFC",
+      "autopro",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s8",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2578,
+     "lng": 55.44158,
+     "services": [
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "SubWay",
+      "Just Falafel"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s9",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24794,
+     "lng": 55.45361,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s10",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.25872,
+     "lng": 55.38096,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s11",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28167,
+     "lng": 55.41127,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Turkish Doner Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s12",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23923,
+     "lng": 55.27118,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Jumeirah Terrace",
+      "Starbucks",
+      "zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s13",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.06466,
+     "lng": 55.35154,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s14",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27174,
+     "lng": 55.34422,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s15",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15301,
+     "lng": 55.26052,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "Burger King",
+      "Zoom",
+      "ZDEGREE Tires"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s16",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.13297,
+     "lng": 55.38006,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Zoom",
+      "Dukkan"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s17",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15022,
+     "lng": 55.24439,
+     "services": [
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Autopro",
+      "Marrybrown",
+      "Enoc Prowash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s18",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21398,
+     "lng": 55.27387,
+     "services": [
+      "ATM"
+     ],
+     "shops": [
+      "ADIB ATM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s19",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.01683,
+     "lng": 55.14648,
+     "services": [
+      "EV charging"
+     ],
+     "shops": [
+      "DEWA EV Green Charging Station"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s20",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.13433,
+     "lng": 55.3784,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s21",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16433,
+     "lng": 55.47486,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Zoom",
+      "Burger King",
+      "Autopro",
+      "Brocoli",
+      "Popeye's",
+      "pronto"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s22",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.99824,
+     "lng": 55.45259,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s23",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.96862,
+     "lng": 55.07811,
+     "services": [
+      "ATM",
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Costa",
+      "Dukkan Falafil",
+      "Zoom",
+      "Which Wich",
+      "Man'oushe Street",
+      "KFC",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s24",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.05531,
+     "lng": 55.4188,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Zoom",
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s25",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Hessa Street",
+     "lat": 25.06625,
+     "lng": 55.21823,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Zoom",
+      "Pronto",
+      "Popeyes",
+      "Autopro"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s26",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.94614,
+     "lng": 55.50835,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s27",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "First Al Khail Street",
+     "lat": 25.10675,
+     "lng": 55.20218,
+     "services": [
+      "Air",
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Starbucks",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s28",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23805,
+     "lng": 55.36379,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Al Baraka Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s29",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15073,
+     "lng": 55.47869,
+     "services": [
+      "Air",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s30",
+     "name": "Enoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.08982,
+     "lng": 55.25169,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s31",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.07079,
+     "lng": 55.36053,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Zoom",
+      "McDonald's",
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s32",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03672,
+     "lng": 55.58808,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s33",
+     "name": "Enoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.25935,
+     "lng": 55.46974,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonalds",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s34",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21316,
+     "lng": 55.31485,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Wendy's",
+      "Zoom",
+      "Prowash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s35",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.09191,
+     "lng": 55.24367,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Paavo's Pizza",
+      "Popeyes",
+      "McDonald's",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s36",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Hessa Street",
+     "lat": 25.09246,
+     "lng": 55.18642,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [
+      "Automatic and Manual car wash",
+      "Auto pro"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s37",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.05213,
+     "lng": 55.58442,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s38",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.20892,
+     "lng": 55.55454,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s39",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.05215,
+     "lng": 55.28601,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s40",
+     "name": "ENOC Link - The Palm Jumeirah",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.11472,
+     "lng": 55.14085,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s41",
+     "name": "ENOC 1909",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.02463,
+     "lng": 55.15334,
+     "services": [
+      "ATM",
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Paddock Restaurant",
+      "EV Green Charging Station"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s42",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26169,
+     "lng": 55.33231,
+     "services": [
+      "ATM",
+      "Convenience store"
+     ],
+     "shops": [
+      "Mashreq",
+      "Rose Land",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s43",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Sheikh Mohammed bin Zayed Road",
+     "lat": 25.19728,
+     "lng": 55.39576,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Zoom",
+      "Krispy Krem"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s44",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Sheikh Mohammed bin Zayed Road",
+     "lat": 25.19739,
+     "lng": 55.39774,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s45",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21959,
+     "lng": 55.37098,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ZOOM",
+      "Hardee's",
+      "Pizza Hut",
+      "Pronto",
+      "Subway",
+      "Operation: Falafel"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s46",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.09256,
+     "lng": 55.18635,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "زووم",
+      "Bakemart"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s47",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21085,
+     "lng": 55.41632,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s48",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18567,
+     "lng": 55.5427,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s49",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17455,
+     "lng": 55.37098,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM",
+      "Prowash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s50",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16356,
+     "lng": 55.38143,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s51",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27418,
+     "lng": 55.36846,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Subway",
+      "Life Pharmacy",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s52",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28418,
+     "lng": 55.39857,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Paavo's Pizza",
+      "Subway",
+      "Life Pharmacy",
+      "Papa John's",
+      "Operation: Falafel",
+      "ZOOM",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s53",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Damascus street, Industrial Area 1, Al Qusais",
+     "lat": 25.29062,
+     "lng": 55.39335,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Emirates NBD ATM",
+      "Al Kabab Al Afghani Restaurant",
+      "Fort Kochi",
+      "Aangan",
+      "ZOOM",
+      "prowash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s54",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29646,
+     "lng": 55.39684,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "Papa John's Pizza",
+      "Subway Sandwich",
+      "Mezbaan",
+      "Karachi Dakkar",
+      "ZOOM",
+      "Emirates NBD"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s55",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27115,
+     "lng": 55.35185,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s56",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29254,
+     "lng": 55.3854,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s57",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23205,
+     "lng": 55.31622,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "ZOOM",
+      "Prowash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s58",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Wasl Road",
+     "lat": 25.13254,
+     "lng": 55.19914,
+     "services": [
+      "ATM",
+      "Café",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Subway",
+      "pronto",
+      "Autopro"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s59",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.8884,
+     "lng": 55.10427,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s60",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Sheikh Mohammed Bin Zayed Road",
+     "lat": 25.03837,
+     "lng": 55.1857,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ZOOM",
+      "Pizza Hut",
+      "Broccoli pizza & pasta",
+      "M",
+      "Texas Chicken",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s61",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03855,
+     "lng": 55.18163,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "pronto",
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s62",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Khail Road",
+     "lat": 25.08077,
+     "lng": 55.21606,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "Wendys",
+      "KFC",
+      "zdegress",
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s63",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2521,
+     "lng": 55.28267,
+     "services": [],
+     "shops": [
+      "The New Gold Souk"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s64",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Wuheida Street",
+     "lat": 25.29141,
+     "lng": 55.34455,
+     "services": [
+      "Car wash",
+      "Oil change"
+     ],
+     "shops": [
+      "Prowash",
+      "AutoPro"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s65",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18483,
+     "lng": 55.34374,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Shaima Grocery",
+      "Al Moajabin Restaurant",
+      "Aster Pharmacy",
+      "Trans Tech",
+      "Ideal Brakes",
+      "Humaid Ali Trading",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s66",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29317,
+     "lng": 55.35278,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s67",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Rasheed Street",
+     "lat": 25.28231,
+     "lng": 55.33425,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Karachi Peshawer Darbar Restaurant",
+      "ZOOM",
+      "Prowash"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s68",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28224,
+     "lng": 55.37552,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Texas chicken",
+      "Barber GAZ Station"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s69",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Sohool Street, Springs",
+     "lat": 25.06478,
+     "lng": 55.15467,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "prowash",
+      "The Monk",
+      "Pizza Hut",
+      "Wendy's",
+      "Texas Chicken",
+      "Autopro 7086"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s70",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23265,
+     "lng": 55.43534,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Paavo's Pizza"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s71",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24129,
+     "lng": 55.29125,
+     "services": [
+      "ATM",
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Teapot Cafe",
+      "Abu Dhabi Islamic Bank",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s72",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21102,
+     "lng": 55.41626,
+     "services": [
+      "ATM",
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Automatic and Manual car wash",
+      "Standard Chartered",
+      "Cha Cha Chai",
+      "Zoom",
+      "Starbucks"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s73",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.20895,
+     "lng": 55.41704,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "AutoPro",
+      "Tarboush Express",
+      "McDonald's",
+      "Subway",
+      "Texas chicken",
+      "Papa John's",
+      "Filli",
+      "The Big Mama"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s74",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Rebat Street",
+     "lat": 25.21445,
+     "lng": 55.37892,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s75",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.1869,
+     "lng": 55.36167,
+     "services": [
+      "ATM",
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s76",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15287,
+     "lng": 55.26252,
+     "services": [
+      "ATM",
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s77",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.05917,
+     "lng": 55.28542,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s78",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Street 10, دبي",
+     "lat": 25.11632,
+     "lng": 55.22796,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Caparol",
+      "Enoc"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s79",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Umm Suqeim Street",
+     "lat": 25.10637,
+     "lng": 55.22789,
+     "services": [
+      "Air",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "KFC",
+      "Hardee's",
+      "Al Hunoof Public Kitchen",
+      "Lord Land"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s80",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.16961,
+     "lng": 55.21533,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "EV charging"
+     ],
+     "shops": [
+      "Racho Salon",
+      "DEWA EV Green Charging Station",
+      "Barakat Optical"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s81",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.1976,
+     "lng": 55.24665,
+     "services": [
+      "ATM",
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Abu Dhabi Commercial Bank",
+      "KFC",
+      "ZOOM",
+      "Costa",
+      "Prowash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s82",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Rasheed road",
+     "lat": 25.28177,
+     "lng": 55.33514,
+     "services": [
+      "Car wash",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Hardee's",
+      "Pizza Hut"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s83",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Sheikh Rashid Road",
+     "lat": 25.24601,
+     "lng": 55.33875,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Universal Electrical Equipment",
+      "Chili's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s84",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "5 Street, دبي",
+     "lat": 25.23335,
+     "lng": 55.35699,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s85",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24197,
+     "lng": 55.34495,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s86",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "5 Street, دبي",
+     "lat": 25.23366,
+     "lng": 55.3573,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Texas Chicken"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s87",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.12875,
+     "lng": 55.41516,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "McDonald's",
+      "Zoom Supermarket",
+      "Autopro",
+      "Popeyes"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s88",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.8686,
+     "lng": 55.02626,
+     "services": [
+      "Convenience store",
+      "EV charging"
+     ],
+     "shops": [
+      "Zoom, Al Maha Star"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s89",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03839,
+     "lng": 55.14595,
+     "services": [
+      "ATM",
+      "Air",
+      "Vehicle testing"
+     ],
+     "shops": [
+      "Tasjeel"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s90",
+     "name": "Enoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27396,
+     "lng": 55.4357,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Popeyes"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s91",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.06418,
+     "lng": 55.31358,
+     "services": [
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Paavo's Pizza",
+      "Popeyes",
+      "McDonald's",
+      "Zoom",
+      "AutoPro - 7194"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s92",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.83267,
+     "lng": 56.10294,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s93",
+     "name": "Enoc",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.98071,
+     "lng": 55.33153,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s94",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.06264,
+     "lng": 55.20444,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s95",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18852,
+     "lng": 55.48092,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s96",
+     "name": "ENOC Service Station of the Future",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.96064,
+     "lng": 55.15899,
+     "services": [
+      "Air",
+      "EV charging"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s97",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15396,
+     "lng": 55.33556,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s98",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.15887,
+     "lng": 55.36397,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s99",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03851,
+     "lng": 55.14614,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Popeyes",
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s100",
+     "name": "ENOC 1029",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.0387,
+     "lng": 55.14626,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s101",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.14301,
+     "lng": 55.42196,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s102",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.08178,
+     "lng": 55.33208,
+     "services": [
+      "Car wash",
+      "Oil change",
+      "Vehicle testing"
+     ],
+     "shops": [
+      "Tasjeel RTA Vehicle inspection center city of arabia",
+      "Enoc Auto pro - 7185",
+      "Enoc ProWash 1085"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s103",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.07891,
+     "lng": 55.18079,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s104",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17831,
+     "lng": 55.25339,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Costa",
+      "ZOOM",
+      "Autopro",
+      "Prowash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s105",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2553,
+     "lng": 55.39803,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food",
+      "Tyres"
+     ],
+     "shops": [
+      "Al Nahrawan Tyres Trading & Fixing",
+      "ADCB ATM",
+      "Hardee's",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s106",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2323,
+     "lng": 55.3115,
+     "services": [
+      "Café",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "West Zone Supermarket",
+      "Popeyes",
+      "McDonald's",
+      "ZOOM",
+      "Pronto",
+      "Autopro",
+      "Prowash",
+      "Tea Junction Cafe"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s107",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24972,
+     "lng": 55.28929,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Filli",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s108",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24415,
+     "lng": 55.28393,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s109",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.92679,
+     "lng": 55.00034,
+     "services": [
+      "Air",
+      "Convenience store",
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "Sea Shell",
+      "KFC",
+      "Papa John's",
+      "McDonald's",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s110",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.98468,
+     "lng": 55.10886,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Qasr Al Jabal Restaurant",
+      "Chicboy Inasal",
+      "ZOOM",
+      "Al Buhari Broast Restaurant",
+      "Auto Check International"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s111",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.95872,
+     "lng": 55.49729,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s112",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.8201,
+     "lng": 56.127,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Tyres",
+      "Vehicle testing"
+     ],
+     "shops": [
+      "Al Aman Car Service",
+      "Tasjeel",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s113",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.09977,
+     "lng": 55.17195,
+     "services": [
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "ZOOM",
+      "AutoPro",
+      "ProWash",
+      "Papa John's",
+      "Burger King"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s114",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18318,
+     "lng": 55.22709,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Abu Dhabi Islamic Bank",
+      "Papa John's",
+      "ZOOM",
+      "autopro",
+      "Giant",
+      "Al Boom Marine",
+      "Mr. Brisket"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s115",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17082,
+     "lng": 55.32292,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s116",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.19307,
+     "lng": 55.4114,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "ZOOM",
+      "McDonald's"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s117",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21533,
+     "lng": 55.37969,
+     "services": [
+      "ATM",
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Dubai Islamic Bank",
+      "Prowash",
+      "ZOOM",
+      "Autopro"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s118",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.21433,
+     "lng": 55.37886,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "MedX Pharmacy",
+      "Papa John's",
+      "Abu Dhabi Islamic Bank",
+      "Burger King",
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s119",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.22407,
+     "lng": 55.37737,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food",
+      "Pharmacy",
+      "Tyres"
+     ],
+     "shops": [
+      "Papa John's",
+      "Texas Chicken",
+      "Yokohama Tyre service centre Jumma al Majid",
+      "Abdulrahman Abdulla",
+      "Nad Shamma",
+      "Qamariain",
+      "Jabal Al Noor",
+      "Nasr Shay"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s120",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2633,
+     "lng": 55.38423,
+     "services": [
+      "Air",
+      "Café",
+      "Convenience store",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Costa",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s121",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.09256,
+     "lng": 55.18635,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s122",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Sheikh Mohammed Bin Zayed Road",
+     "lat": 25.03837,
+     "lng": 55.1857,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s123",
+     "name": "ENOC",
+     "emirate": "Dubai",
+     "address": "Al Sohool Street, Springs",
+     "lat": 25.06478,
+     "lng": 55.15467,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s124",
+     "name": "enoc petrol station",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.3589,
+     "lng": 55.61542,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s125",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 24.96936,
+     "lng": 55.69327,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s126",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31293,
+     "lng": 55.41511,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "New tawfiq grocery llc",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s127",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.31117,
+     "lng": 55.37855,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Al Salhiya Lighting",
+      "Al Ain Market",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s128",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36366,
+     "lng": 55.43542,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s129",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35819,
+     "lng": 55.44529,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s130",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.36933,
+     "lng": 55.45094,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "House of Tea",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s131",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.3282,
+     "lng": 55.46199,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Tim Hortons",
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s132",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "شارع النهضة",
+     "lat": 25.30202,
+     "lng": 55.3837,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Emirates NBD",
+      "Muzeira Pharmacy",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s133",
+     "name": "ENOC",
+     "emirate": "Sharjah",
+     "address": "شارع الوحدة",
+     "lat": 25.34936,
+     "lng": 55.40835,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Vehicle testing"
+     ],
+     "shops": [
+      "ZOOM",
+      "Tasjeel"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s134",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.37612,
+     "lng": 55.59333,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s135",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.37697,
+     "lng": 55.59363,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s136",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.3933,
+     "lng": 55.4824,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Papa John's",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s137",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.36838,
+     "lng": 55.55725,
+     "services": [
+      "Air",
+      "Food"
+     ],
+     "shops": [
+      "Texas Chicken"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s138",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.3706,
+     "lng": 55.55539,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s139",
+     "name": "ENOC",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.37091,
+     "lng": 55.50945,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s140",
+     "name": "ENOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.50354,
+     "lng": 55.69365,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s141",
+     "name": "ENOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.34741,
+     "lng": 55.85355,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s142",
+     "name": "ENOC",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.58498,
+     "lng": 55.65947,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s143",
+     "name": "Enoc",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.69986,
+     "lng": 55.93307,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Zoom"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s144",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.68064,
+     "lng": 55.77944,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s145",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.3042,
+     "lng": 56.02597,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s146",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.84468,
+     "lng": 56.01849,
+     "services": [
+      "Air",
+      "Café",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Exit One",
+      "ZOOM",
+      "Hybrid Cafe",
+      "Lafah Car Services"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s147",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.80648,
+     "lng": 55.96176,
+     "services": [
+      "ATM",
+      "Convenience store"
+     ],
+     "shops": [
+      "Abu Dhabi Islamic Bank",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s148",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.78726,
+     "lng": 55.96379,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Abu Dhabi Islamic Bank",
+      "ZOOM",
+      "Protec"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s149",
+     "name": "ENOC",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "lat": 25.7708,
+     "lng": 55.92237,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s150",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.17895,
+     "lng": 56.35143,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s151",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.12823,
+     "lng": 56.35684,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s152",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.15598,
+     "lng": 56.35135,
+     "services": [
+      "Café",
+      "Food"
+     ],
+     "shops": [
+      "Popeyes",
+      "Starbucks",
+      "Paavo's Pizza"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s153",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.1172,
+     "lng": 56.33268,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s154",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "شارع الشيخ حمد بن عبد الله الشرقي",
+     "lat": 25.12262,
+     "lng": 56.32664,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s155",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "طريق القصر",
+     "lat": 25.14371,
+     "lng": 56.33155,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s156",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "طريق القصر",
+     "lat": 25.16168,
+     "lng": 56.35153,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "Subway",
+      "Pizza Hut",
+      "Brocolli Pizza and Pasta",
+      "Dunkin' Donuts",
+      "McDonald's",
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s157",
+     "name": "ENOC",
+     "emirate": "Fujairah",
+     "address": "طريق دبا - خورفكان",
+     "lat": 25.6007,
+     "lng": 56.31023,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    }
+   ],
+   "createdAt": 1796506913071,
+   "notes": "Dubai-based fuel retailer. Stations have ZOOM stores, AutoPro, car wash and Tasjeel at many sites; YES Rewards points across them. Station locations and services are from OpenStreetMap."
+  },
+  "eppco": {
+   "name": "EPPCO",
+   "type": "fuel",
+   "cat": "fuel",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "https://www.enoc.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "s0",
+     "name": "EPPCO",
+     "emirate": "Dubai",
+     "address": "Jumeira Street",
+     "lat": 25.14885,
+     "lng": 55.19866,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Kar Food",
+      "Depresso1",
+      "Poke",
+      "Therawplace",
+      "Green Hills",
+      "Tania's Teahouse",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s1",
+     "name": "EPPCO",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.01175,
+     "lng": 55.09467,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "KFC",
+      "Biryani Hut",
+      "ZOOM",
+      "Protec",
+      "Speed Wash"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s2",
+     "name": "EPPCO",
+     "emirate": "Dubai",
+     "address": "شارع الشيخ زايد",
+     "lat": 24.92648,
+     "lng": 55.00603,
+     "services": [
+      "Air",
+      "Convenience store",
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "Al Asala Restaurant & Cafeteria",
+      "ZOOM"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s3",
+     "name": "EPPCO",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.81914,
+     "lng": 55.58019,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "ZOOM"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s4",
+     "name": "EPPCO",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.10963,
+     "lng": 55.37516,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Abdulla Omar",
+      "ZOOM"
+     ],
+     "h24": true
+    }
+   ],
+   "createdAt": 1796506913071,
+   "notes": "Part of the ENOC group, with ZOOM stores. Station locations and services are from OpenStreetMap."
+  },
+  "emarat": {
+   "name": "Emarat",
+   "type": "fuel",
+   "cat": "fuel",
+   "emirates": [
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Fujairah"
+   ],
+   "online": "https://www.emarat.ae",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "s0",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.1673,
+     "lng": 55.2364,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King",
+      "Emarat Plus"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s1",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17572,
+     "lng": 55.54186,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s2",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.22516,
+     "lng": 55.32296,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Subway"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s3",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Al Wasl Road",
+     "lat": 25.15321,
+     "lng": 55.21521,
+     "services": [
+      "Pharmacy"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s4",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24739,
+     "lng": 55.27818,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s5",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24804,
+     "lng": 55.2825,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s6",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.94113,
+     "lng": 55.04215,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Subway",
+      "Karakccino"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s7",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17607,
+     "lng": 55.25461,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Burger King"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s8",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Tunis Street",
+     "lat": 25.25553,
+     "lng": 55.42083,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s9",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28292,
+     "lng": 55.41172,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s10",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.0347,
+     "lng": 55.59351,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s11",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26437,
+     "lng": 55.28944,
+     "services": [
+      "Air",
+      "Oil change"
+     ],
+     "shops": [
+      "Quick Lane"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s12",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Al Thanya Road",
+     "lat": 25.13462,
+     "lng": 55.21374,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s13",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23463,
+     "lng": 55.29303,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s14",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.07549,
+     "lng": 55.30794,
+     "services": [
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "McDonald's",
+      "Emarat"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s15",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "دبي",
+     "lat": 25.14736,
+     "lng": 55.19647,
+     "services": [
+      "Café"
+     ],
+     "shops": [
+      "Brew"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s16",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26589,
+     "lng": 55.31031,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s17",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.20429,
+     "lng": 55.54599,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Fresh Plus",
+      "Café Arabicca",
+      "Bakeria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s18",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.8976,
+     "lng": 55.53529,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Freshplus",
+      "Bakeria",
+      "Café Arabicca"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s19",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.73021,
+     "lng": 55.62025,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Freshplus",
+      "Tim Hortons",
+      "Café Arabicca",
+      "Bakeria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s20",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.10573,
+     "lng": 55.20231,
+     "services": [
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "KFC",
+      "Freshplus",
+      "fasttrack",
+      "Halla Shawarma"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s21",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Salahuddin Road",
+     "lat": 25.27477,
+     "lng": 55.34656,
+     "services": [
+      "Car wash",
+      "Convenience store"
+     ],
+     "shops": [
+      "Emarat"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s22",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.01611,
+     "lng": 55.45574,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s23",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.03235,
+     "lng": 55.10558,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Burger King"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s24",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.25344,
+     "lng": 55.41459,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Burger King"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s25",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Al Wasl Road",
+     "lat": 25.21484,
+     "lng": 55.25863,
+     "services": [
+      "Food",
+      "Pharmacy"
+     ],
+     "shops": [
+      "Alpha Peoples",
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s26",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.25714,
+     "lng": 55.38693,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Freshplus",
+      "fasttrack"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s27",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Mankhool Street",
+     "lat": 25.24837,
+     "lng": 55.28769,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s28",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26456,
+     "lng": 55.39271,
+     "services": [
+      "Convenience store",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Pardees Tyres Fixing & Trading",
+      "Emarat Supermarket"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s29",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26474,
+     "lng": 55.3846,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s30",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Beirut Street",
+     "lat": 25.27841,
+     "lng": 55.39572,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s31",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26486,
+     "lng": 55.38446,
+     "services": [
+      "Car wash"
+     ],
+     "shops": [
+      "Al Dana Station"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s32",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Damascus Street",
+     "lat": 25.26452,
+     "lng": 55.37508,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Al Noor Restaurant"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s33",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Al Wasl Road",
+     "lat": 25.20397,
+     "lng": 55.25214,
+     "services": [
+      "ATM",
+      "Air",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Big Smoke Burger",
+      "Al Wahem",
+      "Emarat"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s34",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27069,
+     "lng": 55.32903,
+     "services": [
+      "Convenience store",
+      "Oil change"
+     ],
+     "shops": [
+      "Splash Star Supermarket",
+      "Lube Express"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s35",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29444,
+     "lng": 55.37397,
+     "services": [
+      "ATM",
+      "Café"
+     ],
+     "shops": [
+      "Emirates NBD",
+      "Streaks Beauty Salon",
+      "Haji Ali"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s36",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Oud Metha Road",
+     "lat": 25.19224,
+     "lng": 55.30914,
+     "services": [
+      "Café"
+     ],
+     "shops": [
+      "Abukadra Cafe"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s37",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27092,
+     "lng": 55.3309,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s38",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2709,
+     "lng": 55.33098,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s39",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Khalid Bin Waleed Road",
+     "lat": 25.24881,
+     "lng": 55.31294,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Koyla",
+      "Dubai Printing Press"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s40",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17017,
+     "lng": 55.33003,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s41",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.29607,
+     "lng": 55.3317,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s42",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28441,
+     "lng": 55.32918,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s43",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.28034,
+     "lng": 55.31934,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s44",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Riggat Al Buteen",
+     "lat": 25.25957,
+     "lng": 55.32477,
+     "services": [
+      "Air",
+      "Car wash",
+      "Food"
+     ],
+     "shops": [
+      "China Sea",
+      "Al Rostamani"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s45",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23782,
+     "lng": 55.30014,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s46",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27867,
+     "lng": 55.34424,
+     "services": [
+      "ATM",
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Panda Dry Cleaning",
+      "Abu Dhabi Islamic Bank",
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s47",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Al Satwa Street",
+     "lat": 25.22908,
+     "lng": 55.27467,
+     "services": [
+      "Convenience store",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Spring Supermarket",
+      "Bridgestone",
+      "Blue Rain",
+      "Jotun",
+      "Sun Bakery",
+      "Khaled",
+      "Alzafran",
+      "Classic Game"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s48",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.24492,
+     "lng": 55.34406,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s49",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.20119,
+     "lng": 55.37644,
+     "services": [
+      "ATM",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Yellow Hat",
+      "McDonald's",
+      "Emarat"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s50",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.0588,
+     "lng": 55.26496,
+     "services": [
+      "ATM",
+      "Air",
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change",
+      "Tyres"
+     ],
+     "shops": [
+      "Burger King",
+      "Emarat Plus Al Marjan",
+      "Car Batteries"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s51",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Sheikh Zayed Road",
+     "lat": 25.13471,
+     "lng": 55.21604,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s52",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "31a Street",
+     "lat": 25.15211,
+     "lng": 55.20076,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s53",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.23314,
+     "lng": 55.35133,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Karakccino"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s54",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2303,
+     "lng": 55.36175,
+     "services": [
+      "Tyres"
+     ],
+     "shops": [
+      "Dunlop Proshop"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s55",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Salahuddin Road",
+     "lat": 25.27486,
+     "lng": 55.34656,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s56",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "Oud Metha Road",
+     "lat": 25.19232,
+     "lng": 55.30908,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s57",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.2243,
+     "lng": 55.51469,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s58",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.18476,
+     "lng": 55.52812,
+     "services": [
+      "Café",
+      "Convenience store"
+     ],
+     "shops": [
+      "Freshplus",
+      "Cafe Arabicca",
+      "Bakeria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s59",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17682,
+     "lng": 55.46306,
+     "services": [
+      "Café",
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Freshplus",
+      "Bakeria",
+      "Cafe Arabicca",
+      "Burger King"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s60",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.26361,
+     "lng": 55.28859,
+     "services": [
+      "Air"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s61",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.17179,
+     "lng": 55.21456,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s62",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 25.27998,
+     "lng": 55.38173,
+     "services": [
+      "Convenience store",
+      "EV charging",
+      "Oil change"
+     ],
+     "shops": [
+      "Freshplus",
+      "BAKERIA",
+      "fasttrack"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s63",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.81879,
+     "lng": 56.12554,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s64",
+     "name": "Emarat",
+     "emirate": "Dubai",
+     "address": "",
+     "lat": 24.94113,
+     "lng": 55.04215,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s65",
+     "name": "Emarat petrol station",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33541,
+     "lng": 55.61242,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s66",
+     "name": "Emarat petrol station",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33908,
+     "lng": 55.60786,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s67",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.33866,
+     "lng": 55.40244,
+     "services": [],
+     "shops": [
+      "AFAQ",
+      "Versailles"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s68",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.30866,
+     "lng": 55.5719,
+     "services": [],
+     "shops": [],
+     "h24": true
+    },
+    {
+     "id": "s69",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.35577,
+     "lng": 55.42445,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "Hot Burger"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s70",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.12287,
+     "lng": 55.93885,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "Freshplus"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s71",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.2942,
+     "lng": 56.22396,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s72",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.29941,
+     "lng": 55.37103,
+     "services": [
+      "Convenience store"
+     ],
+     "shops": [
+      "Noor Al Bahar Bakery",
+      "Zehour Al Nahdah Grocery",
+      "Clean Life Laundry",
+      "Bait Al Ameezat",
+      "New Shining Point",
+      "Al Rukn Al Hadi Salon"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s73",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.38517,
+     "lng": 55.40983,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "Shabab Al Heera Cafeteria"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s74",
+     "name": "Emarat",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.32138,
+     "lng": 55.47052,
+     "services": [
+      "Convenience store",
+      "Food"
+     ],
+     "shops": [
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s75",
+     "name": "Emarat E2",
+     "emirate": "Sharjah",
+     "address": "",
+     "lat": 25.30406,
+     "lng": 55.38175,
+     "services": [
+      "Air",
+      "Convenience store"
+     ],
+     "shops": [
+      "E2 Shop"
+     ],
+     "h24": true
+    },
+    {
+     "id": "s76",
+     "name": "Emarat",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.39259,
+     "lng": 55.43773,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s77",
+     "name": "Emarat Petrol Station",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.40515,
+     "lng": 55.52598,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "McDonald's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s78",
+     "name": "Emarat",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.41475,
+     "lng": 55.51236,
+     "services": [
+      "Oil change"
+     ],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s79",
+     "name": "Emarat",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.4146,
+     "lng": 55.5127,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s80",
+     "name": "Emarat",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.37122,
+     "lng": 55.51064,
+     "services": [
+      "Food"
+     ],
+     "shops": [
+      "KFC"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s81",
+     "name": "Emarat",
+     "emirate": "Ajman",
+     "address": "",
+     "lat": 25.41464,
+     "lng": 55.48484,
+     "services": [
+      "Car wash",
+      "Convenience store",
+      "Food",
+      "Oil change"
+     ],
+     "shops": [
+      "Emarat",
+      "fasttrack",
+      "Bakeria",
+      "Freshplus",
+      "Hardee's"
+     ],
+     "h24": false
+    },
+    {
+     "id": "s82",
+     "name": "Emarat",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.6182,
+     "lng": 55.69976,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s83",
+     "name": "Emarat",
+     "emirate": "Umm Al Quwain",
+     "address": "",
+     "lat": 25.46449,
+     "lng": 55.59449,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s84",
+     "name": "Emarat",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.26143,
+     "lng": 56.36173,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s85",
+     "name": "Emarat",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.59736,
+     "lng": 56.2811,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s86",
+     "name": "Emarat",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.29908,
+     "lng": 56.16288,
+     "services": [],
+     "shops": [],
+     "h24": false
+    },
+    {
+     "id": "s87",
+     "name": "Emarat",
+     "emirate": "Fujairah",
+     "address": "",
+     "lat": 25.60161,
+     "lng": 56.31194,
+     "services": [
+      "Air",
+      "Convenience store",
+      "EV charging",
+      "Food"
+     ],
+     "shops": [
+      "KFC",
+      "UAEV",
+      "Freshplus"
+     ],
+     "h24": false
+    }
+   ],
+   "createdAt": 1796506913071,
+   "notes": "Fuel retailer in Dubai and the Northern Emirates. Stations have Freshplus / Emarat Plus stores, Bakeria, Café Arabica, car wash and Lube Express at many sites. Station locations and services are from OpenStreetMap."
   }
  },
  "flyers": {

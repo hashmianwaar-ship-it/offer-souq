@@ -16,7 +16,7 @@ window.__STATIC = true; window.__SNAP = %s;
 })();
 ''' % snap
 js={}
-for f in ['i18n.js','terms.js','core.js','art.js','shop.js','compare.js','basket.js','suggest.js','analytics.js','console.js','collect.js','partner.js','pricesheet.js','boot.js']:
+for f in ['i18n.js','terms.js','core.js','art.js','shop.js','compare.js','basket.js','suggest.js','fuel.js','analytics.js','console.js','collect.js','partner.js','pricesheet.js','boot.js']:
     js[f]=open(SRC+f).read()
 js['boot.js']=js['boot.js'].replace("fetch('stores-extra.json')","fetch('app/stores-extra.json')")  # on the site the app's copy lives under app/
 js['core.js']=js['core.js'].replace("const T = dstr(new Date());","const T = window.__SNAP_DATE || dstr(new Date());")
