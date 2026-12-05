@@ -5,6 +5,7 @@ const LANGS = [
 const RTL = ['ar', 'ur'];
 const STR = {
   en: {
+    srch_compare: "Compare prices for “{q}” across stores",
     srch_title: "Search results for “{q}”",
     srch_stores: "Stores", srch_flyers_h: "Flyers", srch_flyers: "{n} flyers", srch_branches: "{n} branches", srch_none_deals: "No product deals match right now. The stores and flyers above may still have offers.",
     cmp_pcs: "pcs",
@@ -50,6 +51,7 @@ const STR = {
     stored_here: 'Saved in this browser only.', stored_acct: 'Saved to your account.', tap_items: 'Tap a highlighted product to see its offer', offer: 'Offer', more_from: 'More from {store}',
   },
   ar: {
+    srch_compare: "قارن أسعار «{q}» بين المتاجر",
     srch_title: "نتائج البحث عن «{q}»",
     srch_stores: "المتاجر", srch_flyers_h: "النشرات", srch_flyers: "{n} نشرات", srch_branches: "{n} فروع", srch_none_deals: "لا توجد عروض منتجات مطابقة حاليًا. قد تكون لدى المتاجر والنشرات أعلاه عروض.",
     cmp_pcs: "قطعة",

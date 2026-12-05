@@ -151,6 +151,7 @@ document.addEventListener('click', (e) => {
   e.preventDefault(); render(true);
   if (S.cst) setTimeout(() => { const r = document.getElementById('cmpres'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
 });
+document.addEventListener('click', (e) => { const a = e.target.closest('[data-cq]'); if (a) { S.cq = a.dataset.cq; S.cst = ''; } });
 document.addEventListener('input', (e) => {
   if (e.target.id !== 'cmpq') return;
   S.cq = e.target.value; clearTimeout(S._cqT);
