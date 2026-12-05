@@ -21373,5 +21373,2663 @@
   "branches": [],
   "createdAt": 1796469789665,
   "notes": "Eyewear chain. Branches are from OpenStreetMap; offers come from its own website, its sale page and bank card deals."
+ },
+ "spar": {
+  "name": "SPAR",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.spar-uae.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Spar",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47006,
+    "lng": 54.34212
+   },
+   {
+    "id": "o1",
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "address": "Sheikh Zayed The First Street",
+    "lat": 24.49559,
+    "lng": 54.37559
+   },
+   {
+    "id": "o2",
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43435,
+    "lng": 54.43336
+   },
+   {
+    "id": "o3",
+    "name": "SPAR express",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.5169,
+    "lng": 54.38073
+   },
+   {
+    "id": "o4",
+    "name": "Spare",
+    "emirate": "Abu Dhabi",
+    "address": "أبو ظبي",
+    "lat": 24.38698,
+    "lng": 54.72301
+   },
+   {
+    "id": "o5",
+    "name": "Spark",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48297,
+    "lng": 54.37465
+   },
+   {
+    "id": "o6",
+    "name": "Spark Techino Crafts",
+    "emirate": "Abu Dhabi",
+    "address": "14th Street",
+    "lat": 24.35472,
+    "lng": 54.49506
+   },
+   {
+    "id": "o7",
+    "name": "Spar Market",
+    "emirate": "Abu Dhabi",
+    "address": "Abudhabi",
+    "lat": 24.40655,
+    "lng": 54.56933
+   },
+   {
+    "id": "o8",
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "address": "Ahmed Bin Hamed Al Hamed Street",
+    "lat": 24.49365,
+    "lng": 54.38477
+   },
+   {
+    "id": "o9",
+    "name": "Spar Express",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.50328,
+    "lng": 54.37003
+   },
+   {
+    "id": "o10",
+    "name": "Spar",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47129,
+    "lng": 54.34836
+   },
+   {
+    "id": "o11",
+    "name": "Spartan General Trading",
+    "emirate": "Dubai",
+    "address": "Al Nakhal Street",
+    "lat": 25.27086,
+    "lng": 55.30844
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Supermarket chain, mostly in Abu Dhabi. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "rak-coop": {
+  "name": "RAK Coop",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Ras Al Khaimah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "RAK Coop",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "lat": 25.79222,
+    "lng": 55.96996
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Ras Al Khaimah Consumer Cooperative Society (since 1982). No own website found. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "talabat-mart": {
+  "name": "Talabat Mart",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.talabat.com/uae/talabat-mart",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Quick grocery delivery inside the talabat app. Offers come from its own website."
+ },
+ "careem-quik": {
+  "name": "Careem Quik",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.careem.com/en-AE/quik/",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Quick grocery delivery inside the Careem app. Offers come from its own website."
+ },
+ "instashop": {
+  "name": "Instashop",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://instashop.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online grocery delivery from local stores. Offers come from its own website."
+ },
+ "elgrocer": {
+  "name": "elGrocer",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.elgrocer.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online grocery delivery from local stores. Offers come from its own website."
+ },
+ "patchi": {
+  "name": "Patchi",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.patchi.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26483,
+    "lng": 55.32707
+   },
+   {
+    "id": "o1",
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.196,
+    "lng": 55.27824
+   },
+   {
+    "id": "o2",
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21655,
+    "lng": 55.25243
+   },
+   {
+    "id": "o3",
+    "name": "Patchi",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.04026,
+    "lng": 55.19723
+   },
+   {
+    "id": "o4",
+    "name": "Patchi",
+    "emirate": "Sharjah",
+    "address": "Corniche Street",
+    "lat": 25.32578,
+    "lng": 55.3799
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Chocolates and gifts. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "al-rifai": {
+  "name": "Al Rifai",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.alrifai.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Al Rifai",
+    "emirate": "Abu Dhabi",
+    "address": "Mahdar Wafd Street",
+    "lat": 24.47141,
+    "lng": 54.37935
+   },
+   {
+    "id": "o1",
+    "name": "Al Rifai - The Meadows Town Centre",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.05406,
+    "lng": 55.17132
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Nuts and roastery. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "bateel": {
+  "name": "Bateel",
+  "type": "other",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://bateel.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Bateel",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21531,
+    "lng": 55.25104
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Dates and gourmet food. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "meat-one": {
+  "name": "Meat One",
+  "type": "other",
+  "cat": "fresh",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://meatone.ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Meat One",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.28757,
+    "lng": 55.36876
+   },
+   {
+    "id": "o1",
+    "name": "Meat one",
+    "emirate": "Dubai",
+    "address": "97 Street, دبي",
+    "lat": 25.12042,
+    "lng": 55.37266
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Butcher shops. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "organic-foods-cafe": {
+  "name": "Organic Foods & Café",
+  "type": "super",
+  "cat": "fresh",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://organicfoodsandcafe.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Organic Foods & Café",
+    "emirate": "Abu Dhabi",
+    "address": "Corniche Street",
+    "lat": 24.46426,
+    "lng": 54.3282
+   },
+   {
+    "id": "o1",
+    "name": "Organic Foods and Café",
+    "emirate": "Dubai",
+    "address": "Sheikh Zayed Road",
+    "lat": 25.17097,
+    "lng": 55.24245
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Organic supermarket and café. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "barakat": {
+  "name": "Barakat",
+  "type": "other",
+  "cat": "fresh",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://barakatfresh.ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Barakat",
+    "emirate": "Dubai",
+    "address": "Al Khor Street",
+    "lat": 25.27093,
+    "lng": 55.29825
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Fruit, vegetables and fresh juices; online delivery. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "ajmal-perfumes": {
+  "name": "Ajmal Perfumes",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Fujairah"
+  ],
+  "online": "https://www.ajmalperfume.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Ajmal",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48382,
+    "lng": 54.35976
+   },
+   {
+    "id": "o1",
+    "name": "Ajmal",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4775,
+    "lng": 54.35349
+   },
+   {
+    "id": "o2",
+    "name": "Ajmal Perfume Co.",
+    "emirate": "Dubai",
+    "address": "Souk Deira Street",
+    "lat": 25.2691,
+    "lng": 55.29933
+   },
+   {
+    "id": "o3",
+    "name": "Ajmal's Perfume Manufacturing & Oudh Processing",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.12805,
+    "lng": 55.22451
+   },
+   {
+    "id": "o4",
+    "name": "Ajmal Khan Used Furniture",
+    "emirate": "Sharjah",
+    "address": "Al Estiqlal Street",
+    "lat": 25.33733,
+    "lng": 55.39162
+   },
+   {
+    "id": "o5",
+    "name": "Al Bait Ajmal",
+    "emirate": "Sharjah",
+    "address": "Al Estiqlal Street",
+    "lat": 25.34151,
+    "lng": 55.39516
+   },
+   {
+    "id": "o6",
+    "name": "Ajmal",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.35927,
+    "lng": 55.38702
+   },
+   {
+    "id": "o7",
+    "name": "Al Ajmal",
+    "emirate": "Sharjah",
+    "address": "Talaha Bin Obaid Allah Street",
+    "lat": 25.33962,
+    "lng": 55.39456
+   },
+   {
+    "id": "o8",
+    "name": "Ajmal",
+    "emirate": "Sharjah",
+    "address": "Wasit Street",
+    "lat": 25.33724,
+    "lng": 55.42706
+   },
+   {
+    "id": "o9",
+    "name": "Al Ajmal Hardware Trading",
+    "emirate": "Sharjah",
+    "address": "61184, Inds Area No 1",
+    "lat": 25.32476,
+    "lng": 55.39626
+   },
+   {
+    "id": "o10",
+    "name": "Ajmal Garage",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.43101,
+    "lng": 55.51538
+   },
+   {
+    "id": "o11",
+    "name": "Ajmal",
+    "emirate": "Fujairah",
+    "address": "",
+    "lat": 25.12166,
+    "lng": 56.34107
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Perfumes and oud. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "swiss-arabian": {
+  "name": "Swiss Arabian",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://swissarabian.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Swiss Arabian",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47897,
+    "lng": 54.35618
+   },
+   {
+    "id": "o1",
+    "name": "Swiss Arabian",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.22166,
+    "lng": 55.76978
+   },
+   {
+    "id": "o2",
+    "name": "Swiss Arabian",
+    "emirate": "Dubai",
+    "address": "Al Soor Street",
+    "lat": 25.27185,
+    "lng": 55.3
+   },
+   {
+    "id": "o3",
+    "name": "Swiss Arabian",
+    "emirate": "Dubai",
+    "address": "Souk Deira Street",
+    "lat": 25.26904,
+    "lng": 55.29959
+   },
+   {
+    "id": "o4",
+    "name": "Swiss Arabian Perfumes Group",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "lat": 25.30723,
+    "lng": 55.36733
+   },
+   {
+    "id": "o5",
+    "name": "Swiss Arabian",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.35932,
+    "lng": 55.38693
+   },
+   {
+    "id": "o6",
+    "name": "Swiss Arabian",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29725,
+    "lng": 55.3714
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Perfumes. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "rasasi": {
+  "name": "Rasasi",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.rasasi.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "address": "18th Street",
+    "lat": 25.26908,
+    "lng": 55.30578
+   },
+   {
+    "id": "o1",
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "address": "12 Street",
+    "lat": 25.26945,
+    "lng": 55.30071
+   },
+   {
+    "id": "o2",
+    "name": "Rasasi",
+    "emirate": "Dubai",
+    "address": "Souk Deira Street",
+    "lat": 25.26907,
+    "lng": 55.29939
+   },
+   {
+    "id": "o3",
+    "name": "Rasasi",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.3648,
+    "lng": 55.40192
+   },
+   {
+    "id": "o4",
+    "name": "Rasasi",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.35909,
+    "lng": 55.3873
+   },
+   {
+    "id": "o5",
+    "name": "Rasasi Perfumes",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29778,
+    "lng": 55.37353
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Perfumes. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "bath-body-works": {
+  "name": "Bath & Body Works",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.bathandbodyworks.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Bath & Body Works",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48817,
+    "lng": 54.60966
+   },
+   {
+    "id": "o1",
+    "name": "Bath & Body Works",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.16856,
+    "lng": 55.22815
+   },
+   {
+    "id": "o2",
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29788,
+    "lng": 55.37341
+   },
+   {
+    "id": "o3",
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.34498,
+    "lng": 55.39892
+   },
+   {
+    "id": "o4",
+    "name": "Bath & Body Works",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29799,
+    "lng": 55.3733
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Body care and fragrance. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "the-body-shop": {
+  "name": "The Body Shop",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://thebodyshop.ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "The Body Shop",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48915,
+    "lng": 54.61017
+   },
+   {
+    "id": "o1",
+    "name": "The Body Shop",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.02911,
+    "lng": 55.27046
+   },
+   {
+    "id": "o2",
+    "name": "The Body Shop",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26908,
+    "lng": 55.3169
+   },
+   {
+    "id": "o3",
+    "name": "The Body Shop",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.34494,
+    "lng": 55.39886
+   },
+   {
+    "id": "o4",
+    "name": "The Body Shop",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39979,
+    "lng": 55.47868
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Body care. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "sephora": {
+  "name": "Sephora",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Umm Al Quwain"
+  ],
+  "online": "https://www.sephora.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Sephora",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48945,
+    "lng": 54.60866
+   },
+   {
+    "id": "o1",
+    "name": "Sephora",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07618,
+    "lng": 55.13156
+   },
+   {
+    "id": "o2",
+    "name": "Sephora",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.20985,
+    "lng": 55.26049
+   },
+   {
+    "id": "o3",
+    "name": "Sephora",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "lat": 25.57284,
+    "lng": 55.55816
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Beauty and cosmetics. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "kiko-milano": {
+  "name": "KIKO Milano",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.kikocosmetics.com/en-ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Kiko",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11852,
+    "lng": 55.19971
+   },
+   {
+    "id": "o1",
+    "name": "KIKO Milano",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29725,
+    "lng": 55.37201
+   },
+   {
+    "id": "o2",
+    "name": "KIKO Milano",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39967,
+    "lng": 55.4785
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Cosmetics. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "arabian-oud": {
+  "name": "Arabian Oud",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.arabianoud.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Arabian Oud",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47742,
+    "lng": 54.35337
+   },
+   {
+    "id": "o1",
+    "name": "Arabian Oud",
+    "emirate": "Dubai",
+    "address": "Naif Road",
+    "lat": 25.27083,
+    "lng": 55.30028
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Perfumes and oud. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "lush": {
+  "name": "Lush",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://www.lush.com/mena/en_ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Lush Handmade Cosmetics",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4892,
+    "lng": 54.61027
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Handmade cosmetics. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "faces": {
+  "name": "Faces",
+  "type": "other",
+  "cat": "beau",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.faces.ae/en",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Beauty and fragrance. Offers come from its own website."
+ },
+ "mumzworld": {
+  "name": "Mumzworld",
+  "type": "other",
+  "cat": "baby",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.mumzworld.com/en",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online store for mother and baby. Offers come from its own website."
+ },
+ "pottery-barn-kids": {
+  "name": "Pottery Barn Kids",
+  "type": "home",
+  "cat": "baby",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.potterybarnkids.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Kids furniture and nursery. Offers come from its own website."
+ },
+ "gnc": {
+  "name": "GNC",
+  "type": "other",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ajman"
+  ],
+  "online": "https://gnc-mena.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "address": "Al Fakhr Street",
+    "lat": 24.49965,
+    "lng": 54.37356
+   },
+   {
+    "id": "o1",
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "address": "Hamdan Bin Mohammed Street",
+    "lat": 24.49402,
+    "lng": 54.37002
+   },
+   {
+    "id": "o2",
+    "name": "GNC",
+    "emirate": "Abu Dhabi",
+    "address": "Hamdan Bin Mohammed Street",
+    "lat": 24.49485,
+    "lng": 54.37094
+   },
+   {
+    "id": "o3",
+    "name": "GNC",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "lat": 25.17299,
+    "lng": 55.21904
+   },
+   {
+    "id": "o4",
+    "name": "GNC",
+    "emirate": "Dubai",
+    "address": "Sheikh Zayed Road, دبي",
+    "lat": 25.21647,
+    "lng": 55.27768
+   },
+   {
+    "id": "o5",
+    "name": "GNC",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39848,
+    "lng": 55.47765
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Vitamins and supplements. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "planet-pharmacy": {
+  "name": "Planet Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Planet Pharmacy",
+    "emirate": "Abu Dhabi",
+    "address": "Khalifa City Abu Dhabi Al Bandar Area, Al Bandar",
+    "lat": 24.45012,
+    "lng": 54.60075
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Pharmacy chain. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "holland-barrett": {
+  "name": "Holland & Barrett",
+  "type": "other",
+  "cat": "health",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.hollandandbarrett.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Health food and vitamins. Offers come from its own website."
+ },
+ "sporter": {
+  "name": "Sporter",
+  "type": "other",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.sporter.com/en-ae/",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online sports nutrition. Offers come from its own website."
+ },
+ "microless": {
+  "name": "Microless",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://uae.microless.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online electronics store. Offers come from its own website."
+ },
+ "plug-ins": {
+  "name": "Plug-Ins Electronix",
+  "type": "elec",
+  "cat": "elec",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.pluginselectronix.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Electronics stores. Offers come from its own website."
+ },
+ "samsung-store": {
+  "name": "Samsung Experience Store",
+  "type": "elec",
+  "cat": "mobile",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain"
+  ],
+  "online": "https://www.samsung.com/ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Samsung",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47068,
+    "lng": 54.35086
+   },
+   {
+    "id": "o1",
+    "name": "Samsung",
+    "emirate": "Abu Dhabi",
+    "address": "شارع طَوِي العُوَيرة",
+    "lat": 24.49374,
+    "lng": 54.38148
+   },
+   {
+    "id": "o2",
+    "name": "Samsung Showroom",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.24784,
+    "lng": 55.31341
+   },
+   {
+    "id": "o3",
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "address": "Salah Al Din Street",
+    "lat": 25.27375,
+    "lng": 55.34357
+   },
+   {
+    "id": "o4",
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "address": "Satwa Road",
+    "lat": 25.22754,
+    "lng": 55.27452
+   },
+   {
+    "id": "o5",
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "address": "Satwa Road",
+    "lat": 25.22677,
+    "lng": 55.27396
+   },
+   {
+    "id": "o6",
+    "name": "Samsung",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1189,
+    "lng": 55.20116
+   },
+   {
+    "id": "o7",
+    "name": "Juma Al Majid Group",
+    "emirate": "Dubai",
+    "address": "Salahuddin Road",
+    "lat": 25.27358,
+    "lng": 55.34349
+   },
+   {
+    "id": "o8",
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.36602,
+    "lng": 55.40272
+   },
+   {
+    "id": "o9",
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "address": "Al Estiqlal Street",
+    "lat": 25.34667,
+    "lng": 55.39799
+   },
+   {
+    "id": "o10",
+    "name": "Samsung",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29842,
+    "lng": 55.37522
+   },
+   {
+    "id": "o11",
+    "name": "Samsung",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid bin Humaid Al Nuaimi Street",
+    "lat": 25.41445,
+    "lng": 55.44468
+   },
+   {
+    "id": "o12",
+    "name": "Samsung",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39878,
+    "lng": 55.47815
+   },
+   {
+    "id": "o13",
+    "name": "Samsung",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "lat": 25.58592,
+    "lng": 55.57585
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Samsung brand stores. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "apple-store": {
+  "name": "Apple Store",
+  "type": "elec",
+  "cat": "mobile",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.apple.com/ae/retail/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48825,
+    "lng": 54.60853
+   },
+   {
+    "id": "o1",
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "address": "أبو ظبي",
+    "lat": 24.50131,
+    "lng": 54.38839
+   },
+   {
+    "id": "o2",
+    "name": "Apple Store",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.50131,
+    "lng": 54.38839
+   },
+   {
+    "id": "o3",
+    "name": "Apple Store",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1189,
+    "lng": 55.201
+   },
+   {
+    "id": "o4",
+    "name": "Apple Store",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19585,
+    "lng": 55.27766
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Apple retail stores. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "huawei-store": {
+  "name": "Huawei Experience Store",
+  "type": "elec",
+  "cat": "mobile",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://consumer.huawei.com/ae-en/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Huawei",
+    "emirate": "Dubai",
+    "address": "Al Satwa Road",
+    "lat": 25.23165,
+    "lng": 55.27751
+   },
+   {
+    "id": "o1",
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "address": "Al Estiqlal Street",
+    "lat": 25.34636,
+    "lng": 55.39844
+   },
+   {
+    "id": "o2",
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "address": "University City Road",
+    "lat": 25.34758,
+    "lng": 55.39919
+   },
+   {
+    "id": "o3",
+    "name": "Huawei",
+    "emirate": "Sharjah",
+    "address": "Al Arouba Street",
+    "lat": 25.35846,
+    "lng": 55.38867
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Huawei brand stores. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "xiaomi-store": {
+  "name": "Xiaomi Store",
+  "type": "elec",
+  "cat": "mobile",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.mi.com/ae-en/",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Xiaomi brand stores. Offers come from its own website."
+ },
+ "jashanmal": {
+  "name": "Jashanmal",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.jashanmal.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Jashanmal",
+    "emirate": "Dubai",
+    "address": "Street 13",
+    "lat": 25.1125,
+    "lng": 55.20525
+   },
+   {
+    "id": "o1",
+    "name": "Jashanmal National Company LLC",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26962,
+    "lng": 55.30864
+   },
+   {
+    "id": "o2",
+    "name": "Jashanmal Clothing",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26699,
+    "lng": 55.31783
+   },
+   {
+    "id": "o3",
+    "name": "Jashanmal National Company",
+    "emirate": "Dubai",
+    "address": "Street 19",
+    "lat": 25.12256,
+    "lng": 55.21835
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Department store: home, books and more. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "zara-home": {
+  "name": "Zara Home",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.zarahome.com/ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Zara Home",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48773,
+    "lng": 54.60873
+   },
+   {
+    "id": "o1",
+    "name": "Zara Home",
+    "emirate": "Dubai",
+    "address": "Jumeira Street",
+    "lat": 25.23337,
+    "lng": 55.26412
+   },
+   {
+    "id": "o2",
+    "name": "Zara Home",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21645,
+    "lng": 55.25235
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Home textiles and decor. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "tavola": {
+  "name": "Tavola",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Tavola",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.16873,
+    "lng": 55.2279
+   },
+   {
+    "id": "o1",
+    "name": "Tavola - Meadows Town Centre",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.05412,
+    "lng": 55.17095
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Kitchen and tableware. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "crate-barrel": {
+  "name": "Crate & Barrel",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://crateandbarrel.me",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Crate and Barrel",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21403,
+    "lng": 55.40728
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Furniture and kitchenware. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "muji": {
+  "name": "MUJI",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://www.muji.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Muji",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48818,
+    "lng": 54.60972
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Household goods and stationery. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "pottery-barn": {
+  "name": "Pottery Barn",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://www.potterybarn.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Pottery Barn",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48984,
+    "lng": 54.60954
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Furniture and decor. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "the-one": {
+  "name": "THE One",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://www.theone.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "The ONE",
+    "emirate": "Abu Dhabi",
+    "address": "أبو ظبي",
+    "lat": 24.46588,
+    "lng": 54.33923
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Furniture and decor. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "west-elm": {
+  "name": "West Elm",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://www.westelm.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "West Elm",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48858,
+    "lng": 54.61027
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Furniture and decor. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "hm": {
+  "name": "H&M",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://ae.hm.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "H & M Clothing",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48943,
+    "lng": 54.60936
+   },
+   {
+    "id": "o1",
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49623,
+    "lng": 54.38286
+   },
+   {
+    "id": "o2",
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.46912,
+    "lng": 54.37294
+   },
+   {
+    "id": "o3",
+    "name": "H&M",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48847,
+    "lng": 54.61016
+   },
+   {
+    "id": "o4",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25249,
+    "lng": 55.33221
+   },
+   {
+    "id": "o5",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.04092,
+    "lng": 55.19622
+   },
+   {
+    "id": "o6",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11901,
+    "lng": 55.19951
+   },
+   {
+    "id": "o7",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19727,
+    "lng": 55.27852
+   },
+   {
+    "id": "o8",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.24738,
+    "lng": 55.36401
+   },
+   {
+    "id": "o9",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21691,
+    "lng": 55.25275
+   },
+   {
+    "id": "o10",
+    "name": "H&M",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25383,
+    "lng": 55.30288
+   },
+   {
+    "id": "o11",
+    "name": "H&M",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.31689,
+    "lng": 55.45537
+   },
+   {
+    "id": "o12",
+    "name": "H&M",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39932,
+    "lng": 55.47809
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Fashion. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "mango-fashion": {
+  "name": "Mango",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://shop.mango.com/ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Mango",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4885,
+    "lng": 54.60827
+   },
+   {
+    "id": "o1",
+    "name": "MANGO",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49568,
+    "lng": 54.38291
+   },
+   {
+    "id": "o2",
+    "name": "Mango",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25225,
+    "lng": 55.33109
+   },
+   {
+    "id": "o3",
+    "name": "Mango",
+    "emirate": "Dubai",
+    "address": "30a Street",
+    "lat": 25.27586,
+    "lng": 55.33371
+   },
+   {
+    "id": "o4",
+    "name": "Mango",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07661,
+    "lng": 55.14023
+   },
+   {
+    "id": "o5",
+    "name": "Mango",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1181,
+    "lng": 55.19981
+   },
+   {
+    "id": "o6",
+    "name": "Mango",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21653,
+    "lng": 55.25262
+   },
+   {
+    "id": "o7",
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "address": "Al Wahda Street",
+    "lat": 25.3255,
+    "lng": 55.39188
+   },
+   {
+    "id": "o8",
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "address": "Al Wahda Street",
+    "lat": 25.3247,
+    "lng": 55.3914
+   },
+   {
+    "id": "o9",
+    "name": "Mango",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.3169,
+    "lng": 55.4556
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Fashion. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "marks-spencer": {
+  "name": "Marks & Spencer",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.marksandspencer.ae/en/fashion",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Marks & Spencer",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48493,
+    "lng": 54.35824
+   },
+   {
+    "id": "o1",
+    "name": "Marks & Spencers",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47515,
+    "lng": 54.32115
+   },
+   {
+    "id": "o2",
+    "name": "Marks & Spencer",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48978,
+    "lng": 54.60879
+   },
+   {
+    "id": "o3",
+    "name": "Marks & Spencer",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26874,
+    "lng": 55.31662
+   },
+   {
+    "id": "o4",
+    "name": "Marks & Spencers",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.02896,
+    "lng": 55.10748
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Fashion and food halls. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "zara": {
+  "name": "Zara",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.zara.com/ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Zara",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4877,
+    "lng": 54.60856
+   },
+   {
+    "id": "o1",
+    "name": "Zara",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25269,
+    "lng": 55.33223
+   },
+   {
+    "id": "o2",
+    "name": "Zara",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11809,
+    "lng": 55.20033
+   },
+   {
+    "id": "o3",
+    "name": "Zara",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1971,
+    "lng": 55.28018
+   },
+   {
+    "id": "o4",
+    "name": "Zara",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.31713,
+    "lng": 55.45586
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Fashion. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "lc-waikiki": {
+  "name": "LC Waikiki",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.apparelgroup.com/en/lc-waikiki/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "LC Waikiki",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.33212,
+    "lng": 54.52375
+   },
+   {
+    "id": "o1",
+    "name": "LC Waikiki",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29797,
+    "lng": 55.37001
+   },
+   {
+    "id": "o2",
+    "name": "LC Waikiki",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39892,
+    "lng": 55.47868
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Value fashion (Apparel Group). No UAE online shop. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "shoe-mart": {
+  "name": "Shoe Mart",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.shoemartstores.com/ae/en/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Shoe Mart",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48057,
+    "lng": 54.36516
+   },
+   {
+    "id": "o1",
+    "name": "Shoe Mart",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43358,
+    "lng": 54.41317
+   },
+   {
+    "id": "o2",
+    "name": "Shoemart",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26982,
+    "lng": 55.3229
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Footwear. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "ounass": {
+  "name": "Ounass",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.ounass.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online luxury fashion. Offers come from its own website."
+ },
+ "styli": {
+  "name": "Styli",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://stylishop.com/ae/en",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Online fashion. Offers come from its own website."
+ },
+ "lego-store": {
+  "name": "LEGO Store",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.lego.com/en-ae/stores",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Lego",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48917,
+    "lng": 54.60824
+   },
+   {
+    "id": "o1",
+    "name": "Lego",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19655,
+    "lng": 55.27835
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "LEGO stores. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "build-a-bear": {
+  "name": "Build-A-Bear Workshop",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.buildabear.ae",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Toys. Offers come from its own website."
+ },
+ "adidas": {
+  "name": "Adidas",
+  "type": "fashion",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://www.adidas.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Adidas",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49257,
+    "lng": 54.36666
+   },
+   {
+    "id": "o1",
+    "name": "Adidas",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48692,
+    "lng": 54.60833
+   },
+   {
+    "id": "o2",
+    "name": "Adidas Outlet",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47863,
+    "lng": 54.3536
+   },
+   {
+    "id": "o3",
+    "name": "Adidas Factory Outlet",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25299,
+    "lng": 55.3433
+   },
+   {
+    "id": "o4",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21133,
+    "lng": 55.25697
+   },
+   {
+    "id": "o5",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "شارع الوصل",
+    "lat": 25.20267,
+    "lng": 55.25112
+   },
+   {
+    "id": "o6",
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "address": "Damascus Street",
+    "lat": 25.28578,
+    "lng": 55.39001
+   },
+   {
+    "id": "o7",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07666,
+    "lng": 55.1403
+   },
+   {
+    "id": "o8",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.14447,
+    "lng": 55.22212
+   },
+   {
+    "id": "o9",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07513,
+    "lng": 55.13092
+   },
+   {
+    "id": "o10",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21648,
+    "lng": 55.25272
+   },
+   {
+    "id": "o11",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11035,
+    "lng": 55.37573
+   },
+   {
+    "id": "o12",
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26404,
+    "lng": 55.32181
+   },
+   {
+    "id": "o13",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25774,
+    "lng": 55.34503
+   },
+   {
+    "id": "o14",
+    "name": "Adidas",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.10159,
+    "lng": 55.24021
+   },
+   {
+    "id": "o15",
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07347,
+    "lng": 55.4001
+   },
+   {
+    "id": "o16",
+    "name": "Adidas Outlet",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07368,
+    "lng": 55.39945
+   },
+   {
+    "id": "o17",
+    "name": "Adidas Originals",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.34479,
+    "lng": 55.39894
+   },
+   {
+    "id": "o18",
+    "name": "Adidas",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "lat": 25.68363,
+    "lng": 55.78238
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Sportswear. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "nike": {
+  "name": "Nike",
+  "type": "fashion",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "https://www.nike.ae/en/home/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Nike",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48694,
+    "lng": 54.60844
+   },
+   {
+    "id": "o1",
+    "name": "Nike Golf",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48689,
+    "lng": 54.60799
+   },
+   {
+    "id": "o2",
+    "name": "Nike",
+    "emirate": "Dubai",
+    "address": "Al Wasl Road",
+    "lat": 25.20249,
+    "lng": 55.251
+   },
+   {
+    "id": "o3",
+    "name": "Nike",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11848,
+    "lng": 55.20289
+   },
+   {
+    "id": "o4",
+    "name": "Nike",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21679,
+    "lng": 55.25287
+   },
+   {
+    "id": "o5",
+    "name": "Nike",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.10211,
+    "lng": 55.23947
+   },
+   {
+    "id": "o6",
+    "name": "Nike",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29728,
+    "lng": 55.37162
+   },
+   {
+    "id": "o7",
+    "name": "Nike",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.4002,
+    "lng": 55.47879
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Sportswear. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "skechers": {
+  "name": "Skechers",
+  "type": "fashion",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Skechers",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43379,
+    "lng": 54.41288
+   },
+   {
+    "id": "o1",
+    "name": "Skechers",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49608,
+    "lng": 54.38376
+   },
+   {
+    "id": "o2",
+    "name": "Skechers",
+    "emirate": "Dubai",
+    "address": "18th Street",
+    "lat": 25.26786,
+    "lng": 55.3056
+   },
+   {
+    "id": "o3",
+    "name": "Skechers",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11816,
+    "lng": 55.20076
+   },
+   {
+    "id": "o4",
+    "name": "Skechers",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.34469,
+    "lng": 55.39888
+   },
+   {
+    "id": "o5",
+    "name": "Skechers",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29727,
+    "lng": 55.37176
+   },
+   {
+    "id": "o6",
+    "name": "Skechers",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39873,
+    "lng": 55.4783
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Footwear. No own UAE online shop. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "adventure-hq": {
+  "name": "Adventure HQ",
+  "type": "other",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://adventurehq.ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Adventure HQ",
+    "emirate": "Abu Dhabi",
+    "address": "Yas Leisure Drive, Yas Mall, أبو ظبي",
+    "lat": 24.48821,
+    "lng": 54.60856
+   },
+   {
+    "id": "o1",
+    "name": "Adventure HQ (Dalma Mall)",
+    "emirate": "Abu Dhabi",
+    "address": "Dalma Mall, Al Wazn Street, أبو ظبي",
+    "lat": 24.33361,
+    "lng": 54.52388
+   },
+   {
+    "id": "o2",
+    "name": "Adventure HQ",
+    "emirate": "Dubai",
+    "address": "دبي",
+    "lat": 25.14016,
+    "lng": 55.21979
+   },
+   {
+    "id": "o3",
+    "name": "Adventure HQ",
+    "emirate": "Dubai",
+    "address": "Al Mamsha Street",
+    "lat": 25.07769,
+    "lng": 55.1335
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Outdoor and camping. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "wolfis": {
+  "name": "Wolfi's Bike Shop",
+  "type": "other",
+  "cat": "sports",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://wolfis.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Wolfi's",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.41733,
+    "lng": 54.34569
+   },
+   {
+    "id": "o1",
+    "name": "Wolfi's",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.41755,
+    "lng": 54.3495
+   },
+   {
+    "id": "o2",
+    "name": "Wolfi's Bike Shop",
+    "emirate": "Dubai",
+    "address": "Dubai",
+    "lat": 25.15299,
+    "lng": 55.22541
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Bicycles. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "probike": {
+  "name": "Probike",
+  "type": "other",
+  "cat": "sports",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Probike",
+    "emirate": "Dubai",
+    "address": "5 Street",
+    "lat": 25.11695,
+    "lng": 55.20495
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Bicycles. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "petzone": {
+  "name": "Petzone",
+  "type": "other",
+  "cat": "pets",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.petzone.com/uae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Petzone",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.22204,
+    "lng": 55.4337
+   },
+   {
+    "id": "o1",
+    "name": "Petzone",
+    "emirate": "Dubai",
+    "address": "16 Street",
+    "lat": 25.11344,
+    "lng": 55.20535
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Pet supplies. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "pet-corner": {
+  "name": "Pet Corner",
+  "type": "other",
+  "cat": "pets",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://petcornerdubai.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Pet Corner",
+    "emirate": "Dubai",
+    "address": "Al Barsha 1 Street",
+    "lat": 25.1134,
+    "lng": 55.19421
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Pet supplies. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "pets-delight": {
+  "name": "Pets Delight",
+  "type": "other",
+  "cat": "pets",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.petsdelight.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Pet supplies. Offers come from its own website."
+ },
+ "whsmith": {
+  "name": "WHSmith",
+  "type": "other",
+  "cat": "stat",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "W H Smith",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48906,
+    "lng": 54.61044
+   },
+   {
+    "id": "o1",
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.45145,
+    "lng": 54.64008
+   },
+   {
+    "id": "o2",
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.45187,
+    "lng": 54.64059
+   },
+   {
+    "id": "o3",
+    "name": "WHSmith",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.45297,
+    "lng": 54.64214
+   },
+   {
+    "id": "o4",
+    "name": "WH Smith",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.33397,
+    "lng": 54.52983
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Books, magazines and stationery, mostly at airports. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "kinokuniya": {
+  "name": "Kinokuniya",
+  "type": "other",
+  "cat": "stat",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://uae.kinokuniya.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "o0",
+    "name": "Kinokuniya",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19846,
+    "lng": 55.27826
+   },
+   {
+    "id": "o1",
+    "name": "Kinokuniya",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19806,
+    "lng": 55.27877
+   }
+  ],
+  "createdAt": 1796500545621,
+  "notes": "Books and stationery. Branches are from OpenStreetMap. Offers come from its own website."
+ },
+ "magrudys": {
+  "name": "Magrudy's",
+  "type": "other",
+  "cat": "stat",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi"
+  ],
+  "online": "https://www.magrudy.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796500545621,
+  "notes": "Books and stationery. Offers come from its own website."
  }
 }
