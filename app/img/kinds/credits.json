@@ -1,0 +1,1042 @@
+{
+ "soundbar": {
+  "file": "img/kinds/soundbar.jpg",
+  "title": "Sierra-Plus-Dolby-Atmos-Soundbar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sierra-Plus-Dolby-Atmos-Soundbar.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ka cam001"
+ },
+ "headphones": {
+  "file": "img/kinds/headphones.jpg",
+  "title": "Headphones 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Headphones_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "author": "No machine-readable author provided. PJ assumed (based on copyright claims)."
+ },
+ "speaker": {
+  "file": "img/kinds/speaker.jpg",
+  "title": "UE Boom speakers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UE_Boom_speakers.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Sinchen.Lin"
+ },
+ "watch": {
+  "file": "img/kinds/watch.jpg",
+  "title": "Huawei Smartwatch Fit 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huawei_Smartwatch_Fit_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "D Eaketts"
+ },
+ "tablet": {
+  "file": "img/kinds/tablet.jpg",
+  "title": "Tablet computer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tablet_computer.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "KK IN HK"
+ },
+ "phone": {
+  "file": "img/kinds/phone.jpg",
+  "title": "Xiaomi Redmi Note 10 Pro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_Note_10_Pro.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Petar Milošević"
+ },
+ "camera": {
+  "file": "img/kinds/camera.jpg",
+  "title": "Sony HDR AS5 Action Cam 2 — Sven Volkens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sony_HDR_AS5_Action_Cam_2_%E2%80%94_Sven_Volkens.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Sven Volkens"
+ },
+ "microwave": {
+  "file": "img/kinds/microwave.jpg",
+  "title": "Microwave oven flashon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Microwave_oven_flashon.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Wrightmt"
+ },
+ "vacuum": {
+  "file": "img/kinds/vacuum.jpg",
+  "title": "Dyson V6 cordless stick vacuum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dyson_V6_cordless_stick_vacuum.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "MattClayt"
+ },
+ "pressure-cooker": {
+  "file": "img/kinds/pressure-cooker.jpg",
+  "title": "Pressure cooker - Hawkins, Contura Model - 3 litres - 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pressure_cooker_-_Hawkins,_Contura_Model_-_3_litres_-_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cantons-de-l'Est"
+ },
+ "frying-pan": {
+  "file": "img/kinds/frying-pan.jpg",
+  "title": "Tortilla de papas argentina en sartén de teflón.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tortilla_de_papas_argentina_en_sart%C3%A9n_de_tefl%C3%B3n.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Horacio Cambeiro"
+ },
+ "wok": {
+  "file": "img/kinds/wok.jpg",
+  "title": "Wok 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wok_2.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Chris Feldmann"
+ },
+ "plates": {
+  "file": "img/kinds/plates.jpg",
+  "title": "Dinner set from about 1750, Walker Art Gallery (1).png",
+  "page": "https://commons.wikimedia.org/wiki/File:Dinner_set_from_about_1750,_Walker_Art_Gallery_(1).png",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "author": "Reptonix free Creative Commons licensed photos"
+ },
+ "sunglasses": {
+  "file": "img/kinds/sunglasses.jpg",
+  "title": "RayBanAviator.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "author": "Rich Niewiroski Jr."
+ },
+ "pool-float": {
+  "file": "img/kinds/pool-float.jpg",
+  "title": "Airmattress.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Airmattress.JPG",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "author": "Moonglow"
+ },
+ "pens": {
+  "file": "img/kinds/pens.jpg",
+  "title": "BIC 4 colours pen, Hoogezand-Sappemeer (2019) 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BIC_4_colours_pen,_Hoogezand-Sappemeer_(2019)_06.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Origina"
+ },
+ "pencils": {
+  "file": "img/kinds/pencils.jpg",
+  "title": "Colouring pencils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "MichaelMaggs"
+ },
+ "markers": {
+  "file": "img/kinds/markers.jpg",
+  "title": "Colored whiteboard markers in case.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers_in_case.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Schreibwaren-Upload"
+ },
+ "cheese-shredded": {
+  "file": "img/kinds/cheese-shredded.jpg",
+  "title": "Grated cheese Annie Mole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grated_cheese_Annie_Mole.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Annie Mole"
+ },
+ "cheese-sticks": {
+  "file": "img/kinds/cheese-sticks.jpg",
+  "title": "Mozzarella Sticks at Mobtown Ballroom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mozzarella_Sticks_at_Mobtown_Ballroom.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Sdkb"
+ },
+ "cheese-portions": {
+  "file": "img/kinds/cheese-portions.jpg",
+  "title": "White cheddar cheese sliced CNE.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:White_cheddar_cheese_sliced_CNE.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "CNEcija12345"
+ },
+ "butter": {
+  "file": "img/kinds/butter.jpg",
+  "title": "Block of butter 20200928 080201.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Block_of_butter_20200928_080201.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Salicyna"
+ },
+ "icecream": {
+  "file": "img/kinds/icecream.jpg",
+  "title": "Forte's Ice Cream in three tubs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Forte%27s_Ice_Cream_in_three_tubs.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Vouliagmeni"
+ },
+ "dessert": {
+  "file": "img/kinds/dessert.jpg",
+  "title": "Swiss MIss Chocolate Vanilla Swirl pudding cup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swiss_MIss_Chocolate_Vanilla_Swirl_pudding_cup.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Thomson200"
+ },
+ "egg": {
+  "file": "img/kinds/egg.jpg",
+  "title": "6-Pack-Chicken-Eggs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:6-Pack-Chicken-Eggs.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Evan-Amos"
+ },
+ "shrimp": {
+  "file": "img/kinds/shrimp.jpg",
+  "title": "Liat Portal for Foodie Disorder - Fresh jumbo shrimp from San Francisco farmers market.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fresh_jumbo_shrimp_from_San_Francisco_farmers_market.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "HaJunkiyada"
+ },
+ "fish-fillet": {
+  "file": "img/kinds/fish-fillet.jpg",
+  "title": "Liat Portal for Foodie Disorder - Raw Tilapia Prepared for Baking.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Raw_Tilapia_Prepared_for_Baking.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "HaJunkiyada"
+ },
+ "fish": {
+  "file": "img/kinds/fish.jpg",
+  "title": "DFC 6127 Freshly cleaned whole fish laid out on trays at a local market in Klet Kaeo Sattahip.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DFC_6127_Freshly_cleaned_whole_fish_laid_out_on_trays_at_a_local_market_in_Klet_Kaeo_Sattahip.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "PattayaPatrol"
+ },
+ "chicken-whole": {
+  "file": "img/kinds/chicken-whole.jpg",
+  "title": "Whole raw chicken - Japan Dec 22 2019.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whole_raw_chicken_-_Japan_Dec_22_2019.jpeg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Nesnad"
+ },
+ "nuggets": {
+  "file": "img/kinds/nuggets.jpg",
+  "title": "Impossible chicken nuggets 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Impossible_chicken_nuggets_2.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mx. Granger"
+ },
+ "chicken-strips": {
+  "file": "img/kinds/chicken-strips.jpg",
+  "title": "Crispy Chicken Strips - FotoosVanRobin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crispy_Chicken_Strips_-_FotoosVanRobin.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "FotoosVanRobin from Netherlands"
+ },
+ "tikka": {
+  "file": "img/kinds/tikka.jpg",
+  "title": "Chicken tikka in Araku Valley, Andhra Pradesh 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_in_Araku_Valley,_Andhra_Pradesh_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Satdeep Gill"
+ },
+ "mince": {
+  "file": "img/kinds/mince.jpg",
+  "title": "Ground beef USDA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ground_beef_USDA.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Unknown"
+ },
+ "chicken-breast": {
+  "file": "img/kinds/chicken-breast.jpg",
+  "title": "Raw chicken slices.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raw_chicken_slices.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "kakyusei"
+ },
+ "cake": {
+  "file": "img/kinds/cake.jpg",
+  "title": "Black Forest gateau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Mikelo"
+ },
+ "croissant": {
+  "file": "img/kinds/croissant.jpg",
+  "title": "Croissants au beurre (18953292873).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Herry Wibisono (herryway)"
+ },
+ "cookies": {
+  "file": "img/kinds/cookies.jpg",
+  "title": "Choc-Chip-Cookie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Choc-Chip-Cookie.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Evan-Amos"
+ },
+ "maamoul": {
+  "file": "img/kinds/maamoul.jpg",
+  "title": "Ma'amoul Filled with Dates and Nuts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ma%27amoul_Filled_with_Dates_and_Nuts.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "روتانا"
+ },
+ "swiss-roll": {
+  "file": "img/kinds/swiss-roll.jpg",
+  "title": "Sri Lankan Swiss roll.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Swiss_roll.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "AntanO"
+ },
+ "buns": {
+  "file": "img/kinds/buns.jpg",
+  "title": "Japanese bread rolls Rollpan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_bread_rolls_Rollpan.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Yæba"
+ },
+ "fries": {
+  "file": "img/kinds/fries.jpg",
+  "title": "DoughnDolce Beef Sandwich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DoughnDolce_Beef_Sandwich.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Vincent60030"
+ },
+ "apple": {
+  "file": "img/kinds/apple.jpg",
+  "title": "Red Apple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Abhijit Tembhekar from Mumbai, India"
+ },
+ "orange": {
+  "file": "img/kinds/orange.jpg",
+  "title": "Oranges - whole-halved-segment.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ivar Leidus"
+ },
+ "grapes": {
+  "file": "img/kinds/grapes.jpg",
+  "title": "A bunch of grapes a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_bunch_of_grapes_a.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Vijay Kumar Soren"
+ },
+ "avocado": {
+  "file": "img/kinds/avocado.jpg",
+  "title": "Avocado Hass - single and halved.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ivar Leidus"
+ },
+ "lime": {
+  "file": "img/kinds/lime.jpg",
+  "title": "Lime - whole and halved.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lime_-_whole_and_halved.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ivar Leidus"
+ },
+ "lemon": {
+  "file": "img/kinds/lemon.jpg",
+  "title": "Lemon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "author": "André Karwath aka Aka"
+ },
+ "coconut": {
+  "file": "img/kinds/coconut.jpg",
+  "title": "Coconuts - single and cracked open.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ivar Leidus"
+ },
+ "guava": {
+  "file": "img/kinds/guava.jpg",
+  "title": "Goiaba vermelha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Goiaba_vermelha.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Rodrigo.Argenton"
+ },
+ "persimmon": {
+  "file": "img/kinds/persimmon.jpg",
+  "title": "Fuyu Persimmon (Diospyros Kaki).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fuyu_Persimmon_(Diospyros_Kaki).jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Joe Ravi"
+ },
+ "banana": {
+  "file": "img/kinds/banana.jpg",
+  "title": "A Bunch of Bananas displayed by a roadside seller 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Bunch_of_Bananas_displayed_by_a_roadside_seller_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Samsule2"
+ },
+ "tomato": {
+  "file": "img/kinds/tomato.jpg",
+  "title": "Tomato je.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "author": "Softeis"
+ },
+ "cherry-tomato": {
+  "file": "img/kinds/cherry-tomato.jpg",
+  "title": "Cherry-Tomatoes-in-Pack.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cherry-Tomatoes-in-Pack.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Evan-Amos"
+ },
+ "onion": {
+  "file": "img/kinds/onion.jpg",
+  "title": "Red Onion on White.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Onion_on_White.JPG",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Colin"
+ },
+ "potato": {
+  "file": "img/kinds/potato.jpg",
+  "title": "Solanum tuberosum Red Scarlett20170523 7825.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Red_Scarlett20170523_7825.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Bff"
+ },
+ "pumpkin": {
+  "file": "img/kinds/pumpkin.jpg",
+  "title": "Cucurbita 2011 G1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cucurbita_2011_G1.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "George Chernilevsky"
+ },
+ "lettuce": {
+  "file": "img/kinds/lettuce.jpg",
+  "title": "Stack of romaine lettuce heads.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stack_of_romaine_lettuce_heads.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Jeffery Martin"
+ },
+ "corn": {
+  "file": "img/kinds/corn.jpg",
+  "title": "Boiled sweet corn on the cob in Indonesia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boiled_sweet_corn_on_the_cob_in_Indonesia.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Undeka 11"
+ },
+ "capsicum": {
+  "file": "img/kinds/capsicum.jpg",
+  "title": "Red bell pepper.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "AntanO"
+ },
+ "carrot": {
+  "file": "img/kinds/carrot.jpg",
+  "title": "Carrots at Ljubljana Central Market.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "domdomegg"
+ },
+ "beet": {
+  "file": "img/kinds/beet.jpg",
+  "title": "Beets-Bundle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beets-Bundle.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Evan-Amos"
+ },
+ "okra": {
+  "file": "img/kinds/okra.jpg",
+  "title": "Quiabo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quiabo.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "ArionStar"
+ },
+ "beans": {
+  "file": "img/kinds/beans.jpg",
+  "title": "Four Different Varieties of Green Beans (Phaseolus vulgaris).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_Different_Varieties_of_Green_Beans_(Phaseolus_vulgaris).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Christopher Franz"
+ },
+ "drumstick": {
+  "file": "img/kinds/drumstick.jpg",
+  "title": "Drumsticks or Moringa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drumsticks_or_Moringa.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Mangosapiens"
+ },
+ "chilli": {
+  "file": "img/kinds/chilli.jpg",
+  "title": "VitorJubini MercadoDaVilaRubim Vitoria ES (39182859020) (square crop).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VitorJubini_MercadoDaVilaRubim_Vitoria_ES_(39182859020)_(square_crop).jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "MTur Destinos"
+ },
+ "rice": {
+  "file": "img/kinds/rice.jpg",
+  "title": "Basmati Rice India, raw.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basmati_Rice_India,_raw.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "cookbookman17"
+ },
+ "honey": {
+  "file": "img/kinds/honey.jpg",
+  "title": "Antique Glass Honey Jar With Rusted Metal Cap (31009798197).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antique_Glass_Honey_Jar_With_Rusted_Metal_Cap_(31009798197).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Cindy Shebley"
+ },
+ "coffee": {
+  "file": "img/kinds/coffee.jpg",
+  "title": "Cup of coffee (Serbian cuisine, Grand kava).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_(Serbian_cuisine,_Grand_kava).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Petar Milošević"
+ },
+ "tea": {
+  "file": "img/kinds/tea.jpg",
+  "title": "Tea bags.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_bags.jpg",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "author": "André Karwath aka Aka"
+ },
+ "cleaner": {
+  "file": "img/kinds/cleaner.jpg",
+  "title": "Window cleaner and an empty spray bottle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_cleaner_and_an_empty_spray_bottle.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Corn cheese"
+ },
+ "toilet-cleaner": {
+  "file": "img/kinds/toilet-cleaner.jpg",
+  "title": "ToiletDuck200706251755.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ToiletDuck200706251755.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Tomchiukc 09:57, 25 June 2007 (UTC)"
+ },
+ "noodles": {
+  "file": "img/kinds/noodles.jpg",
+  "title": "Udon noodle Bowl (Nongshim) 20210701 003.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Udon_noodle_Bowl_(Nongshim)_20210701_003.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Mobius6"
+ },
+ "bed": {
+  "file": "img/kinds/bed.jpg",
+  "title": "Product 965 size.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Product_965_size.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Oliver125"
+ },
+ "dining-set": {
+  "file": "img/kinds/dining-set.jpg",
+  "title": "Wright dining table - HNT.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wright_dining_table_-_HNT.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Eric Polk"
+ },
+ "chair": {
+  "file": "img/kinds/chair.jpg",
+  "title": "Buerostuhl (fcm).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buerostuhl_(fcm).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Photograph: Frank C. Müller, Baden-Baden"
+ },
+ "monitor": {
+  "file": "img/kinds/monitor.jpg",
+  "title": "EIZO Foris FG2421 VGA computer monitor displaying test pattern.png",
+  "page": "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Lucasbosch"
+ },
+ "shampoo": {
+  "file": "img/kinds/shampoo.jpg",
+  "title": "Green shampoo bottle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_shampoo_bottle.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Mezoneni"
+ },
+ "pills": {
+  "file": "img/kinds/pills.jpg",
+  "title": "B vitamin supplement tablets.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Ragesoss"
+ },
+ "softgels": {
+  "file": "img/kinds/softgels.jpg",
+  "title": "Omega 3 Fish oil softgel capsules.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Omega_3_Fish_oil_softgel_capsules.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Gpkp"
+ },
+ "wafer": {
+  "file": "img/kinds/wafer.jpg",
+  "title": "Milk flavored peanut wafer biscuits.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Milk_flavored_peanut_wafer_biscuits.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Fumikas Sagisavas"
+ },
+ "baby-food": {
+  "file": "img/kinds/baby-food.jpg",
+  "title": "Puréed veggies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pur%C3%A9ed_veggies.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Frédérique Voisin-Demery from Grenoble, France"
+ },
+ "tissues": {
+  "file": "img/kinds/tissues.jpg",
+  "title": "A tissue box.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_tissue_box.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Captain MarcusL"
+ },
+ "toilet-paper": {
+  "file": "img/kinds/toilet-paper.jpg",
+  "title": "Toilet paper roll.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toilet_paper_roll.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cmann999"
+ },
+ "garbage-bags": {
+  "file": "img/kinds/garbage-bags.jpg",
+  "title": "Black garbage bag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_garbage_bag.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Wiki Farazi"
+ },
+ "pasta": {
+  "file": "img/kinds/pasta.jpg",
+  "title": "(Pasta) by David Adam Kess (pic.2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "David Adam Kess"
+ },
+ "biscuits": {
+  "file": "img/kinds/biscuits.jpg",
+  "title": "Koekjestrommel open.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Koekjestrommel_open.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Pudding4brains"
+ },
+ "chips": {
+  "file": "img/kinds/chips.jpg",
+  "title": "Potato-Chips.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "author": "Evan-Amos for those who dont know, this guy wrote this"
+ },
+ "nuts": {
+  "file": "img/kinds/nuts.jpg",
+  "title": "Mixed Nuts (Alabama Extension).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_Nuts_(Alabama_Extension).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Alabama Extension"
+ },
+ "dates": {
+  "file": "img/kinds/dates.jpg",
+  "title": "Pile of Wet Dates at Barkin Dogo Market, Kaduna North.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pile_of_Wet_Dates_at_Barkin_Dogo_Market,_Kaduna_North.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Samsule2"
+ },
+ "yogurt": {
+  "file": "img/kinds/yogurt.jpg",
+  "title": "Cup of Frozen Yogurt (15840156083).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cup_of_Frozen_Yogurt_(15840156083).jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Willis Lam"
+ },
+ "svc-salon": {
+  "file": "img/kinds/svc-salon.jpg",
+  "title": "Hair salon - Arlington, MA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hair_salon_-_Arlington,_MA.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Daderot"
+ },
+ "svc-nails": {
+  "file": "img/kinds/svc-nails.jpg",
+  "title": "Nail technician applies a nail design at a manicure table during a salon appointment.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nail_technician_applies_a_nail_design_at_a_manicure_table_during_a_salon_appointment.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-spa": {
+  "file": "img/kinds/svc-spa.jpg",
+  "title": "YHI Spa treatment room at Paradisus by Meliá Bali.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:YHI_Spa_treatment_room_at_Paradisus_by_Meli%C3%A1_Bali.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Paradisus Bali"
+ },
+ "svc-laundry": {
+  "file": "img/kinds/svc-laundry.jpg",
+  "title": "Laundromat image.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laundromat_image.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Sanasante0"
+ },
+ "svc-carwash": {
+  "file": "img/kinds/svc-carwash.jpg",
+  "title": "Mobile Wash partner washing a car.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_Wash_partner_washing_a_car.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Juanacosta84"
+ },
+ "svc-carservice": {
+  "file": "img/kinds/svc-carservice.jpg",
+  "title": "Car mechanic worker repairing suspension with drill in garage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_with_drill_in_garage.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-gym": {
+  "file": "img/kinds/svc-gym.jpg",
+  "title": "Interior of The Gym Group showing gym equipment and signage, Strood Retail Park, Kent, 20 September 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Gym_Group_showing_gym_equipment_and_signage,_Strood_Retail_Park,_Kent,_20_September_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "OathOn"
+ },
+ "svc-clinic": {
+  "file": "img/kinds/svc-clinic.jpg",
+  "title": "Doctor giving medication to child during a consultation in a modern medical office undefined.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Doctor_giving_medication_to_child_during_a_consultation_in_a_modern_medical_office_undefined.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Shixart1985"
+ },
+ "svc-dental": {
+  "file": "img/kinds/svc-dental.jpg",
+  "title": "Full automatic Dental Chair in Kar Clinic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_automatic_Dental_Chair_in_Kar_Clinic.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "AuliRaha"
+ },
+ "svc-lab": {
+  "file": "img/kinds/svc-lab.jpg",
+  "title": "Laboratory Test Tubes; from a medical laboratory in Abuja, Nigeria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Frankincense Diala"
+ },
+ "svc-vet": {
+  "file": "img/kinds/svc-vet.jpg",
+  "title": "Close-up of a veterinarian examining a maltese dog with a stethoscope. (51687314898).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._(51687314898).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Nenad Stojkovic"
+ },
+ "svc-grooming": {
+  "file": "img/kinds/svc-grooming.jpg",
+  "title": "Grooming Poodle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grooming_Poodle.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "daveynin"
+ },
+ "svc-aesthetic": {
+  "file": "img/kinds/svc-aesthetic.jpg",
+  "title": "Facial mask.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facial_mask.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Sérgio (Savaman) Savarese"
+ },
+ "svc-optical": {
+  "file": "img/kinds/svc-optical.jpg",
+  "title": "A Ghanaian Optician finishes up the glazing process.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Ghanaian_Optician_finishes_up_the_glazing_process.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Gkbediako"
+ },
+ "svc-hotel": {
+  "file": "img/kinds/svc-hotel.jpg",
+  "title": "Bed in hotel room 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Kurt Kaiser"
+ },
+ "svc-travel": {
+  "file": "img/kinds/svc-travel.jpg",
+  "title": "Airplane wing sky and clouds.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Airplane_wing_sky_and_clouds.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Tobias1984"
+ },
+ "svc-cinema": {
+  "file": "img/kinds/svc-cinema.jpg",
+  "title": "Auditorium at Gilda on an afternoon in January 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auditorium_at_Gilda_on_an_afternoon_in_January_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "JIP"
+ },
+ "svc-fun": {
+  "file": "img/kinds/svc-fun.jpg",
+  "title": "Children in an amusement ride.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Children_in_an_amusement_ride.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ethan2039"
+ },
+ "svc-tailor": {
+  "file": "img/kinds/svc-tailor.jpg",
+  "title": "African tailor sewing a leather bag.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:African_tailor_sewing_a_leather_bag.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Wuzyprod"
+ },
+ "svc-repair": {
+  "file": "img/kinds/svc-repair.jpg",
+  "title": "Repair Lab (48115787881).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Repair_Lab_(48115787881).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Redaktion NdW"
+ },
+ "svc-jewel": {
+  "file": "img/kinds/svc-jewel.jpg",
+  "title": "HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop jewellery window display gold June 2022 Px3 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_PopCorn_mall_shop_jewellery_window_display_gold_June_2022_Px3_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Nadihauming Hong"
+ },
+ "svc-shop": {
+  "file": "img/kinds/svc-shop.jpg",
+  "title": "Petrovsky Passage interior 06-2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Petrovsky_Passage_interior_06-2015.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "A.Savin"
+ },
+ "food-cafe": {
+  "file": "img/kinds/food-cafe.jpg",
+  "title": "Two Hands Cafe latte art (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Hands_Cafe_latte_art_(Unsplash).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Drew Coffman drewcoffman"
+ },
+ "food-burger": {
+  "file": "img/kinds/food-burger.jpg",
+  "title": "Burger and fries on a wooden plate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burger_and_fries_on_a_wooden_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Pattaya Patrol"
+ },
+ "food-pizza": {
+  "file": "img/kinds/food-pizza.jpg",
+  "title": "Pizza-napoletana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Fabryx98"
+ },
+ "food-sushi": {
+  "file": "img/kinds/food-sushi.jpg",
+  "title": "Sushi platter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "chidorian from Japan"
+ },
+ "food-indian": {
+  "file": "img/kinds/food-indian.jpg",
+  "title": "Biryani Home.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Biryani_Home.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Shyamveer.singh1982"
+ },
+ "food-arabic": {
+  "file": "img/kinds/food-arabic.jpg",
+  "title": "Nourriture terreste dans un restaurant libanais, quartie des Grottes à Genêve (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nourriture_terreste_dans_un_restaurant_libanais,_quartie_des_Grottes_%C3%A0_Gen%C3%AAve_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Tatakdh"
+ },
+ "food-italian": {
+  "file": "img/kinds/food-italian.jpg",
+  "title": "Pasta alla zozzona at restaurant Basilios.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pasta_alla_zozzona_at_restaurant_Basilios.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "JIP"
+ },
+ "food-asian": {
+  "file": "img/kinds/food-asian.jpg",
+  "title": "Chinese dishes, Munich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_dishes,_Munich.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Gerda Arendt"
+ },
+ "food-steak": {
+  "file": "img/kinds/food-steak.jpg",
+  "title": "Perfectly grilled steak (8469274783).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Perfectly_grilled_steak_(8469274783).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA"
+ },
+ "food-seafood": {
+  "file": "img/kinds/food-seafood.jpg",
+  "title": "Platter of grilled seafood, Charco Azul, La Palma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Platter_of_grilled_seafood,_Charco_Azul,_La_Palma.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Gerda Arendt"
+ },
+ "food-bakery": {
+  "file": "img/kinds/food-bakery.jpg",
+  "title": "Bakery products on the counter of Jacob's Bakery + Cafe 2024-04-15.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bakery_products_on_the_counter_of_Jacob%27s_Bakery_%2B_Cafe_2024-04-15.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Andy Li"
+ },
+ "food-dessert": {
+  "file": "img/kinds/food-dessert.jpg",
+  "title": "Café liégeois.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_li%C3%A9geois.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Arnaud 25"
+ },
+ "food-breakfast": {
+  "file": "img/kinds/food-breakfast.jpg",
+  "title": "Liat Portal for Foodie Disorder - Israeli breakfast plate with fried egg and avocado.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Israeli_breakfast_plate_with_fried_egg_and_avocado.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "HaJunkiyada"
+ },
+ "food-restaurant": {
+  "file": "img/kinds/food-restaurant.jpg",
+  "title": "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Basile Morin"
+ },
+ "food-mexican": {
+  "file": "img/kinds/food-mexican.jpg",
+  "title": "001 Tacos de carnitas, carne asada y al pastor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Larry Miller"
+ },
+ "food-juice": {
+  "file": "img/kinds/food-juice.jpg",
+  "title": "Fresh fruit for squeezing natural juices 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fresh_fruit_for_squeezing_natural_juices_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Miomir Magdevski"
+ },
+ "food-chicken": {
+  "file": "img/kinds/food-chicken.jpg",
+  "title": "Fried Chicken (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Brian Chan tigerrulezzz"
+ },
+ "svc-play": {
+  "file": "img/kinds/svc-play.jpg",
+  "title": "Tung Tao Court Indoor playground 201407.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tung_Tao_Court_Indoor_playground_201407.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Wpcpey"
+ }
+}

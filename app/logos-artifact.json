@@ -1,0 +1,318 @@
+{
+ "ace-hardware": {
+  "file": "logos/ace-hardware.png",
+  "from": "https://dam.alfuttaim.com/dx/api/dam/v1/collections/cf4c65b3-543d-4f7a-92ce-7bc562d93d8e/items/341e2957-94c3-4239-bca4-9f4a6152354f/renditions/fd7f665d-ce4f-4505-b18b-600191c2f721?binary=true"
+ },
+ "aster-pharmacy": {
+  "file": "logos/aster-pharmacy.png",
+  "from": "https://www.asterpharmacy.ae/fileadmin/user_upload/myaster_green_logo.svg"
+ },
+ "boots": {
+  "file": "logos/boots.png",
+  "from": "https://me.boots.com/permanent-b0b701/assets/images/logos/boots-logo.c600e250.jpeg"
+ },
+ "geant": {
+  "file": "logos/geant.png",
+  "from": "https://geantuae.com/wp-content/uploads/topBar-3logos-geant-min.png"
+ },
+ "home-centre": {
+  "file": "logos/home-centre.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_static-pages_brand_exp_images_HomeCentre_logo_variant2?fmt=auto"
+ },
+ "mumuso": {
+  "file": "logos/mumuso.png",
+  "from": "https://static.wixstatic.com/media/721b16_39cf979340aa4520971248aad1cee3e2~mv2.png/v1/crop/x_0,y_1,w_1207,h_217/fill/w_300,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mumusologo.png"
+ },
+ "pan-home": {
+  "file": "logos/pan-home.png",
+  "from": "https://www.panhomestores.com/media/logo/stores/2/panhome.svg"
+ },
+ "shaklan": {
+  "file": "logos/shaklan.png",
+  "from": "https://shaklangroup.com/assets/uploads/2022/09/Shaklan-Logo-png-min.png"
+ },
+ "supercare-pharmacy": {
+  "file": "logos/supercare-pharmacy.png",
+  "from": "https://www.super-care.ae/wp-content/uploads/2021/01/cropped-supercare_logo.png"
+ },
+ "baniyas-spike": {
+  "file": "logos/baniyas-spike.png",
+  "from": "https://www.baniyasspike.com/icon/logo.svg"
+ },
+ "grand-mart-supermarket": {
+  "file": "logos/grand-mart-supermarket.png",
+  "from": "https://www.grandmart.ae/site/templates//images/grand_mart_logo.png"
+ },
+ "home-box": {
+  "file": "logos/home-box.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_logos_homebox_ae_en_logo-homebox?fmt=svg"
+ },
+ "kenz-hypermarket": {
+  "file": "logos/kenz-hypermarket.png",
+  "from": "https://kenzhypermarket.com/wp-content/uploads/2024/08/Untitled-1-01-removebg-preview.png"
+ },
+ "mango-hypermarket": {
+  "file": "logos/mango-hypermarket.png",
+  "from": "https://www.mangohypermarket.com/logo_mango.png"
+ },
+ "mark-save": {
+  "file": "logos/mark-save.png",
+  "from": "https://markandsaveimages.s3.ap-south-1.amazonaws.com/wp-content/uploads/2024/01/20084147/mark-save-logo-1.png"
+ },
+ "pasons-hypermarket": {
+  "file": "logos/pasons-hypermarket.png",
+  "from": "https://pasonsme.com/site/img/logo.png"
+ },
+ "talal-market": {
+  "file": "logos/talal-market.png",
+  "from": "https://www.talalgroupintl.com/frontend/images/logo.svg"
+ },
+ "aiko-mall-hypermarket": {
+  "file": "logos/aiko-mall-hypermarket.png",
+  "from": "https://www.aikohyper.com/public/assets/FrondEnd/images/logo.png"
+ },
+ "ajmancoop": {
+  "file": "logos/ajmancoop.png",
+  "from": "https://ajmancoop.ae/wp-content/uploads/2021/06/ajman_logo.png"
+ },
+ "almadina": {
+  "file": "logos/almadina.png",
+  "from": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png"
+ },
+ "almaya": {
+  "file": "logos/almaya.png",
+  "from": "https://www.almaya.ae/images/logo.png?v1"
+ },
+ "big-mart": {
+  "file": "logos/big-mart.png",
+  "from": "https://www.bigmart.ae/img/site_logo.png"
+ },
+ "choithrams": {
+  "file": "logos/choithrams.png",
+  "from": "https://www.choithrams.com/assets/brand/curated/logo_primary.png"
+ },
+ "danube-home": {
+  "file": "logos/danube-home.svg",
+  "from": "https://assets.danubehome.com/media/assets/svg-v2/mob/furniture-store-en.svg"
+ },
+ "daytoday": {
+  "file": "logos/daytoday.png",
+  "from": "https://daytoday.ae/static/media/logo.32fa304463e45d6c634d.png"
+ },
+ "eyewa": {
+  "file": "logos/eyewa.svg",
+  "from": "https://eyewa.com/images/eyewa_logo_desktop.svg"
+ },
+ "grand": {
+  "file": "logos/grand.png",
+  "from": "https://ae.grandhyper.com/images/grand-logo.png"
+ },
+ "jumbo": {
+  "file": "logos/jumbo.png",
+  "from": "https://mcprod.jumbo.ae/media/dynamicdashboard/images/j/u/jumbo-electronics-uae-mobile.png"
+ },
+ "life-pharmacy": {
+  "file": "logos/life-pharmacy.svg",
+  "from": "https://www.lifepharmacy.com/_assets/icons/mobile-logo.svg"
+ },
+ "lulu": {
+  "file": "logos/lulu.svg",
+  "from": "https://gcc.luluhypermarket.com/akn-logo-mark.svg"
+ },
+ "magrabi": {
+  "file": "logos/magrabi.svg",
+  "from": "https://cdn.sanity.io/images/miyrzh5r/magrabi-prod/39805c90283f0ad6f91bffebc3b3d4088fca0f0b-312x65.svg"
+ },
+ "nesto": {
+  "file": "logos/nesto.png",
+  "from": "https://nestooffers.com/images/nesto-logo.png"
+ },
+ "refab": {
+  "file": "logos/refab.png",
+  "from": "https://www.refab.me/cdn/shop/files/Refab_ME_Logo_200px.webp?v=1710515827&width=110"
+ },
+ "revibe": {
+  "file": "logos/revibe.svg",
+  "from": "https://revibe.me/cdn/shop/files/Full_logo_-_black-cropped_140x.svg?v=1725347493"
+ },
+ "sharaf-dg": {
+  "file": "logos/sharaf-dg.svg",
+  "from": "https://s.sdgcdn.com/7/2026/04/SharafDG-Logo-EN.svg"
+ },
+ "spinneys": {
+  "file": "logos/spinneys.svg",
+  "from": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
+ },
+ "throwmenot": {
+  "file": "logos/throwmenot.svg",
+  "from": "https://throwmenot.ae/logo-throwmenot.svg"
+ },
+ "unioncoop": {
+  "file": "logos/unioncoop.svg",
+  "from": "https://www.unioncoop.ae/static/version1796076950/frontend/Ktpl/unioncoop/default/images/logo.svg"
+ },
+ "viva": {
+  "file": "logos/viva.png",
+  "from": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg"
+ },
+ "waitrose": {
+  "file": "logos/waitrose.svg",
+  "from": "https://prod-waitrose.azureedge.net/static/spinneys/svg/logo-color.d2e8f78caadf.svg"
+ },
+ "westzone": {
+  "file": "logos/westzone.png",
+  "from": "https://westzone.com/wp-content/uploads/2024/09/West-Zone-Group-Logo-Gold.png"
+ },
+ "carrefour": {
+  "file": "logos/carrefour.svg",
+  "from": "https://cdnprod.mafretailproxy.com/mafrp-web/assets/en/images/default/logo.svg"
+ },
+ "sharjahcoop": {
+  "file": "logos/sharjahcoop.png",
+  "from": "supplied by Offer Souq"
+ },
+ "virgin": {
+  "file": "logos/virgin.png",
+  "from": "supplied by Offer Souq"
+ },
+ "abudhabicoop": {
+  "file": "logos/abudhabicoop.png",
+  "from": "supplied by Offer Souq"
+ },
+ "tradeling": {
+  "file": "logos/tradeling.png",
+  "from": "supplied by Offer Souq"
+ },
+ "adil-supermarket": {
+  "file": "logos/adil-supermarket.png",
+  "from": "shared by owner"
+ },
+ "safeer-market": {
+  "file": "logos/safeer-market.png",
+  "from": "shared by owner"
+ },
+ "daiso": {
+  "file": "logos/daiso.png",
+  "from": "shared by owner"
+ },
+ "health-first-pharmacy": {
+  "file": "logos/health-first-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "medicina-pharmacy": {
+  "file": "logos/medicina-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "binsina-pharmacy": {
+  "file": "logos/binsina-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "kmtrading": {
+  "file": "logos/kmtrading.png",
+  "from": "shared by owner"
+ },
+ "alam-supermarket": {
+  "file": "logos/alam-supermarket.png",
+  "from": "shared by owner"
+ },
+ "thumbay-pharmacy": {
+  "file": "logos/thumbay-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "aswaaq": {
+  "file": "logos/aswaaq.png",
+  "from": "shared by owner"
+ },
+ "freshplus": {
+  "file": "logos/freshplus.png",
+  "from": "shared by owner"
+ },
+ "emax": {
+  "file": "logos/emax.png",
+  "from": "shared by owner"
+ },
+ "bluemart": {
+  "file": "logos/bluemart.png",
+  "from": "shared by owner"
+ },
+ "al-manara-pharmacy": {
+  "file": "logos/al-manara-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "parco-hypermarkets": {
+  "file": "logos/parco-hypermarkets.png",
+  "from": "shared by owner"
+ },
+ "baqer-mohebi": {
+  "file": "logos/baqer-mohebi.png",
+  "from": "shared by owner"
+ },
+ "babyshop": {
+  "file": "logos/babyshop.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_babyshop_ae_en_logo-babyshop?fmt=svg"
+ },
+ "booba": {
+  "file": "logos/booba.png",
+  "from": "https://booba.ae/wp-content/uploads/2019/08/image1.png"
+ },
+ "centrepoint": {
+  "file": "logos/centrepoint.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_logos_centrepoint_ae_en_logo-centrepoint?fmt=svg"
+ },
+ "decathlon": {
+  "file": "logos/decathlon.png",
+  "from": "https://decathlon.ae/cdn/shop/t/27/assets/logo.png?v=180814178483981050711759851725"
+ },
+ "eros-digital-home": {
+  "file": "logos/eros-digital-home.png",
+  "from": "https://www.eros.ae/media/logo/stores/1/Eros_Logo.svg"
+ },
+ "ikea": {
+  "file": "logos/ikea.png",
+  "from": "https://www.ikea.com/global/assets/logos/brand/ikea.svg"
+ },
+ "marina-home": {
+  "file": "logos/marina-home.png",
+  "from": "https://www.marinahomeinteriors.com/marina-assets/icons/favicon.jpg"
+ },
+ "max-fashion": {
+  "file": "logos/max-fashion.png",
+  "from": "https://lmg.a.bigcontent.io/v1/static/website_images_brand3_grey_logos_max_ae_en_logo-max?fmt=svg"
+ },
+ "noon": {
+  "file": "logos/noon.png",
+  "from": "https://f.nooncdn.com/s/app/com/noon/design-system/logos/revamp-logo-en-smaller.svg"
+ },
+ "sun-and-sand-sports": {
+  "file": "logos/sun-and-sand-sports.png",
+  "from": "https://en-ae.sssports.com/on/demandware.static/Sites-UAE-Site/-/default/dw4ed14d12/images/logo.svg"
+ },
+ "brands-for-less": {
+  "file": "logos/brands-for-less.png",
+  "from": "shared by owner"
+ },
+ "ramez": {
+  "file": "logos/ramez.png",
+  "from": "shared by owner"
+ },
+ "kp-mart": {
+  "file": "logos/kp-mart.png",
+  "from": "shared by owner"
+ },
+ "megamart": {
+  "file": "logos/megamart.png",
+  "from": "shared by owner"
+ },
+ "new-era-supermarket": {
+  "file": "logos/new-era-supermarket.png",
+  "from": "shared by owner"
+ },
+ "homes-r-us": {
+  "file": "logos/homes-r-us.png",
+  "from": "shared by owner"
+ },
+ "afcoop-hypermarket": {
+  "file": "logos/afcoop-hypermarket.png",
+  "from": "shared by owner"
+ }
+}

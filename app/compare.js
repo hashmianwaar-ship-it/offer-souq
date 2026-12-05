@@ -1,0 +1,152 @@
+// Price comparison: everyday essentials by unit price, and the same product at different stores.
+// Matching is automatic from offer titles and pack sizes, so results are a guide (see #terms).
+
+const UNIT_RE = '(kg|kgs|g|gm|gms|gr|grams?|ml|l|ltr|litre|liter|lt)';
+function packOf(o) {
+  if (o._pack !== undefined) return o._pack;
+  const s = (String(o.title || '') + ' ' + String(o.unit || '')).toLowerCase().replace(/(\d),(\d)/g, '$1.$2');
+  const per = String(o.per || o.unit || '').toLowerCase();
+  const conv = (n, u) => (/^(kg|kgs)$/.test(u) ? [n, 'kg'] : /^(g|gm|gms|gr|grams?)$/.test(u) ? [n / 1000, 'kg'] : /^ml$/.test(u) ? [n / 1000, 'L'] : [n, 'L']);
+  let r = null, m;
+  if ((m = new RegExp('(\\d+)\\s*[x×]\\s*(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b').exec(s))) { const [q, b] = conv(+m[2], m[3]); r = { q: q * +m[1], b }; }
+  else if ((m = new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b(?:\\s*[x×]\\s*(\\d+))?').exec(s))) {
+    const [q, b] = conv(+m[1], m[2]); let mult = m[3] ? +m[3] : 1;
+    const pk = /pack of (\d+)|(\d+)\s*(?:pack|pcs pack)\b/.exec(s); if (!m[3] && pk) mult = +(pk[1] || pk[2]);
+    r = { q: q * mult, b };
+  } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) r = { q: +m[1], b: 'pc' };
+  else if (/per\s*(kg|kilo)/.test(per) || /per\s*kg/.test(s)) r = { q: 1, b: 'kg' };
+  if (r && (!(r.q > 0) || r.q > 500)) r = null;
+  o._pack = r; return r;
+}
+const unitPrice = (o) => { const p = packOf(o); return p && o.now != null ? o.now / p.q : null; };
+const packTxt = (p) => (!p ? '' : p.b === 'pc' ? `${p.q} pcs` : p.b === 'kg' ? (p.q < 1 ? `${Math.round(p.q * 1000)} g` : `${+p.q.toFixed(2)} kg`) : p.q < 1 ? `${Math.round(p.q * 1000)} ml` : `${+p.q.toFixed(2)} L`);
+const unitTxt = (o) => { const u = unitPrice(o), p = packOf(o); return u == null ? '' : `AED ${u < 1 ? u.toFixed(3) : u.toFixed(2)} / ${p.b === 'pc' ? t('cmp_pc') : p.b}`; };
+
+const STAPLES = [
+  ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer/],
+  ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
+  ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal/],
+  ['milk', 'Milk', 'حليب', /\bmilk\b/, /chocolate|choco|powder|condensed|evaporated|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
+  ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker/],
+  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites/],
+  ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
+  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced/],
+  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate/],
+  ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|bottle$|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath/],
+  ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|maamoul|cake|update/],
+  ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],
+  ['diapers', 'Diapers', 'حفاضات', /diapers?|nappies|baby pants/, /bag|rash|cream|cake|changing|pail/],
+  ['tissues', 'Tissues & toilet rolls', 'مناديل', /tissue|toilet roll|kitchen roll|kitchen towel/, /holder|dispenser|box cover/],
+];
+
+function cmpPool() { return filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card); }
+const NOT_FOOD = /\bcats?\b|kitten|\bdogs?\b|puppy|\bpet\b|churu|reflex|bbq mix|tandoori mix|masala mix|shampoo|conditioner|soap|lotion|body wash|hair|serum|baby (rice|cereal|food)|hero baby|cerelac|protein bar|chocolate|lindt|lindor|piccoli|candy|biscuit|cookie|wafer|snack bar|ma.?amoul|coated|perfume|candle|toy/;
+const COUNT_ONLY = new Set(['eggs', 'diapers', 'tissues']);
+function stapleOffers(st, pool) {
+  const [k, , , inc, exc] = st, food = !['detergent', 'diapers', 'tissues'].includes(k);
+  return pool.filter((o) => { const s = String(o.title).toLowerCase(); return inc.test(s) && !exc.test(s) && !(food && NOT_FOOD.test(s)) && !isRefurb(o); })
+    .map((o) => { if (COUNT_ONLY.has(k)) { const p = countOf(o); o._pack = p; } return o; });
+}
+function countOf(o) {
+  const s = String(o.title || '').toLowerCase(); let m, n = null;
+  if ((m = /(\d+)\s*(?:'s|’s|s\b|pcs|pieces|piece|pc|eggs|diapers|nappies|pants|rolls|count|ct|boxes)\b/.exec(s))) n = +m[1];
+  const pk = /pack of (\d+)/.exec(s);
+  if (n && pk && !new RegExp('pack of ' + n + '\\b').test(s.slice(0, m.index + 20))) n *= +pk[1];
+  else if (!n && pk) n = +pk[1];
+  return n ? { q: n, b: 'pc' } : null;
+}
+let JAC = 0.6;
+function cmpQueryOk(o) {
+  const q = String(S.cq || '').toLowerCase().trim(); if (!q) return true;
+  const s = (o.title + ' ' + (storeOf(o.storeId)?.name || '')).toLowerCase();
+  return q.split(/\s+/).every((w) => s.includes(w));
+}
+// Same product at several stores: titles that share most words, with the same pack and storage size.
+let _grpKey = '', _grp = [];
+function sameProductGroups(pool) {
+  const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;
+  if (key === _grpKey) return _grp;
+  _grpKey = key; _grp = groupNow(pool); return _grp;
+}
+function groupNow(pool) {
+  const items = pool.filter((o) => !o.bb).map((o) => ({ o, tk: new Set(tokens(o.title)), gb: (String(o.title).toLowerCase().match(/\d+\s*(gb|tb|inch|inches|in\b|"|-inch)/g) || []).map((x) => x.replace(/\s/g, '')).sort().join(','), p: packOf(o), r: isRefurb(o) })).filter((x) => x.tk.size >= 2);
+  const par = items.map((_, i) => i), find = (i) => (par[i] === i ? i : (par[i] = find(par[i])));
+  const samePack = (a, b) => (!a.p && !b.p) || (a.p && b.p && a.p.b === b.p.b && Math.abs(a.p.q - b.p.q) <= a.p.q * 0.03);
+  for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+    const a = items[i], b = items[j]; if (a.o.storeId === b.o.storeId || a.r !== b.r || a.gb !== b.gb || !samePack(a, b)) continue;
+    let n = 0; for (const w of a.tk) if (b.tk.has(w)) n++;
+    if (n / (a.tk.size + b.tk.size - n) >= JAC) par[find(i)] = find(j);
+  }
+  const g = new Map(); items.forEach((x, i) => { const k = find(i); if (!g.has(k)) g.set(k, []); g.get(k).push(x.o); });
+  return [...g.values()].map((arr) => {
+    const best = new Map(); for (const o of arr) if (!best.has(o.storeId) || o.now < best.get(o.storeId).now) best.set(o.storeId, o);
+    const rows = [...best.values()].sort((a, b) => a.now - b.now);
+    return { rows, min: rows[0]?.now, max: rows[rows.length - 1]?.now };
+  }).filter((x) => x.rows.length >= 2 && x.max > x.min && x.max / x.min <= 3)
+    .sort((a, b) => (b.max - b.min) / b.max - (a.max - a.min) / a.max);
+}
+
+function cmpTable(rows, unit) {
+  const best = rows[0];
+  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a href="#offer-${esc(o.id)}">${esc(o.title)}</a><div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+}
+
+function stapleBest(st, pool) {
+  const list = stapleOffers(st, pool).filter((o) => unitPrice(o) != null);
+  const cnt = list.reduce((m, o) => ((m[packOf(o).b] = (m[packOf(o).b] || 0) + 1), m), {});
+  const base = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0]?.[0];
+  return { list, top: list.filter((o) => packOf(o).b === base).sort((a, b) => unitPrice(a) - unitPrice(b))[0] };
+}
+function vCompare() {
+  const pool = cmpPool();
+  const sel = STAPLES.find((s) => s[0] === S.cst);
+  const cards = STAPLES.map((st) => {
+    const { list, top } = stapleBest(st, pool);
+    return `<button type="button" class="cmpc${sel === st ? ' on' : ''}" data-cst="${st[0]}" aria-pressed="${sel === st}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b>${top ? `<span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')} · ${esc(t('cmp_offers', { n: list.length }))}</small>` : `<small>${esc(t('cmp_soon'))}</small>`}</button>`;
+  }).join('');
+  return `<div class="pagehead"><h1>${esc(t('cmp_title'))}</h1><p class="sub">${esc(t('cmp_sub'))}</p></div>
+  <div class="cmpq"><input id="cmpq" type="search" autocomplete="off" placeholder="${esc(t('cmp_ph'))}" value="${esc(S.cq || '')}" aria-label="${esc(t('cmp_ph'))}"></div>
+  <section class="sec"><h2>${esc(t('cmp_staples'))}</h2><div class="cmpgrid">${cards}</div></section>
+  <div id="cmpres">${cmpResults(pool)}</div>
+  <p class="note cmpdisc">${esc(t('cmp_disc'))} <a href="#terms">${esc(t('terms'))}</a></p>`;
+}
+
+function cmpResults(pool) {
+  pool = pool || cmpPool();
+  const sel = STAPLES.find((s) => s[0] === S.cst);
+  let out = '';
+  if (sel) {
+    const list = stapleOffers(sel, pool).filter(cmpQueryOk);
+    const withU = list.filter((o) => unitPrice(o) != null), bases = [...new Set(withU.map((o) => packOf(o).b))];
+    const parts = bases.map((b) => withU.filter((o) => packOf(o).b === b).sort((x, y) => unitPrice(x) - unitPrice(y)).slice(0, 40));
+    const noU = list.filter((o) => unitPrice(o) == null).sort((a, b) => a.now - b.now).slice(0, 20);
+    out += `<section class="sec"><div class="sech"><h2>${esc(LANG === 'ar' ? sel[2] : sel[1])}</h2><button class="small" data-cst="">${esc(t('cmp_clear'))}</button></div>${parts.map((r) => cmpTable(r, true)).join('')}${noU.length ? `<h3 class="cmph3">${esc(t('cmp_nosize'))}</h3>${cmpTable(noU, false)}` : ''}${!list.length ? `<div class="empty">${esc(t('cmp_none'))}</div>` : ''}</section>`;
+  }
+  const groups = sameProductGroups(pool).filter((g) => g.rows.some(cmpQueryOk));
+  out += `<section class="sec"><h2>${esc(t('cmp_same'))}</h2>${groups.length ? `<div class="cmpgl">${groups.slice(0, 40).map((g) => { const c = g.rows[0], save = g.max - g.min; return `<details class="cmpg"><summary><div class="grow"><b>${esc(c.title)}</b><div class="note">${esc(t('cmp_stores', { n: g.rows.length }))} · ${esc(t('cmp_best', { p: 'AED ' + money(c.now), s: storeOf(c.storeId)?.name || '' }))}</div></div><span class="cmpsave">${esc(t('cmp_save', { a: money(save), p: Math.round((save / g.max) * 100) }))}</span></summary>${cmpTable(g.rows, !!packOf(c))}</details>`; }).join('')}</div>` : `<div class="empty">${esc(t('cmp_none'))}</div>`}</section>`;
+  return out;
+}
+
+// Home page strip: cheapest essentials by unit price.
+function compareStrip() {
+  const pool = cmpPool(), cards = [];
+  for (const st of STAPLES) {
+    const { list, top } = stapleBest(st, pool); if (list.length < 2 || !top) continue;
+    cards.push(`<a class="cmpc" href="#compare" data-cst="${st[0]}"><b>${esc(LANG === 'ar' ? st[2] : st[1])}</b><span>${esc(unitTxt(top))}</span><small>${esc(storeOf(top.storeId)?.name || '')}</small></a>`);
+    if (cards.length >= 8) break;
+  }
+  return cards.length ? `<section class="sec"><div class="sech"><h2>${esc(t('cmp_home'))}</h2><a class="more" href="#compare">${esc(t('see_all'))}</a></div><div class="cmpgrid">${cards.join('')}</div></section>` : '';
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-cst]'); if (!b) return;
+  S.cst = b.dataset.cst === S.cst ? '' : b.dataset.cst;
+  if (b.tagName === 'A') { if (S.route.name === 'compare') { e.preventDefault(); render(true); } return; }
+  e.preventDefault(); render(true);
+  if (S.cst) setTimeout(() => { const r = document.getElementById('cmpres'); if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+});
+document.addEventListener('input', (e) => {
+  if (e.target.id !== 'cmpq') return;
+  S.cq = e.target.value; clearTimeout(S._cqT);
+  S._cqT = setTimeout(() => { const r = document.getElementById('cmpres'); if (r) r.innerHTML = cmpResults(); }, 200);
+});
