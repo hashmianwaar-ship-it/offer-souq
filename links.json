@@ -1,0 +1,1045 @@
+[
+ {
+  "id": "al-manara-pharmacy",
+  "name": "Al Manara Pharmacy",
+  "url": "https://almanarapharmacy.com/",
+  "status": null,
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "daiso",
+  "name": "Daiso Japan",
+  "url": "https://daisome.com/",
+  "status": null,
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain ",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "emirates-co-op",
+  "name": "Emirates Co-op",
+  "url": "http://www.emiratescoop.ae",
+  "status": null,
+  "error": "<urlopen error [Errno -2] Name or service not known>",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "lifestyle",
+  "name": "Lifestyle",
+  "url": "https://www.lifestyleshops.com/ae/en",
+  "status": 403,
+  "error": "HTTP Error 403: Forbidden",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "medicina-pharmacy",
+  "name": "Medicina Pharmacy",
+  "url": "https://www.medicina.ae",
+  "status": null,
+  "error": "<urlopen error [Errno 111] Connection refused>",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "mothercare",
+  "name": "Mothercare",
+  "url": "https://www.mothercarestores.com/ae/en",
+  "status": 404,
+  "error": "HTTP Error 404: Not Found",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "pan-emirates",
+  "name": "PAN Emirates Home Furnishings",
+  "url": "https://www.panemirates.com/uae/en/",
+  "status": 403,
+  "error": "HTTP Error 403: Forbidden",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "pan-home",
+  "name": "Pan Home",
+  "url": "https://www.panhomestores.com",
+  "status": 403,
+  "error": "HTTP Error 403: Forbidden",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "unioncoop",
+  "name": "Union Coop",
+  "url": "https://www.unioncoop.ae",
+  "status": 405,
+  "error": "HTTP Error 405: Not allowed",
+  "via": "direct",
+  "verdict": "broken"
+ },
+ {
+  "id": "2xl",
+  "name": "2XL Furniture & Home Decor",
+  "url": "https://2xlhome.com/ae-en/",
+  "status": 200,
+  "final": "https://2xlhome.com/ae-en/",
+  "title": "Shop Luxury Furniture, Accessories & Decor - 2XL Home UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "ace-hardware",
+  "name": "ACE",
+  "url": "https://www.aceuae.com",
+  "status": 200,
+  "final": "https://www.aceuae.com/en",
+  "title": "ACE | Official Online Store for Home,Garden,Hardware Furniture, Electronics and More.",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "adnoc-oasis",
+  "name": "ADNOC Oasis",
+  "url": "https://www.adnocdistribution.ae",
+  "status": 200,
+  "final": "https://www.adnocdistribution.ae",
+  "title": "Consumer - ADNOC Distribution",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "afcoop-hypermarket",
+  "name": "AFCOOP Hypermarket",
+  "url": "https://www.afcoop.ae",
+  "status": 200,
+  "final": "https://www.afcoop.ae",
+  "title": "Armed Forces Cooperative Society",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "aiko-mall-hypermarket",
+  "name": "AIKO Mall & Hypermarket",
+  "url": "https://www.aikohyper.com",
+  "status": 200,
+  "final": "https://www.aikohyper.com",
+  "title": "AIKO HYPERMARKET",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "ajmancoop",
+  "name": "Ajman Coop",
+  "url": "https://www.ajmancoop.ae",
+  "status": 200,
+  "final": "https://ajmancoop.ae/",
+  "title": "Ajman Markets Cooperative Society – Offers You Always the Best!",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "al-jaber-optical",
+  "name": "Al Jaber Optical",
+  "url": "https://www.aljaberoptical.com",
+  "status": 200,
+  "final": "https://www.aljaberoptical.com",
+  "title": "Al Jaber Optical | Eyeglasses, Sunglasses & Lenses UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "almadina",
+  "name": "Al Madina Hypermarket",
+  "url": "https://www.almadinahypermarket.com/",
+  "status": 200,
+  "final": "https://almadinahypermarket.com/",
+  "title": "Al Madina Hypermarket",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "almaya",
+  "name": "Al Maya Supermarket",
+  "url": "https://www.almaya.ae/",
+  "status": 200,
+  "final": "https://www.almaya.ae/",
+  "title": "Al Maya: Your Premier Supermarket in Dubai | Top FMCG Company in UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "amazon-ae",
+  "name": "Amazon.ae",
+  "url": "https://www.amazon.ae",
+  "status": 200,
+  "final": "https://www.amazon.ae",
+  "title": "Amazon.ae: Shop Online in UAE - Low Prices on Electronics, Fashion, Mobiles, Grocery & more",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "aster-opticals",
+  "name": "Aster Opticals",
+  "url": "https://www.asteropticals.com",
+  "status": 200,
+  "final": "https://asteropticals.com/",
+  "title": "Eyewear - Buy Eyeglasses, Sunglasses, Contact lenses Online | Buy Eyeglasses, Sunglasses, Contact lenses Online | Aster ",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "aster-pharmacy",
+  "name": "Aster Pharmacy",
+  "url": "https://www.asterpharmacy.ae",
+  "status": 200,
+  "final": "https://www.asterpharmacy.ae",
+  "title": "Aster Pharmacy UAE | Online Pharmacy & Wellness Store",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "babyshop",
+  "name": "Babyshop",
+  "url": "https://www.babyshopstores.com/ae/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.babyshopstores.com/ae/en",
+  "title": "Babyshop UAE: Your One-Stop Shop for Baby, Kids, & Maternity Essentials",
+  "verdict": "ok"
+ },
+ {
+  "id": "baniyas-spike",
+  "name": "Baniyas Spike",
+  "url": "https://www.baniyasspike.com",
+  "status": 200,
+  "final": "https://www.baniyasspike.com",
+  "title": "Baniyas Spike Leading Foodstuff Trading in UAE & Saudi",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "baqer-mohebi",
+  "name": "Baqer Mohebi Supermarket",
+  "url": "https://mohebi.com/",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://mohebi.com/",
+  "title": "Home - Zainal Mohebi Holdings",
+  "verdict": "ok"
+ },
+ {
+  "id": "barakat-optical",
+  "name": "Barakat Optical",
+  "url": "https://www.barakatoptical.com",
+  "status": 200,
+  "final": "https://www.barakatoptical.com",
+  "title": "Barakat Optical UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "big-mart",
+  "name": "Big Mart",
+  "url": "https://www.bigmart.ae",
+  "status": 200,
+  "final": "https://www.bigmart.ae",
+  "title": "Bigmart",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "booba",
+  "name": "Booba Supermarket",
+  "url": "https://www.booba.ae",
+  "status": 200,
+  "final": "https://booba.ae/",
+  "title": "Home - Booba",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "boots",
+  "name": "Boots Pharmacy",
+  "url": "https://me.boots.com",
+  "status": 200,
+  "final": "https://me.boots.com",
+  "title": "Boots Middle East",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "brands-for-less",
+  "name": "Brands For Less",
+  "url": "https://www.brandsforless.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.brandsforless.com",
+  "title": "Brands For Less | Buy Best Branded Products Online in UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "carrefour",
+  "name": "Carrefour",
+  "url": "https://www.carrefouruae.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.carrefouruae.com",
+  "title": "Online Shopping UAE: Carrefour - Grocery, Food, Electronics & More",
+  "verdict": "ok"
+ },
+ {
+  "id": "centrepoint",
+  "name": "Centrepoint",
+  "url": "https://www.centrepointstores.com/ae/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.centrepointstores.com/ae/en",
+  "title": "Fashion, Beauty, Home & Kids' Essentials | Centrepoint UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "chemist-warehouse",
+  "name": "Chemist Warehouse",
+  "url": "https://www.chemistwarehouse.ae",
+  "status": 200,
+  "final": "https://www.chemistwarehouse.ae",
+  "title": "Chemist Warehouse UAE Online Pharmacy | Health, Beauty & Wellness Deal",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "choithrams",
+  "name": "Choithrams",
+  "url": "https://choithrams.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://choithrams.com",
+  "title": "Choithrams - Online Grocery Shopping & Delivery in UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "danube-home",
+  "name": "Danube Home",
+  "url": "https://www.danubehome.com/ae/en",
+  "status": 200,
+  "final": "https://www.danubehome.com/ae/en",
+  "title": "Furniture Stores in Dubai | Home Furnishing | Danube Home UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "day-star-department-store",
+  "name": "Day Star Department Store",
+  "url": "https://daystaruae.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://daystaruae.com",
+  "title": "Day Star Dubai – Discount Center | Department Store",
+  "verdict": "ok"
+ },
+ {
+  "id": "daytoday",
+  "name": "Day to Day",
+  "url": "https://daytoday.ae/",
+  "status": 200,
+  "final": "https://daytoday.ae/",
+  "title": "",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "decathlon",
+  "name": "Decathlon",
+  "url": "https://www.decathlon.ae",
+  "status": 200,
+  "final": "https://decathlon.ae/",
+  "title": "Shop Sports Gear and Equipment Online – Decathlon UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "dubai-optical",
+  "name": "Dubai Optical",
+  "url": "https://www.dubaioptical.com",
+  "status": 200,
+  "final": "https://dubaioptical.com/",
+  "title": "Dubai Optical | Authentic Eyewear & Contact Lenses - Shop Online UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "eros-digital-home",
+  "name": "EROS",
+  "url": "https://www.eros.ae",
+  "status": 200,
+  "final": "https://www.eros.ae",
+  "title": "",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "eyewa",
+  "name": "eyewa",
+  "url": "https://eyewa.com/ae-en",
+  "status": 200,
+  "final": "https://eyewa.com/ae-en",
+  "title": "Contact Lenses, Sunglasses, Glasses | Shop Online | eyewa UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "firstcry-ae",
+  "name": "FirstCry UAE",
+  "url": "https://www.firstcry.ae",
+  "status": 200,
+  "final": "https://www.firstcry.ae",
+  "title": "Online Baby & Kids Shop in UAE, Baby Care Products at FirstCry.ae",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "fun-city",
+  "name": "Fun City",
+  "url": "https://funcity.ae",
+  "status": 200,
+  "final": "https://funcityarabia.com/en-ae",
+  "title": "Fun City | Indoor Play Area in UAE | Dubai | Abu Dhabi",
+  "via": "direct",
+  "verdict": "ok",
+  "moved": true
+ },
+ {
+  "id": "geant",
+  "name": "Géant",
+  "url": "https://geantuae.com",
+  "status": 200,
+  "final": "https://geantuae.com",
+  "title": "Géant UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "geekay",
+  "name": "Geekay Games",
+  "url": "https://www.geekay.com/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.geekay.com/en",
+  "title": "Geekay Online Store - Game On!",
+  "verdict": "ok"
+ },
+ {
+  "id": "grand-emirates-market",
+  "name": "Grand Emirates Market",
+  "url": "https://grandemiratesmarket.com",
+  "status": 200,
+  "final": "https://grandemiratesmarket.com",
+  "title": "Grand Emirates Market – Grand Emirates Market",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "grand-mart-supermarket",
+  "name": "Grand Mart Supermarket",
+  "url": "https://www.grandmart.ae",
+  "status": 200,
+  "final": "https://www.grandmart.ae",
+  "title": "Grand Mart",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "grandiose",
+  "name": "Grandiose Supermarket",
+  "url": "https://www.grandiose.ae",
+  "status": 200,
+  "final": "https://www.grandiose.ae",
+  "title": "Grandiose – Premium, one-of-a-kind food and beverage concept in the UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "hamleys",
+  "name": "Hamleys",
+  "url": "https://www.hamleys.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.hamleys.com",
+  "title": "The World’s Finest Toys & Games | Hamleys",
+  "verdict": "ok"
+ },
+ {
+  "id": "hashim-hypermarket",
+  "name": "Hashim Hypermarket",
+  "url": "https://hashimhypermarket.com",
+  "status": 200,
+  "final": "https://hashimhypermarket.com",
+  "title": "Home | Hashim Hypermarket",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "home-centre",
+  "name": "Home Centre",
+  "url": "https://www.homecentre.com/ae/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.homecentre.com/ae/en",
+  "title": "Shop Furniture & Decor Online | Home Centre",
+  "verdict": "ok"
+ },
+ {
+  "id": "hylomart",
+  "name": "Hylomart",
+  "url": "https://hylomart.com",
+  "status": 200,
+  "final": "https://hylomart.com",
+  "title": "hylomart - Your Online Shopping Destination",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "ikea",
+  "name": "IKEA",
+  "url": "https://www.ikea.com/ae/en/",
+  "status": 200,
+  "final": "https://www.ikea.com/ae/en/",
+  "title": "Shop Furniture & Home Décor - UAE National Day Offers - IKEA",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "istyle",
+  "name": "iSTYLE",
+  "url": "https://istyle.ae",
+  "status": 200,
+  "final": "https://istyle.ae",
+  "title": "iSTYLE Apple stores in UAE | Premium Apple Partner in UAE. – iSTYLE UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "jumbo",
+  "name": "Jumbo Electronics",
+  "url": "https://www.jumbo.ae",
+  "status": 200,
+  "final": "https://www.jumbo.ae",
+  "title": "Jumbo Electronics | UAE's Online Shopping Store for Mobiles, Laptops, TVS, Appliances with Free Next Day Delivery and Ge",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "kenz-hypermarket",
+  "name": "Kenz Hypermarket",
+  "url": "https://www.kenzhypermarket.com",
+  "status": 200,
+  "final": "https://kenzhypermarket.com/",
+  "title": "Kenz Hypermarket",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "kibsons",
+  "name": "Kibsons",
+  "url": "https://www.kibsons.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.kibsons.com",
+  "title": "تسوق مستلزمات البقالة أونلاين في دبي، الإمارات العربية المتحدة",
+  "verdict": "ok"
+ },
+ {
+  "id": "kmtrading",
+  "name": "KM Trading",
+  "url": "https://www.kmtrading.com",
+  "status": 200,
+  "final": "https://www.kmtrading.com",
+  "title": "KM Trading UAE is under maintenance",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "lenskart",
+  "name": "Lenskart",
+  "url": "https://www.lenskart.ae",
+  "status": 200,
+  "final": "https://www.lenskart.com/en-us",
+  "title": "Lenskart.com® - Buy Eyeglasses, Sunglasses & Contact Lens",
+  "via": "direct",
+  "verdict": "ok",
+  "moved": true
+ },
+ {
+  "id": "life-pharmacy",
+  "name": "Life Pharmacy",
+  "url": "https://www.lifepharmacy.com",
+  "status": 200,
+  "final": "https://www.lifepharmacy.com",
+  "title": "Life Pharmacy UAE - Online Pharmacy Delivery in 30 minutes",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "lulu",
+  "name": "LuLu Hypermarket",
+  "url": "https://gcc.luluhypermarket.com/en-ae/",
+  "status": 200,
+  "final": "https://gcc.luluhypermarket.com/en-ae/",
+  "title": "Buy Online Groceries, Electronics, Mobiles & Home Appliances with Fast & Free Delivery",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "magic-planet",
+  "name": "Magic Planet",
+  "url": "https://www.magicplanetmena.com/en-ae",
+  "status": 200,
+  "final": "https://www.magicplanetmena.com/en-ae",
+  "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "magrabi",
+  "name": "MAGRABi",
+  "url": "https://www.magrabi.com/ae-en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.magrabi.com/ae-en",
+  "title": "Leading Luxury Eyewear Retail Chain in UAE | MAGRABi UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "mamas-papas",
+  "name": "Mamas & Papas",
+  "url": "https://mamasandpapas.ae",
+  "status": 200,
+  "final": "https://mamasandpapas.ae",
+  "title": "Mamas & Papas UAE - SALE 30-50% OFF",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "mango-hypermarket",
+  "name": "Mango Hypermarket",
+  "url": "https://www.mangohypermarket.com",
+  "status": 200,
+  "final": "https://www.mangohypermarket.com",
+  "title": "Mango Hypermarket L.L.C - Dubai's Premier Shopping Destination",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "marina-home",
+  "name": "Marina Home",
+  "url": "https://www.marinahomeinteriors.com",
+  "status": 200,
+  "final": "https://www.marinahomeinteriors.com/en-uae/",
+  "title": "",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "mark-save",
+  "name": "Mark & Save",
+  "url": "https://www.markandsave.com",
+  "status": 200,
+  "final": "https://www.markandsave.com",
+  "title": "Mark and Save – Super Deals Super Savings",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "max-fashion",
+  "name": "Max Fashion",
+  "url": "https://www.maxfashion.com/ae/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.maxfashion.com/ae/en",
+  "title": "Buy Trendy Fashion Online – 20% Off First Order | Max UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "mumuso",
+  "name": "Mumuso",
+  "url": "https://www.mumuso.ae/",
+  "status": 200,
+  "final": "https://www.mumuso.ae/",
+  "title": "MUMUSO UAE - Affordable Lifestyle Products",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "namshi",
+  "name": "Namshi",
+  "url": "https://www.namshi.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.namshi.com",
+  "title": "Namshi Online Shopping | Clothes, Dresses, Shoes & Bags",
+  "verdict": "ok"
+ },
+ {
+  "id": "nesto",
+  "name": "Nesto Hypermarket",
+  "url": "https://nestogroup.com",
+  "status": 200,
+  "final": "https://nestogroup.com",
+  "title": "Nesto Group | Humble beginnings. Extraordinary possibilities.",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "noon",
+  "name": "noon",
+  "url": "https://www.noon.com/uae-en/",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.noon.com/uae-en/",
+  "title": "noon Online Shopping UAE - Electronics, Mobiles, Fashion, Appliances & More",
+  "verdict": "ok"
+ },
+ {
+  "id": "optifashion",
+  "name": "Optifashion",
+  "url": "https://www.optifashion.com/uae",
+  "status": 200,
+  "final": "https://www.optifashion.com/uae/",
+  "title": "Buy Eyewear Online for Men and Women | Optifashion",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "optivision",
+  "name": "Optivision",
+  "url": "https://www.optivision.ae",
+  "status": 200,
+  "final": "https://535734.us16.myftpupload.com/",
+  "title": "optivision",
+  "via": "direct",
+  "verdict": "ok",
+  "moved": true
+ },
+ {
+  "id": "owndays",
+  "name": "OWNDAYS",
+  "url": "https://www.owndays.com/ae/en",
+  "status": 200,
+  "final": "https://www.owndays.com/ae/en",
+  "title": "OWNDAYS ONLINE STORE - OPTICAL SHOP｜Glasses（Spectacles/Eyeglasses, Sunglasses",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "peekabox",
+  "name": "Peekabox",
+  "url": "https://apps.apple.com/app/id6762754847",
+  "status": 200,
+  "final": "https://apps.apple.com/us/app/peekabox-food-groceries/id6762754847",
+  "title": "‎Peekabox: Food & groceries App - App Store",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "platable",
+  "name": "Platable",
+  "url": "https://www.platablenow.com/",
+  "status": 200,
+  "final": "https://www.platablenow.com/",
+  "title": "",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "poco-optics",
+  "name": "POCO Optics",
+  "url": "https://www.pocooptics.com",
+  "status": 200,
+  "final": "https://pocooptics.com/",
+  "title": "POCO OPTICS",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "ramez",
+  "name": "Ramez",
+  "url": "https://ramezgroup.com",
+  "status": 200,
+  "final": "https://ramezgroup.com",
+  "title": "Ramez Group | Home",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "randb",
+  "name": "R&B Fashion",
+  "url": "https://www.randbfashion.com/en-ae",
+  "status": 200,
+  "final": "https://randbfashion.com:443/en_ae/explore-products",
+  "title": "Online Shopping - Shop Clothing, Footwear, Accessories for Men, Women & Kids at R&B UAE",
+  "via": "direct",
+  "verdict": "ok",
+  "moved": true
+ },
+ {
+  "id": "redtag",
+  "name": "REDTAG",
+  "url": "https://ae.redtagfashion.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://ae.redtagfashion.com",
+  "title": "Online Shopping & Clothing Store for Women, Men, Homeware Kids & Baby - REDTAG",
+  "verdict": "ok"
+ },
+ {
+  "id": "refab",
+  "name": "Refab",
+  "url": "https://www.refab.me",
+  "status": 200,
+  "final": "https://www.refab.me",
+  "title": "Refab | Top Rated Renewed & New Gadgets | Delivering to UAE & Qatar",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "renewed-ae",
+  "name": "Renewed.ae",
+  "url": "https://renewed.ae",
+  "status": 200,
+  "final": "https://renewed.ae",
+  "title": "Used & Refurbished Phones & Laptops in UAE | Renewed.ae",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "revibe",
+  "name": "Revibe",
+  "url": "https://revibe.me",
+  "status": 200,
+  "final": "https://revibe.me",
+  "title": "Best Place for Refurbished & Used Electronics In Dubai and Across UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "rivoli-eyezone",
+  "name": "Rivoli EyeZone",
+  "url": "https://www.rivolieyezone.com",
+  "status": 200,
+  "final": "https://www.rivolieyezone.com/ae-en",
+  "title": "Rivoli EyeZone | Your Destination for Premium Eyewear",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "safari-hypermarket",
+  "name": "Safari Hypermarket",
+  "url": "https://safarihypermarket.ae",
+  "status": 200,
+  "final": "https://safarihypermarket.ae/en",
+  "title": "Safari Mall Sharjah | Shopping, Hypermarket & Online Deals UAE",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "safeer-market",
+  "name": "Safeer Market",
+  "url": "https://www.safeermarket.ae",
+  "status": 200,
+  "final": "https://www.safeermarket.ae",
+  "title": "Safeer Market | Home",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "shaklan",
+  "name": "Shaklan",
+  "url": "https://shaklangroup.com",
+  "status": 200,
+  "final": "https://shaklangroup.com",
+  "title": "Home - Shaklan",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "sharaf-dg",
+  "name": "Sharaf DG",
+  "url": "https://uae.sharafdg.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://uae.sharafdg.com",
+  "title": "Online Shopping | Mobiles, Electronics & Appliances – Sharaf DG UAE",
+  "verdict": "ok"
+ },
+ {
+  "id": "sharjahcoop",
+  "name": "Sharjah Coop",
+  "url": "https://www.sharjahcoop.ae",
+  "status": 200,
+  "final": "https://www.sharjahcoop.ae",
+  "title": "Sharjah Co-operative Society | Homepage",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "smart-baby",
+  "name": "Smart Baby",
+  "url": "https://smartbaby.ae",
+  "status": 200,
+  "final": "https://smartbaby.ae",
+  "title": "Smartbaby UAE | Best Online Baby Shop for Kids & Newborns",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "spinneys",
+  "name": "Spinneys",
+  "url": "https://www.spinneys.com",
+  "status": 200,
+  "final": "https://www.spinneys.com/country/preference",
+  "title": "Welcome to Spinneys",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "splash",
+  "name": "Splash",
+  "url": "https://www.splashfashions.com/ae/en",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.splashfashions.com/ae/en",
+  "title": "Clothing & Accessories Store Online for Men & Women in UAE - Splash Fashions",
+  "verdict": "ok"
+ },
+ {
+  "id": "sun-and-sand-sports",
+  "name": "Sun & Sand Sports",
+  "url": "https://en-ae.sssports.com",
+  "status": 302,
+  "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "supercare-pharmacy",
+  "name": "Supercare Pharmacy",
+  "url": "https://www.super-care.ae/",
+  "status": 200,
+  "final": "https://www.super-care.ae/",
+  "title": "Homepage - Supercare Pharmacy",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "throwmenot",
+  "name": "ThrowMeNot",
+  "url": "https://throwmenot.ae",
+  "status": 200,
+  "final": "https://throwmenot.ae",
+  "title": "ThrowMeNot — Near-Expiry Shop in Dubai & UAE | Up to 70% Off",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "tradeling",
+  "name": "Tradeling",
+  "url": "https://www.tradeling.com/ae-en",
+  "status": 200,
+  "final": "https://www.tradeling.com/ae-en",
+  "title": "Online Shopping & Wholesale Marketplace in MENA | Tradeling",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "virgin",
+  "name": "Virgin Megastore",
+  "url": "https://www.virginmegastore.ae/en",
+  "status": 200,
+  "final": "https://www.virginmegastore.ae/en",
+  "title": "Virgin Megastore | Shop Online for Tech, Toys, Home Decor & More",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "viva",
+  "name": "Viva Supermarket",
+  "url": "https://myviva.com/",
+  "status": 200,
+  "final": "https://myviva.com/",
+  "title": "Highest Quality at Cheapest Prices in Dubai |VIVA Supermarket",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "waitrose",
+  "name": "Waitrose",
+  "url": "https://www.waitrose.ae",
+  "status": 200,
+  "final": "https://www.waitrose.ae/en-ae/",
+  "title": "Waitrose UAE & Partners | Grocery Delivery in Dubai & Abu Dhabi",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "westzone",
+  "name": "West Zone Supermarket",
+  "url": "https://www.westzone.com/",
+  "status": 200,
+  "final": "https://westzone.com/",
+  "title": "West Zone Group - West Zone Group",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "yabalash",
+  "name": "YaBalash",
+  "url": "https://apps.apple.com/app/id6476609550",
+  "status": 200,
+  "final": "https://apps.apple.com/us/app/yabalash-food-more/id6476609550",
+  "title": "‎YaBalash: Food & more App - App Store",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "yateem-optician",
+  "name": "Yateem Optician",
+  "url": "https://yateem.com/ae-en",
+  "status": 200,
+  "final": "https://yateem.com/ae-en",
+  "title": "Yateem Optician | Glasses, Sunglasses & Contact Lenses",
+  "via": "direct",
+  "verdict": "ok"
+ },
+ {
+  "id": "zoom",
+  "name": "ENOC Zoom",
+  "url": "https://www.enoc.com",
+  "status": 200,
+  "error": "",
+  "via": "apify",
+  "final": "https://www.enoc.com",
+  "title": "اينوك – شركة بترول الإمارات الوطنية",
+  "verdict": "ok"
+ }
+]
