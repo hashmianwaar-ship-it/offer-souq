@@ -54,7 +54,7 @@ def watch_links(pages, pattern):
     found = list(dict.fromkeys(found))
     today = datetime.date.today()
     def current(u):  # validity dates in the file name win over upload folders and headers
-        dd = dates_from(u, today)
+        dd = dates_from(u, today) or start_from(u, 14)
         return dd[1] >= today if dd else recent(u)
     return [u for u in found if current(u)]
 class Stale(Exception): pass
@@ -71,7 +71,7 @@ def dates_from(url, today):
     t = re.sub(r'\b(\d{1,2})\s*(?:am|pm)\b', ' ', t)          # times such as 7AM
     t = re.sub(r'\b(\d{1,2})(?:st|nd|rd|th)\b', r'\1', t)      # ordinals: 27th -> 27
     m = re.search(r'\b(\d{1,2})\s*([a-z]{3})?[a-z]*\s*(?:to|till|until|\s)\s*(\d{1,2})\s*([a-z]{3})', t)
-    if m and m.group(4) in MON and (m.group(2) in MON or m.group(2) is None) and (m.group(2) or re.search(r'\d\s*(?:to|till|until)\s*\d', m.group(0))):
+    if m and m.group(4) in MON and (m.group(2) in MON or m.group(2) is None) and (m.group(2) or re.search(r'\d\s*(?:to|till|until)\s*\d', m.group(0)) or int(m.group(1)) < int(m.group(3))):
         m2 = MON[m.group(4)]; m1 = MON.get(m.group(2) or '', m2); y = today.year
         if today.month == 12 and m2 == 1: y += 1
         y1 = y - 1 if m1 > m2 else y
@@ -80,6 +80,13 @@ def dates_from(url, today):
             return (a, b) if a <= b and (b - a).days <= 62 else None
         except ValueError: return None
     return None
+def start_from(url, days):
+    """A start date written as DDMMYYYY in a file name (e.g. 1-27112026.webp): (start, start + days), or None."""
+    m = re.search(r'(?<!\d)(\d{2})(\d{2})(20\d\d)(?!\d)', urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1]))
+    try:
+        a = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        return a, a + datetime.timedelta(days=days)
+    except Exception: return None
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):
     os.makedirs(out_dir, exist_ok=True); tmp = tempfile.mkdtemp()
     try:
@@ -131,12 +138,7 @@ def main():
             # Dates: from the file name when it has them, else the source's own dates. A flyer whose dates have passed is dropped,
             # unless the store has put up a different file (a new flyer whose dates are unknown: shown for a week from today).
             dd = dates_from(urls[0], datetime.date.fromisoformat(today))
-            if not dd and s.get('days'):  # start date as DDMMYYYY in the file name (e.g. 1-27112026.webp), valid for `days` days
-                m = re.search(r'(?<!\d)(\d{2})(\d{2})(20\d\d)(?!\d)', urllib.parse.unquote(urls[0].split('?')[0].rsplit('/', 1)[-1]))
-                try:
-                    a = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
-                    dd = (a, a + datetime.timedelta(days=s['days']))
-                except Exception: pass
+            if not dd and s.get('days'): dd = start_from(urls[0], s['days'])  # start date as DDMMYYYY in the file name
             start, end = (dd[0].isoformat(), dd[1].isoformat()) if dd else (s.get('start', today), s.get('end') or (datetime.date.fromisoformat(s.get('start', today)) + datetime.timedelta(days=6)).isoformat())
             if end < today:
                 old = prev.get('demo-' + fid, {})
