@@ -26,7 +26,7 @@
     "flyers/viva-weekly/p16.jpg"
    ],
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-almaya-bbq",
@@ -52,7 +52,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -78,7 +78,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -104,7 +104,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-nesto-national-day",
@@ -138,7 +138,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-nesto-camp-vibe",
@@ -169,7 +169,7 @@
     "flyers/nesto-camp-vibe/p20.jpg"
    ],
    "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-gmj",
@@ -203,7 +203,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-gcm",
@@ -220,7 +220,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-gcm2",
@@ -254,7 +254,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-gsj",
@@ -287,7 +287,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-ghw",
@@ -314,7 +314,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-gms",
@@ -348,7 +348,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-grand-ghb",
@@ -382,7 +382,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
   },
   {
    "id": "demo-almadina-winter",
@@ -394,7 +394,22 @@
     "flyers/almadina-winter/p1.jpg"
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-04"
+   "fetched": "2026-12-05"
+  },
+  {
+   "id": "demo-afcoop-month",
+   "storeId": "afcoop-hypermarket",
+   "title": "This month's promotion",
+   "start": "2026-12-05",
+   "end": "2026-12-11",
+   "pages": [
+    "flyers/afcoop-month/p1.jpg",
+    "flyers/afcoop-month/p2.jpg",
+    "flyers/afcoop-month/p3.jpg",
+    "flyers/afcoop-month/p4.jpg"
+   ],
+   "sourceUrl": "https://www.afcoop.ae/",
+   "fetched": "2026-12-05"
   }
  ]
 }

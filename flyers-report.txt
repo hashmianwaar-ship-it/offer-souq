@@ -19,3 +19,17 @@ FAIL daytoday-latest: no new flyer on https://daytoday.ae/
 FAIL bigmart-latest: no new flyer on https://www.bigmart.ae/promotions.html, https://www.bigmart.ae/
 FAIL aiko-latest: no new flyer on https://www.aikohyper.com/
 FAIL unioncoop-latest: no new flyer on https://corporate.unioncoop.ae/en/promotions-2/, https://corporate.unioncoop.ae/en/online-store-offers/
+FAIL geant-latest: no new flyer on https://geantuae.com/, https://geantuae.com/promotions
+FAIL mohebi-latest: no new flyer on https://mohebi.com/
+FAIL emiratescoop-latest: no new flyer on http://www.emiratescoop.ae/, http://www.emiratescoop.ae/promotions
+FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
+OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
+FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/, https://www.kenzhypermarket.com/
+FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers, https://hashimhypermarket.com/
+FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
+FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
+FAIL daystar-latest: no new flyer on https://daystaruae.com/offers, https://daystaruae.com/
+FAIL mango-latest: no new flyer on https://www.mangohypermarket.com/
+FAIL markandsave-latest: no new flyer on https://www.markandsave.com/
+FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
+FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
