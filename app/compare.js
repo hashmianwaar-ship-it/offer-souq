@@ -1,7 +1,7 @@
 // Price comparison: everyday essentials by unit price, and the same product at different stores.
 // Matching is automatic from offer titles and pack sizes, so results are a guide (see #terms).
 
-const UNIT_RE = '(kg|kgs|g|gm|gms|gr|grams?|ml|l|ltr|litre|liter|lt)';
+const UNIT_RE = '(kg|kgs|g|gm|gms|gr|grams?|ml|l|ltrs?|litres?|liters?|lts?)';
 function packOf(o) {
   if (o._pack !== undefined) return o._pack;
   const s = (String(o.title || '') + ' ' + String(o.unit || '')).toLowerCase().replace(/(\d),(\d)/g, '$1.$2');
@@ -26,13 +26,13 @@ const STAPLES = [
   ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer/],
   ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
   ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal/],
-  ['milk', 'Milk', 'حليب', /\bmilk\b/, /chocolate|choco|powder|condensed|evaporated|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
+  ['milk', 'Milk', 'حليب', /\bmilk\b/, /chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce/],
   ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker/],
   ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
-  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced/],
+  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b/],
   ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate/],
-  ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|bottle$|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath/],
+  ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|bottle$|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|maamoul|cake|update/],
   ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],
   ['diapers', 'Diapers', 'حفاضات', /diapers?|nappies|baby pants/, /bag|rash|cream|cake|changing|pail/],
@@ -45,7 +45,7 @@ const COUNT_ONLY = new Set(['eggs', 'diapers', 'tissues']);
 function stapleOffers(st, pool) {
   const [k, , , inc, exc] = st, food = !['detergent', 'diapers', 'tissues'].includes(k);
   return pool.filter((o) => { const s = String(o.title).toLowerCase(); return inc.test(s) && !exc.test(s) && !(food && NOT_FOOD.test(s)) && !isRefurb(o); })
-    .map((o) => { if (COUNT_ONLY.has(k)) { const p = countOf(o); o._pack = p; } return o; });
+    .map((o) => { if (COUNT_ONLY.has(k)) { const p = countOf(o); o._pack = k === 'tissues' && !/\brolls?\b/i.test(o.title) ? null : p; } return o; });
 }
 function countOf(o) {
   const s = String(o.title || '').toLowerCase(); let m, n = null;
@@ -62,6 +62,8 @@ function cmpQueryOk(o) {
   return q.split(/\s+/).every((w) => s.includes(w));
 }
 // Same product at several stores: titles that share most words, with the same pack and storage size.
+// Words that name a variant (scent, flavour, colour): two titles that each have a different one are different products.
+const VARIANT = new Set('rose sandalwood lavender jasmine oud musk vanilla lemon lime garlic onion orange apple mango strawberry cherry berry blueberry raspberry peach banana pineapple coconut mint chocolate caramel honey cinnamon cardamom saffron original classic spicy hot mild sweet salted cheese tomato ocean citrus floral fresh black white blue red green pink grey gray silver purple yellow brown beige navy'.split(' '));
 let _grpKey = '', _grp = [];
 function sameProductGroups(pool) {
   const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;
@@ -74,6 +76,8 @@ function groupNow(pool) {
   const samePack = (a, b) => (!a.p && !b.p) || (a.p && b.p && a.p.b === b.p.b && Math.abs(a.p.q - b.p.q) <= a.p.q * 0.03);
   for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
     const a = items[i], b = items[j]; if (a.o.storeId === b.o.storeId || a.r !== b.r || a.gb !== b.gb || !samePack(a, b)) continue;
+    if (a.r && !a.gb) continue;  // refurbished device without its storage size: cannot tell models apart
+    if ([...a.tk].some((w) => VARIANT.has(w) && !b.tk.has(w)) && [...b.tk].some((w) => VARIANT.has(w) && !a.tk.has(w))) continue;
     let n = 0; for (const w of a.tk) if (b.tk.has(w)) n++;
     if (n / (a.tk.size + b.tk.size - n) >= JAC) par[find(i)] = find(j);
   }

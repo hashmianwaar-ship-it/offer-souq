@@ -70391,7 +70391,8 @@
    "cat": "elec",
    "campaign": "national-day",
    "parser": "sdg",
-   "on": true
+   "on": false,
+   "offNote": "National Day page ended (Dec 2026); turned off 2026-12-05"
   },
   "dh-sale": {
    "storeId": "danube-home",
@@ -70653,8 +70654,9 @@
    "cat": "groc",
    "campaign": "national-day",
    "parser": "scs",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "offNote": "Eid Al Etihad part one ended; turned off 2026-12-05"
   },
   "scs-fresh": {
    "storeId": "sharjahcoop",
@@ -70683,8 +70685,9 @@
    "cat": "groc",
    "campaign": "",
    "parser": "scs",
-   "on": true,
-   "wait": 8000
+   "on": false,
+   "wait": 8000,
+   "offNote": "July 2026 page, times out; turned off 2026-12-05"
   },
   "crf-bulk-beverages": {
    "storeId": "carrefour",
@@ -70804,7 +70807,8 @@
    "campaign": "",
    "parser": "crfbulk",
    "deal": "bulk",
-   "on": true
+   "on": false,
+   "offNote": "page returns 404; turned off 2026-12-05"
   },
   "crf-bulkdec-re-stock-on-essentials": {
    "storeId": "carrefour",
@@ -71012,6 +71016,55 @@
    "campaign": "",
    "parser": "choithrams",
    "wait": 5000,
+   "on": true
+  },
+  "lulu-rice": {
+   "storeId": "lulu",
+   "title": "Rice deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/grocery-food-cupboard-rice-pasta-noodles-rice/?sorter=-discount_ratio&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "lulu-baking": {
+   "storeId": "lulu",
+   "title": "Sugar, flour & baking deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/grocery-food-cupboard-home-baking-sweeteners/?sorter=-discount_ratio&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "lulu-milk": {
+   "storeId": "lulu",
+   "title": "Fresh milk deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-dairy-eggs-cheese-fresh-milk/?sorter=-discount_ratio&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "lulu-eggs": {
+   "storeId": "lulu",
+   "title": "Egg deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-dairy-eggs-cheese-eggs/?sorter=-discount_ratio&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "crf-sugar-baking": {
+   "storeId": "carrefour",
+   "title": "Sugar & home baking deals",
+   "url": "https://www.carrefouruae.com/mafuae/en/c/kitchen-staples-sugar-home-baking",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
    "on": true
   }
  },
