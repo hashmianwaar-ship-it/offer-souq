@@ -597,7 +597,7 @@ async function shopClick(a, b) {
   if (a === 'rkind') { S.refKind = b.dataset.v; render(true); return true; }
   if (a === 'ckind') { S.cardKind = b.dataset.v; render(true); return true; }
   if (a === 'nearoff') { if (S.loc && S.loc.area) setMe({ area: '' }); S.loc = null; nearestCache.clear(); render(true); return true; }
-  if (a === 'clear') { S.pf = { q: '', cat: '', em: '', type: '', min: 0, sort: 'discount' }; render(true); return true; }
+  if (a === 'clear') { const hadQ = !!S.pf.q; S.pf = { q: '', cat: '', em: '', type: '', min: 0, sort: 'discount' }; if (hadQ) clearSearch(); else render(true); return true; }
   if (a === 'up') { const id = b.dataset.o; setMe({ up: ME.up.includes(id) ? ME.up.filter((x) => x !== id) : [...ME.up, id] }); render(true); return true; }
   if (a === 'copy') { await copyText(b.dataset.v, b.dataset.m); return true; }
   if (a === 'inflyer') { openViewer(b.dataset.f, +b.dataset.i || 0); return true; }

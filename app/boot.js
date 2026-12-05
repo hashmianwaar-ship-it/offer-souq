@@ -1,7 +1,10 @@
 // Offer Souq pilot: routing, event wiring, data connection.
 
 function route() {
+  const prev = S.route && S.route.name;
   S.route = parseHash(); const r = S.route.name;
+  // The search only belongs to the results pages: going anywhere else (or to Home from another page) clears it.
+  if (r !== 'deals' && r !== 'category' && !(r === 'home' && prev === 'home')) { S.pf.q = ''; S.searchBack = null; }
   if (!team() && S.ready && r.startsWith('c-') && S.canWrite !== null) { /* render shows the access note */ }
   if (r === 'c-flyer') { const f = flyerOf(S.route.id); if (f && (!S.fd || S.fd.id !== f.id)) S.fd = fromFlyer(f); }
   else if (r === 'c-flyers') S.fd = null;
@@ -34,8 +37,10 @@ document.addEventListener('change', (e) => {
 });
 document.addEventListener('submit', (e) => {
   if (e.target.id !== 'gsearch') return;
-  e.preventDefault(); S.pf.q = $('#gq').value.trim().slice(0, 80); $('#gq').blur();
-  if (S.route.name !== 'deals' && S.route.name !== 'category' && S.route.name !== 'home') location.hash = 'deals'; else render(true);
+  e.preventDefault(); const q = $('#gq').value.trim().slice(0, 80); $('#gq').blur();
+  if (!q) { clearSearch(); return; }
+  S.pf.q = q;
+  if (S.route.name !== 'deals' && S.route.name !== 'category' && S.route.name !== 'home') { S.searchBack = location.hash || '#home'; location.hash = 'deals'; } else render(true);
 });
 V.addEventListener('dragover', (e) => { const d = e.target.closest('#drop'); if (d) { e.preventDefault(); d.classList.add('on'); } });
 V.addEventListener('dragleave', (e) => { const d = e.target.closest('#drop'); if (d) d.classList.remove('on'); });
@@ -148,4 +153,15 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, svg, 
 document.addEventListener('copy', (e) => {
   const sel = String(window.getSelection() || ''); if (sel.length < 40 || e.target.closest?.('input, textarea')) return;
   e.preventDefault(); e.clipboardData.setData('text/plain', sel + '\n\n' + t('copy_note') + ' © 2026 Offer Souq');
+});
+
+// Clearing the search (empty box, the box's ✕, or Clear) goes back to where the search started, or shows Home again.
+function clearSearch() {
+  const back = S.searchBack; S.pf.q = ''; S.searchBack = null; const g = $('#gq'); if (g) g.value = '';
+  if (back && S.route.name === 'deals') location.hash = back.replace(/^#/, ''); else render(true);
+}
+document.addEventListener('input', (e) => { if (e.target.id === 'gq' && !e.target.value && S.pf.q) clearSearch(); });
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href="#home"]'); if (!a) return;
+  if ((S.route.name === 'home') && S.pf.q) { e.preventDefault(); S.pf.q = ''; const g = $('#gq'); if (g) g.value = ''; render(true); scrollTo({ top: 0 }); }
 });
