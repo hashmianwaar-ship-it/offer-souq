@@ -3,11 +3,11 @@ const APP_URL = 'https://claude.ai/artifact/DtT4USc2NXCkHWfT8porRN';
 const EM = ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'];
 const CATS = [
   ['groc', '#0f8a4a'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
-  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#e0661b'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'],
+  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#e0661b'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#a16207'], ['money', '#047857'],
 ];
 const CATKEYS = CATS.map((c) => c[0]);
 const CATCOLOR = Object.fromEntries(CATS);
-const STYPES = { fuel: 'Petrol station', autocare: 'Car service & tyres', autoparts: 'Spare parts & accessories', motoparts: 'Motorbike parts & repair', fashacc: 'Fashion jewellery & accessories', abaya: 'Abayas & modest wear', ent: 'Entertainment & cinemas', optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', play: 'Entertainment & play', travel: 'Travel & tourism', refurb: 'Refurbished electronics', other: 'Other' };
+const STYPES = { fuel: 'Petrol station', autocare: 'Car service & tyres', autoparts: 'Spare parts & accessories', motoparts: 'Motorbike parts & repair', jewel: 'Gold & jewellery', money: 'Money transfer & exchange', fashacc: 'Fashion jewellery & accessories', abaya: 'Abayas & modest wear', ent: 'Entertainment & cinemas', optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', play: 'Entertainment & play', travel: 'Travel & tourism', refurb: 'Refurbished electronics', other: 'Other' };
 // Service businesses (offers posted by the business through the portal; nearby listings from OpenStreetMap)
 const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#a16207'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['play', '🎠', '#e8590c'], ['travel', '✈️', '#0284c7']];
 const SVC_KEYS = SVC.map((x) => x[0]);
@@ -286,7 +286,7 @@ function ean13Svg(raw) {
 }
 
 // ---------- routing ----------
-const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms', 'compare', 'report', 'fuel', 'auto', 'style'];
+const SHOP_ROUTES = ['home', 'refurb', 'cards', 'services', 'near', 'more', 'credits', 'deals', 'bulk', 'expiry', 'flyers', 'stores', 'coupons', 'events', 'list', 'wallet', 'inbox', 'trending', 'new', 'partner', 'terms', 'compare', 'report', 'fuel', 'auto', 'style', 'gold', 'money'];
 const CON_ROUTES = ['c-today', 'c-flyers', 'c-stores', 'c-reports', 'c-coupons', 'c-events', 'c-sources', 'c-subs'];
 function parseHash() {
   const h = decodeURIComponent(location.hash.slice(1));

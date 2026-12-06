@@ -39583,6 +39583,3670 @@
    ],
    "createdAt": 1796539681620,
    "notes": "Abayas, sheilas, fabrics and perfumes; Abu Dhabi and other emirates. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "malabar-gold": {
+   "name": "Malabar Gold & Diamonds",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman"
+   ],
+   "online": "https://www.malabargoldanddiamonds.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Malabar Gold & Diamonds",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.32496,
+     "lng": 54.53682,
+     "osm": "node/4230778689"
+    },
+    {
+     "id": "j1",
+     "name": "Malabar Gold & Diamonds",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.22327,
+     "lng": 55.7692,
+     "osm": "node/4747224733"
+    },
+    {
+     "id": "j2",
+     "name": "Malabar",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.32486,
+     "lng": 54.53444,
+     "osm": "node/4752140663"
+    },
+    {
+     "id": "j3",
+     "name": "Malabar Gold & Diamonds",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27262,
+     "lng": 55.29871,
+     "osm": "node/4932488559"
+    },
+    {
+     "id": "j4",
+     "name": "Malabar",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2713,
+     "lng": 55.29752,
+     "osm": "node/4932575060"
+    },
+    {
+     "id": "j5",
+     "name": "Malabar Gold and Diamonds",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Su 10:00-12:00",
+     "lat": 25.11159,
+     "lng": 55.37432,
+     "osm": "node/10199542454"
+    },
+    {
+     "id": "j6",
+     "name": "Malabar",
+     "emirate": "Ajman",
+     "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.41104,
+     "lng": 55.44406,
+     "osm": "node/4932681286"
+    },
+    {
+     "id": "j7",
+     "name": "Malabar Gold and Diamonds",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.39973,
+     "lng": 55.4788,
+     "osm": "node/13900228658"
+    },
+    {
+     "id": "j8",
+     "name": "Malabar Gold and Diamonds",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35646,
+     "lng": 55.38864,
+     "osm": "node/4609265093"
+    },
+    {
+     "id": "j9",
+     "name": "Malabar Gold & Diamonds",
+     "emirate": "Sharjah",
+     "address": "Abdullah Al Nadeem Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35683,
+     "lng": 55.38852,
+     "osm": "node/4931238977"
+    },
+    {
+     "id": "j10",
+     "name": "Malabar Gold & Diamonds",
+     "emirate": "Sharjah",
+     "address": "Abdullah Al Nadeem Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35635,
+     "lng": 55.38851,
+     "osm": "node/4931429859"
+    },
+    {
+     "id": "j11",
+     "name": "Malabar Gold and Diamonds",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.37474,
+     "lng": 55.42111,
+     "osm": "node/5413581725"
+    },
+    {
+     "id": "j12",
+     "name": "Malabar Gold and Diamonds",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.3032,
+     "lng": 55.37438,
+     "osm": "node/13048372868"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold, diamond and gemstone jewellery; one of the largest jewellers in the UAE, with a 15-day exchange policy in GCC stores. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "joyalukkas": {
+   "name": "Joyalukkas",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://www.joyalukkas.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Joyalukkas",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48678,
+     "lng": 54.35971,
+     "osm": "node/4545004193"
+    },
+    {
+     "id": "j1",
+     "name": "Joyalukkas",
+     "emirate": "Dubai",
+     "address": "318 Street, دبي",
+     "phone": "",
+     "hours": "",
+     "lat": 25.14757,
+     "lng": 55.24615,
+     "osm": "node/4899789891"
+    },
+    {
+     "id": "j2",
+     "name": "Joyalukkas Jewellery",
+     "emirate": "Dubai",
+     "address": "Doha Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.28359,
+     "lng": 55.38032,
+     "osm": "node/4937552333"
+    },
+    {
+     "id": "j3",
+     "name": "Joyalukkas",
+     "emirate": "Dubai",
+     "address": "شارع دمشق",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2719,
+     "lng": 55.38113,
+     "osm": "node/4942447967"
+    },
+    {
+     "id": "j4",
+     "name": "Joyalukkas",
+     "emirate": "Sharjah",
+     "address": "Abdullah Al Nadeem Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35687,
+     "lng": 55.38854,
+     "osm": "node/4931238976"
+    },
+    {
+     "id": "j5",
+     "name": "Joyalukkas",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34435,
+     "lng": 55.40531,
+     "osm": "node/4942989145"
+    },
+    {
+     "id": "j6",
+     "name": "Joyalukkas",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34766,
+     "lng": 55.38279,
+     "osm": "node/5315962926"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold, diamond and gemstone jewellery, with regular making-charge offers and gold rate protection. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "kalyan-jewellers": {
+   "name": "Kalyan Jewellers",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://www.kalyanjewellers.net",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Kalyan Jewlers",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27223,
+     "lng": 55.38143,
+     "osm": "node/3810016799"
+    },
+    {
+     "id": "j1",
+     "name": "Kalyan Jewellers",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.3713,
+     "lng": 55.40459,
+     "osm": "node/4599372455"
+    },
+    {
+     "id": "j2",
+     "name": "Kalyan Jewellers",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29928,
+     "lng": 55.36943,
+     "osm": "node/12294191806"
+    },
+    {
+     "id": "j3",
+     "name": "Kalyan Jewellers",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.30326,
+     "lng": 55.37425,
+     "osm": "node/13048372867"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Indian gold and diamond jeweller with showrooms in Dubai, Sharjah and Abu Dhabi; earn Emirates Skywards miles. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "damas": {
+   "name": "Damas",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Fujairah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Damas Jewellery",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48933,
+     "lng": 54.3632,
+     "osm": "node/3979030823"
+    },
+    {
+     "id": "j1",
+     "name": "damas collections",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48645,
+     "lng": 54.35919,
+     "osm": "node/4545100189"
+    },
+    {
+     "id": "j2",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27462,
+     "lng": 55.36746,
+     "osm": "node/4173774400"
+    },
+    {
+     "id": "j3",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26167,
+     "lng": 55.29618,
+     "osm": "node/4452125547"
+    },
+    {
+     "id": "j4",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "Satwa Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.22837,
+     "lng": 55.27517,
+     "osm": "node/4917380753"
+    },
+    {
+     "id": "j5",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27135,
+     "lng": 55.29762,
+     "osm": "node/4931515603"
+    },
+    {
+     "id": "j6",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27099,
+     "lng": 55.29795,
+     "osm": "node/4931515613"
+    },
+    {
+     "id": "j7",
+     "name": "Damas",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2709,
+     "lng": 55.29829,
+     "osm": "node/4932499790"
+    },
+    {
+     "id": "j8",
+     "name": "Damas Jewelry",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.81663,
+     "lng": 56.13295,
+     "osm": "node/6208272459"
+    },
+    {
+     "id": "j9",
+     "name": "Damas Jewellery",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.40006,
+     "lng": 55.47872,
+     "osm": "node/13900228672"
+    },
+    {
+     "id": "j10",
+     "name": "Damas",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.12183,
+     "lng": 56.33795,
+     "osm": "node/5255664731"
+    },
+    {
+     "id": "j11",
+     "name": "Damas",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.12167,
+     "lng": 56.34433,
+     "osm": "node/5396195461"
+    },
+    {
+     "id": "j12",
+     "name": "Damas Collections",
+     "emirate": "Sharjah",
+     "address": "Abdullah Al Nadeem Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35643,
+     "lng": 55.38821,
+     "osm": "node/4931238981"
+    },
+    {
+     "id": "j13",
+     "name": "Damas",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34682,
+     "lng": 55.38373,
+     "osm": "node/5315962925"
+    },
+    {
+     "id": "j14",
+     "name": "Damas",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.3475,
+     "lng": 55.38297,
+     "osm": "node/5315962933"
+    },
+    {
+     "id": "j15",
+     "name": "Damas",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29749,
+     "lng": 55.37357,
+     "osm": "node/12498810752"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold, diamond and designer jewellery; a UAE brand since 1907. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-romaizan": {
+   "name": "Al Romaizan Gold & Jewellery",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://www.alromaizan.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 645 9945;+971 54 997 3240",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 24.4826,
+     "lng": 54.3657,
+     "osm": "node/4550160795"
+    },
+    {
+     "id": "j1",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 764 0402;+971 54 997 3228",
+     "hours": "Mo-Th,Sa-Su 09:00-14:00,16:30-23:00; Fr 16:30-23:00",
+     "lat": 24.22178,
+     "lng": 55.76796,
+     "osm": "node/4749649718"
+    },
+    {
+     "id": "j2",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 583 1270;+971 54 997 3235",
+     "hours": "Mo-Th,Sa-Su 09:00-14:00,16:30-23:00; Fr 10:00-23:00",
+     "lat": 24.29645,
+     "lng": 54.63735,
+     "osm": "node/12174558246"
+    },
+    {
+     "id": "j3",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 784 0981;+971 54 997 3252",
+     "hours": "Mo-Su 10:00-23:00",
+     "lat": 24.16225,
+     "lng": 55.80703,
+     "osm": "node/12174558248"
+    },
+    {
+     "id": "j4",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 734 4591;+971 56 905 8199",
+     "hours": "Fr-Sa 10:00-24:00; Mo-Th,Su 10:00-22:00",
+     "lat": 24.24417,
+     "lng": 55.72696,
+     "osm": "node/12174558250"
+    },
+    {
+     "id": "j5",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 782 2294;+971 54 997 3246",
+     "hours": "Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-24:00",
+     "lat": 24.10982,
+     "lng": 55.70223,
+     "osm": "node/12174558256"
+    },
+    {
+     "id": "j6",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 443 5300;+971 54 997 3244",
+     "hours": "Fr-Sa 10:00-24:00; Mo-Th,Su 10:00-22:00",
+     "lat": 24.4881,
+     "lng": 54.60846,
+     "osm": "node/12174558257"
+    },
+    {
+     "id": "j7",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 54 997 3242",
+     "hours": "Mo-We,Sa-Su 10:00-23:00; Th-Fr 10:00-24:00",
+     "lat": 24.38711,
+     "lng": 54.72269,
+     "osm": "node/12174558258"
+    },
+    {
+     "id": "j8",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 766 5737;+971 54 997 3238",
+     "hours": "Mo-Th,Sa-Su 09:00-13:30,16:30-23:00; Fr 16:30-23:00",
+     "lat": 24.22118,
+     "lng": 55.76642,
+     "osm": "node/12174558259"
+    },
+    {
+     "id": "j9",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 583 1090;+971 54 997 3239",
+     "hours": "Mo-Th,Sa-Su 09:00-14:00,16:30-23:00; Fr 16:30-23:00",
+     "lat": 24.2845,
+     "lng": 54.64471,
+     "osm": "node/12174558260"
+    },
+    {
+     "id": "j10",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 3 784 6418;+971 54 997 3225",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-14:00,16:30-23:00",
+     "lat": 24.22238,
+     "lng": 55.54848,
+     "osm": "node/12174558261"
+    },
+    {
+     "id": "j11",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 555 2560;+971 54 997 3236",
+     "hours": "Fr-Sa 10:00-24:00; Mo-Th,Su 10:00-22:00",
+     "lat": 24.33374,
+     "lng": 54.524,
+     "osm": "node/12174558262"
+    },
+    {
+     "id": "j12",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 856 8857;+971 54 997 3233",
+     "hours": "Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-01:00",
+     "lat": 24.31285,
+     "lng": 54.62044,
+     "osm": "node/12174558264"
+    },
+    {
+     "id": "j13",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 632 7692;+971 54 997 3211",
+     "hours": "Mo-Th,Sa-Su 09:00-23:00; Fr 16:30-23:00",
+     "lat": 24.48246,
+     "lng": 54.36577,
+     "osm": "node/12174558266"
+    },
+    {
+     "id": "j14",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 563 2020;+971 54 997 3221",
+     "hours": "Fr-Sa 10:00-18:20,18:40-01:00; Mo-Th,Su 10:00-22:00",
+     "lat": 24.52297,
+     "lng": 54.67086,
+     "osm": "node/12174558267"
+    },
+    {
+     "id": "j15",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 583 3535;+971 54 997 3215",
+     "hours": "Mo-Th,Sa-Su 09:00-14:00,16:30-23:00; Fr 16:30-23:00",
+     "lat": 24.28465,
+     "lng": 54.6445,
+     "osm": "node/12174558270"
+    },
+    {
+     "id": "j16",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 681 8665;+971 58 155 4425",
+     "hours": "Fr-Sa 10:00-24:00; Mo-Th,Su 10:00-22:00",
+     "lat": 24.47557,
+     "lng": 54.32238,
+     "osm": "node/12174558272"
+    },
+    {
+     "id": "j17",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 446 4004;+971 54 997 3248",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 24.48237,
+     "lng": 54.36702,
+     "osm": "node/12260704860"
+    },
+    {
+     "id": "j18",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 632 5035;+971 54 997 3220",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 24.48237,
+     "lng": 54.36649,
+     "osm": "node/12260704861"
+    },
+    {
+     "id": "j19",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 633 3057;+971 54 997 3217",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 24.48278,
+     "lng": 54.3667,
+     "osm": "node/12260704862"
+    },
+    {
+     "id": "j20",
+     "name": "Al Romaizan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 2 632 0220;+971 50 284 5189",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 24.48185,
+     "lng": 54.36621,
+     "osm": "node/12260704863"
+    },
+    {
+     "id": "j21",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "+971 4 225 6060;+971 54 997 3241",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27092,
+     "lng": 55.29802,
+     "osm": "node/4931515615"
+    },
+    {
+     "id": "j22",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "+971 4 226 6407;+971 50 427 5760",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27151,
+     "lng": 55.29782,
+     "osm": "node/4932488570"
+    },
+    {
+     "id": "j23",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "+971 4 226 0566;+971 54 997 3237",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27123,
+     "lng": 55.29799,
+     "osm": "node/4932488577"
+    },
+    {
+     "id": "j24",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 225 9223;+971 54 997 3250",
+     "hours": "Mo-Th,Sa-Su 09:00-23:00; Fr 16:30-23:00",
+     "lat": 25.27004,
+     "lng": 55.29832,
+     "osm": "node/12174558242"
+    },
+    {
+     "id": "j25",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 225 4747;+971 54 997 3231",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27067,
+     "lng": 55.29686,
+     "osm": "node/12174558243"
+    },
+    {
+     "id": "j26",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 229 1881;+971 54 997 3224",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27167,
+     "lng": 55.29748,
+     "osm": "node/12174558244"
+    },
+    {
+     "id": "j27",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 225 2600;+971 54 997 3229",
+     "hours": "Mo-Th 09:00-22:30; Fr 16:30-22:30",
+     "lat": 25.26929,
+     "lng": 55.29751,
+     "osm": "node/12174558245"
+    },
+    {
+     "id": "j28",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 547 9825;+971 54 565 3214",
+     "hours": "Fr-Su 10:00-24:00; Mo-Th 10:00-22:00",
+     "lat": 25.20626,
+     "lng": 55.42593,
+     "osm": "node/12174558247"
+    },
+    {
+     "id": "j29",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 283 1193;+971 50 449 0528",
+     "hours": "Mo-Th 10:00-23:00; Fr-Su 10:00-24:00",
+     "lat": 25.22334,
+     "lng": 55.35237,
+     "osm": "node/12174558249"
+    },
+    {
+     "id": "j30",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 547 4361;+971 54 997 3251",
+     "hours": "Fr-Su 10:00-24:00; Mo-Th 10:00-22:00",
+     "lat": 25.23286,
+     "lng": 55.47446,
+     "osm": "node/12174558254"
+    },
+    {
+     "id": "j31",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 288 8495;+971 54 997 3214",
+     "hours": "Mo-Th,Su 10:00-23:00; Fr-Sa 10:00-24:00",
+     "lat": 25.2366,
+     "lng": 55.42127,
+     "osm": "node/12174558269"
+    },
+    {
+     "id": "j32",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 273 9393;+971 54 997 3210",
+     "hours": "Fr-Su 10:00-24:00; Mo-Th 10:00-22:00",
+     "lat": 25.23572,
+     "lng": 55.43573,
+     "osm": "node/12174558271"
+    },
+    {
+     "id": "j33",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 547 8021;+971 50 591 2611",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27208,
+     "lng": 55.29723,
+     "osm": "node/12260704858"
+    },
+    {
+     "id": "j34",
+     "name": "Al Romaizan",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 225 4644;+971 50 129 8052",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.27002,
+     "lng": 55.29855,
+     "osm": "node/12260704859"
+    },
+    {
+     "id": "j35",
+     "name": "Al Romaizan",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "+971 54 997 3230;+971 6 741 9599",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.41241,
+     "lng": 55.44371,
+     "osm": "node/4941211027"
+    },
+    {
+     "id": "j36",
+     "name": "Al Romaizan",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "+971 54 997 3213;+971 6 745 7454",
+     "hours": "Mo-Th,Sa-Su 09:00-13:30,16:30-22:30; Fr 16:30-22:30",
+     "lat": 25.41366,
+     "lng": 55.44315,
+     "osm": "node/12174558268"
+    },
+    {
+     "id": "j37",
+     "name": "Al Romaizan",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "phone": "+971 54 997 3234;+971 7 233 2552",
+     "hours": "Fr 16:00-23:00; Mo-Th,Sa-Su 09:00-13:30,16:00-23:00",
+     "lat": 25.79105,
+     "lng": 55.939,
+     "osm": "node/12174558263"
+    },
+    {
+     "id": "j38",
+     "name": "Al Romaizan",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "phone": "+971 56 678 8522;+971 7 228 7775",
+     "hours": "Fr-Sa 10:00-24:00; Mo-Th,Su 10:00-22:00",
+     "lat": 25.78563,
+     "lng": 55.9655,
+     "osm": "node/12174558273"
+    },
+    {
+     "id": "j39",
+     "name": "Al Romaizan",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "+971 54 997 3212;+971 9 224 4467",
+     "hours": "Mo-Th,Sa-Su 09:00-13:30,16:30-23:00; Fr 16:30-23:00",
+     "lat": 25.12172,
+     "lng": 56.34216,
+     "osm": "node/5396197030"
+    },
+    {
+     "id": "j40",
+     "name": "Al Romaizan",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "+971 54 997 3226;+971 9 244 2496",
+     "hours": "Mo-Th,Sa-Su 09:00-14:00,16:30-23:00; Fr 16:30-23:00",
+     "lat": 25.59729,
+     "lng": 56.27198,
+     "osm": "node/12174558265"
+    },
+    {
+     "id": "j41",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 50 906 6267;+971 6 573 4062",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.34619,
+     "lng": 55.38471,
+     "osm": "node/5315935177"
+    },
+    {
+     "id": "j42",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34597,
+     "lng": 55.38469,
+     "osm": "node/5315939600"
+    },
+    {
+     "id": "j43",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 54 997 3216;+971 6 575 2286",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.34662,
+     "lng": 55.38396,
+     "osm": "node/5315949702"
+    },
+    {
+     "id": "j44",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 54 997 3219;+971 6 573 5996",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.34651,
+     "lng": 55.3841,
+     "osm": "node/5315949707"
+    },
+    {
+     "id": "j45",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 50 744 5459;+971 6 574 9597",
+     "hours": "Fr 16:30-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.34645,
+     "lng": 55.38416,
+     "osm": "node/5315949710"
+    },
+    {
+     "id": "j46",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 54 997 3253;+971 6 546 0561",
+     "hours": "Fr-Su 10:00-24:00; Mo-Th 10:00-22:00",
+     "lat": 25.3154,
+     "lng": 55.45527,
+     "osm": "node/12174558252"
+    },
+    {
+     "id": "j47",
+     "name": "Al Romaizan",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 50 594 2105;+971 6 767 6662",
+     "hours": "Mo-We 10:00-23:00; Th-Su 10:00-22:00",
+     "lat": 25.32997,
+     "lng": 55.60065,
+     "osm": "node/12174558253"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and jewellery chain founded in Sharjah, with many branches across the northern emirates. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "pure-gold": {
+   "name": "Pure Gold Jewellers",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Pure Gold",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48669,
+     "lng": 54.35958,
+     "osm": "node/4545099891"
+    },
+    {
+     "id": "j1",
+     "name": "Pure Gold",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.43061,
+     "lng": 54.64222,
+     "osm": "node/11263790148"
+    },
+    {
+     "id": "j2",
+     "name": "Pure Gold",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27126,
+     "lng": 55.29748,
+     "osm": "node/4932575061"
+    },
+    {
+     "id": "j3",
+     "name": "Pure Gold Jewellers",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.40053,
+     "lng": 55.47933,
+     "osm": "node/13900228700"
+    },
+    {
+     "id": "j4",
+     "name": "Pure Gold",
+     "emirate": "Sharjah",
+     "address": "Al Ghuwair Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35671,
+     "lng": 55.38898,
+     "osm": "node/4931102213"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and diamond jewellery in malls across the UAE. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "sky-jewellery": {
+   "name": "Sky Jewellery",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Sky Jewellery",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48658,
+     "lng": 54.35936,
+     "osm": "node/4545095890"
+    },
+    {
+     "id": "j1",
+     "name": "Sky Jewellery",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27187,
+     "lng": 55.29812,
+     "osm": "node/4932488566"
+    },
+    {
+     "id": "j2",
+     "name": "Sky Jewellery",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27132,
+     "lng": 55.29755,
+     "osm": "node/4932575059"
+    },
+    {
+     "id": "j3",
+     "name": "Sky Jewellery",
+     "emirate": "Dubai",
+     "address": "Street 32a",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27123,
+     "lng": 55.37574,
+     "osm": "node/4942435319"
+    },
+    {
+     "id": "j4",
+     "name": "Sky Jewellery",
+     "emirate": "Sharjah",
+     "address": "Al Ghuwair Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35621,
+     "lng": 55.38983,
+     "osm": "node/4931102329"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and diamond jewellery; Gold Souk and malls. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "jawhara": {
+   "name": "Jawhara Jewellery",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Sharjah",
+    "Ajman",
+    "Fujairah"
+   ],
+   "online": "https://www.jawharajewellery.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Jawhara Jewellery",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.4001,
+     "lng": 55.47913,
+     "osm": "node/13900228706"
+    },
+    {
+     "id": "j1",
+     "name": "Jawhara jewellery",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.12159,
+     "lng": 56.34946,
+     "osm": "node/5396198230"
+    },
+    {
+     "id": "j2",
+     "name": "Jawharat Bahgdad",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34629,
+     "lng": 55.38461,
+     "osm": "node/5315935175"
+    },
+    {
+     "id": "j3",
+     "name": "Jawhara",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.3463,
+     "lng": 55.38432,
+     "osm": "node/5315949713"
+    },
+    {
+     "id": "j4",
+     "name": "Jawhara",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34705,
+     "lng": 55.3835,
+     "osm": "node/5315962952"
+    },
+    {
+     "id": "j5",
+     "name": "Jawhara",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34493,
+     "lng": 55.39888,
+     "osm": "node/12330950274"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Emirati jewellery brand: 18K gold and diamond pieces, also sold online. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "tanishq": {
+   "name": "Tanishq",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Umm Al Quwain",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://www.tanishq.ae",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796550959843,
+   "notes": "Titan's jewellery brand: gold, diamond and polki jewellery, with offers on making charges and stone value."
+  },
+  "bhima-jewellers": {
+   "name": "Bhima Jewellers",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Bhima Jewellers",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48667,
+     "lng": 54.35953,
+     "osm": "node/4545099892"
+    },
+    {
+     "id": "j1",
+     "name": "Bhima Jewelry",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24529,
+     "lng": 55.30317,
+     "osm": "node/4902962751"
+    },
+    {
+     "id": "j2",
+     "name": "Bhima Jewellers",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.299,
+     "lng": 55.36799,
+     "osm": "node/12294191709"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and diamond jewellery from Kerala; showrooms in Dubai. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "meena-jewellers": {
+   "name": "Meena Jewellers",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Meena Jewelers",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26164,
+     "lng": 55.29618,
+     "osm": "node/4452125551"
+    },
+    {
+     "id": "j1",
+     "name": "Meena Jewellers",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27081,
+     "lng": 55.29815,
+     "osm": "node/4931515617"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and diamond jeweller with showrooms in Dubai and Sharjah. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "khazana-jewellery": {
+   "name": "Khazana Jewellery",
+   "type": "jewel",
+   "cat": "gold",
+   "emirates": [
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "j0",
+     "name": "Khazana Jewellery",
+     "emirate": "Dubai",
+     "address": "Al Khor Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27294,
+     "lng": 55.29905,
+     "osm": "node/4932479311"
+    },
+    {
+     "id": "j1",
+     "name": "Khazana Jewellery",
+     "emirate": "Sharjah",
+     "address": "Abdullah Al Nadeem Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.3563,
+     "lng": 55.38848,
+     "osm": "node/4931429858"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Gold and diamond jewellery. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-ansari-exchange": {
+   "name": "Al Ansari Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://alansariexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Al Ansari Exchange,",
+     "emirate": "Abu Dhabi",
+     "address": "Paragon Mall, Reem Island",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49117,
+     "lng": 54.39404,
+     "osm": "node/3671750915"
+    },
+    {
+     "id": "m1",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49059,
+     "lng": 54.36005,
+     "osm": "node/3979070374"
+    },
+    {
+     "id": "m2",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "شارع زايد الأول",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48964,
+     "lng": 54.36809,
+     "osm": "node/4273207790"
+    },
+    {
+     "id": "m3",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Sa 08:00-23:30; Su 08:30-23:30",
+     "lat": 24.49896,
+     "lng": 54.37548,
+     "osm": "node/4282058989"
+    },
+    {
+     "id": "m4",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "628, Zayed the First St, Abu Dhabi",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47949,
+     "lng": 54.35587,
+     "osm": "node/4335691694"
+    },
+    {
+     "id": "m5",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.43196,
+     "lng": 54.56677,
+     "osm": "node/4448788991"
+    },
+    {
+     "id": "m6",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47625,
+     "lng": 54.32256,
+     "osm": "node/4471088691"
+    },
+    {
+     "id": "m7",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.4809,
+     "lng": 54.36487,
+     "osm": "node/4519488189"
+    },
+    {
+     "id": "m8",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.4955,
+     "lng": 54.38332,
+     "osm": "node/4534811995"
+    },
+    {
+     "id": "m9",
+     "name": "Al ansari",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.54514,
+     "lng": 54.67587,
+     "osm": "node/4663295802"
+    },
+    {
+     "id": "m10",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.22765,
+     "lng": 55.73895,
+     "osm": "node/4740038697"
+    },
+    {
+     "id": "m11",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.32418,
+     "lng": 54.53464,
+     "osm": "node/4758450965"
+    },
+    {
+     "id": "m12",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.32426,
+     "lng": 54.53465,
+     "osm": "node/4758630225"
+    },
+    {
+     "id": "m13",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.42656,
+     "lng": 54.40731,
+     "osm": "node/4814669726"
+    },
+    {
+     "id": "m14",
+     "name": "Al Ansari",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.55532,
+     "lng": 54.69434,
+     "osm": "node/4822604837"
+    },
+    {
+     "id": "m15",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.34285,
+     "lng": 54.53043,
+     "osm": "node/4892456121"
+    },
+    {
+     "id": "m16",
+     "name": "Al Ansari Sherly Bldg.",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.22488,
+     "lng": 55.76008,
+     "osm": "node/5242528624"
+    },
+    {
+     "id": "m17",
+     "name": "AL ANSARI EXCHANGE",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.08728,
+     "lng": 52.65378,
+     "osm": "node/5331088328"
+    },
+    {
+     "id": "m18",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 23.65342,
+     "lng": 53.70451,
+     "osm": "node/5372953626"
+    },
+    {
+     "id": "m19",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.51902,
+     "lng": 54.37198,
+     "osm": "node/5642898561"
+    },
+    {
+     "id": "m20",
+     "name": "Al Ansari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47585,
+     "lng": 54.34636,
+     "osm": "node/6174778787"
+    },
+    {
+     "id": "m21",
+     "name": "AL ANSARI EXCHANGE",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49593,
+     "lng": 54.38009,
+     "osm": "node/9405241417"
+    },
+    {
+     "id": "m22",
+     "name": "Al Ansari",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.33278,
+     "lng": 54.52365,
+     "osm": "node/10721609605"
+    },
+    {
+     "id": "m23",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26857,
+     "lng": 55.30403,
+     "osm": "node/3464868343"
+    },
+    {
+     "id": "m24",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "09:00-24:00",
+     "lat": 25.04166,
+     "lng": 55.11844,
+     "osm": "node/4289967289"
+    },
+    {
+     "id": "m25",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.21498,
+     "lng": 55.27884,
+     "osm": "node/4392893191"
+    },
+    {
+     "id": "m26",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.96815,
+     "lng": 55.07797,
+     "osm": "node/4591213290"
+    },
+    {
+     "id": "m27",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.99805,
+     "lng": 55.17578,
+     "osm": "node/4690946997"
+    },
+    {
+     "id": "m28",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.12608,
+     "lng": 55.2077,
+     "osm": "node/4904113023"
+    },
+    {
+     "id": "m29",
+     "name": "Al Ansari Exchange, Jumeirah Lake Towers C F JLT Branch",
+     "emirate": "Dubai",
+     "address": "JLT Cluster Y",
+     "phone": "",
+     "hours": "Mo-Sa 08:00-00:00; Su 09:00-00:00",
+     "lat": 25.07715,
+     "lng": 55.15544,
+     "osm": "node/4906158821"
+    },
+    {
+     "id": "m30",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "Street 3b",
+     "phone": "",
+     "hours": "",
+     "lat": 25.23485,
+     "lng": 55.27804,
+     "osm": "node/4911494576"
+    },
+    {
+     "id": "m31",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "Al Rigga Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26288,
+     "lng": 55.32549,
+     "osm": "node/4913268643"
+    },
+    {
+     "id": "m32",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "Abu Baker Al Siddique Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26644,
+     "lng": 55.33009,
+     "osm": "node/4913681842"
+    },
+    {
+     "id": "m33",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26795,
+     "lng": 55.30125,
+     "osm": "node/4919848316"
+    },
+    {
+     "id": "m34",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26809,
+     "lng": 55.30137,
+     "osm": "node/4927016179"
+    },
+    {
+     "id": "m35",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27053,
+     "lng": 55.31596,
+     "osm": "node/4939141351"
+    },
+    {
+     "id": "m36",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 332 1669",
+     "hours": "Mo-Su 08:00-23:30",
+     "lat": 25.21946,
+     "lng": 55.27981,
+     "osm": "node/6417982787"
+    },
+    {
+     "id": "m37",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.28074,
+     "lng": 55.41116,
+     "osm": "node/6761569018"
+    },
+    {
+     "id": "m38",
+     "name": "Al Ansari Exchange, Dubai Festival Plaza Branch",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Su 09:00-00:00",
+     "lat": 25.02862,
+     "lng": 55.10723,
+     "osm": "node/7468794465"
+    },
+    {
+     "id": "m39",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "92 Street, دبي",
+     "phone": "+97143235888",
+     "hours": "Mo-Su 08:00-23:30",
+     "lat": 25.11733,
+     "lng": 55.39121,
+     "osm": "node/10010543039"
+    },
+    {
+     "id": "m40",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "PH,Mo-Su 10:00-23:30",
+     "lat": 25.11165,
+     "lng": 55.3744,
+     "osm": "node/10199542453"
+    },
+    {
+     "id": "m41",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "Khalid Bin Waleed Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.25821,
+     "lng": 55.29845,
+     "osm": "node/11271699020"
+    },
+    {
+     "id": "m42",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27268,
+     "lng": 55.37123,
+     "osm": "node/13042905088"
+    },
+    {
+     "id": "m43",
+     "name": "Al Ansari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.22089,
+     "lng": 55.35194,
+     "osm": "node/13849979099"
+    },
+    {
+     "id": "m44",
+     "name": "Al Ansari Exchange, Dubai Marina Walk Branch",
+     "emirate": "Dubai",
+     "address": "ممشى المارينا",
+     "phone": "",
+     "hours": "Sa-We 08:00-23:00; Th-Fr 08:00-00:00",
+     "lat": 25.0851,
+     "lng": 55.14835,
+     "osm": "node/14177387001"
+    },
+    {
+     "id": "m45",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Wahda Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.32041,
+     "lng": 55.38744,
+     "osm": "node/1276136208"
+    },
+    {
+     "id": "m46",
+     "name": "Al Ansari",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.30123,
+     "lng": 55.37169,
+     "osm": "node/4163627789"
+    },
+    {
+     "id": "m47",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Taawun Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.31164,
+     "lng": 55.37423,
+     "osm": "node/4329377264"
+    },
+    {
+     "id": "m48",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.38851,
+     "lng": 55.42151,
+     "osm": "node/4537609817"
+    },
+    {
+     "id": "m49",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.36502,
+     "lng": 55.39383,
+     "osm": "node/4540656871"
+    },
+    {
+     "id": "m50",
+     "name": "Al Ansari",
+     "emirate": "Sharjah",
+     "address": "University City Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34652,
+     "lng": 55.39953,
+     "osm": "node/4924775163"
+    },
+    {
+     "id": "m51",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Arouba Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35379,
+     "lng": 55.38591,
+     "osm": "node/4925262970"
+    },
+    {
+     "id": "m52",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "13 Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.32913,
+     "lng": 55.37476,
+     "osm": "node/4932506543"
+    },
+    {
+     "id": "m53",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.33508,
+     "lng": 55.3906,
+     "osm": "node/4949522638"
+    },
+    {
+     "id": "m54",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.31779,
+     "lng": 55.41311,
+     "osm": "node/4955299102"
+    },
+    {
+     "id": "m55",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.34506,
+     "lng": 55.39852,
+     "osm": "node/12330950271"
+    },
+    {
+     "id": "m56",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29762,
+     "lng": 55.37269,
+     "osm": "node/12358137063"
+    },
+    {
+     "id": "m57",
+     "name": "Al Ansari Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.335,
+     "lng": 55.37204,
+     "osm": "node/13927939804"
+    },
+    {
+     "id": "m58",
+     "name": "Al Ansari Exchange",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.39841,
+     "lng": 55.47784,
+     "osm": "node/13900185197"
+    },
+    {
+     "id": "m59",
+     "name": "Al Ansari Exchange",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.7905,
+     "lng": 55.944,
+     "osm": "node/3431106394"
+    },
+    {
+     "id": "m60",
+     "name": "Al Ansari Exchange",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.68233,
+     "lng": 55.78079,
+     "osm": "node/12422221206"
+    },
+    {
+     "id": "m61",
+     "name": "Al Ansari Exchange",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.28395,
+     "lng": 56.36127,
+     "osm": "node/4140821595"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer, foreign exchange and the Al Ansari app; the largest exchange branch network in the UAE. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-rostamani-exchange": {
+   "name": "Al Rostamani International Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ras Al Khaimah",
+    "Fujairah"
+   ],
+   "online": "https://www.alrostamaniexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 24.49244,
+     "lng": 54.37179,
+     "osm": "node/4130053292"
+    },
+    {
+     "id": "m1",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 24.50011,
+     "lng": 54.3749,
+     "osm": "node/4226702689"
+    },
+    {
+     "id": "m2",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 24.22224,
+     "lng": 55.77088,
+     "osm": "node/4330260390"
+    },
+    {
+     "id": "m3",
+     "name": "Al Rostamani",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.43554,
+     "lng": 54.45585,
+     "osm": "node/4447882189"
+    },
+    {
+     "id": "m4",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 24.37292,
+     "lng": 54.51742,
+     "osm": "node/8706566794"
+    },
+    {
+     "id": "m5",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Fr-Sa 09:00-24:00; Mo-Th,Su 09:00-22:00",
+     "lat": 24.15967,
+     "lng": 55.80844,
+     "osm": "node/8706566801"
+    },
+    {
+     "id": "m6",
+     "name": "Al Rostamani Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2686,
+     "lng": 55.30454,
+     "osm": "node/3129073671"
+    },
+    {
+     "id": "m7",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "Kuwait Street",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 25.24445,
+     "lng": 55.3063,
+     "osm": "node/4902962671"
+    },
+    {
+     "id": "m8",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "Amman Street",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-23:00",
+     "lat": 25.28918,
+     "lng": 55.36845,
+     "osm": "node/4937742716"
+    },
+    {
+     "id": "m9",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-23:30",
+     "lat": 25.27702,
+     "lng": 55.33796,
+     "osm": "node/4942650924"
+    },
+    {
+     "id": "m10",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 25.09398,
+     "lng": 55.16821,
+     "osm": "node/8706566781"
+    },
+    {
+     "id": "m11",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.25682,
+     "lng": 55.29536,
+     "osm": "node/8706566782"
+    },
+    {
+     "id": "m12",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.26862,
+     "lng": 55.30458,
+     "osm": "node/8706566784"
+    },
+    {
+     "id": "m13",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 25.2147,
+     "lng": 55.27654,
+     "osm": "node/8706566785"
+    },
+    {
+     "id": "m14",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.05412,
+     "lng": 55.17082,
+     "osm": "node/8706566787"
+    },
+    {
+     "id": "m15",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 584 7097;+971 800 4250",
+     "hours": "Fr-Sa 09:00-24:00;Mo-Th,Su 09:00-22:00",
+     "lat": 25.1866,
+     "lng": 55.25655,
+     "osm": "node/8706566788"
+    },
+    {
+     "id": "m16",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 10:00-24:00",
+     "lat": 25.11825,
+     "lng": 55.19905,
+     "osm": "node/8706566789"
+    },
+    {
+     "id": "m17",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 366 9918;+971 4 366 9922;+971 55 325 9600;+971 800 4250",
+     "hours": "Mo-Su 09:00-00:00",
+     "lat": 25.04682,
+     "lng": 55.1226,
+     "osm": "node/8706566790"
+    },
+    {
+     "id": "m18",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.10735,
+     "lng": 55.14662,
+     "osm": "node/8706566791"
+    },
+    {
+     "id": "m19",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Fr 09:00-24:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.15873,
+     "lng": 55.40434,
+     "osm": "node/8706566792"
+    },
+    {
+     "id": "m20",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:30-22:00",
+     "lat": 25.1928,
+     "lng": 55.41033,
+     "osm": "node/8706566795"
+    },
+    {
+     "id": "m21",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.06861,
+     "lng": 55.13014,
+     "osm": "node/8706566796"
+    },
+    {
+     "id": "m22",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-22:00",
+     "lat": 25.11956,
+     "lng": 55.39545,
+     "osm": "node/8706566803"
+    },
+    {
+     "id": "m23",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 09:00-21:30",
+     "lat": 25.06889,
+     "lng": 55.20723,
+     "osm": "node/8706566804"
+    },
+    {
+     "id": "m24",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Fr 08:00-17:00; Sa 09:00-13:00",
+     "lat": 25.24129,
+     "lng": 55.36591,
+     "osm": "node/8742379538"
+    },
+    {
+     "id": "m25",
+     "name": "Al Rostamani",
+     "emirate": "Sharjah",
+     "address": "Al Arouba Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35425,
+     "lng": 55.38627,
+     "osm": "node/4925262985"
+    },
+    {
+     "id": "m26",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Fr 09:30-12:00,13:30-24:00; Mo-We,Su 09:30-23:00; Th,Sa 09:30-24:00",
+     "lat": 25.32507,
+     "lng": 55.39296,
+     "osm": "node/8706566783"
+    },
+    {
+     "id": "m27",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 25.30945,
+     "lng": 55.6278,
+     "osm": "node/8706566798"
+    },
+    {
+     "id": "m28",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Fr 09:00-11:30,13:30-22:30; Mo-Th,Sa-Su 09:00-22:30",
+     "lat": 25.33534,
+     "lng": 55.39136,
+     "osm": "node/8706566799"
+    },
+    {
+     "id": "m29",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Sa 10:00-22:00; Su 14:00-22:00",
+     "lat": 25.35234,
+     "lng": 55.45204,
+     "osm": "node/8706566802"
+    },
+    {
+     "id": "m30",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Ras Al Khaimah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Fr 09:00-12:00,13:30-22:00; Mo-Th,Sa-Su 09:00-22:00",
+     "lat": 25.79998,
+     "lng": 55.97712,
+     "osm": "node/8706566800"
+    },
+    {
+     "id": "m31",
+     "name": "Al Rostamani International Exchange",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "+971 600 540004",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 25.126,
+     "lng": 56.34452,
+     "osm": "node/8706566793"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange; rate lock in the app. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "lulu-exchange": {
+   "name": "LuLu Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://luluexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Lulu Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Su 08:30-22:00",
+     "lat": 24.49233,
+     "lng": 54.37282,
+     "osm": "node/4176152093"
+    },
+    {
+     "id": "m1",
+     "name": "LuLu International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49385,
+     "lng": 54.37001,
+     "osm": "node/4204297295"
+    },
+    {
+     "id": "m2",
+     "name": "Lulu International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48287,
+     "lng": 54.36552,
+     "osm": "node/4306075195"
+    },
+    {
+     "id": "m3",
+     "name": "LuLu International Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.4708,
+     "lng": 54.37314,
+     "osm": "node/4396165793"
+    },
+    {
+     "id": "m4",
+     "name": "LuLu Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47833,
+     "lng": 54.37187,
+     "osm": "node/5151422027"
+    },
+    {
+     "id": "m5",
+     "name": "Lulu Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.50027,
+     "lng": 54.37404,
+     "osm": "node/5219220624"
+    },
+    {
+     "id": "m6",
+     "name": "LuLu Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.33441,
+     "lng": 54.53499,
+     "osm": "node/8177421217"
+    },
+    {
+     "id": "m7",
+     "name": "LuLu Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.45219,
+     "lng": 54.64065,
+     "osm": "node/11634345401"
+    },
+    {
+     "id": "m8",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "35 Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24434,
+     "lng": 55.3048,
+     "osm": "node/2377093899"
+    },
+    {
+     "id": "m9",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "Khalid Bin Waleed Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.25984,
+     "lng": 55.29482,
+     "osm": "node/4892824360"
+    },
+    {
+     "id": "m10",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "45 Street",
+     "phone": "",
+     "hours": "",
+     "lat": 24.98051,
+     "lng": 55.15671,
+     "osm": "node/4915396378"
+    },
+    {
+     "id": "m11",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27198,
+     "lng": 55.30309,
+     "osm": "node/4929444782"
+    },
+    {
+     "id": "m12",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27096,
+     "lng": 55.30771,
+     "osm": "node/4939160030"
+    },
+    {
+     "id": "m13",
+     "name": "Lulu Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "PH,Mo-Su 10:00-12:00",
+     "lat": 25.1117,
+     "lng": 55.37449,
+     "osm": "node/11063716879"
+    },
+    {
+     "id": "m14",
+     "name": "Lulu Exchange",
+     "emirate": "Sharjah",
+     "address": "Sa'ad Bin Abi Waqas Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.33405,
+     "lng": 55.39811,
+     "osm": "node/4931382821"
+    },
+    {
+     "id": "m15",
+     "name": "Lulu International Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.37464,
+     "lng": 55.42125,
+     "osm": "node/5413581726"
+    },
+    {
+     "id": "m16",
+     "name": "LuLu Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 6 528 6930",
+     "hours": "Mo-Su 09:00-23:30; PH off",
+     "lat": 25.30302,
+     "lng": 55.3743,
+     "osm": "node/13048372871"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange, often inside LuLu hypermarkets; zero-fee transfers in the LuLu Money app. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-fardan-exchange": {
+   "name": "Al Fardan Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Ajman"
+   ],
+   "online": "https://alfardanexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49441,
+     "lng": 54.37036,
+     "osm": "node/4204310192"
+    },
+    {
+     "id": "m1",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48044,
+     "lng": 54.37271,
+     "osm": "node/4319799089"
+    },
+    {
+     "id": "m2",
+     "name": "AL FARDAN EXCHANGE",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.09196,
+     "lng": 53.49316,
+     "osm": "node/4404639292"
+    },
+    {
+     "id": "m3",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.40748,
+     "lng": 54.5065,
+     "osm": "node/4703329990"
+    },
+    {
+     "id": "m4",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "Ahl Al 'Azm Street",
+     "phone": "",
+     "hours": "",
+     "lat": 24.46442,
+     "lng": 54.38615,
+     "osm": "node/4723224426"
+    },
+    {
+     "id": "m5",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.34155,
+     "lng": 54.53128,
+     "osm": "node/4753878750"
+    },
+    {
+     "id": "m6",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49605,
+     "lng": 54.38162,
+     "osm": "node/4855959924"
+    },
+    {
+     "id": "m7",
+     "name": "Al Fardan Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47494,
+     "lng": 54.32207,
+     "osm": "node/6116337871"
+    },
+    {
+     "id": "m8",
+     "name": "Al Fardan Exchange",
+     "emirate": "Dubai",
+     "address": "Mankhool Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.23742,
+     "lng": 55.27949,
+     "osm": "node/4911494565"
+    },
+    {
+     "id": "m9",
+     "name": "Al Fardan Exchange",
+     "emirate": "Dubai",
+     "address": "Al Satwa Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2283,
+     "lng": 55.27364,
+     "osm": "node/4917296092"
+    },
+    {
+     "id": "m10",
+     "name": "Khalil Al Fardan Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26776,
+     "lng": 55.29884,
+     "osm": "node/4919833143"
+    },
+    {
+     "id": "m11",
+     "name": "Al Fardan Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.28431,
+     "lng": 55.3899,
+     "osm": "node/4924986601"
+    },
+    {
+     "id": "m12",
+     "name": "Alfardan Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Su 10:00-11:59",
+     "lat": 25.11402,
+     "lng": 55.13897,
+     "osm": "node/12584375902"
+    },
+    {
+     "id": "m13",
+     "name": "Al fardan money exchange",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.38325,
+     "lng": 55.46389,
+     "osm": "node/5256037225"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange since 1971. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "joyalukkas-exchange": {
+   "name": "Joyalukkas Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Sharjah"
+   ],
+   "online": "https://www.joyalukkasexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Joyalukkas Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.4862,
+     "lng": 54.35928,
+     "osm": "node/4319017291"
+    },
+    {
+     "id": "m1",
+     "name": "Joyalukkas Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Ghuwair Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35585,
+     "lng": 55.39037,
+     "osm": "node/4931106462"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange; JoyPay app. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "lari-exchange": {
+   "name": "Lari Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Fujairah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.42376,
+     "lng": 54.45211,
+     "osm": "node/3870648973"
+    },
+    {
+     "id": "m1",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47354,
+     "lng": 54.37626,
+     "osm": "node/4117958289"
+    },
+    {
+     "id": "m2",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "24/7",
+     "lat": 24.66984,
+     "lng": 54.76242,
+     "osm": "node/4469559389"
+    },
+    {
+     "id": "m3",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.34671,
+     "lng": 54.51277,
+     "osm": "node/4510699099"
+    },
+    {
+     "id": "m4",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48819,
+     "lng": 54.35859,
+     "osm": "node/4738911768"
+    },
+    {
+     "id": "m5",
+     "name": "Lari Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "628, Zayed the First St, Abu Dhabi",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47946,
+     "lng": 54.35584,
+     "osm": "node/13466634688"
+    },
+    {
+     "id": "m6",
+     "name": "Lari Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26833,
+     "lng": 55.30161,
+     "osm": "node/4919809995"
+    },
+    {
+     "id": "m7",
+     "name": "Lari Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Rolla Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35689,
+     "lng": 55.39154,
+     "osm": "node/4931134278"
+    },
+    {
+     "id": "m8",
+     "name": "Lari exchange",
+     "emirate": "Fujairah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.12147,
+     "lng": 56.35409,
+     "osm": "node/5396198405"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange, mainly in Abu Dhabi. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "travelex": {
+   "name": "Travelex",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Travelex",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.42699,
+     "lng": 54.6446,
+     "osm": "node/4013902303"
+    },
+    {
+     "id": "m1",
+     "name": "Travelex",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.45174,
+     "lng": 54.64023,
+     "osm": "node/11634345386"
+    },
+    {
+     "id": "m2",
+     "name": "Travelex",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.45165,
+     "lng": 54.6404,
+     "osm": "node/11634345402"
+    },
+    {
+     "id": "m3",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24912,
+     "lng": 55.3608,
+     "osm": "node/5831038931"
+    },
+    {
+     "id": "m4",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26738,
+     "lng": 55.3547,
+     "osm": "node/9254060140"
+    },
+    {
+     "id": "m5",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24575,
+     "lng": 55.3598,
+     "osm": "node/10291301635"
+    },
+    {
+     "id": "m6",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24986,
+     "lng": 55.35917,
+     "osm": "node/13414873565"
+    },
+    {
+     "id": "m7",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "24/7",
+     "lat": 25.25069,
+     "lng": 55.35711,
+     "osm": "node/13959170909"
+    },
+    {
+     "id": "m8",
+     "name": "Travelex",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.25281,
+     "lng": 55.35328,
+     "osm": "node/14212907953"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Foreign currency and travel money, at airports and malls. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "orient-exchange": {
+   "name": "Orient Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Orient Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.49222,
+     "lng": 54.36911,
+     "osm": "node/4401234601"
+    },
+    {
+     "id": "m1",
+     "name": "Orient Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.50015,
+     "lng": 54.37413,
+     "osm": "node/5219220725"
+    },
+    {
+     "id": "m2",
+     "name": "Orient Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.1141,
+     "lng": 55.38067,
+     "osm": "node/2631007427"
+    },
+    {
+     "id": "m3",
+     "name": "Orient Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.16969,
+     "lng": 55.24142,
+     "osm": "node/4315394814"
+    },
+    {
+     "id": "m4",
+     "name": "Orient Exchange",
+     "emirate": "Dubai",
+     "address": "5 Street",
+     "phone": "",
+     "hours": "",
+     "lat": 24.98898,
+     "lng": 55.1968,
+     "osm": "node/4917818552"
+    },
+    {
+     "id": "m5",
+     "name": "Orient Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26807,
+     "lng": 55.30103,
+     "osm": "node/4927032017"
+    },
+    {
+     "id": "m6",
+     "name": "Orient Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2492,
+     "lng": 55.29997,
+     "osm": "node/13025766376"
+    },
+    {
+     "id": "m7",
+     "name": "Orient Exchange",
+     "emirate": "Sharjah",
+     "address": "Salem Bin Omair Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.33514,
+     "lng": 55.3925,
+     "osm": "node/4937656623"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-ghurair-exchange": {
+   "name": "Al Ghurair Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Al Ghurair Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "Mo-Su 08:30-23:00",
+     "lat": 25.25734,
+     "lng": 55.29975,
+     "osm": "node/2457880805"
+    },
+    {
+     "id": "m1",
+     "name": "Al Ghurair Exchange",
+     "emirate": "Dubai",
+     "address": "Kuwait Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.24582,
+     "lng": 55.30244,
+     "osm": "node/4904390778"
+    },
+    {
+     "id": "m2",
+     "name": "Al Ghurair Exchange",
+     "emirate": "Dubai",
+     "address": "Khalid Bin Waleed Road",
+     "phone": "",
+     "hours": "",
+     "lat": 25.25495,
+     "lng": 55.30334,
+     "osm": "node/4913625592"
+    },
+    {
+     "id": "m3",
+     "name": "Al Ghurair Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27444,
+     "lng": 55.308,
+     "osm": "node/4938819050"
+    },
+    {
+     "id": "m4",
+     "name": "Al Ghurair Exchange",
+     "emirate": "Dubai",
+     "address": "24 Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.28146,
+     "lng": 55.35241,
+     "osm": "node/4940841085"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "wall-street-exchange": {
+   "name": "Wall Street Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Wall Street Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48117,
+     "lng": 54.36781,
+     "osm": "node/4143877792"
+    },
+    {
+     "id": "m1",
+     "name": "Wall Street Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48634,
+     "lng": 54.35907,
+     "osm": "node/4545004192"
+    },
+    {
+     "id": "m2",
+     "name": "Wall Street Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.22227,
+     "lng": 55.77016,
+     "osm": "node/4749914775"
+    },
+    {
+     "id": "m3",
+     "name": "Wall Street",
+     "emirate": "Dubai",
+     "address": "Al Satwa Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.23396,
+     "lng": 55.2779,
+     "osm": "node/4911547862"
+    },
+    {
+     "id": "m4",
+     "name": "Wall Street",
+     "emirate": "Dubai",
+     "address": "Amman Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29622,
+     "lng": 55.37626,
+     "osm": "node/4937742848"
+    },
+    {
+     "id": "m5",
+     "name": "Wall Street Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Arouba Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.36049,
+     "lng": 55.38986,
+     "osm": "node/4550316241"
+    },
+    {
+     "id": "m6",
+     "name": "Wall Street Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.37114,
+     "lng": 55.40482,
+     "osm": "node/4588660075"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "sharaf-exchange": {
+   "name": "Sharaf Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Sharaf Exchange",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.45757,
+     "lng": 54.67313,
+     "osm": "node/11312103795"
+    },
+    {
+     "id": "m1",
+     "name": "Sharaf Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.04077,
+     "lng": 55.19673,
+     "osm": "node/4314196078"
+    },
+    {
+     "id": "m2",
+     "name": "Sharaf Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.04179,
+     "lng": 55.11752,
+     "osm": "node/4469559290"
+    },
+    {
+     "id": "m3",
+     "name": "Sharaf Exchange",
+     "emirate": "Dubai",
+     "address": "Street 7",
+     "phone": "",
+     "hours": "",
+     "lat": 25.25581,
+     "lng": 55.29557,
+     "osm": "node/4904279766"
+    },
+    {
+     "id": "m4",
+     "name": "Sharaf Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27399,
+     "lng": 55.30604,
+     "osm": "node/4929430045"
+    },
+    {
+     "id": "m5",
+     "name": "Sharaf Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29263,
+     "lng": 55.3943,
+     "osm": "node/13041415630"
+    },
+    {
+     "id": "m6",
+     "name": "Sharaf Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.36564,
+     "lng": 55.40308,
+     "osm": "node/4438541554"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-ahalia-exchange": {
+   "name": "Al Ahalia Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Dubai",
+    "Sharjah",
+    "Ajman"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "Ahalia Exchange",
+     "emirate": "Dubai",
+     "address": "Al Nahda Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27027,
+     "lng": 55.37498,
+     "osm": "node/3900917777"
+    },
+    {
+     "id": "m1",
+     "name": "Ahalia Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26326,
+     "lng": 55.29142,
+     "osm": "node/4584884497"
+    },
+    {
+     "id": "m2",
+     "name": "Al Ahalia",
+     "emirate": "Dubai",
+     "address": "Kuwait Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.2456,
+     "lng": 55.30337,
+     "osm": "node/4904390796"
+    },
+    {
+     "id": "m3",
+     "name": "Ahalia Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.15639,
+     "lng": 55.2471,
+     "osm": "node/4915697932"
+    },
+    {
+     "id": "m4",
+     "name": "Al Ahalia",
+     "emirate": "Dubai",
+     "address": "Al Satwa Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.23016,
+     "lng": 55.2765,
+     "osm": "node/4917406993"
+    },
+    {
+     "id": "m5",
+     "name": "Al Ahalia",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.27169,
+     "lng": 55.30225,
+     "osm": "node/4931155061"
+    },
+    {
+     "id": "m6",
+     "name": "Al Ahalia",
+     "emirate": "Sharjah",
+     "address": "Samarqand Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.30293,
+     "lng": 55.37678,
+     "osm": "node/4925259917"
+    },
+    {
+     "id": "m7",
+     "name": "Ahalia Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Ghuwair Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35634,
+     "lng": 55.38958,
+     "osm": "node/4931102322"
+    },
+    {
+     "id": "m8",
+     "name": "Ahalia",
+     "emirate": "Ajman",
+     "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.41074,
+     "lng": 55.44403,
+     "osm": "node/4932681281"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "gcc-exchange": {
+   "name": "GCC Exchange",
+   "type": "money",
+   "cat": "money",
+   "emirates": [
+    "Dubai",
+    "Sharjah",
+    "Ajman"
+   ],
+   "online": "https://www.gccexchange.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "m0",
+     "name": "GCC Exchange",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26856,
+     "lng": 55.30354,
+     "osm": "node/3023619438"
+    },
+    {
+     "id": "m1",
+     "name": "GCC Exchange",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.30175,
+     "lng": 55.37454,
+     "osm": "node/4927144567"
+    },
+    {
+     "id": "m2",
+     "name": "GCC Exchange",
+     "emirate": "Sharjah",
+     "address": "Al Arouba Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.35895,
+     "lng": 55.38952,
+     "osm": "way/502105408"
+    },
+    {
+     "id": "m3",
+     "name": "GCC Exchange",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.39874,
+     "lng": 55.47866,
+     "osm": "node/13900228624"
+    }
+   ],
+   "createdAt": 1796550959843,
+   "notes": "Money transfer and foreign exchange; GCC Exchange app. Branches are from OpenStreetMap and may be incomplete."
   }
  },
  "flyers": {

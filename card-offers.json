@@ -3992,6 +3992,53 @@
 "online": "https://bounce.ae",
 "perm": "not-asked"
 },
+"al-ansari-exchange": {
+"name": "Al Ansari Exchange",
+"type": "money",
+"cat": "money",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"branches": [],
+"online": "https://alansariexchange.com/",
+"perm": "not-asked"
+},
+"lulu-exchange": {
+"name": "LuLu Exchange",
+"type": "money",
+"cat": "money",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"branches": [],
+"online": "https://luluexchange.com/",
+"perm": "not-asked"
+},
+"tanishq": {
+"name": "Tanishq",
+"type": "jewel",
+"cat": "gold",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah"
+],
+"branches": [],
+"online": "https://www.tanishq.ae/",
+"perm": "not-asked"
+},
 "swarovski": {
 "name": "Swarovski",
 "type": "fashacc",
@@ -5001,6 +5048,62 @@
 ],
 "pages": [],
 "count": 4
+},
+"svc-aae": {
+"storeId": "al-ansari-exchange",
+"storeName": "Al Ansari Exchange",
+"title": "Al Ansari Exchange offers",
+"sourceUrl": "",
+"status": "published",
+"start": "2026-12-06",
+"end": "2027-12-31",
+"emirates": [
+"Abu Dhabi",
+"Dubai",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"pages": [],
+"count": 2
+},
+"svc-lux": {
+"storeId": "lulu-exchange",
+"storeName": "LuLu Exchange",
+"title": "LuLu Exchange offers",
+"sourceUrl": "https://luluexchange.com/",
+"status": "published",
+"start": "2026-12-06",
+"end": "2027-12-31",
+"emirates": [
+"Abu Dhabi",
+"Dubai",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"pages": [],
+"count": 1
+},
+"svc-tnq": {
+"storeId": "tanishq",
+"storeName": "Tanishq",
+"title": "Tanishq offers",
+"sourceUrl": "https://www.tanishq.ae/",
+"status": "published",
+"start": "2026-12-06",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah"
+],
+"pages": [],
+"count": 1
 },
 "svc-swv": {
 "storeId": "swarovski",
@@ -13849,6 +13952,99 @@
 "auto": true,
 "svc": "play",
 "img": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_1HOUR-POPCORN.jpg"
+},
+"svc-aae-first-money-transfer-free-in-the-app": {
+"flyerId": "svc-aae",
+"storeId": "al-ansari-exchange",
+"title": "First money transfer free in the app",
+"cat": "money",
+"was": null,
+"now": null,
+"promo": "Zero transfer fee on your first transfer through the Al Ansari Exchange app (new customers).% off",
+"unit": "https://alansariexchange.com/promotions/",
+"start": "2026-12-06",
+"end": "2026-12-20",
+"emirates": [
+"Abu Dhabi",
+"Dubai",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"url": "",
+"auto": true,
+"svc": "money",
+"img": "https://alansariexchange.com/"
+},
+"svc-aae-millionaire-promotion-2026-send-money-win-aed-1-": {
+"flyerId": "svc-aae",
+"storeId": "al-ansari-exchange",
+"title": "Millionaire Promotion 2026: send money, win AED 1 million",
+"cat": "money",
+"was": null,
+"now": null,
+"promo": "Special offer",
+"unit": "Every qualifying transfer enters the draw; see the terms on Al Ansari's promotions page.",
+"start": "2026-12-06",
+"end": "2026-12-20",
+"emirates": [
+"Abu Dhabi",
+"Dubai",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"url": "https://alansariexchange.com/promotions/",
+"auto": true,
+"svc": "money"
+},
+"svc-lux-unlimited-zero-fee-transfers-in-the-lulu-money-a": {
+"flyerId": "svc-lux",
+"storeId": "lulu-exchange",
+"title": "Unlimited zero-fee transfers in the LuLu Money app",
+"cat": "money",
+"was": null,
+"now": null,
+"promo": "Special offer",
+"unit": "Transfers home with no fee through the LuLu Money app; first transfer free.",
+"start": "2026-12-06",
+"end": "2026-12-20",
+"emirates": [
+"Abu Dhabi",
+"Dubai",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"url": "https://luluexchange.com/",
+"auto": true,
+"svc": "money"
+},
+"svc-tnq-up-to-25-off-making-charges-and-stone-value": {
+"flyerId": "svc-tnq",
+"storeId": "tanishq",
+"title": "Up to 25% off making charges and stone value",
+"cat": "gold",
+"was": null,
+"now": null,
+"promo": "25% off",
+"unit": "On selected gold, diamond and gemstone jewellery; the offer differs by design.",
+"start": "2026-12-06",
+"end": "2026-12-20",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah"
+],
+"url": "https://www.tanishq.ae/",
+"auto": true,
+"svc": "jewel"
 },
 "svc-swv-buy-2-sale-items-get-an-extra-10-off": {
 "flyerId": "svc-swv",
