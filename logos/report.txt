@@ -1,21 +1,28 @@
-FAIL accessorize: no website
-FAIL al-kholooj: no website
-OK   al-yousuf-yamaha: https://alyousuf.com/wp-content/uploads/2025/01/cropped-Web-Logo-4.png
-FAIL aldo-accessories: no website
-OK   cas-abaya: https://casbasics.com/cdn/shop/files/2213ae85-8b76-45c4-a961-d214e8f72d4d.png?v=1745075359&amp;width=500
-OK   claires: https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png
-FAIL duseja-motorcycles: no website
-OK   habayeb: https://habayeb.com/image/catalog/habayeb/habayeb-logo-001.png
-FAIL hanayen: HTTP Error 404: Not Found
-FAIL harley-davidson-uae: no website
-FAIL honda-motorcycles: HTTP Error 502: Bad Gateway
-OK   kamin: https://kamin.ae/cdn/shop/files/Untitled-6-02_105x.png?v=1649338260
-FAIL lovisa: no website
-OK   mauzan: https://mauzan.com/cdn/shop/files/mouzan_logo.png?v=1748336071&amp;width=200
-FAIL pandora: no logo found
-OK   parfois: https://www.parfois.com/on/demandware.static/Sites-PAR_World-Site/-/default/dw21eca6e6/images/logo_white_parfois.svg
-FAIL swarovski: HTTP Error 404: Not Found
-FAIL sweet-lady-abaya: no website
+FAIL al-ahalia-exchange: no website
+OK   al-ansari-exchange: https://alansariexchange.com/wp-content/uploads/2019/10/Al-Ansari-Exchange-Logo.png
+FAIL al-fardan-exchange: The read operation timed out
+FAIL al-ghurair-exchange: no website
+FAIL al-romaizan: no logo found
+OK   al-rostamani-exchange: https://alrostamaniexchange.com/wp-content/uploads/2025/10/ARIE-Logo-SVG.svg
+FAIL bhima-jewellers: no website
+FAIL damas: no website
+FAIL gcc-exchange: robots.txt
+OK   jawhara: https://jawharajewellery.com/cdn/shop/files/jawhara-logo.png?v=1770101669&amp;width=600
+OK   joyalukkas: https://www.joyalukkas.com/media/jas-assets/android-chrome-512x512.png
+FAIL joyalukkas-exchange: HTTP Error 502: Bad Gateway
+OK   kalyan-jewellers: https://www.kalyanjewellers.net/images/kalyan_logo.svg
+FAIL khazana-jewellery: no website
+FAIL lari-exchange: no website
+OK   lulu-exchange: https://luluexchange.com/wp-content/uploads/2022/07/LuLu-Exchange-Logo.svg
+FAIL malabar-gold: no logo found
+FAIL meena-jewellers: no website
+FAIL orient-exchange: no website
+FAIL pure-gold: no website
+FAIL sharaf-exchange: no website
+FAIL sky-jewellery: no website
+OK   tanishq: https://www.tanishq.ae/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw588c32d0/Tlogo.svg
+FAIL travelex: no website
+FAIL wall-street-exchange: no website
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd

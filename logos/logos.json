@@ -1,4 +1,32 @@
 {
+ "al-ansari-exchange": {
+  "file": "logos/al-ansari-exchange.png",
+  "from": "https://alansariexchange.com/wp-content/uploads/2019/10/Al-Ansari-Exchange-Logo.png"
+ },
+ "al-rostamani-exchange": {
+  "file": "logos/al-rostamani-exchange.svg",
+  "from": "https://alrostamaniexchange.com/wp-content/uploads/2025/10/ARIE-Logo-SVG.svg"
+ },
+ "jawhara": {
+  "file": "logos/jawhara.png",
+  "from": "https://jawharajewellery.com/cdn/shop/files/jawhara-logo.png?v=1770101669&amp;width=600"
+ },
+ "joyalukkas": {
+  "file": "logos/joyalukkas.png",
+  "from": "https://www.joyalukkas.com/media/jas-assets/android-chrome-512x512.png"
+ },
+ "kalyan-jewellers": {
+  "file": "logos/kalyan-jewellers.svg",
+  "from": "https://www.kalyanjewellers.net/images/kalyan_logo.svg"
+ },
+ "lulu-exchange": {
+  "file": "logos/lulu-exchange.svg",
+  "from": "https://luluexchange.com/wp-content/uploads/2022/07/LuLu-Exchange-Logo.svg"
+ },
+ "tanishq": {
+  "file": "logos/tanishq.svg",
+  "from": "https://www.tanishq.ae/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw588c32d0/Tlogo.svg"
+ },
  "al-yousuf-yamaha": {
   "file": "logos/al-yousuf-yamaha.png",
   "from": "https://alyousuf.com/wp-content/uploads/2025/01/cropped-Web-Logo-4.png"
