@@ -1,27 +1,7 @@
 {
- "amazon-ae": {
-  "file": "logos/amazon-ae.png",
-  "from": "https://m.media-amazon.com/images/I/21yZBkljSsL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo"
- },
- "dubai-optical": {
-  "file": "logos/dubai-optical.png",
-  "from": "https://dubaioptical.com/cdn/shop/files/Gucci-Logo.wine.webp?v=1768866991&amp;width=480"
- },
- "lenskart": {
-  "file": "logos/lenskart.svg",
-  "from": "https://assets.lenskart.com/images/2026/01/14/Vector-3.svg"
- },
  "microless": {
-  "file": "logos/microless.svg",
+  "file": "logos/microless.png",
   "from": "https://cdn.microless.com/microless-svg-logo-next-xmas-v2.svg"
- },
- "mothercare": {
-  "file": "logos/mothercare.png",
-  "from": "https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png"
- },
- "rivoli-eyezone": {
-  "file": "logos/rivoli-eyezone.png",
-  "from": "https://res.cloudinary.com/rivoli-eyezone/image/upload/c_limit,w_3840/f_webp/q_auto/v1/p/prod/i/253664001/product_image/en_US/rivoli_eyezone_ecommerce/253664001_0.jpg?_a=BAVT+OE80"
  },
  "alfuttaim-auto-centers": {
   "file": "logos/alfuttaim-auto-centers.png",

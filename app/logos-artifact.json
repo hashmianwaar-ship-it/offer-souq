@@ -698,5 +698,9 @@
  "zdegree": {
   "file": "logos/zdegree.png",
   "from": "https://www.myzdegree.com/storage/assets/img/logo/logo.png"
+ },
+ "microless": {
+  "file": "logos/microless.png",
+  "from": "https://cdn.microless.com/microless-svg-logo-next-xmas-v2.svg"
  }
 }

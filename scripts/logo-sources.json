@@ -33,7 +33,13 @@
   "aswaaq": "https://aswaaq.ae/wp-content/uploads/logo-1.png",
   "viva": "https://myviva.com/wp-content/themes/viva/images/myviva-logo.jpg",
   "almadina": "https://almadinahypermarket.com/wp-content/uploads/2025/08/Group-1.png",
-  "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg"
+  "spinneys": "https://prod-spinneys-cdn-new.azureedge.net/static/spinneys/svg/logo-color.ee51dd2e8427.svg",
+  "amazon-ae": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_logo.svg",
+  "hm": "https://commons.wikimedia.org/wiki/Special:FilePath/H%26M-Logo.svg",
+  "bath-body-works": "https://commons.wikimedia.org/wiki/Special:FilePath/Bath_%26_Body_Works_logo.svg",
+  "kiko-milano": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiko_Milano_logo.svg",
+  "spar": "https://commons.wikimedia.org/wiki/Special:FilePath/SPAR_Logo.svg",
+  "sephora": "https://commons.wikimedia.org/wiki/Special:FilePath/Sephora_logo.svg"
  },
  "skip": [
   "adnoc-oasis",
@@ -46,7 +52,11 @@
   "kinokuniya",
   "plug-ins",
   "samsung-store",
-  "tyreplus"
+  "tyreplus",
+  "dubai-optical",
+  "rivoli-eyezone",
+  "lenskart",
+  "mothercare"
  ],
  "keep": [
   "abudhabicoop",
@@ -132,7 +142,9 @@
   "adidas",
   "shoe-mart",
   "pets-delight",
-  "adnoc"
+  "adnoc",
+  "microless",
+  "max-garage"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
@@ -141,5 +153,5 @@
   "ei": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg",
   "rak": "https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png"
  },
- "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it."
+ "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it. dubai-optical (site served a Gucci logo), rivoli-eyezone (product photo), lenskart (white icon without the name), mothercare (Alshaya group logo): rejected 2026-12-06."
 }

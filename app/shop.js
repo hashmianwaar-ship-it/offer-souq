@@ -260,7 +260,7 @@ function dealsPage(title, extra = {}, activeCat = '') {
   if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   const ex = S.pf.q ? searchExtras(S.pf.q) : '';
   return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
-    <div class="phead"><h1>${esc(title)}</h1>${hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
+    <div class="phead"><h1>${esc(title)}</h1>${S.pf.q && !r.length ? '' : hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
     ${catRail(activeCat)}${filters(['cat'])}${ex}${ex ? `<div class="sech" style="margin-top:22px"><h2>${esc(t('deals'))} <span class="note">${r.length}</span></h2></div>` : ''}${grid(r, liveOffers().length ? (ex ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
 }
 // Search also finds stores (by name or type) and their current flyers, so a store with no product deals still shows up.
