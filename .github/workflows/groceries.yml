@@ -1,0 +1,15 @@
+name: Map neighbourhood groceries
+# Manual helper: all UAE supermarkets/groceries on OpenStreetMap. Output on the "groceries" branch.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/groceries.py
+      - run: |
+          cd out && git init -q -b groceries && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "groceries ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" groceries
