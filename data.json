@@ -38519,6 +38519,7 @@
    "emirates": [
     "Abu Dhabi",
     "Dubai",
+    "Sharjah",
     "Ras Al Khaimah"
    ],
    "online": "https://petromin.express/ae/en",
@@ -38578,6 +38579,17 @@
      "lat": 25.78293,
      "lng": 55.96957,
      "osm": "node/12063052471"
+    },
+    {
+     "id": "a5",
+     "name": "Petromin Express",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "+971 56 118 2918",
+     "hours": "Fr 09:00-12:00,15:00-23:00; Mo-Th,Sa-Su 09:00-23:00",
+     "lat": 25.32173,
+     "lng": 55.43783,
+     "osm": "node/12063052470"
     }
    ],
    "createdAt": 1796533933148,
@@ -38708,6 +38720,17 @@
      "lat": 25.11066,
      "lng": 55.37441,
      "osm": "node/10767977581"
+    },
+    {
+     "id": "a3",
+     "name": "Al-Futtaim auto centers",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.30315,
+     "lng": 55.37078,
+     "osm": "node/13896091681"
     }
    ],
    "createdAt": 1796533933148,
@@ -38806,7 +38829,8 @@
    "cat": "auto",
    "emirates": [
     "Abu Dhabi",
-    "Dubai"
+    "Dubai",
+    "Sharjah"
    ],
    "online": "",
    "perm": "not-asked",
@@ -38843,6 +38867,17 @@
      "lat": 25.18389,
      "lng": 55.37952,
      "osm": "node/4929295127"
+    },
+    {
+     "id": "a3",
+     "name": "Dynatrade Auto Service Centre",
+     "emirate": "Sharjah",
+     "address": "Second Industrial Street",
+     "phone": "",
+     "hours": "",
+     "lat": 25.31447,
+     "lng": 55.40941,
+     "osm": "way/506480311"
     }
    ],
    "createdAt": 1796533933148,
