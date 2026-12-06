@@ -1,16 +1,42 @@
-OK   alfuttaim-auto-centers: https://dam.alfuttaim.com/dx/api/dam/v1/collections/dd71eac0-cf99-42d4-8bff-2a08b7142167/items/ee273407-b8cc-42ca-9478-7389a1b7d53b/renditions/1fb72f19-5adf-460f-8864-1b0014fc9dcc?binary=true&amp;version=Sun Dec 06 2026 05:26:40 GMT+0000 (Coordinated Universal Time)
-OK   arqoob: https://arqoob.com/assets/frontend/img/logo-white-en.svg
-FAIL autopro: Command '['convert', '/tmp/autopro.img[0]', '-trim', '-resize', '320x160>', '-strip', 'logos/autopro.png']' returned non-zero exit status 1.
-FAIL dynatrade: HTTP Error 403: Forbidden
-OK   express-auto-wash: https://eawuae.com/wp-content/uploads/2019/06/eaw-site-logo.png
-OK   max-garage: https://maxgarage.ae/wp-content/uploads/2020/06/homepage_Logo_white-150x48.png
-OK   petromin-express: https://www.petrominexpress.com/images/petromin-express-logo.webp
-OK   pitstoparabia: https://www.pitstoparabia.com/media/logo/stores/1/logo.jpeg
-FAIL popular-auto-parts: no website
-FAIL prowash: HTTP Error 502: Bad Gateway
-OK   servicemycar: https://resources.servicemycar.com/public/assets/logo/logo.svg
-OK   tyreplus: https://alrostamanigroup.ae/wp-content/uploads/2024/04/Logo-1-1.svg
-OK   zdegree: https://www.myzdegree.com/storage/assets/img/logo/logo.png
+FAIL ajmal-perfumes: The read operation timed out
+OK   amazon-ae: https://m.media-amazon.com/images/I/21yZBkljSsL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo
+FAIL apple-store: no logo found
+FAIL barakat: no logo found
+FAIL bateel: HTTP Error 502: Bad Gateway
+FAIL bath-body-works: no logo found
+FAIL careem-quik: HTTP Error 404: Not Found
+OK   dubai-optical: https://dubaioptical.com/cdn/shop/files/Gucci-Logo.wine.webp?v=1768866991&amp;width=480
+FAIL elgrocer: HTTP Error 502: Bad Gateway
+FAIL enoc: no logo found
+FAIL fathima: HTTP Error 403: Forbidden
+FAIL fun-city: no logo found
+FAIL hm: no logo found
+FAIL hylomart: HTTP Error 502: Bad Gateway
+FAIL instashop: HTTP Error 502: Bad Gateway
+FAIL kibsons: The read operation timed out
+FAIL kiko-milano: no logo found
+OK   lenskart: https://assets.lenskart.com/images/2026/01/14/Vector-3.svg
+FAIL lifestyle: HTTP Error 404: Not Found
+FAIL magic-planet: HTTP Error 502: Bad Gateway
+FAIL magrudys: no logo found
+OK   microless: https://cdn.microless.com/microless-svg-logo-next-xmas-v2.svg
+OK   mothercare: https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png
+FAIL muji: no logo found
+FAIL namshi: no logo found
+FAIL optivision: no logo found
+FAIL owndays: no logo found
+FAIL pan-emirates: The read operation timed out
+FAIL petzone: HTTP Error 404: Not Found
+FAIL platable: no logo found
+FAIL pottery-barn: HTTP Error 503: Service Unavailable
+FAIL pottery-barn-kids: HTTP Error 503: Service Unavailable
+FAIL randb: no logo found
+FAIL renewed-ae: no logo found
+OK   rivoli-eyezone: https://res.cloudinary.com/rivoli-eyezone/image/upload/c_limit,w_3840/f_webp/q_auto/v1/p/prod/i/253664001/product_image/en_US/rivoli_eyezone_ecommerce/253664001_0.jpg?_a=BAVT+OE80
+FAIL sephora: no logo found
+FAIL spar: no logo found
+FAIL sporter: no logo found
+FAIL west-elm: HTTP Error 503: Service Unavailable
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
