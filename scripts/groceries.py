@@ -20,7 +20,7 @@ EXTRA = os.environ.get('EXTRA', '')
 OUT = os.environ.get('OUT', 'groceries.json')
 out = []
 for iso, em in EMS:
-    q = f'[out:json][timeout:220];area["ISO3166-2"="{iso}"]->.a;(nwr(area.a)["shop"~"^({SHOPS})$"];{EXTRA}out center tags;'
+    q = f'[out:json][timeout:220];area["ISO3166-2"="{iso}"]->.a;(nwr(area.a)["shop"~"^({SHOPS})$"];{EXTRA});out center tags;'
     j = overpass(q)
     if not j: print(em, 'FAILED'); continue
     n = 0
