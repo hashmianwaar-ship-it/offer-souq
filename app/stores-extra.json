@@ -20791,7 +20791,7 @@
  },
  "magic-planet": {
   "name": "Magic Planet",
-  "type": "other",
+  "type": "ent",
   "cat": "kids",
   "emirates": [
    "Dubai",
@@ -20857,7 +20857,7 @@
  },
  "fun-city": {
   "name": "Fun City",
-  "type": "other",
+  "type": "ent",
   "cat": "kids",
   "emirates": [
    "Abu Dhabi",
@@ -34319,5 +34319,187 @@
   ],
   "createdAt": 1796506913071,
   "notes": "Fuel retailer in Dubai and the Northern Emirates. Stations have Freshplus / Emarat Plus stores, Bakeria, Café Arabica, car wash and Lube Express at many sites. Station locations and services are from OpenStreetMap."
+ },
+ "vox-cinemas": {
+  "name": "VOX Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Fujairah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://uae.voxcinemas.com",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^vox( cinemas?)?\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "City Centre Deira",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "City Centre Mirdif",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "BurJuman",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "Yas Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "Reem Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b7",
+    "name": "City Centre Sharjah",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b8",
+    "name": "City Centre Ajman",
+    "emirate": "Ajman",
+    "address": ""
+   },
+   {
+    "id": "b9",
+    "name": "City Centre Fujairah",
+    "emirate": "Fujairah",
+    "address": ""
+   },
+   {
+    "id": "b10",
+    "name": "Al Hamra Mall",
+    "emirate": "Ras Al Khaimah",
+    "address": ""
+   }
+  ]
+ },
+ "novo-cinemas": {
+  "name": "Novo Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://uae.novocinemas.com",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^novo( cinemas?)?\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Ibn Battuta Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "IMG Worlds of Adventure",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "Dragon Mart 2",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "The Mall at World Trade Center",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "Bawabat Al Sharq Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "Mega Mall",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b7",
+    "name": "Sahara Centre",
+    "emirate": "Sharjah",
+    "address": ""
+   },
+   {
+    "id": "b8",
+    "name": "Manar Mall",
+    "emirate": "Ras Al Khaimah",
+    "address": ""
+   }
+  ]
+ },
+ "reel-cinemas": {
+  "name": "Reel Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.reelcinemas.com/en-ae/",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^reel( cinemas?)?\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "The Dubai Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Dubai Marina Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "The Springs Souk",
+    "emirate": "Dubai",
+    "address": ""
+   }
+  ]
  }
 }

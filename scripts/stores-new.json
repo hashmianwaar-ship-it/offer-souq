@@ -2353,7 +2353,7 @@
  },
  "magic-planet": {
   "name": "Magic Planet",
-  "type": "other",
+  "type": "ent",
   "cat": "kids",
   "emirates": [
    "Dubai",
@@ -2369,7 +2369,7 @@
  },
  "fun-city": {
   "name": "Fun City",
-  "type": "other",
+  "type": "ent",
   "cat": "kids",
   "emirates": [
    "Abu Dhabi",
@@ -5353,5 +5353,55 @@
   "createdAt": 1796506913071,
   "notes": "Fuel retailer in Dubai and the Northern Emirates. Stations have Freshplus / Emarat Plus stores, Bakeria, Café Arabica, car wash and Lube Express at many sites. Station locations and services are from OpenStreetMap.",
   "re": "emarat"
+ },
+ "vox-cinemas": {
+  "name": "VOX Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ajman",
+   "Fujairah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://uae.voxcinemas.com",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^vox( cinemas?)?\\b"
+ },
+ "novo-cinemas": {
+  "name": "Novo Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://uae.novocinemas.com",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^novo( cinemas?)?\\b"
+ },
+ "reel-cinemas": {
+  "name": "Reel Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.reelcinemas.com/en-ae/",
+  "perm": "not-asked",
+  "createdAt": 1796529515291,
+  "local": false,
+  "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
+  "re": "^reel( cinemas?)?\\b"
  }
 }

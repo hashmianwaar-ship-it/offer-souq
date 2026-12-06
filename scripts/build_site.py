@@ -19,6 +19,7 @@ js={}
 for f in ['i18n.js','terms.js','core.js','art.js','shop.js','compare.js','basket.js','suggest.js','fuel.js','analytics.js','console.js','collect.js','partner.js','pricesheet.js','boot.js']:
     js[f]=open(SRC+f).read()
 js['boot.js']=js['boot.js'].replace("fetch('stores-extra.json')","fetch('app/stores-extra.json')")  # on the site the app's copy lives under app/
+js['boot.js']=js['boot.js'].replace("fetch('kinds-pack-' + n + '.json')","Promise.reject()")  # the packs are the app's inline copies; the site uses img/kinds/ directly
 js['core.js']=js['core.js'].replace("const T = dstr(new Date());","const T = window.__SNAP_DATE || dstr(new Date());")
 old="$('#foottext').innerHTML = `${esc(t('footer'))} <a href=\"#partner\">${esc(t('p_footer'))}</a> · <a href=\"#credits\">${esc(t('credits'))}</a> · <a href=\"#terms\">${esc(t('terms'))}</a> · <a href=\"#report\">${esc(t('rp_link'))}</a><div class=\"fdisc\">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;"
 assert old in js['shop.js']
