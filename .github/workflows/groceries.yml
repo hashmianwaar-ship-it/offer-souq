@@ -1,6 +1,11 @@
 name: Map neighbourhood groceries
 # Manual helper: all UAE supermarkets/groceries on OpenStreetMap. Output on the "groceries" branch.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      shops: { description: 'OSM shop values (regex)', required: false, default: 'supermarket|convenience|grocery|greengrocer|wholesale|department_store' }
+      extra: { description: 'Extra Overpass statements', required: false, default: '' }
+      out: { description: 'Output file name', required: false, default: 'groceries.json' }
 permissions: { contents: write }
 jobs:
   map:
@@ -9,6 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/groceries.py
+        env: { SHOPS: '${{ inputs.shops }}', EXTRA: '${{ inputs.extra }}', OUT: '${{ inputs.out }}' }
       - run: |
           cd out && git init -q -b groceries && git add -A
           git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "groceries ${{ github.run_id }}"

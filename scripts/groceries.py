@@ -15,9 +15,12 @@ def overpass(q):
             except Exception as e: print('overpass', h, str(e)[:80])
         time.sleep(30)
     return None
+SHOPS = os.environ.get('SHOPS', 'supermarket|convenience|grocery|greengrocer|wholesale|department_store')
+EXTRA = os.environ.get('EXTRA', '')
+OUT = os.environ.get('OUT', 'groceries.json')
 out = []
 for iso, em in EMS:
-    q = f'[out:json][timeout:220];area["ISO3166-2"="{iso}"]->.a;nwr(area.a)["shop"~"^(supermarket|convenience|grocery|greengrocer|wholesale|department_store)$"];out center tags;'
+    q = f'[out:json][timeout:220];area["ISO3166-2"="{iso}"]->.a;(nwr(area.a)["shop"~"^({SHOPS})$"];{EXTRA}out center tags;'
     j = overpass(q)
     if not j: print(em, 'FAILED'); continue
     n = 0
@@ -26,9 +29,9 @@ for iso, em in EMS:
         lat = e.get('lat') or (e.get('center') or {}).get('lat'); lng = e.get('lon') or (e.get('center') or {}).get('lon')
         if not nm or lat is None: continue
         addr = tg.get('addr:full') or ', '.join(x for x in [tg.get('addr:housenumber', ''), tg.get('addr:street', ''), tg.get('addr:suburb', '') or tg.get('addr:place', '') or tg.get('addr:neighbourhood', ''), tg.get('addr:city', '')] if x)
-        out.append({'name': nm, 'name_ar': tg.get('name:ar', ''), 'brand': tg.get('brand', ''), 'shop': tg.get('shop'), 'emirate': em, 'lat': round(lat, 5), 'lng': round(lng, 5), 'address': addr,
+        out.append({'name': nm, 'name_ar': tg.get('name:ar', ''), 'brand': tg.get('brand', ''), 'shop': tg.get('shop') or tg.get('amenity'), 'emirate': em, 'lat': round(lat, 5), 'lng': round(lng, 5), 'address': addr,
                     'phone': tg.get('phone') or tg.get('contact:phone') or '', 'website': tg.get('website') or tg.get('contact:website') or '', 'hours': tg.get('opening_hours', ''), 'osm': f"{e['type']}/{e['id']}"})
         n += 1
     print(em, n); time.sleep(5)
-os.makedirs('out', exist_ok=True); json.dump(out, open('out/groceries.json', 'w'), ensure_ascii=False)
+os.makedirs('out', exist_ok=True); json.dump(out, open('out/' + OUT, 'w'), ensure_ascii=False)
 print(len(out), 'shops')
