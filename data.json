@@ -120316,6 +120316,30 @@
    "parser": "listing",
    "on": true,
    "wait": 8000
+  },
+  "hanayen-sale": {
+   "storeId": "hanayen",
+   "title": "Abaya sale",
+   "url": "https://hanayen.com/collections/sale/products.json?limit=250",
+   "cat": "fash",
+   "parser": "shopify",
+   "on": true
+  },
+  "mauzan-sale": {
+   "storeId": "mauzan",
+   "title": "Abaya sale",
+   "url": "https://mauzan.com/collections/sale/products.json?limit=250",
+   "cat": "fash",
+   "parser": "shopify",
+   "on": true
+  },
+  "kamin-sale": {
+   "storeId": "kamin",
+   "title": "Abaya sale",
+   "url": "https://kamin.ae/collections/sale/products.json?limit=250",
+   "cat": "fash",
+   "parser": "shopify",
+   "on": true
   }
  },
  "meta": {
