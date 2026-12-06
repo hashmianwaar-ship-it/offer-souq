@@ -1,210 +1,183 @@
 [
  {
-  "id": "magrabi-optical",
-  "name": "MAGRABi Optical",
+  "id": "kmtrading",
+  "name": "KM Trading",
   "key": [
-   "magrabi"
+   "km trading"
   ],
   "cands": [
-   "https://www.magrabi.com/en-ae",
-   "https://www.magrabi.com",
-   "https://magrabioptical.com"
+   "https://www.kmtrading.ae",
+   "https://kmtradinguae.com",
+   "https://www.kmtrading.com"
   ],
   "known": false
  },
  {
-  "id": "dubai-optical",
-  "name": "Dubai Optical",
+  "id": "talal-market",
+  "name": "Talal Market",
   "key": [
-   "dubai optical"
+   "talal"
   ],
   "cands": [
-   "https://www.dubaioptical.com",
-   "https://dubaioptical.ae",
-   "https://www.dubai-optical.com"
+   "https://www.talalmarket.com",
+   "https://talalgroup.com"
   ],
   "known": false
  },
  {
-  "id": "rivoli-eyezone",
-  "name": "Rivoli EyeZone",
+  "id": "night-to-night-department-store",
+  "name": "Night to Night Department Store",
   "key": [
-   "rivoli",
-   "eyezone"
+   "night",
+   "night"
   ],
   "cands": [
-   "https://www.rivolieyezone.com",
-   "https://rivolivision.com",
-   "https://www.rivolishop.com/eyewear",
-   "https://rivoligroup.com/r-concepts/rivoli-eyezone"
+   "https://nighttonight.ae",
+   "https://www.nighttonightuae.com"
   ],
   "known": false
  },
  {
-  "id": "lenskart",
-  "name": "Lenskart",
+  "id": "delta-centre",
+  "name": "Delta Centre",
   "key": [
-   "lenskart"
+   "delta"
   ],
   "cands": [
-   "https://www.lenskart.ae",
-   "https://lenskart.ae"
+   "https://deltacentre.ae",
+   "https://www.deltacentreuae.com"
   ],
   "known": false
  },
  {
-  "id": "al-jaber-optical",
-  "name": "Al Jaber Optical",
+  "id": "al-nahda-gifts-center",
+  "name": "Al Nahda Gifts Center",
   "key": [
-   "jaber"
+   "nahda",
+   "gifts"
   ],
   "cands": [
-   "https://www.aljaberoptical.com",
-   "https://aljaberoptical.ae",
-   "https://www.aljaberoptical.ae"
+   "https://alnahdagifts.com"
   ],
   "known": false
  },
  {
-  "id": "yateem-optician",
-  "name": "Yateem Optician",
+  "id": "pasons-hypermarket",
+  "name": "Pasons Hypermarket",
   "key": [
-   "yateem"
+   "pasons"
   ],
   "cands": [
-   "https://www.yateemoptician.com",
-   "https://yateem.com",
-   "https://www.yateem.ae",
-   "https://yateemoptician.ae"
+   "https://pasonsgroup.com",
+   "https://www.pasons.ae"
   ],
   "known": false
  },
  {
-  "id": "aster-opticals",
-  "name": "Aster Opticals",
+  "id": "express-al-madeena-hypermarket",
+  "name": "Express Al Madeena Hypermarket",
   "key": [
-   "aster"
+   "madeena"
   ],
   "cands": [
-   "https://www.asteropticals.com",
-   "https://asteropticals.ae",
-   "https://www.asteroptical.com",
-   "https://www.grandoptics.com"
+   "https://expressalmadeena.com"
   ],
   "known": false
  },
  {
-  "id": "owndays",
-  "name": "OWNDAYS",
+  "id": "united-hypermarket",
+  "name": "United Hypermarket",
   "key": [
-   "owndays"
+   "united"
   ],
   "cands": [
-   "https://www.owndays.com/ae/en",
-   "https://www.owndays.com/ae",
-   "https://www.owndays.com"
+   "https://unitedhypermarket.com",
+   "https://www.unitedhypermarket.ae"
   ],
   "known": false
  },
  {
-  "id": "emirates-optical",
-  "name": "Emirates Optical",
+  "id": "friday-center",
+  "name": "Friday Center",
   "key": [
-   "emirates optical"
+   "friday"
   ],
   "cands": [
-   "https://www.emiratesoptical.com",
-   "https://emiratesoptical.ae",
-   "https://www.emirates-optical.com"
+   "https://fridaycenter.ae",
+   "https://www.fridaycentre.com"
   ],
   "known": false
  },
  {
-  "id": "barakat-optical",
-  "name": "Barakat Optical",
+  "id": "istanbul-supermarket",
+  "name": "Istanbul Supermarket",
   "key": [
-   "barakat"
+   "istanbul"
   ],
   "cands": [
-   "https://www.barakatoptical.com",
-   "https://barakatoptical.ae",
-   "https://www.barakatoptical.ae"
+   "https://www.istanbulsupermarket.ae",
+   "https://istanbulsupermarket.com"
   ],
   "known": false
  },
  {
-  "id": "majestic-optics",
-  "name": "Majestic Optics",
+  "id": "trolleys-supermarket",
+  "name": "Trolleys Supermarket",
   "key": [
-   "majestic"
+   "trolleys"
   ],
   "cands": [
-   "https://www.majesticoptics.com",
-   "https://majesticoptics.ae",
-   "https://www.majesticoptics.ae"
+   "https://www.trolleys.ae",
+   "https://trolleys.com"
   ],
   "known": false
  },
  {
-  "id": "poco-optics",
-  "name": "POCO Optics",
+  "id": "ramez",
+  "name": "Ramez",
   "key": [
-   "poco"
+   "ramez"
   ],
   "cands": [
-   "https://www.pocooptics.com",
-   "https://pocooptics.ae",
-   "https://www.pocooptics.ae"
+   "https://www.aswaqramez.com",
+   "https://ramezgroup.com",
+   "https://www.ramez.ae"
   ],
   "known": false
  },
  {
-  "id": "sunglass-hut",
-  "name": "Sunglass Hut",
+  "id": "adil-supermarket",
+  "name": "Adil Supermarket",
   "key": [
-   "sunglass hut"
+   "adil"
   ],
   "cands": [
-   "https://me.sunglasshut.com/ae-en",
-   "https://www.sunglasshut.com/ae",
-   "https://me.sunglasshut.com"
+   "https://www.adildubai.com",
+   "https://adildubai.net"
   ],
   "known": false
  },
  {
-  "id": "optifashion",
-  "name": "Optifashion",
+  "id": "green-gift-department-store",
+  "name": "Green Gift Department Store",
   "key": [
-   "optifashion"
+   "green",
+   "gift"
   ],
   "cands": [
-   "https://www.optifashion.ae",
-   "https://optifashion.com",
-   "https://www.optifashion.com"
+   "https://greengift.ae"
   ],
   "known": false
  },
  {
-  "id": "thumbay-opticals",
-  "name": "Thumbay Opticals",
+  "id": "madhoor-supermarket",
+  "name": "Madhoor Supermarket",
   "key": [
-   "thumbay"
+   "madhoor"
   ],
   "cands": [
-   "https://www.thumbayopticals.com",
-   "https://thumbayopticals.ae"
-  ],
-  "known": false
- },
- {
-  "id": "optivision",
-  "name": "Optivision",
-  "key": [
-   "optivision"
-  ],
-  "cands": [
-   "https://www.optivision.ae",
-   "https://optivisionuae.com"
+   "https://madhoorsupermarket.com",
+   "https://madhoor.ae"
   ],
   "known": false
  }
