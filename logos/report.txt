@@ -1,42 +1,9 @@
-FAIL ajmal-perfumes: The read operation timed out
-OK   amazon-ae: https://m.media-amazon.com/images/I/21yZBkljSsL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo
-FAIL apple-store: no logo found
-FAIL barakat: no logo found
-FAIL bateel: HTTP Error 502: Bad Gateway
-FAIL bath-body-works: no logo found
-FAIL careem-quik: HTTP Error 404: Not Found
-OK   dubai-optical: https://dubaioptical.com/cdn/shop/files/Gucci-Logo.wine.webp?v=1768866991&amp;width=480
-FAIL elgrocer: HTTP Error 502: Bad Gateway
-FAIL enoc: no logo found
-FAIL fathima: HTTP Error 403: Forbidden
-FAIL fun-city: no logo found
-FAIL hm: no logo found
-FAIL hylomart: HTTP Error 502: Bad Gateway
-FAIL instashop: HTTP Error 502: Bad Gateway
-FAIL kibsons: The read operation timed out
-FAIL kiko-milano: no logo found
-OK   lenskart: https://assets.lenskart.com/images/2026/01/14/Vector-3.svg
-FAIL lifestyle: HTTP Error 404: Not Found
-FAIL magic-planet: HTTP Error 502: Bad Gateway
-FAIL magrudys: no logo found
-OK   microless: https://cdn.microless.com/microless-svg-logo-next-xmas-v2.svg
-OK   mothercare: https://dynl.mktgcdn.com/p/skJty9K6XmKr1ZrLqLmXDe2U8_Q-Ib3yeFOKpcRjNdo/855x622.png
-FAIL muji: no logo found
-FAIL namshi: no logo found
-FAIL optivision: no logo found
-FAIL owndays: no logo found
-FAIL pan-emirates: The read operation timed out
-FAIL petzone: HTTP Error 404: Not Found
-FAIL platable: no logo found
-FAIL pottery-barn: HTTP Error 503: Service Unavailable
-FAIL pottery-barn-kids: HTTP Error 503: Service Unavailable
-FAIL randb: no logo found
-FAIL renewed-ae: no logo found
-OK   rivoli-eyezone: https://res.cloudinary.com/rivoli-eyezone/image/upload/c_limit,w_3840/f_webp/q_auto/v1/p/prod/i/253664001/product_image/en_US/rivoli_eyezone_ecommerce/253664001_0.jpg?_a=BAVT+OE80
-FAIL sephora: no logo found
-FAIL spar: no logo found
-FAIL sporter: no logo found
-FAIL west-elm: HTTP Error 503: Service Unavailable
+OK   amazon-ae: https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_logo.svg
+OK   bath-body-works: https://commons.wikimedia.org/wiki/Special:FilePath/Bath_%26_Body_Works_logo.svg
+OK   hm: https://commons.wikimedia.org/wiki/Special:FilePath/H%26M-Logo.svg
+OK   kiko-milano: https://commons.wikimedia.org/wiki/Special:FilePath/Kiko_Milano_logo.svg
+OK   sephora: https://commons.wikimedia.org/wiki/Special:FilePath/Sephora_logo.svg
+OK   spar: https://commons.wikimedia.org/wiki/Special:FilePath/SPAR_Logo.svg
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
