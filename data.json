@@ -118979,6 +118979,16 @@
    "on": false,
    "wait": 8000,
    "note": "Deals page timed out on 6 Dec (slow, script-built page); left for the daily scout"
+  },
+  "lulu-oil": {
+   "storeId": "lulu",
+   "title": "Cooking oil & ghee deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/grocery-food-cupboard-cooking-ingredients-oils-ghee/?sorter=-discount_ratio&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
