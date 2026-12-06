@@ -215,7 +215,9 @@ function parseShopify(txt, url) {
   for (const p of j.products || []) {
     const v = (p.variants || []).filter((x) => x.available !== false).sort((a, b) => Number(a.price) - Number(b.price))[0] || (p.variants || [])[0]; if (!v) continue;
     const now = Number(v.price), was = Number(v.compare_at_price) || null; if (!now) continue;
-    out.push({ title: String(p.title).replace(/\s+/g, ' ').trim(), now, was: was && was > now ? was : null, url: base + '/products/' + p.handle, img: (p.images || [])[0]?.src || '' });
+    let title = String(p.title).replace(/\s+/g, ' ').trim();
+    if (/^[A-Z0-9-]+$/i.test(title) && /\d/.test(title) && p.product_type) title = p.product_type + ' ' + title; // product codes only: lead with the kind of item
+    out.push({ title, now, was: was && was > now ? was : null, url: base + '/products/' + p.handle, img: (p.images || [])[0]?.src || '', kind: [p.product_type, ...(p.tags || [])].join(' ') });
   }
   return out;
 }

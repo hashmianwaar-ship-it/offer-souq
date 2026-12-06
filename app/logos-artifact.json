@@ -726,5 +726,29 @@
  "spar": {
   "file": "logos/spar.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/SPAR_Logo.svg"
+ },
+ "parfois": {
+  "file": "logos/parfois.svg",
+  "from": "https://www.parfois.com/on/demandware.static/Sites-PAR_World-Site/-/default/dw21eca6e6/images/logo_white_parfois.svg"
+ },
+ "habayeb": {
+  "file": "logos/habayeb.png",
+  "from": "https://habayeb.com/image/catalog/habayeb/habayeb-logo-001.png"
+ },
+ "mauzan": {
+  "file": "logos/mauzan.png",
+  "from": "https://mauzan.com/cdn/shop/files/mouzan_logo.png?v=1748336071&amp;width=200"
+ },
+ "kamin": {
+  "file": "logos/kamin.png",
+  "from": "https://kamin.ae/cdn/shop/files/Untitled-6-02_105x.png?v=1649338260"
+ },
+ "cas-abaya": {
+  "file": "logos/cas-abaya.png",
+  "from": "https://casbasics.com/cdn/shop/files/2213ae85-8b76-45c4-a961-d214e8f72d4d.png?v=1745075359&amp;width=500"
+ },
+ "al-yousuf-yamaha": {
+  "file": "logos/al-yousuf-yamaha.png",
+  "from": "https://alyousuf.com/wp-content/uploads/2025/01/cropped-Web-Logo-4.png"
  }
 }

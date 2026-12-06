@@ -50,7 +50,8 @@ async function doSource(id, src) {
     const st = D.stores[src.storeId]; if (!st) throw new Error('store missing');
     if (!(await allowed(src.url))) throw new Error("robots.txt does not allow this page");
     const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
-    const all = P.fn(await fetchPage(src.url, P.fmt, src.wait), src.url);
+    let all = P.fn(await fetchPage(src.url, P.fmt, src.wait), src.url);
+    if (src.only) { const rx = new RegExp(src.only, 'i'); all = all.filter((x) => rx.test(x.title + ' ' + (x.kind || ''))); } // e.g. only abayas from a store that also sells homeware
     if (!all.length) throw new Error('no products found (layout may have changed)');
     if (src.prices || GROC.has(src.cat)) {
       const reg = all.filter((x) => x.now > 0 && !(x.was && x.was > x.now) && !(x.pct > 0) && !x.bb).slice(0, 150);

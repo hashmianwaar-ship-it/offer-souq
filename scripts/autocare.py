@@ -38,7 +38,7 @@ CHAINS = {
                            'Spare parts, batteries, fluids and tyres; established 1979 in Abu Dhabi.'),
     'al-yousuf-yamaha': ('Al Yousuf Motors (Yamaha)', 'motoparts', 'https://www.alyousuf.com', ['Dubai', 'Abu Dhabi', 'Ajman', 'Ras Al Khaimah'], r'al yousuf', None,
                          'Yamaha motorcycle dealer with workshops and spare-parts counters in Dubai, Abu Dhabi, Ajman and Ras Al Khaimah.', 'moto'),
-    'honda-motorcycles': ('Honda Motorcycles (Trading Enterprises)', 'motoparts', 'https://honda-mideast.com/en-ae', ['Dubai', 'Abu Dhabi'], r'^honda$', None,
+    'honda-motorcycles': ('Honda Motorcycles (Trading Enterprises)', 'motoparts', 'https://honda-mideast.com/en-ae/about-us/dealer-uae', ['Dubai', 'Abu Dhabi'], r'^honda$', None,
                           'Al-Futtaim\'s Honda motorcycle dealer: sales, genuine parts and service, with a motorcycle service centre on Sheikh Zayed Road.', 'moto'),
     'harley-davidson-uae': ('Harley-Davidson UAE', 'motoparts', '', ['Dubai'], r'harley', None, 'Harley-Davidson dealer: parts, riding gear and service.', 'moto'),
     'duseja-motorcycles': ('Duseja Motorcycles', 'motoparts', '', ['Dubai'], r'duseja', None,
