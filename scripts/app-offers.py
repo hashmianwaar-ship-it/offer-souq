@@ -14,5 +14,7 @@ for k, o in d['offers'].items():
         if f: c['flyers'][o['flyerId']] = f
         s = d['stores'].get(o['storeId'])
         if s and o['storeId'] not in c['stores']: c['stores'][o['storeId']] = {kk: vv for kk, vv in s.items() if kk != 'branches'} | {'branches': []}
-json.dump(c, open(os.path.join(R, 'app', 'card-offers.json'), 'w'), ensure_ascii=False)
+# Store pages sometimes send broken characters (a curly inch mark read as 'ƒ?' + U+FFFD); the artifact refuses files with U+FFFD.
+out = json.dumps(c, ensure_ascii=False).replace('ƒ?\ufffd', '\\"').replace('\ufffd', '')
+open(os.path.join(R, 'app', 'card-offers.json'), 'w').write(out)
 print(n, 'extra offers;', len(c['offers']), 'in app/card-offers.json')
