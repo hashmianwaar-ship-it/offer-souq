@@ -16,15 +16,17 @@ const T = dstr(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.ge
 const addDays = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ENDPOINT = process.env.APIFY_FETCH_URL || 'https://apify--web-fetch.apify.actor/';
 
-// When the Apify allowance is used up (HTTP 402/403), fetch directly instead. That works for pages read as plain text
-// (Shopify product JSON, robots.txt); rendered and markdown pages simply fail until the allowance resets.
+// Files that need no browser (Shopify product JSON, robots.txt) are fetched directly first, to save Apify usage; Apify is
+// the fallback. When the Apify allowance is used up (HTTP 402/403), only those direct fetches keep working.
 let APIFY_OFF = false;
 async function direct(url) {
   const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; OfferSouqBot/1.0; +https://hashmianwaar-ship-it.github.io/offer-souq/)', Accept: '*/*' }, signal: AbortSignal.timeout(60000) });
-  if (!r.ok) throw new Error(`HTTP ${r.status} (direct; Apify allowance used up)`);
+  if (!r.ok) throw new Error(`HTTP ${r.status} (direct fetch)`);
   return await r.text();
 }
+const RAW = /(\.json(\?|$)|\/robots\.txt$)/i;
 async function fetchPage(url, format, wait) {
+  if (format === 'text' && !wait && RAW.test(url)) { try { const t = await direct(url); if (t && t.length > 20 && !/^\s*<!doctype html|<html/i.test(t.slice(0, 200)) || /robots\.txt$/i.test(url)) return t; } catch {} }
   if (APIFY_OFF) { if (format === 'text') return direct(url); throw new Error('Apify allowance used up; this page needs rendering'); }
   const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
   if (wait) q.set('wait', String(wait)); // render in a browser for pages that load products with scripts
