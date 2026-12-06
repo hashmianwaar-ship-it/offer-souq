@@ -18,7 +18,6 @@ jobs:
       - name: Read today's gold rate and exchange rates
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          DEBUG_GOLD: '1'
         run: node scripts/rates.mjs
       - name: Save
         run: |

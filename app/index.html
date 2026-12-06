@@ -548,6 +548,12 @@ ul.fuel .frow { display: flex; gap: 12px; align-items: flex-start; }
 .fmark { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line, #e5e7eb); }
 .fmark .slogo { width: 42px; height: 42px; object-fit: contain; }
 .autostrip { background: #eff6ff; border-color: #bfdbfe; } .autostrip b { color: #1d4ed8; }
+.dsfbanner { display: flex; align-items: center; gap: 14px; padding: 14px 16px; margin: 12px 0; border-radius: 14px; background: linear-gradient(90deg, #4c1d95, #be185d); color: #fff; text-decoration: none; }
+.dsfbanner .dsfmark { font-weight: 800; letter-spacing: .04em; font-size: 20px; padding: 6px 10px; border: 2px solid rgba(255,255,255,.8); border-radius: 10px; }
+.dsfbanner small { opacity: .85; } .dsfbanner .dsfgo { margin-inline-start: auto; font-weight: 700; white-space: nowrap; }
+.dsfbanner:focus-visible { outline: 3px solid #fde68a; outline-offset: 2px; }
+.dsfhigh { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.dsfhigh li { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); display: grid; gap: 4px; } .dsfhigh p { margin: 4px 0 0; }
 .goldstrip { background: #fefce8; border-color: #fde68a; } .goldstrip b { color: #a16207; }
 .moneystrip { background: #ecfdf5; border-color: #a7f3d0; } .moneystrip b { color: #047857; }
 .fuelstrip .up { color: #b91c1c; font-weight: 700; } .fuelstrip .down { color: #047857; font-weight: 700; }
@@ -657,6 +663,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 <script src="fuel.js"></script>
 <script src="auto.js"></script>
 <script src="style.js"></script>
+<script src="dsf.js"></script>
 <script src="gold.js"></script>
 <script src="money.js"></script>
 <script src="analytics.js"></script>

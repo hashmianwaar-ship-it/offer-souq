@@ -60,6 +60,7 @@ V.addEventListener('click', async (e) => {
     if (typeof fuelClick === 'function' && fuelClick(a, b)) { e.preventDefault(); return; }
     if (typeof autoClick === 'function' && autoClick(a, b)) { e.preventDefault(); return; }
     if (typeof styleClick === 'function' && styleClick(a, b)) { e.preventDefault(); return; }
+    if (typeof dsfClick === 'function' && dsfClick(a, b)) { e.preventDefault(); return; }
     if (typeof goldClick === 'function' && goldClick(a, b)) { e.preventDefault(); return; }
     if (typeof moneyClick === 'function' && moneyClick(a, b)) { e.preventDefault(); return; }
     if (await partnerClick(a, b)) { e.preventDefault(); return; }
@@ -101,6 +102,7 @@ route();
   fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = (window.LOGO_PACK && window.LOGO_PACK[k]) || v.file; render(true); } }).catch(() => {});
   // In the app, logos come bundled in logos-pack-*.json (keeps it under its file limit); the site uses the files.
   if (!window.__STATIC) Promise.all([1, 2].map((n) => fetch('logos-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.LOGO_PACK = k; Object.assign(window.STORE_LOGOS, k); render(true); } });
+  fetch('dsf.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.start) { window.DSF = j; render(true); } }).catch(() => {});
   fetch('gold.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.GOLD = j; render(true); } }).catch(() => {});
   fetch('fx.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.FX = j; render(true); } }).catch(() => {});
   fetch('fuel.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.prices) { window.FUEL = j; render(true); } }).catch(() => {});

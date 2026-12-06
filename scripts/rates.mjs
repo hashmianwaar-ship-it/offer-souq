@@ -30,7 +30,7 @@ function addHistory(hist, point, keep = 730) {
 const GOLD_URL = 'https://www.dubaicityofgold.com/';
 async function gold() {
   const g = load('gold.json', { history: [] });
-  const robots = robotsRules(await apifyFetch('https://www.dubaicityofgold.com/robots.txt', 'text').catch(() => ''));
+  const robots = robotsRules(await fetch('https://www.dubaicityofgold.com/robots.txt', { signal: AbortSignal.timeout(20000) }).then((r) => (r.ok ? r.text() : '')).catch(() => ''));
   if (!robotsAllows(robots, '/')) throw new Error('robots.txt does not allow the gold rate page');
   let txt = '';
   try { const r = await fetch(GOLD_URL, { headers: { 'User-Agent': 'OfferSouqBot/1.0 (+https://hashmianwaar-ship-it.github.io/offer-souq/)' }, signal: AbortSignal.timeout(30000) }); txt = r.ok ? await r.text() : ''; } catch {}
@@ -42,7 +42,6 @@ async function gold() {
     return out.k24 && out.k22 ? out : null;
   };
   let r = parse(txt);
-  if (!r && process.env.DEBUG_GOLD) { const i = txt.search(/24K/); console.log('HTML', txt.length, txt.slice(Math.max(0, i - 300), i + 1500)); console.log('SRCS', [...txt.matchAll(/(?:src|data-[a-z-]+)=["']([^"']+)["']/g)].map((m) => m[1]).filter((u) => /rate|gold|widget|api|json/i.test(u)).slice(0, 40).join(' | ')); }
   if (!r) r = parse(await apifyFetch(GOLD_URL, 'text', 5000)); // the rate box is filled in by a script
   if (!r) throw new Error('gold rate not found on the page (layout may have changed)');
   if (!(r.k24 > 100 && r.k24 < 3000 && r.k22 < r.k24 && (!r.k18 || r.k18 < r.k22))) throw new Error('gold rate failed the sanity check: ' + JSON.stringify(r));

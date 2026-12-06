@@ -39,7 +39,7 @@ function render(force) {
   $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
   const V = {
-    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, fuel: vFuel, auto: vAuto, style: vStyle, gold: vGold, money: vMoney, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
+    home: vHome, refurb: vRefurb, cards: vCards, services: vServices, svc: vSvc, near: vNear, more: vMore, credits: vCredits, terms: vTerms, report: vReport, fuel: vFuel, auto: vAuto, style: vStyle, gold: vGold, money: vMoney, dsf: vDsf, compare: vCompare, deals: vDeals, bulk: vBulk, expiry: vExpiry, trending: vTrending, new: vNew, flyers: vFlyers, fly: vFly, stores: vStores, store: vStore, emirate: vEmirate, category: vCategory, campaign: vCampaign, offer: vOffer,
     coupons: vCoupons, events: vEvents, list: vList, wallet: vHome, inbox: vInbox, partner: vPartner,
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
@@ -155,7 +155,7 @@ function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
   return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
-    ${it('fuel', '⛽', 'fu_title')}${it('auto', '🔧', 'au_title')}${it('style', '💍', 'sy_title')}${it('gold', '🪙', 'gd_title')}${it('money', '💸', 'mn_title')}${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
+    ${it('fuel', '⛽', 'fu_title')}${it('auto', '🔧', 'au_title')}${it('style', '💍', 'sy_title')}${it('dsf', '🛍️', 'ds_title')}${it('gold', '🪙', 'gd_title')}${it('money', '💸', 'mn_title')}${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
 }
 function vTerms() {
@@ -366,7 +366,7 @@ function vHome() {
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
     ${rowSection(t('your_stores'), mine, '')}
-    ${typeof fuelHomeStrip === 'function' ? fuelHomeStrip() : ''}${typeof goldHomeStrip === 'function' ? goldHomeStrip() : ''}${typeof moneyHomeStrip === 'function' ? moneyHomeStrip() : ''}${typeof autoHomeStrip === 'function' ? autoHomeStrip() : ''}${typeof compareStrip === 'function' ? compareStrip() : ''}
+    ${typeof fuelHomeStrip === 'function' ? fuelHomeStrip() : ''}${typeof dsfHomeBanner === 'function' ? dsfHomeBanner() : ''}${typeof goldHomeStrip === 'function' ? goldHomeStrip() : ''}${typeof moneyHomeStrip === 'function' ? moneyHomeStrip() : ''}${typeof autoHomeStrip === 'function' ? autoHomeStrip() : ''}${typeof compareStrip === 'function' ? compareStrip() : ''}
     ${rowSection(t('trending'), trending, 'deals')}
     ${localRow()}
     ${rowSection(t('bulk_deals'), lo.filter(isBulk).sort((a, b) => ((b.deal === 'bulk') - (a.deal === 'bulk')) || promoPct(b) - promoPct(a)), 'bulk')}

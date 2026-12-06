@@ -16,13 +16,14 @@ window.__STATIC = true; window.__SNAP = %s;
 })();
 ''' % snap
 js={}
-for f in ['i18n.js','terms.js','core.js','art.js','shop.js','compare.js','basket.js','suggest.js','fuel.js','auto.js','style.js','gold.js','money.js','analytics.js','console.js','collect.js','partner.js','pricesheet.js','boot.js']:
+for f in ['i18n.js','terms.js','core.js','art.js','shop.js','compare.js','basket.js','suggest.js','fuel.js','auto.js','style.js','dsf.js','gold.js','money.js','analytics.js','console.js','collect.js','partner.js','pricesheet.js','boot.js']:
     js[f]=open(SRC+f).read()
 js['boot.js']=js['boot.js'].replace("fetch('stores-extra.json')","fetch('app/stores-extra.json')")
 js['auto.js']=js['auto.js'].replace("fetch('auto.json'","fetch('app/auto.json'")
 js['style.js']=js['style.js'].replace("fetch('style.json'","fetch('app/style.json'")
 js['gold.js']=js['gold.js'].replace("fetch('gold-shops.json'","fetch('app/gold-shops.json'")
-js['money.js']=js['money.js'].replace("fetch('money.json'","fetch('app/money.json'")  # on the site the app's copy lives under app/
+js['money.js']=js['money.js'].replace("fetch('money.json'","fetch('app/money.json'")
+js['boot.js']=js['boot.js'].replace("fetch('dsf.json'","fetch('app/dsf.json'")  # on the site the app's copy lives under app/
 js['boot.js']=js['boot.js'].replace("fetch('kinds-pack-' + n + '.json')","Promise.reject()")  # the packs are the app's inline copies; the site uses img/kinds/ directly
 js['core.js']=js['core.js'].replace("const T = dstr(new Date());","const T = window.__SNAP_DATE || dstr(new Date());")
 old="$('#foottext').innerHTML = `${esc(t('footer'))} <a href=\"#partner\">${esc(t('p_footer'))}</a> · <a href=\"#credits\">${esc(t('credits'))}</a> · <a href=\"#terms\">${esc(t('terms'))}</a> · <a href=\"#report\">${esc(t('rp_link'))}</a><div class=\"fdisc\">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;"

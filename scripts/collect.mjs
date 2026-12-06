@@ -16,12 +16,22 @@ const T = dstr(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.ge
 const addDays = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ENDPOINT = process.env.APIFY_FETCH_URL || 'https://apify--web-fetch.apify.actor/';
 
+// When the Apify allowance is used up (HTTP 402/403), fetch directly instead. That works for pages read as plain text
+// (Shopify product JSON, robots.txt); rendered and markdown pages simply fail until the allowance resets.
+let APIFY_OFF = false;
+async function direct(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; OfferSouqBot/1.0; +https://hashmianwaar-ship-it.github.io/offer-souq/)', Accept: '*/*' }, signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status} (direct; Apify allowance used up)`);
+  return await r.text();
+}
 async function fetchPage(url, format, wait) {
+  if (APIFY_OFF) { if (format === 'text') return direct(url); throw new Error('Apify allowance used up; this page needs rendering'); }
   const q = new URLSearchParams({ url, formats: format, unwrap: 'true' });
   if (wait) q.set('wait', String(wait)); // render in a browser for pages that load products with scripts
   for (let attempt = 1; attempt <= 2; attempt++) {
     const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(150000) });
     if (r.ok) return await r.text();
+    if (r.status === 402 || r.status === 403) { APIFY_OFF = true; console.log('! Apify allowance used up: falling back to direct fetches'); return fetchPage(url, format, wait); }
     if (attempt === 2 || r.status < 500) throw new Error(`Apify answered HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
     await new Promise((res) => setTimeout(res, 3000));
   }

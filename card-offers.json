@@ -3821,6 +3821,7 @@
 "cat": "auto",
 "emirates": [
 "Dubai",
+"Abu Dhabi",
 "Sharjah",
 "Ajman",
 "Umm Al Quwain",
@@ -4860,6 +4861,26 @@
 "pages": [],
 "count": 1
 },
+"svc-dsf": {
+"storeId": "enoc",
+"storeName": "ENOC",
+"title": "ENOC offers",
+"sourceUrl": "https://www.enoc.com",
+"status": "published",
+"start": "2026-12-06",
+"end": "2027-12-31",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"pages": [],
+"count": 1
+},
 "svc-modernvet": {
 "storeId": "svc-modern-vet",
 "storeName": "Modern Vet",
@@ -5053,7 +5074,7 @@
 "storeId": "al-ansari-exchange",
 "storeName": "Al Ansari Exchange",
 "title": "Al Ansari Exchange offers",
-"sourceUrl": "",
+"sourceUrl": "https://alansariexchange.com/",
 "status": "published",
 "start": "2026-12-06",
 "end": "2027-12-31",
@@ -13545,6 +13566,30 @@
 "auto": true,
 "svc": "carwash"
 },
+"svc-dsf-dsf-winning-season-weekly-aed-100-000-draws": {
+"flyerId": "svc-dsf",
+"storeId": "enoc",
+"title": "DSF Winning Season: weekly AED 100,000 draws",
+"cat": "auto",
+"was": null,
+"now": null,
+"promo": "Special offer",
+"unit": "Spend AED 25 at ZOOM, or AED 50 at Tasjeel or AutoPro, through the YES Rewards app for draw entries; grand prize AED 500,000.",
+"start": "2026-12-06",
+"end": "2027-01-17",
+"emirates": [
+"Dubai",
+"Abu Dhabi",
+"Sharjah",
+"Ajman",
+"Umm Al Quwain",
+"Ras Al Khaimah",
+"Fujairah"
+],
+"url": "https://www.visitdubai.com/en/dubai-shopping-festival-2027",
+"auto": true,
+"svc": "carwash"
+},
 "svc-modernvet-annual-vaccine-package-for-cats-or-dogs-clinic": {
 "flyerId": "svc-modernvet",
 "storeId": "svc-modern-vet",
@@ -13960,8 +14005,8 @@
 "cat": "money",
 "was": null,
 "now": null,
-"promo": "Zero transfer fee on your first transfer through the Al Ansari Exchange app (new customers).% off",
-"unit": "https://alansariexchange.com/promotions/",
+"promo": "Special offer",
+"unit": "Zero transfer fee on your first transfer through the Al Ansari Exchange app (new customers).",
 "start": "2026-12-06",
 "end": "2026-12-20",
 "emirates": [
@@ -13973,10 +14018,9 @@
 "Ras Al Khaimah",
 "Fujairah"
 ],
-"url": "",
+"url": "https://alansariexchange.com/promotions/",
 "auto": true,
-"svc": "money",
-"img": "https://alansariexchange.com/"
+"svc": "money"
 },
 "svc-aae-millionaire-promotion-2026-send-money-win-aed-1-": {
 "flyerId": "svc-aae",
