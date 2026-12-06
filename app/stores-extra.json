@@ -2237,6 +2237,7 @@
    "Dubai",
    "Sharjah",
    "Ajman",
+   "Umm Al Quwain",
    "Ras Al Khaimah",
    "Fujairah"
   ],
@@ -2250,6 +2251,9 @@
     "id": "o0",
     "name": "Everfine Super Market (Nesto)",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.27401,
     "lng": 55.33108,
     "osm": "node/4321302591"
@@ -2259,6 +2263,8 @@
     "name": "Nesto",
     "emirate": "Dubai",
     "address": "Beirut Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.28281,
     "lng": 55.39821,
     "osm": "node/4929395272"
@@ -2267,6 +2273,9 @@
     "id": "o2",
     "name": "Nesto Hypermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.17115,
     "lng": 55.42467,
     "osm": "node/4931798227"
@@ -2276,6 +2285,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Dubai",
     "address": "8a Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.2324,
     "lng": 55.27297,
     "osm": "node/10263545497"
@@ -2284,6 +2295,9 @@
     "id": "o4",
     "name": "Nesto",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.06093,
     "lng": 55.23622,
     "osm": "node/10833851885"
@@ -2292,6 +2306,9 @@
     "id": "o5",
     "name": "Nesto Hypermarket - Al Nahda",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29542,
     "lng": 55.37485,
     "osm": "node/11830518428"
@@ -2300,6 +2317,9 @@
     "id": "o6",
     "name": "Nesto Hypermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29993,
     "lng": 55.45512,
     "osm": "node/4611910689"
@@ -2309,6 +2329,8 @@
     "name": "NestO Hypermarket",
     "emirate": "Sharjah",
     "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.30879,
     "lng": 55.36933,
     "osm": "node/4753147023"
@@ -2318,6 +2340,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Sharjah",
     "address": "Sharjah",
+    "hours": "",
+    "phone": "",
     "lat": 25.27861,
     "lng": 55.4595,
     "osm": "node/4984758922"
@@ -2326,6 +2350,9 @@
     "id": "o9",
     "name": "Nesto Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29511,
     "lng": 55.44038,
     "osm": "node/5373554021"
@@ -2335,6 +2362,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Sharjah",
     "address": "شارع بخارى",
+    "hours": "",
+    "phone": "",
     "lat": 25.29923,
     "lng": 55.36816,
     "osm": "node/12294192001"
@@ -2344,6 +2373,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Sharjah",
     "address": "Al Zahra'a Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.37076,
     "lng": 55.4048,
     "osm": "way/431217251"
@@ -2353,6 +2384,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Ajman",
     "address": "Sanaya",
+    "hours": "",
+    "phone": "",
     "lat": 25.37831,
     "lng": 55.46347,
     "osm": "node/2468437552"
@@ -2361,6 +2394,9 @@
     "id": "o13",
     "name": "Nesto Hypermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.40085,
     "lng": 55.50499,
     "osm": "node/4102885196"
@@ -2370,6 +2406,8 @@
     "name": "Nesto supermarket Head office",
     "emirate": "Ajman",
     "address": "Ajman corniche road",
+    "hours": "",
+    "phone": "",
     "lat": 25.38911,
     "lng": 55.4631,
     "osm": "node/4236714590"
@@ -2378,6 +2416,9 @@
     "id": "o15",
     "name": "Nesto",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.39592,
     "lng": 55.43005,
     "osm": "node/4932642237"
@@ -2386,6 +2427,9 @@
     "id": "o16",
     "name": "Nesto Hypermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.39804,
     "lng": 55.54935,
     "osm": "node/4937598871"
@@ -2395,6 +2439,8 @@
     "name": "Nesto Hypermarket",
     "emirate": "Ajman",
     "address": "Sheikh Rashid Bin Abdul Aziz Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.39645,
     "lng": 55.45311,
     "osm": "way/390028553"
@@ -2404,6 +2450,8 @@
     "name": "Nesto Supermarket",
     "emirate": "Ajman",
     "address": "Ajman Ring Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.37712,
     "lng": 55.45624,
     "osm": "way/504253790"
@@ -2412,6 +2460,9 @@
     "id": "o19",
     "name": "Nesto",
     "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.79548,
     "lng": 55.97491,
     "osm": "node/2699455022"
@@ -2420,9 +2471,52 @@
     "id": "o20",
     "name": "Nesto",
     "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.12353,
     "lng": 56.31481,
     "osm": "node/4636587590"
+   },
+   {
+    "id": "g21",
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.33077,
+    "lng": 55.37121,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g22",
+    "name": "Nesto Hypermarket",
+    "emirate": "Sharjah",
+    "address": "Abdullah Bin Rawaha Street, Sharjah",
+    "lat": 25.33759,
+    "lng": 55.39021,
+    "phone": "+971 56 318 1657",
+    "hours": "Mo-Su 08:00-01:00"
+   },
+   {
+    "id": "g23",
+    "name": "Nesto Hypermarket",
+    "emirate": "Umm Al Quwain",
+    "address": "طريق الملك فيصل",
+    "lat": 25.50293,
+    "lng": 55.5507,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g24",
+    "name": "Nesto Hypermarket - UAQ 2",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "lat": 25.54163,
+    "lng": 55.73324,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026856
@@ -2824,6 +2918,9 @@
     "id": "o0",
     "name": "Al Madina Hypermarket",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.252,
     "lng": 54.62702,
     "osm": "node/4584229490"
@@ -2832,6 +2929,9 @@
     "id": "o1",
     "name": "Al Madina Supermarket",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.15043,
     "lng": 55.82886,
     "osm": "way/483258794"
@@ -2840,6 +2940,9 @@
     "id": "o2",
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.26518,
     "lng": 55.42536,
     "osm": "node/2482254364"
@@ -2848,6 +2951,9 @@
     "id": "o3",
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.12281,
     "lng": 55.2225,
     "osm": "node/4637113589"
@@ -2857,6 +2963,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "Gardens Boulevard",
+    "hours": "",
+    "phone": "",
     "lat": 25.04638,
     "lng": 55.13062,
     "osm": "node/4898154875"
@@ -2866,6 +2974,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "Al Barsha 1 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.11405,
     "lng": 55.19339,
     "osm": "node/4898467826"
@@ -2874,6 +2984,9 @@
     "id": "o6",
     "name": "AL Madina Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.24604,
     "lng": 55.31024,
     "osm": "node/4902841760"
@@ -2883,6 +2996,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "18A Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.24529,
     "lng": 55.30625,
     "osm": "node/4904384875"
@@ -2892,6 +3007,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "16th Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.23814,
     "lng": 55.30234,
     "osm": "node/4904979627"
@@ -2901,6 +3018,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "414 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.18579,
     "lng": 55.40926,
     "osm": "node/4911003586"
@@ -2909,6 +3028,9 @@
     "id": "o10",
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.15785,
     "lng": 55.25085,
     "osm": "node/4915748310"
@@ -2918,6 +3040,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "20 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.27244,
     "lng": 55.30302,
     "osm": "node/4929464010"
@@ -2927,6 +3051,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "Al Sabkha Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.2737,
     "lng": 55.3021,
     "osm": "node/4931515932"
@@ -2936,6 +3062,8 @@
     "name": "Al Madina Supermaket",
     "emirate": "Dubai",
     "address": "45 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.2941,
     "lng": 55.38502,
     "osm": "node/4937618027"
@@ -2945,6 +3073,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "Naif Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.27425,
     "lng": 55.30756,
     "osm": "node/4938819054"
@@ -2954,6 +3084,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Dubai",
     "address": "Omar Bin Al Khattab Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.27256,
     "lng": 55.31575,
     "osm": "node/4939135777"
@@ -2963,6 +3095,8 @@
     "name": "Al Madina Supermart",
     "emirate": "Dubai",
     "address": "28 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.2724,
     "lng": 55.31405,
     "osm": "node/4941109751"
@@ -2972,6 +3106,8 @@
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
     "address": "Ras Al Khor Road, دبي",
+    "hours": "",
+    "phone": "",
     "lat": 25.18248,
     "lng": 55.37739,
     "osm": "node/5121938022"
@@ -2980,6 +3116,9 @@
     "id": "o18",
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.25837,
     "lng": 55.29851,
     "osm": "node/11341419427"
@@ -2988,6 +3127,9 @@
     "id": "o19",
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.19392,
     "lng": 55.40599,
     "osm": "node/12358180750"
@@ -2996,6 +3138,9 @@
     "id": "o20",
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.27186,
     "lng": 55.38204,
     "osm": "node/13159046204"
@@ -3005,6 +3150,8 @@
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
     "address": "Street 20",
+    "hours": "",
+    "phone": "",
     "lat": 25.00575,
     "lng": 55.10324,
     "osm": "way/499168285"
@@ -3014,6 +3161,8 @@
     "name": "Al Madina Hypermarket",
     "emirate": "Dubai",
     "address": "Al Maktoum Hospital Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.27025,
     "lng": 55.31412,
     "osm": "way/503641324"
@@ -3022,6 +3171,9 @@
     "id": "o23",
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.32082,
     "lng": 55.38692,
     "osm": "node/4291516792"
@@ -3031,6 +3183,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Khabab Bin Al Arat Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.34582,
     "lng": 55.39282,
     "osm": "node/4320571690"
@@ -3039,6 +3193,9 @@
     "id": "o25",
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.31244,
     "lng": 55.37597,
     "osm": "node/4336604156"
@@ -3047,6 +3204,9 @@
     "id": "o26",
     "name": "Al Madina Supermarket LLC",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.37582,
     "lng": 55.40323,
     "osm": "node/4476171827"
@@ -3055,6 +3215,9 @@
     "id": "o27",
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.30793,
     "lng": 55.37413,
     "osm": "node/4924527561"
@@ -3063,6 +3226,9 @@
     "id": "o28",
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.31232,
     "lng": 55.37832,
     "osm": "node/4924527567"
@@ -3072,6 +3238,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Arabian Gulf Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.36351,
     "lng": 55.38969,
     "osm": "node/4927040790"
@@ -3081,6 +3249,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Malaka Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.30107,
     "lng": 55.37284,
     "osm": "node/4927219690"
@@ -3090,6 +3260,8 @@
     "name": "Al Madina Super Market",
     "emirate": "Sharjah",
     "address": "1st Industrial Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.32289,
     "lng": 55.40425,
     "osm": "node/4929561479"
@@ -3099,6 +3271,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Al Maraija Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.35536,
     "lng": 55.38111,
     "osm": "node/4929564920"
@@ -3108,6 +3282,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.31893,
     "lng": 55.375,
     "osm": "node/4931523185"
@@ -3117,6 +3293,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "16 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.3577,
     "lng": 55.39068,
     "osm": "node/4931547237"
@@ -3126,6 +3304,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "17 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.32855,
     "lng": 55.37642,
     "osm": "node/4932506537"
@@ -3135,6 +3315,8 @@
     "name": "Al Madina Hypermarket",
     "emirate": "Sharjah",
     "address": "Omar Abu Reesheh Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.32181,
     "lng": 55.38417,
     "osm": "node/4937255784"
@@ -3144,6 +3326,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Al Ezz Bin Abdulsalam Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.33802,
     "lng": 55.3883,
     "osm": "node/4937468911"
@@ -3153,6 +3337,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "Hateb Bin Abi Balata'ah Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.34973,
     "lng": 55.4004,
     "osm": "node/4944653850"
@@ -3162,6 +3348,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "4 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.35154,
     "lng": 55.38941,
     "osm": "node/4952956245"
@@ -3170,6 +3358,9 @@
     "id": "o40",
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.36976,
     "lng": 55.40146,
     "osm": "node/4969920142"
@@ -3178,6 +3369,9 @@
     "id": "o41",
     "name": "Al Madina Hypermarket",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.36442,
     "lng": 55.39428,
     "osm": "way/458013161"
@@ -3187,6 +3381,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "49 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.33204,
     "lng": 55.39169,
     "osm": "way/503422581"
@@ -3196,6 +3392,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Sharjah",
     "address": "King Abdul Aziz Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.34682,
     "lng": 55.39095,
     "osm": "way/503457029"
@@ -3204,6 +3402,9 @@
     "id": "o44",
     "name": "Almadina Supermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.43886,
     "lng": 55.54759,
     "osm": "node/4906707407"
@@ -3212,6 +3413,9 @@
     "id": "o45",
     "name": "Al Madina Super Market",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.43299,
     "lng": 55.56375,
     "osm": "node/4906707418"
@@ -3220,6 +3424,9 @@
     "id": "o46",
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.40488,
     "lng": 55.49974,
     "osm": "node/4927406588"
@@ -3229,6 +3436,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
     "address": "Al Zaher Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.40554,
     "lng": 55.43327,
     "osm": "node/4940908516"
@@ -3238,6 +3447,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
     "address": "68 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.41023,
     "lng": 55.44934,
     "osm": "node/4941014544"
@@ -3246,6 +3457,9 @@
     "id": "o49",
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.43847,
     "lng": 55.54945,
     "osm": "node/4962301918"
@@ -3254,6 +3468,9 @@
     "id": "o50",
     "name": "Al madina super market",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.37588,
     "lng": 55.47627,
     "osm": "node/5142648225"
@@ -3262,6 +3479,9 @@
     "id": "o51",
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.40561,
     "lng": 55.50099,
     "osm": "way/502484756"
@@ -3270,6 +3490,9 @@
     "id": "o52",
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.43785,
     "lng": 55.51314,
     "osm": "way/503432869"
@@ -3279,6 +3502,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
     "address": "69 Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.41985,
     "lng": 55.45029,
     "osm": "way/503624856"
@@ -3288,6 +3513,8 @@
     "name": "Al Madina Supermarket",
     "emirate": "Ajman",
     "address": "Abu Bakr Al Siddiq Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.41117,
     "lng": 55.44108,
     "osm": "way/504237243"
@@ -3296,6 +3523,9 @@
     "id": "o55",
     "name": "Al Madina supermarket",
     "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.12502,
     "lng": 56.35415,
     "osm": "node/5396197413"
@@ -3304,6 +3534,9 @@
     "id": "o56",
     "name": "Al Madina Supermarket",
     "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.15763,
     "lng": 56.34586,
     "osm": "node/7489120402"
@@ -3313,9 +3546,391 @@
     "name": "Al Madina supermarket",
     "emirate": "Fujairah",
     "address": "طريق الملك فيصل",
+    "hours": "",
+    "phone": "",
     "lat": 25.13814,
     "lng": 56.35082,
     "osm": "node/8106047717"
+   },
+   {
+    "id": "g58",
+    "name": "al madina",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.34088,
+    "lng": 54.49071,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g59",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49519,
+    "lng": 54.37981,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g60",
+    "name": "Al Madina Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "1",
+    "lat": 24.50034,
+    "lng": 54.37248,
+    "phone": "+971563541781",
+    "hours": "Mo-Su 06:30-02:00"
+   },
+   {
+    "id": "g61",
+    "name": "Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "شارع 21أ, دبي",
+    "lat": 25.26203,
+    "lng": 55.2907,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g62",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.29366,
+    "lng": 55.37577,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g63",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Dubai",
+    "address": "Al Murraqqabat Road",
+    "lat": 25.2652,
+    "lng": 55.32619,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g64",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "الكرامة, دبي",
+    "lat": 25.24875,
+    "lng": 55.3052,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g65",
+    "name": "al madeena super market",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.15806,
+    "lng": 55.40755,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g66",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "Al Hamriyah Street",
+    "lat": 25.28886,
+    "lng": 55.32579,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g67",
+    "name": "Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26223,
+    "lng": 55.32008,
+    "phone": "+971 4 228 4142",
+    "hours": "Mo-Su,PH 07:30-24:00,00:00-00:30"
+   },
+   {
+    "id": "g68",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.13964,
+    "lng": 55.22059,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g69",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Dubai",
+    "address": "Street 2b, دبي",
+    "lat": 25.12329,
+    "lng": 55.2283,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g70",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "11 Street",
+    "lat": 25.01081,
+    "lng": 55.1052,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g71",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.15292,
+    "lng": 55.24316,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g72",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1578,
+    "lng": 55.24929,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g73",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "Amman Street",
+    "lat": 25.29625,
+    "lng": 55.38607,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g74",
+    "name": "Al Madina Hypermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.28214,
+    "lng": 55.40412,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g75",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26829,
+    "lng": 55.43133,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g76",
+    "name": "Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "شارع صلاح الدين",
+    "lat": 25.27061,
+    "lng": 55.32244,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g77",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.27523,
+    "lng": 55.29692,
+    "phone": "",
+    "hours": "Mo-Su 07:00-02:00"
+   },
+   {
+    "id": "g78",
+    "name": "Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.05193,
+    "lng": 55.20805,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g79",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.29986,
+    "lng": 55.37525,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g80",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "University City Road",
+    "lat": 25.34591,
+    "lng": 55.40059,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g81",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.36139,
+    "lng": 55.38863,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g82",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "Omair Bin Abi Waqas Street",
+    "lat": 25.33484,
+    "lng": 55.3973,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g83",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "Othman Bin Madhoon Street",
+    "lat": 25.34194,
+    "lng": 55.39716,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g84",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Sharjah",
+    "address": "Al Ezz Bin Abdulsalam Street",
+    "lat": 25.3365,
+    "lng": 55.38912,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g85",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "Ma'aqal Bin Al Munther Street",
+    "lat": 25.34265,
+    "lng": 55.39291,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g86",
+    "name": "Al Madina",
+    "emirate": "Sharjah",
+    "address": "Sheikh Mohammed bin Saqr Al Qasimi Street",
+    "lat": 25.3613,
+    "lng": 55.42312,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g87",
+    "name": "Al Madina",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39485,
+    "lng": 55.49433,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g88",
+    "name": "Al Madina",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39036,
+    "lng": 55.46546,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g89",
+    "name": "Al Madeena",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.40017,
+    "lng": 55.44613,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g90",
+    "name": "Al Madina",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39911,
+    "lng": 55.44812,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g91",
+    "name": "Al Madina",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Abdul Aziz Street",
+    "lat": 25.39919,
+    "lng": 55.45076,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g92",
+    "name": "Al Madeena Supermarket",
+    "emirate": "Ajman",
+    "address": "Abad bin Bashar Street",
+    "lat": 25.39131,
+    "lng": 55.43713,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g93",
+    "name": "Al Madina",
+    "emirate": "Ajman",
+    "address": "Shiekh Ammar Bin Hummaid Road",
+    "lat": 25.43933,
+    "lng": 55.52332,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g94",
+    "name": "Al Madina Hypermarket",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39235,
+    "lng": 55.46725,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g95",
+    "name": "Al Madina Supermarket",
+    "emirate": "Fujairah",
+    "address": "",
+    "lat": 25.12235,
+    "lng": 56.34213,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026858,
@@ -3344,6 +3959,9 @@
     "id": "o0",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48601,
     "lng": 54.36408,
     "osm": "node/2361293103"
@@ -3352,6 +3970,9 @@
     "id": "o1",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.47462,
     "lng": 54.34991,
     "osm": "node/2361293910"
@@ -3360,6 +3981,9 @@
     "id": "o2",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48907,
     "lng": 54.35714,
     "osm": "node/2361294470"
@@ -3368,6 +3992,9 @@
     "id": "o3",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48489,
     "lng": 54.36034,
     "osm": "node/2361297180"
@@ -3376,6 +4003,9 @@
     "id": "o4",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.34685,
     "lng": 54.51515,
     "osm": "node/3926521219"
@@ -3384,6 +4014,9 @@
     "id": "o5",
     "name": "KM Trading",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48211,
     "lng": 54.36192,
     "osm": "node/4331992795"
@@ -3392,6 +4025,9 @@
     "id": "o6",
     "name": "KM Trading Co",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.2228,
     "lng": 55.76476,
     "osm": "node/4746334800"
@@ -3400,6 +4036,9 @@
     "id": "o7",
     "name": "K.M. Trading Dept. Sore",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.49743,
     "lng": 54.37173,
     "osm": "node/11246875891"
@@ -3408,6 +4047,9 @@
     "id": "o8",
     "name": "KM Trading",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.23588,
     "lng": 55.3179,
     "osm": "node/8914192417"
@@ -3417,6 +4059,8 @@
     "name": "K M Trading Centre",
     "emirate": "Sharjah",
     "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.35567,
     "lng": 55.38751,
     "osm": "way/501844805"
@@ -3425,9 +4069,72 @@
     "id": "o10",
     "name": "KM Trading",
     "emirate": "Fujairah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.1294,
     "lng": 56.32759,
     "osm": "way/195268204"
+   },
+   {
+    "id": "g11",
+    "name": "K.M. HYPERMARKET TCA",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49137,
+    "lng": 54.38099,
+    "phone": "",
+    "hours": "Mo-Fr 08:00-24:00"
+   },
+   {
+    "id": "g12",
+    "name": "KM Hypermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48614,
+    "lng": 54.37398,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g13",
+    "name": "K.M. HYPERMARKET",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.34567,
+    "lng": 54.48646,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g14",
+    "name": "K.M. Hypermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.26585,
+    "lng": 55.76978,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g15",
+    "name": "K.M. Hypermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.2588,
+    "lng": 55.30594,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g16",
+    "name": "KM Trading abu shaghara",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.34095,
+    "lng": 55.40005,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026859
@@ -3859,6 +4566,9 @@
     "id": "o0",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.38862,
     "lng": 55.43472,
     "osm": "node/2467550292"
@@ -3868,6 +4578,8 @@
     "name": "Sharjah Cooperative Society",
     "emirate": "Sharjah",
     "address": "Al Taawun Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.31393,
     "lng": 55.37377,
     "osm": "node/4273789190"
@@ -3876,6 +4588,9 @@
     "id": "o2",
     "name": "Sharjah Cooperative Society",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29108,
     "lng": 55.50054,
     "osm": "node/4394516391"
@@ -3884,6 +4599,9 @@
     "id": "o3",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.33194,
     "lng": 55.39604,
     "osm": "node/4609268293"
@@ -3893,6 +4611,8 @@
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
     "address": "Al Taawun Street, Sharjah",
+    "hours": "",
+    "phone": "",
     "lat": 25.31719,
     "lng": 55.37529,
     "osm": "node/4879030822"
@@ -3902,6 +4622,8 @@
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
     "address": "شراع مليحة",
+    "hours": "",
+    "phone": "",
     "lat": 25.22231,
     "lng": 55.61427,
     "osm": "node/7412059885"
@@ -3910,6 +4632,9 @@
     "id": "o6",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.34716,
     "lng": 56.30857,
     "osm": "node/7540131573"
@@ -3918,6 +4643,9 @@
     "id": "o7",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.96964,
     "lng": 55.77701,
     "osm": "node/7540156546"
@@ -3926,6 +4654,9 @@
     "id": "o8",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.61361,
     "lng": 56.2755,
     "osm": "node/7540170977"
@@ -3934,6 +4665,9 @@
     "id": "o9",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29614,
     "lng": 55.46265,
     "osm": "node/7540215160"
@@ -3942,6 +4676,9 @@
     "id": "o10",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.28873,
     "lng": 56.24869,
     "osm": "node/7540244261"
@@ -3950,6 +4687,9 @@
     "id": "o11",
     "name": "Sharjah Cooperative Society",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.2755,
     "lng": 55.73657,
     "osm": "node/7540278800"
@@ -3958,6 +4698,9 @@
     "id": "o12",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.48331,
     "lng": 55.53219,
     "osm": "node/7540304218"
@@ -3966,6 +4709,9 @@
     "id": "o13",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.35818,
     "lng": 55.40835,
     "osm": "node/7540363532"
@@ -3974,6 +4720,9 @@
     "id": "o14",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.33003,
     "lng": 55.59895,
     "osm": "node/7540421153"
@@ -3982,6 +4731,9 @@
     "id": "o15",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.13465,
     "lng": 55.88356,
     "osm": "node/7540421759"
@@ -3990,6 +4742,9 @@
     "id": "o16",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.31032,
     "lng": 55.4559,
     "osm": "node/7540452409"
@@ -3998,6 +4753,9 @@
     "id": "o17",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.28052,
     "lng": 55.87303,
     "osm": "node/7540466136"
@@ -4006,6 +4764,9 @@
     "id": "o18",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.39221,
     "lng": 56.35156,
     "osm": "node/7540473951"
@@ -4014,6 +4775,9 @@
     "id": "o19",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.01412,
     "lng": 55.87548,
     "osm": "node/7540496573"
@@ -4022,6 +4786,9 @@
     "id": "o20",
     "name": "Sharjah Cooperative Society",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.30841,
     "lng": 55.49385,
     "osm": "node/7540505167"
@@ -4030,6 +4797,9 @@
     "id": "o21",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29148,
     "lng": 55.48019,
     "osm": "node/7540556804"
@@ -4038,6 +4808,9 @@
     "id": "o22",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.28287,
     "lng": 55.47732,
     "osm": "node/7540574464"
@@ -4046,6 +4819,9 @@
     "id": "o23",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.30938,
     "lng": 55.48991,
     "osm": "node/7540594019"
@@ -4054,6 +4830,9 @@
     "id": "o24",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.30938,
     "lng": 55.49576,
     "osm": "node/8944241259"
@@ -4062,6 +4841,9 @@
     "id": "o25",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.01903,
     "lng": 56.36002,
     "osm": "node/8944241268"
@@ -4070,6 +4852,9 @@
     "id": "o26",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.31335,
     "lng": 55.36903,
     "osm": "node/10020070369"
@@ -4078,6 +4863,9 @@
     "id": "o27",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.30326,
     "lng": 55.58658,
     "osm": "node/10020070370"
@@ -4086,6 +4874,9 @@
     "id": "o28",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29567,
     "lng": 55.41989,
     "osm": "node/10020070371"
@@ -4094,6 +4885,9 @@
     "id": "o29",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29989,
     "lng": 55.48847,
     "osm": "node/10020070372"
@@ -4102,6 +4896,9 @@
     "id": "o30",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29993,
     "lng": 55.4688,
     "osm": "node/11012454842"
@@ -4111,6 +4908,8 @@
     "name": "Sharjah Co-Op Society",
     "emirate": "Sharjah",
     "address": "Sheikh Khalid bin Mohammed al Qasimi Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.37032,
     "lng": 55.4267,
     "osm": "way/196688960"
@@ -4119,6 +4918,9 @@
     "id": "o32",
     "name": "Sharjah Co-op",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.3483,
     "lng": 55.46112,
     "osm": "way/209353333"
@@ -4127,6 +4929,9 @@
     "id": "o33",
     "name": "Sharjah Coop",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.37363,
     "lng": 55.39946,
     "osm": "way/461839093"
@@ -4135,9 +4940,42 @@
     "id": "o34",
     "name": "Sharjah Cooperative Society",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.05293,
     "lng": 56.34847,
     "osm": "way/576880957"
+   },
+   {
+    "id": "g35",
+    "name": "Sharjah Coop",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.37613,
+    "lng": 55.63552,
+    "phone": "+971 6 516 4555;+971 600 548884",
+    "hours": "Mo-Su 07:00-24:00"
+   },
+   {
+    "id": "g36",
+    "name": "Sharjah Co-operative Society",
+    "emirate": "Sharjah",
+    "address": "المجاز 3",
+    "lat": 25.33516,
+    "lng": 55.37184,
+    "phone": "+971 6 516 4555;+971 600 548884",
+    "hours": "24/7"
+   },
+   {
+    "id": "g37",
+    "name": "Sharjah Co-op Society",
+    "emirate": "Sharjah",
+    "address": "340, Sheikh Zayed Street, Sharjah",
+    "lat": 25.34632,
+    "lng": 55.42267,
+    "phone": "+971 6 516 4555;+971 600 548884",
+    "hours": "24/7"
    }
   ],
   "createdAt": 1796305026863,
@@ -4164,6 +5002,8 @@
     "name": "Abu Dhabi Cooperative - Muroor",
     "emirate": "Abu Dhabi",
     "address": "أبو ظبي",
+    "hours": "",
+    "phone": "",
     "lat": 24.4336,
     "lng": 54.43956,
     "osm": "node/1115070511"
@@ -4172,6 +5012,9 @@
     "id": "o1",
     "name": "Abu Dhabi Cooperative",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.51959,
     "lng": 54.37147,
     "osm": "node/1802381603"
@@ -4180,6 +5023,9 @@
     "id": "o2",
     "name": "Abu Dhabi Cooperative Society",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.47695,
     "lng": 54.35289,
     "osm": "node/5143672434"
@@ -4188,6 +5034,9 @@
     "id": "o3",
     "name": "Abu Dhabi Co-operative Society",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.46206,
     "lng": 54.35979,
     "osm": "way/79959422"
@@ -4196,9 +5045,52 @@
     "id": "o4",
     "name": "Abu Dhabi Coop",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.41435,
     "lng": 54.49935,
     "osm": "way/1081393119"
+   },
+   {
+    "id": "g5",
+    "name": "Coop",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4721,
+    "lng": 54.34071,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g6",
+    "name": "COOP",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49305,
+    "lng": 54.37429,
+    "phone": "",
+    "hours": "24/7"
+   },
+   {
+    "id": "g7",
+    "name": "COOP",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48371,
+    "lng": 54.36509,
+    "phone": "",
+    "hours": "24/7"
+   },
+   {
+    "id": "g8",
+    "name": "Coop",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.41988,
+    "lng": 54.57869,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026864
@@ -4276,6 +5168,9 @@
     "id": "o0",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.46546,
     "lng": 54.33457,
     "osm": "node/769861678"
@@ -4285,6 +5180,8 @@
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
     "address": "Abu Dhabi Gate Ciy",
+    "hours": "",
+    "phone": "",
     "lat": 24.39326,
     "lng": 54.49378,
     "osm": "node/2146138023"
@@ -4293,6 +5190,9 @@
     "id": "o2",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.47307,
     "lng": 54.37739,
     "osm": "node/2568284440"
@@ -4301,6 +5201,9 @@
     "id": "o3",
     "name": "Spinneys Market",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.45015,
     "lng": 54.60096,
     "osm": "node/3177604705"
@@ -4310,6 +5213,8 @@
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
     "address": "Al Falah New Community",
+    "hours": "",
+    "phone": "",
     "lat": 24.45444,
     "lng": 54.72329,
     "osm": "node/3837406181"
@@ -4318,6 +5223,9 @@
     "id": "o5",
     "name": "Spinneys Market",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.41347,
     "lng": 54.46311,
     "osm": "node/3848385006"
@@ -4326,6 +5234,9 @@
     "id": "o6",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48979,
     "lng": 54.37177,
     "osm": "node/4269921596"
@@ -4334,6 +5245,9 @@
     "id": "o7",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.49327,
     "lng": 54.36916,
     "osm": "node/4523487595"
@@ -4342,6 +5256,9 @@
     "id": "o8",
     "name": "spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.32706,
     "lng": 54.53365,
     "osm": "node/4688851389"
@@ -4350,6 +5267,9 @@
     "id": "o9",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48736,
     "lng": 54.35754,
     "osm": "node/4725062810"
@@ -4358,6 +5278,9 @@
     "id": "o10",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.40369,
     "lng": 54.54963,
     "osm": "node/5189327621"
@@ -4367,6 +5290,8 @@
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
     "address": "St. Regis Saadiyat, St. Regis Saadiyat Island, أبو ظبي",
+    "hours": "",
+    "phone": "",
     "lat": 24.53826,
     "lng": 54.42494,
     "osm": "node/7598031614"
@@ -4376,6 +5301,8 @@
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
     "address": "شارع 11",
+    "hours": "",
+    "phone": "",
     "lat": 24.34913,
     "lng": 54.49188,
     "osm": "node/7608953147"
@@ -4384,6 +5311,9 @@
     "id": "o13",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.38034,
     "lng": 54.5072,
     "osm": "node/7608975116"
@@ -4392,6 +5322,9 @@
     "id": "o14",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.50299,
     "lng": 54.39039,
     "osm": "node/7609021476"
@@ -4400,6 +5333,9 @@
     "id": "o15",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.48814,
     "lng": 54.40198,
     "osm": "node/10886119654"
@@ -4408,6 +5344,9 @@
     "id": "o16",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.4075,
     "lng": 54.52593,
     "osm": "node/11807144798"
@@ -4416,6 +5355,9 @@
     "id": "o17",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.4423,
     "lng": 54.60796,
     "osm": "node/11807144799"
@@ -4424,6 +5366,9 @@
     "id": "o18",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.41905,
     "lng": 54.46405,
     "osm": "node/11807144800"
@@ -4432,6 +5377,9 @@
     "id": "o19",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.49331,
     "lng": 54.58661,
     "osm": "node/11807144801"
@@ -4440,6 +5388,9 @@
     "id": "o20",
     "name": "Spinneys",
     "emirate": "Abu Dhabi",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.2364,
     "lng": 55.63811,
     "osm": "node/11868955363"
@@ -4448,6 +5399,9 @@
     "id": "o21",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.16814,
     "lng": 55.22805,
     "osm": "node/621564163"
@@ -4456,6 +5410,9 @@
     "id": "o22",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.08606,
     "lng": 55.14868,
     "osm": "node/718465847"
@@ -4464,6 +5421,9 @@
     "id": "o23",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.05421,
     "lng": 55.1717,
     "osm": "node/1013709397"
@@ -4472,6 +5432,9 @@
     "id": "o24",
     "name": "Spinneys Super Market",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.23576,
     "lng": 55.30793,
     "osm": "node/1114641457"
@@ -4480,6 +5443,9 @@
     "id": "o25",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.1268,
     "lng": 55.397,
     "osm": "node/1612040539"
@@ -4488,6 +5454,9 @@
     "id": "o26",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.04609,
     "lng": 55.24224,
     "osm": "node/2043412835"
@@ -4496,6 +5465,9 @@
     "id": "o27",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.18857,
     "lng": 55.26449,
     "osm": "node/2375973993"
@@ -4504,6 +5476,9 @@
     "id": "o28",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.22031,
     "lng": 55.36575,
     "osm": "node/3815262377"
@@ -4512,6 +5487,9 @@
     "id": "o29",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.26897,
     "lng": 55.37911,
     "osm": "node/4166044032"
@@ -4520,6 +5498,9 @@
     "id": "o30",
     "name": "Spinneys Mirdif",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.22252,
     "lng": 55.43526,
     "osm": "node/4426278879"
@@ -4529,6 +5510,8 @@
     "name": "Spinneys",
     "emirate": "Dubai",
     "address": "Centro Courtyard 2",
+    "hours": "",
+    "phone": "",
     "lat": 25.08175,
     "lng": 55.35142,
     "osm": "node/4464643692"
@@ -4537,6 +5520,9 @@
     "id": "o32",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.22539,
     "lng": 55.42455,
     "osm": "node/4602188399"
@@ -4545,6 +5531,9 @@
     "id": "o33",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.23245,
     "lng": 55.38597,
     "osm": "node/4919228442"
@@ -4553,6 +5542,9 @@
     "id": "o34",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.10529,
     "lng": 55.14942,
     "osm": "node/5237748126"
@@ -4561,6 +5553,9 @@
     "id": "o35",
     "name": "Spinneys Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.02466,
     "lng": 55.15234,
     "osm": "node/5289767422"
@@ -4569,6 +5564,9 @@
     "id": "o36",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.19245,
     "lng": 55.27287,
     "osm": "node/5472602721"
@@ -4577,6 +5575,9 @@
     "id": "o37",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.23167,
     "lng": 55.26365,
     "osm": "node/6127822286"
@@ -4585,6 +5586,9 @@
     "id": "o38",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.06774,
     "lng": 55.14153,
     "osm": "node/8520267975"
@@ -4593,6 +5597,9 @@
     "id": "o39",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.21644,
     "lng": 55.25347,
     "osm": "node/8643885938"
@@ -4602,6 +5609,8 @@
     "name": "Spinneys",
     "emirate": "Dubai",
     "address": "Nad Al Sheba - Nad Al Sheba 1 - Dubai - Verenigde Arabische Emiraten",
+    "hours": "",
+    "phone": "",
     "lat": 25.14228,
     "lng": 55.31554,
     "osm": "node/9443831327"
@@ -4610,6 +5619,9 @@
     "id": "o41",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.007,
     "lng": 55.30105,
     "osm": "node/10701655891"
@@ -4618,6 +5630,9 @@
     "id": "o42",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.01781,
     "lng": 55.24696,
     "osm": "node/11807144802"
@@ -4626,6 +5641,9 @@
     "id": "o43",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.03229,
     "lng": 55.28315,
     "osm": "node/11807144803"
@@ -4634,6 +5652,9 @@
     "id": "o44",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.02882,
     "lng": 55.20734,
     "osm": "node/11807144804"
@@ -4642,6 +5663,9 @@
     "id": "o45",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.07035,
     "lng": 55.22608,
     "osm": "node/11807144806"
@@ -4650,6 +5674,9 @@
     "id": "o46",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.00973,
     "lng": 55.28988,
     "osm": "node/11807144807"
@@ -4658,6 +5685,9 @@
     "id": "o47",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.09162,
     "lng": 55.3698,
     "osm": "node/11807144808"
@@ -4666,6 +5696,9 @@
     "id": "o48",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.2498,
     "lng": 55.35236,
     "osm": "node/11807144809"
@@ -4674,6 +5707,9 @@
     "id": "o49",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.16205,
     "lng": 55.37392,
     "osm": "node/11807144811"
@@ -4682,6 +5718,9 @@
     "id": "o50",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.02948,
     "lng": 55.25383,
     "osm": "node/11807144812"
@@ -4690,6 +5729,9 @@
     "id": "o51",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.08019,
     "lng": 55.15339,
     "osm": "node/11807144813"
@@ -4698,6 +5740,9 @@
     "id": "o52",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.11427,
     "lng": 55.24672,
     "osm": "node/11807144815"
@@ -4706,6 +5751,9 @@
     "id": "o53",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.09471,
     "lng": 55.21403,
     "osm": "node/11807144816"
@@ -4714,6 +5762,9 @@
     "id": "o54",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.20592,
     "lng": 55.34522,
     "osm": "node/11807144817"
@@ -4722,6 +5773,9 @@
     "id": "o55",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.19379,
     "lng": 55.26361,
     "osm": "node/11807144818"
@@ -4730,6 +5784,9 @@
     "id": "o56",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.20472,
     "lng": 55.27556,
     "osm": "node/11807144819"
@@ -4738,6 +5795,9 @@
     "id": "o57",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.18685,
     "lng": 55.2774,
     "osm": "node/11807144821"
@@ -4747,6 +5807,8 @@
     "name": "Spinneys",
     "emirate": "Dubai",
     "address": "Dubai 13 street 20 Arabian Ranches 3 Souk, Dubai",
+    "hours": "",
+    "phone": "",
     "lat": 25.07019,
     "lng": 55.32423,
     "osm": "node/11868955364"
@@ -4755,6 +5817,9 @@
     "id": "o59",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.10961,
     "lng": 55.22383,
     "osm": "node/12071541567"
@@ -4763,6 +5828,9 @@
     "id": "o60",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.20632,
     "lng": 55.2757,
     "osm": "node/12078989869"
@@ -4771,6 +5839,9 @@
     "id": "o61",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 24.96283,
     "lng": 55.15086,
     "osm": "node/12857166403"
@@ -4779,6 +5850,9 @@
     "id": "o62",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.09867,
     "lng": 55.20138,
     "osm": "node/12912736385"
@@ -4787,6 +5861,9 @@
     "id": "o63",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.1854,
     "lng": 55.26719,
     "osm": "node/13934900693"
@@ -4795,6 +5872,9 @@
     "id": "o64",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.17857,
     "lng": 55.30926,
     "osm": "node/14263606834"
@@ -4803,6 +5883,9 @@
     "id": "o65",
     "name": "Spinneys",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.15173,
     "lng": 55.29554,
     "osm": "way/1112474230"
@@ -4812,6 +5895,8 @@
     "name": "Spinneys",
     "emirate": "Dubai",
     "address": "Al Mankhool, دبي",
+    "hours": "",
+    "phone": "",
     "lat": 25.24945,
     "lng": 55.30008,
     "osm": "relation/18722318"
@@ -4821,6 +5906,8 @@
     "name": "Spinneys",
     "emirate": "Sharjah",
     "address": "King Faisal Street, Sharjah",
+    "hours": "",
+    "phone": "",
     "lat": 25.34273,
     "lng": 55.38724,
     "osm": "node/2377716739"
@@ -4829,6 +5916,9 @@
     "id": "o68",
     "name": "Spinneys",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.24731,
     "lng": 55.59061,
     "osm": "node/11807144810"
@@ -4837,6 +5927,9 @@
     "id": "o69",
     "name": "Spinneys",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.29048,
     "lng": 55.49667,
     "osm": "node/11807144820"
@@ -4845,6 +5938,9 @@
     "id": "o70",
     "name": "Spinneys",
     "emirate": "Sharjah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.31972,
     "lng": 55.48118,
     "osm": "node/11868955365"
@@ -4853,6 +5949,9 @@
     "id": "o71",
     "name": "Spinneys",
     "emirate": "Ajman",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.41739,
     "lng": 55.48721,
     "osm": "node/11807144805"
@@ -4861,6 +5960,9 @@
     "id": "o72",
     "name": "Spinneys",
     "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.68177,
     "lng": 55.7803,
     "osm": "node/1608980948"
@@ -4869,9 +5971,52 @@
     "id": "o73",
     "name": "Spinneys",
     "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.79165,
     "lng": 55.96642,
     "osm": "node/3456903831"
+   },
+   {
+    "id": "g74",
+    "name": "Spinney's",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43114,
+    "lng": 54.43768,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g75",
+    "name": "Spinneys Al Forsan",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.40406,
+    "lng": 54.54883,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g76",
+    "name": "Spinney's",
+    "emirate": "Dubai",
+    "address": "46 Street",
+    "lat": 25.2904,
+    "lng": 55.35427,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g77",
+    "name": "Spinney's",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "lat": 25.39469,
+    "lng": 55.42801,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026866,
@@ -4987,10 +6132,12 @@
   "cat": "groc",
   "type": "super",
   "emirates": [
+   "Abu Dhabi",
    "Dubai",
    "Sharjah",
    "Ajman",
-   "Ras Al Khaimah"
+   "Ras Al Khaimah",
+   "Fujairah"
   ],
   "perm": "not-asked",
   "online": "https://choithrams.com",
@@ -5003,6 +6150,8 @@
     "name": "Choithram",
     "emirate": "Dubai",
     "address": "Al Seba Street, Dubai Marina, Dubai",
+    "hours": "",
+    "phone": "",
     "lat": 25.0688,
     "lng": 55.12999,
     "osm": "node/2054820136"
@@ -5011,6 +6160,9 @@
     "id": "o1",
     "name": "Choithrams Al Rais Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.25659,
     "lng": 55.29513,
     "osm": "node/2521794898"
@@ -5019,6 +6171,9 @@
     "id": "o2",
     "name": "Choithrams",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.00519,
     "lng": 55.16541,
     "osm": "node/4009693552"
@@ -5027,6 +6182,9 @@
     "id": "o3",
     "name": "Choithram",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.06888,
     "lng": 55.20754,
     "osm": "node/4231623190"
@@ -5035,6 +6193,9 @@
     "id": "o4",
     "name": "Choithrams",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.11392,
     "lng": 55.14175,
     "osm": "node/4403480691"
@@ -5044,6 +6205,8 @@
     "name": "Choithrams",
     "emirate": "Dubai",
     "address": "31a Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.2438,
     "lng": 55.34752,
     "osm": "node/4938871328"
@@ -5052,6 +6215,9 @@
     "id": "o6",
     "name": "Choithrams",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.06459,
     "lng": 55.14754,
     "osm": "node/8520597924"
@@ -5060,6 +6226,9 @@
     "id": "o7",
     "name": "Choithrams Park Gate Residences",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.23372,
     "lng": 55.29496,
     "osm": "node/13731925422"
@@ -5068,6 +6237,9 @@
     "id": "o8",
     "name": "Choithrams Sobha Hartland",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.17747,
     "lng": 55.30874,
     "osm": "node/14248689882"
@@ -5076,6 +6248,9 @@
     "id": "o9",
     "name": "Choithram's Supermarket",
     "emirate": "Dubai",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.18671,
     "lng": 55.23901,
     "osm": "way/230778758"
@@ -5085,6 +6260,8 @@
     "name": "Choithrams",
     "emirate": "Dubai",
     "address": "Al Wasl Road",
+    "hours": "",
+    "phone": "",
     "lat": 25.14693,
     "lng": 55.20909,
     "osm": "way/500545527"
@@ -5094,6 +6271,8 @@
     "name": "Choithram's Super Market",
     "emirate": "Sharjah",
     "address": "King Faisal Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.33528,
     "lng": 55.39139,
     "osm": "node/1467809583"
@@ -5103,6 +6282,8 @@
     "name": "Choithram",
     "emirate": "Ajman",
     "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "hours": "",
+    "phone": "",
     "lat": 25.41019,
     "lng": 55.44348,
     "osm": "node/4941252737"
@@ -5111,9 +6292,132 @@
     "id": "o13",
     "name": "Choithrams",
     "emirate": "Ras Al Khaimah",
+    "address": "",
+    "hours": "",
+    "phone": "",
     "lat": 25.71727,
     "lng": 55.8405,
     "osm": "node/3442498341"
+   },
+   {
+    "id": "g14",
+    "name": "Choitram's Fresh",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47004,
+    "lng": 54.34018,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g15",
+    "name": "Choitram",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.22368,
+    "lng": 55.76838,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g16",
+    "name": "Choithrams",
+    "emirate": "Abu Dhabi",
+    "address": "723, شارع حمدان بن محمد",
+    "lat": 24.49571,
+    "lng": 54.37117,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g17",
+    "name": "Choitram Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47399,
+    "lng": 54.35019,
+    "phone": "",
+    "hours": "Mo-Su 07:00-23:30"
+   },
+   {
+    "id": "g18",
+    "name": "Choitram's (Greens Village)",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.09386,
+    "lng": 55.16804,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g19",
+    "name": "Choitrams",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11679,
+    "lng": 55.3896,
+    "phone": "",
+    "hours": "PH,Mo-Su 00:00-24:00"
+   },
+   {
+    "id": "g20",
+    "name": "Choitram",
+    "emirate": "Dubai",
+    "address": "Road E",
+    "lat": 25.02715,
+    "lng": 55.28187,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g21",
+    "name": "Choitrams",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07862,
+    "lng": 55.16726,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g22",
+    "name": "Choitrams",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26822,
+    "lng": 55.30743,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g23",
+    "name": "Choithrams",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.21424,
+    "lng": 55.42854,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g24",
+    "name": "Choithrams",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19275,
+    "lng": 55.26682,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g25",
+    "name": "Choitrams",
+    "emirate": "Fujairah",
+    "address": "",
+    "lat": 25.1224,
+    "lng": 56.34423,
+    "phone": "",
+    "hours": ""
    }
   ],
   "createdAt": 1796305026868
@@ -6515,6 +7819,56 @@
     "lat": 25.12655,
     "lng": 55.24625,
     "osm": "way/241927566"
+   },
+   {
+    "id": "g11",
+    "name": "Shakland Supermarket 3",
+    "emirate": "Dubai",
+    "address": "Al quoz",
+    "lat": 25.12919,
+    "lng": 55.24607,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g12",
+    "name": "SHAKLAND Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.12396,
+    "lng": 55.2371,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g13",
+    "name": "Shakland 4 Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.01066,
+    "lng": 55.10455,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g14",
+    "name": "Shaklan market",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.18877,
+    "lng": 55.40512,
+    "phone": "",
+    "hours": "Mo-Su 07:00-01:00; Fr 07:00-12:45,13:30-01:00"
+   },
+   {
+    "id": "g15",
+    "name": "Shaklan market",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19543,
+    "lng": 55.40149,
+    "phone": "",
+    "hours": "Mo-Su 07:00-01:00; Fr 07:00-12:45,13:30-01:00"
    }
   ],
   "listedOn": [
@@ -6996,8 +8350,8 @@
   "type": "super",
   "cat": "groc",
   "emirates": [
-   "Dubai",
    "Abu Dhabi",
+   "Dubai",
    "Sharjah",
    "Ajman"
   ],
@@ -7223,6 +8577,16 @@
     "lat": 25.41215,
     "lng": 55.44373,
     "osm": "node/4941209115"
+   },
+   {
+    "id": "g20",
+    "name": "Al Adil Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.23898,
+    "lng": 55.30986,
+    "phone": "",
+    "hours": ""
    }
   ],
   "listedOn": [
@@ -20165,70 +21529,109 @@
   ]
  },
  "grandiose": {
-  "name": "Grandiose Supermarket",
+  "name": "Grandiose",
   "type": "super",
   "cat": "groc",
   "emirates": [
-   "Dubai",
    "Abu Dhabi",
-   "Sharjah"
+   "Dubai"
   ],
   "online": "https://www.grandiose.ae",
   "perm": "not-asked",
-  "createdAt": 1796450789778,
-  "local": false,
-  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
-  "re": "^grandiose",
   "branches": [
    {
-    "id": "b1",
-    "name": "Grandiose Souk Madinat",
-    "emirate": "Dubai",
-    "address": ""
-   },
-   {
-    "id": "b2",
-    "name": "Grandiose Mirdif Avenue",
-    "emirate": "Dubai",
-    "address": "Mirdif"
-   },
-   {
-    "id": "b3",
-    "name": "Grandiose Marina Walk",
-    "emirate": "Dubai",
-    "address": "Dubai Marina"
-   },
-   {
-    "id": "b4",
-    "name": "Grandiose Murjan JBR",
-    "emirate": "Dubai",
-    "address": "JBR"
-   },
-   {
-    "id": "b5",
-    "name": "Grandiose Yas Avenue",
+    "id": "g0",
+    "name": "Grandiose",
     "emirate": "Abu Dhabi",
-    "address": "Yas Island"
+    "address": "",
+    "lat": 24.50226,
+    "lng": 54.37563,
+    "phone": "",
+    "hours": ""
    },
    {
-    "id": "b6",
-    "name": "Grandiose Al Qana",
+    "id": "g1",
+    "name": "Grandiose",
     "emirate": "Abu Dhabi",
-    "address": "Al Qana"
+    "address": "",
+    "lat": 24.43341,
+    "lng": 54.6208,
+    "phone": "+971543083759",
+    "hours": "Mo-Su 07:00-24:00"
    },
    {
-    "id": "b7",
-    "name": "Grandiose Al Jimi Avenue",
+    "id": "g2",
+    "name": "Grandiose Supermarket",
     "emirate": "Abu Dhabi",
-    "address": "Al Ain"
+    "address": "",
+    "lat": 24.40296,
+    "lng": 54.49726,
+    "phone": "",
+    "hours": "Mo-Su 07:00-24:00"
    },
    {
-    "id": "b8",
-    "name": "Grandiose Suyoh Centre",
-    "emirate": "Sharjah",
-    "address": "Suyoh"
+    "id": "g3",
+    "name": "Grandiose Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49079,
+    "lng": 54.38551,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Grandiose",
+    "emirate": "Abu Dhabi",
+    "address": "Abu Dhabi",
+    "lat": 24.52089,
+    "lng": 54.43389,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Grandiose Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.02818,
+    "lng": 55.27487,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g6",
+    "name": "Grandiose Supermarket",
+    "emirate": "Dubai",
+    "address": "92 Street, دبي",
+    "lat": 25.11045,
+    "lng": 55.38437,
+    "phone": "",
+    "hours": "PH,Mo-Su 07:00-24:00"
+   },
+   {
+    "id": "g7",
+    "name": "Grandiose",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.06384,
+    "lng": 55.23839,
+    "phone": "",
+    "hours": "07:00-04:00"
+   },
+   {
+    "id": "g8",
+    "name": "Grandiose",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.03544,
+    "lng": 55.22343,
+    "phone": "",
+    "hours": "24/7"
    }
-  ]
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
  },
  "sava": {
   "name": "SAVA",
@@ -34501,5 +35904,1557 @@
     "address": ""
    }
   ]
+ },
+ "fathima": {
+  "name": "Fathima Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ras Al Khaimah"
+  ],
+  "online": "http://www.fathimagroup.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Fatima Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.46819,
+    "lng": 54.37192,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Fatima Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4603,
+    "lng": 54.34781,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Fatima Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43922,
+    "lng": 54.45119,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Fathima General Market",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47978,
+    "lng": 54.36894,
+    "phone": "",
+    "hours": "Sa-Th 08:00-00:00; Fr 08:00-12:00, 13:00-00:00"
+   },
+   {
+    "id": "g4",
+    "name": "Fathima General Market",
+    "emirate": "Abu Dhabi",
+    "address": "16th Street",
+    "lat": 24.34678,
+    "lng": 54.51032,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Fathima general market",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.34644,
+    "lng": 54.51029,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g6",
+    "name": "Fathima Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.07801,
+    "lng": 52.65155,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g7",
+    "name": "Fathima Hypermarket",
+    "emirate": "Dubai",
+    "address": "Khalid Bin Waleed Road",
+    "lat": 25.25672,
+    "lng": 55.30126,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g8",
+    "name": "Al Fatima Supermarket",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "lat": 25.7595,
+    "lng": 55.9196,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "souq-planet": {
+  "name": "Souq Planet",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Souq Planet",
+    "emirate": "Abu Dhabi",
+    "address": "Khalifa City A",
+    "lat": 24.4421,
+    "lng": 54.60754,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Souq Planet",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.42422,
+    "lng": 54.40694,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Souq Planet",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 23.6237,
+    "lng": 53.71582,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "granite-supermarket": {
+  "name": "Granite Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Supermarket Granite",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.42186,
+    "lng": 54.56536,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Supermarket Granite",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47404,
+    "lng": 54.37838,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Granite Hyper Market",
+    "emirate": "Abu Dhabi",
+    "address": "Tawi Shouf Street",
+    "lat": 24.47628,
+    "lng": 54.38138,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Supermarket Granite",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48999,
+    "lng": 54.36454,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Siom Marble & Granite Trading LLC",
+    "emirate": "Sharjah",
+    "address": "oasis - Emirates industrial area sector 7, Al Sajja, PO Box: 22149, Sharjah, UAE, الصجعة الصناعية, Sharjah",
+    "lat": 25.35656,
+    "lng": 55.62816,
+    "phone": "+971565060073",
+    "hours": "Mo-Sa 08:00-18:00"
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "circle-k": {
+  "name": "Circle K",
+  "type": "convenience",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Circle K",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.32321,
+    "lng": 54.52083,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Circle K",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.45252,
+    "lng": 54.60538,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Circle K",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43012,
+    "lng": 54.4376,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Circle K",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.47313,
+    "lng": 54.37707,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Circle K",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.41826,
+    "lng": 54.44041,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Circle K",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.10365,
+    "lng": 55.16301,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g6",
+    "name": "Circle K",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.19094,
+    "lng": 55.27215,
+    "phone": "",
+    "hours": "12:00-24:00"
+   },
+   {
+    "id": "g7",
+    "name": "Circle K",
+    "emirate": "Dubai",
+    "address": "34 Street",
+    "lat": 25.25552,
+    "lng": 55.32694,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "rich-and-fresh": {
+  "name": "Rich & Fresh Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Rich & fresh Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.46532,
+    "lng": 54.3809,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Rich And Fresh Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.43282,
+    "lng": 54.43294,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Rich & Fresh",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.38991,
+    "lng": 54.4966,
+    "phone": "",
+    "hours": "Mo-Su 10:00-22:00"
+   },
+   {
+    "id": "g3",
+    "name": "Rich & Fresh",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.38985,
+    "lng": 54.49714,
+    "phone": "",
+    "hours": "Sa-Th 08:00-22:00; Fr 12:30-22:00"
+   },
+   {
+    "id": "g4",
+    "name": "Rich And Fresh Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "168, شارع جَزِيرة داس",
+    "lat": 24.3404,
+    "lng": 54.53637,
+    "phone": "",
+    "hours": "Mo-Su 08:00-23:00"
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "shaheen-supermarket": {
+  "name": "Shaheen Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Shaheen Super Market",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.46875,
+    "lng": 54.33971,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Shaheen Super Market",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.24219,
+    "lng": 54.71888,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Shaheen supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.30633,
+    "lng": 54.6114,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "fresh-and-more": {
+  "name": "Fresh & More",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Fresh & More SUPERMARKET",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4811,
+    "lng": 54.37343,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Fresh & More",
+    "emirate": "Abu Dhabi",
+    "address": "8th Street",
+    "lat": 24.37281,
+    "lng": 54.5099,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Fresh & More Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "At Tilfahah Street",
+    "lat": 24.49059,
+    "lng": 54.38365,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Fresh & More Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.32242,
+    "lng": 54.53836,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Fresh & More",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.32626,
+    "lng": 54.53485,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Fresh & More",
+    "emirate": "Sharjah",
+    "address": "Masoud Bin Rabee'ah Street",
+    "lat": 25.33925,
+    "lng": 55.39419,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "metro-manila": {
+  "name": "Metro Manila Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Metro Manila Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48972,
+    "lng": 54.36922,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Metro Manila HYPERMARKET",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.49038,
+    "lng": 54.36808,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Metro Manila",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48889,
+    "lng": 54.36149,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "fresh-fruit-mart": {
+  "name": "Fresh Fruit Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Fresh fruit mart",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.34346,
+    "lng": 54.53139,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Fresh Fruit Mart",
+    "emirate": "Abu Dhabi",
+    "address": "أبو ظبي",
+    "lat": 24.32936,
+    "lng": 54.53655,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Fresh Fruit Mart",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.32405,
+    "lng": 54.53731,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "carryfood": {
+  "name": "Carryfood Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "carryfood supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.48212,
+    "lng": 54.35011,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Carry Food",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.09042,
+    "lng": 55.14965,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Carryfood Mini Mart",
+    "emirate": "Dubai",
+    "address": "6 Street",
+    "lat": 25.11422,
+    "lng": 55.20351,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Carry Food",
+    "emirate": "Dubai",
+    "address": "Al Thowima Street",
+    "lat": 25.11161,
+    "lng": 55.18881,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Carryfood",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.22169,
+    "lng": 55.33137,
+    "phone": "",
+    "hours": "24/7"
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "royal-city-market": {
+  "name": "Royal City Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Royal City Market",
+    "emirate": "Abu Dhabi",
+    "address": "Hamdan Bin Mohammed Street",
+    "lat": 24.49608,
+    "lng": 54.3716,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Royal city market",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.4241,
+    "lng": 54.73068,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Royal City Market",
+    "emirate": "Abu Dhabi",
+    "address": "319, شارع النَّصيلة, أبوظبي",
+    "lat": 24.38597,
+    "lng": 54.63871,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "al-rayan-supermarket": {
+  "name": "Al Rayan Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Umm Al Quwain"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Al Rayan Supermarket",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.23585,
+    "lng": 55.69533,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Al Rayan Supermarket",
+    "emirate": "Dubai",
+    "address": "Street 19",
+    "lat": 25.11428,
+    "lng": 55.19497,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Al Rayan Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11314,
+    "lng": 55.19139,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Abraj Al Rayan Supermarket",
+    "emirate": "Sharjah",
+    "address": "Wadea'a Bin Amr Street",
+    "lat": 25.355,
+    "lng": 55.39292,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Al Rayan Supermarket",
+    "emirate": "Umm Al Quwain",
+    "address": "",
+    "lat": 25.57699,
+    "lng": 55.55733,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "sunrise-city": {
+  "name": "Sunrise City Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Sunrise City Super Market",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.23663,
+    "lng": 55.30726,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Sunrise City Supermarket 1",
+    "emirate": "Dubai",
+    "address": "Discovery Garden",
+    "lat": 25.0491,
+    "lng": 55.13092,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Sunrise City Supermarket 2",
+    "emirate": "Dubai",
+    "address": "Discovery Garden",
+    "lat": 25.04874,
+    "lng": 55.13273,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Sunrise City",
+    "emirate": "Sharjah",
+    "address": "Othman Bin Madh'oon Street",
+    "lat": 25.3366,
+    "lng": 55.39315,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Sunrise City",
+    "emirate": "Sharjah",
+    "address": "Salem Bin Omair Street",
+    "lat": 25.33276,
+    "lng": 55.39404,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Sunrise City Supermarket",
+    "emirate": "Sharjah",
+    "address": "Sheikh Saqr Bin Khalid Al Qasimi Street",
+    "lat": 25.35505,
+    "lng": 55.3875,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "nawaes-al-madina": {
+  "name": "Nawaes Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Nawaes Al Madina",
+    "emirate": "Dubai",
+    "address": "26 Street",
+    "lat": 25.29396,
+    "lng": 55.37841,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Nawaes Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.29768,
+    "lng": 55.38323,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Nawaes Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "دبي",
+    "lat": 25.2927,
+    "lng": 55.38056,
+    "phone": "",
+    "hours": "07:00-01:00"
+   },
+   {
+    "id": "g3",
+    "name": "Nawaes Al Madina Supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.30493,
+    "lng": 55.38224,
+    "phone": "+971 6 525 4448;+971 6 525 4994",
+    "hours": "Mo-Su 08:00-00:00"
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "samari": {
+  "name": "Samari Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Samari Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.17994,
+    "lng": 55.37784,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Samari Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.17995,
+    "lng": 55.37796,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Samari Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.17995,
+    "lng": 55.37796,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "jesco": {
+  "name": "Jesco Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Jesco",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26762,
+    "lng": 55.30537,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Jesco Supermarket",
+    "emirate": "Dubai",
+    "address": "4 Street",
+    "lat": 25.28194,
+    "lng": 55.3155,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Jesco Supermarket",
+    "emirate": "Dubai",
+    "address": "Street 23, دبي",
+    "lat": 25.12137,
+    "lng": 55.21627,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Jesco",
+    "emirate": "Sharjah",
+    "address": "Al Nua'man Bin Sinan Street",
+    "lat": 25.35478,
+    "lng": 55.40642,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "seven-eleven": {
+  "name": "7-Eleven",
+  "type": "convenience",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "7 eleven supermarket",
+    "emirate": "Dubai",
+    "address": "Al Hubob Street",
+    "lat": 25.07266,
+    "lng": 55.13711,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "7-Eleven",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11371,
+    "lng": 55.18999,
+    "phone": "",
+    "hours": "24 Hours"
+   },
+   {
+    "id": "g2",
+    "name": "7-Eleven",
+    "emirate": "Dubai",
+    "address": "Al Seedaf Road 1",
+    "lat": 25.11633,
+    "lng": 55.20606,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "7-Eleven",
+    "emirate": "Dubai",
+    "address": "Street 13",
+    "lat": 25.11258,
+    "lng": 55.20462,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "7-Eleven",
+    "emirate": "Dubai",
+    "address": "Al Sa'ada Street",
+    "lat": 25.18593,
+    "lng": 55.25963,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "taj-al-madina": {
+  "name": "Taj Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Taj Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.15776,
+    "lng": 55.2501,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Taj Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.15305,
+    "lng": 55.24501,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Taj Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.28018,
+    "lng": 55.33484,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Taj Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.1526,
+    "lng": 55.24493,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "shams-al-madina": {
+  "name": "Shams Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Shams Al Madina",
+    "emirate": "Dubai",
+    "address": "شارع 41, دبي",
+    "lat": 25.22202,
+    "lng": 55.27168,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Shams Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.10595,
+    "lng": 55.37306,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Shams Al Madina Grocery",
+    "emirate": "Sharjah",
+    "address": "Al Taawun Street",
+    "lat": 25.30668,
+    "lng": 55.3673,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Shams Al Madina",
+    "emirate": "Ajman",
+    "address": "",
+    "lat": 25.39453,
+    "lng": 55.45167,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "al-saqa-plaza": {
+  "name": "Al Saqa Plaza Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Al Saqa Plaza",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.22552,
+    "lng": 55.27299,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Al Saqa Plaza Supermarket",
+    "emirate": "Dubai",
+    "address": "16 Street",
+    "lat": 25.25795,
+    "lng": 55.43747,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Al Saqa Plaza Supermarket",
+    "emirate": "Dubai",
+    "address": "20 Street",
+    "lat": 25.27611,
+    "lng": 55.30991,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "kadooli": {
+  "name": "Kadooli Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Star Kadooli Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25331,
+    "lng": 55.30498,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Kadooli Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.26511,
+    "lng": 55.31654,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Kadooli Supermarket",
+    "emirate": "Dubai",
+    "address": "2a Street",
+    "lat": 25.22455,
+    "lng": 55.37789,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Kadooli Supermarket",
+    "emirate": "Dubai",
+    "address": "15a Street",
+    "lat": 25.22174,
+    "lng": 55.38597,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Kadooli",
+    "emirate": "Ajman",
+    "address": "Sheikh Rashid Bin Humaid Al Nuaimi Street",
+    "lat": 25.41489,
+    "lng": 55.44425,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "seven-days": {
+  "name": "Seven Days Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Seven Days Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.24855,
+    "lng": 55.30702,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Seven Days Supermarket",
+    "emirate": "Dubai",
+    "address": "6c Street",
+    "lat": 25.24192,
+    "lng": 55.29917,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Seven Days Super Market",
+    "emirate": "Dubai",
+    "address": "25 Street",
+    "lat": 25.23031,
+    "lng": 55.37726,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Seven Days Supermarket",
+    "emirate": "Sharjah",
+    "address": "Abdullah Bin Al Nua'man",
+    "lat": 25.34689,
+    "lng": 55.39267,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "noor-al-madina": {
+  "name": "Noor Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Noor Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.25988,
+    "lng": 55.28613,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Noor Al Madina",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.27521,
+    "lng": 55.3727,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Noor Al Madina Supermarket",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.11237,
+    "lng": 55.20516,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "plus-point": {
+  "name": "Plus Point",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Plus Point",
+    "emirate": "Dubai",
+    "address": "Al Marsa Street, دبي",
+    "lat": 25.08795,
+    "lng": 55.14886,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Plus Point",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.0895,
+    "lng": 55.14896,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Plus Point minimart",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.07458,
+    "lng": 55.13879,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Plus Point Supermarket",
+    "emirate": "Sharjah",
+    "address": "Al Khan Street",
+    "lat": 25.33304,
+    "lng": 55.36386,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "fresh-n-plus": {
+  "name": "Fresh n Plus Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Fresh N Plus",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.29814,
+    "lng": 55.38802,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "address": "Sa'ad Bin Abi Waqas Street",
+    "lat": 25.33488,
+    "lng": 55.39861,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "address": "Al Safia Street",
+    "lat": 25.33279,
+    "lng": 55.37187,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Fresh N Plus",
+    "emirate": "Sharjah",
+    "address": "Arab Club Street",
+    "lat": 25.33474,
+    "lng": 55.37427,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g4",
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "address": "Ibrahm Mohammed Al Medfa'a Street",
+    "lat": 25.35214,
+    "lng": 55.38965,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g5",
+    "name": "Fresh n Plus Mart",
+    "emirate": "Sharjah",
+    "address": "Al Zubair Bin Al Awam Street",
+    "lat": 25.35014,
+    "lng": 55.39313,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "quick-supermarket": {
+  "name": "Quick Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "g0",
+    "name": "Quick Supermarket",
+    "emirate": "Sharjah",
+    "address": "Al Nahda Street",
+    "lat": 25.30088,
+    "lng": 55.38086,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g1",
+    "name": "Quick Supermarket",
+    "emirate": "Sharjah",
+    "address": "Bukhara Street",
+    "lat": 25.30188,
+    "lng": 55.37985,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g2",
+    "name": "Quick Supermakret",
+    "emirate": "Sharjah",
+    "address": "Al Nahda Street",
+    "lat": 25.30007,
+    "lng": 55.37929,
+    "phone": "",
+    "hours": ""
+   },
+   {
+    "id": "g3",
+    "name": "Quick Supermarket",
+    "emirate": "Sharjah",
+    "address": "",
+    "lat": 25.30878,
+    "lng": 55.37815,
+    "phone": "",
+    "hours": ""
+   }
+  ],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
  }
 }

@@ -2158,19 +2158,18 @@
   "re": "^medon"
  },
  "grandiose": {
-  "name": "Grandiose Supermarket",
+  "name": "Grandiose",
   "type": "super",
   "cat": "groc",
   "emirates": [
-   "Dubai",
    "Abu Dhabi",
-   "Sharjah"
+   "Dubai"
   ],
   "online": "https://www.grandiose.ae",
   "perm": "not-asked",
-  "createdAt": 1796450789778,
-  "local": false,
-  "notes": "Chain with several UAE branches (checked on its own website and news reports, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
   "re": "^grandiose"
  },
  "sava": {
@@ -5403,5 +5402,387 @@
   "local": false,
   "notes": "Cinema chain (website checked Dec 2026). Its ticket and card offers are listed on the Services page.",
   "re": "^reel( cinemas?)?\\b"
+ },
+ "fathima": {
+  "name": "Fathima Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ras Al Khaimah"
+  ],
+  "online": "http://www.fathimagroup.com/",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "fat(h)?ima (super|general|hyper)"
+ },
+ "souq-planet": {
+  "name": "Souq Planet",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "souq planet"
+ },
+ "granite-supermarket": {
+  "name": "Granite Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "granite"
+ },
+ "circle-k": {
+  "name": "Circle K",
+  "type": "convenience",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "circle ?k\\b"
+ },
+ "rich-and-fresh": {
+  "name": "Rich & Fresh Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "rich (&|and) fresh"
+ },
+ "shaheen-supermarket": {
+  "name": "Shaheen Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "shaheen super"
+ },
+ "fresh-and-more": {
+  "name": "Fresh & More",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "fresh (&|and|n) more"
+ },
+ "metro-manila": {
+  "name": "Metro Manila Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "metro manila"
+ },
+ "fresh-fruit-mart": {
+  "name": "Fresh Fruit Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "fresh fruit mart"
+ },
+ "carryfood": {
+  "name": "Carryfood Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "carry ?food"
+ },
+ "royal-city-market": {
+  "name": "Royal City Market",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "royal city market"
+ },
+ "al-rayan-supermarket": {
+  "name": "Al Rayan Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Umm Al Quwain"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "al ?rayan super"
+ },
+ "sunrise-city": {
+  "name": "Sunrise City Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "sunrise city"
+ },
+ "nawaes-al-madina": {
+  "name": "Nawaes Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "nawaes al madina"
+ },
+ "samari": {
+  "name": "Samari Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "samari super"
+ },
+ "jesco": {
+  "name": "Jesco Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "jesco"
+ },
+ "seven-eleven": {
+  "name": "7-Eleven",
+  "type": "convenience",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "7[- ]?eleven|seven ?eleven"
+ },
+ "taj-al-madina": {
+  "name": "Taj Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "taj al madina"
+ },
+ "shams-al-madina": {
+  "name": "Shams Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "shams al madina"
+ },
+ "al-saqa-plaza": {
+  "name": "Al Saqa Plaza Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "saqa plaza"
+ },
+ "kadooli": {
+  "name": "Kadooli Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Ajman"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "kadooli"
+ },
+ "seven-days": {
+  "name": "Seven Days Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "seven days super"
+ },
+ "noor-al-madina": {
+  "name": "Noor Al Madina",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "noor al madina"
+ },
+ "plus-point": {
+  "name": "Plus Point",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "^plus point"
+ },
+ "fresh-n-plus": {
+  "name": "Fresh n Plus Mart",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "fresh n plus"
+ },
+ "quick-supermarket": {
+  "name": "Quick Supermarket",
+  "type": "super",
+  "cat": "groc",
+  "emirates": [
+   "Sharjah"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796530684806,
+  "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
+  "re": "^quick super"
  }
 }
