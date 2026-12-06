@@ -1,0 +1,2223 @@
+[
+ {
+  "id": "carrefour",
+  "name": "Carrefour",
+  "url": "https://www.carrefouruae.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "sharaf-dg",
+  "name": "Sharaf DG",
+  "url": "https://uae.sharafdg.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "lulu",
+  "name": "LuLu Hypermarket",
+  "url": "https://gcc.luluhypermarket.com/en-ae/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://gcc.luluhypermarket.com/en-ae/deals/",
+    "text": "Deals",
+    "allowed": false
+   },
+   {
+    "url": "https://gcc.luluhypermarket.com/en-ae/coupon-code-offers/",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://gcc.luluhypermarket.com/en-ae/"
+ },
+ {
+  "id": "danube-home",
+  "name": "Danube Home",
+  "url": "https://www.danubehome.com/ae/en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.danubehome.com/ae/en/c/sale",
+    "text": "Sale",
+    "allowed": false
+   },
+   {
+    "url": "https://www.danubehome.com/ae/en/c/school/bundles-and-promotions",
+    "text": "Bundles &amp; Promotion",
+    "allowed": false
+   },
+   {
+    "url": "https://www.danubehome.com/ae/en/c/mr26-dotw-mr-super-sale",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.danubehome.com/ae/en"
+ },
+ {
+  "id": "jumbo",
+  "name": "Jumbo Electronics",
+  "url": "https://www.jumbo.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.jumbo.ae/printer-offers",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jumbo.ae/monitor-deals",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jumbo.ae/dsf-offers",
+    "text": "Dubai Shopping Festival",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jumbo.ae/big-friday-sale",
+    "text": "Big Saver Friday events",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jumbo.ae/gifting",
+    "text": "Gifting Sale",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.jumbo.ae"
+ },
+ {
+  "id": "throwmenot",
+  "name": "ThrowMeNot",
+  "url": "https://throwmenot.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://throwmenot.ae/collections/hot-deals",
+    "text": "Hot Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://throwmenot.ae/collections/wholesale",
+    "text": "Wholesale",
+    "allowed": true
+   },
+   {
+    "url": "https://throwmenot.ae/products/lindor-silver-cornet-tpr-337g",
+    "text": "Lindt Lindor Silver Cornet 337 g (Promo)",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://throwmenot.ae",
+  "shopify_site": true
+ },
+ {
+  "id": "tradeling",
+  "name": "Tradeling",
+  "url": "https://www.tradeling.com/ae-en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.tradeling.com/ae-en/deals?sort=relevance%3Adesc&amp;hasCustomDeliveryDay=Express+-+Get+it+Today&amp;currentPage=1",
+    "text": "Top Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.tradeling.com/ae-en/page/mega-deals",
+    "text": "Unlock Savings",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.tradeling.com/ae-en"
+ },
+ {
+  "id": "virgin",
+  "name": "Virgin Megastore",
+  "url": "https://www.virginmegastore.ae/en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.virginmegastore.ae/en/sale",
+    "text": "Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.virginmegastore.ae/en/brands/sonos",
+    "text": "Sonos - White Friday Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.virginmegastore.ae/en/sale/tech-deals/c/n991502",
+    "text": "Grab the latest Deals on Tech",
+    "allowed": true
+   },
+   {
+    "url": "https://www.virginmegastore.ae/en/house/home-improvement/electrical-outlets/c/n040805",
+    "text": "Electrical Outlets",
+    "allowed": true
+   },
+   {
+    "url": "https://www.virginmegastore.ae/en/sale/stationery-deals/c/n991506",
+    "text": "Must-have stationery at unbeatable prices!",
+    "allowed": true
+   },
+   {
+    "url": "https://www.virginmegastore.ae/en/sale/fashion-deals/c/n991504",
+    "text": "Discover trending outfits and exclusive deals!",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.virginmegastore.ae/en"
+ },
+ {
+  "id": "nesto",
+  "name": "Nesto Hypermarket",
+  "url": "https://nestogroup.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://nestogroup.com"
+ },
+ {
+  "id": "westzone",
+  "name": "West Zone Supermarket",
+  "url": "https://www.westzone.com/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://westzone.com/"
+ },
+ {
+  "id": "almadina",
+  "name": "Al Madina Hypermarket",
+  "url": "https://www.almadinahypermarket.com/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://almadinahypermarket.com/offers/",
+    "text": "OFFERS",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://almadinahypermarket.com/"
+ },
+ {
+  "id": "kmtrading",
+  "name": "KM Trading",
+  "url": "https://www.kmtrading.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.kmtrading.com"
+ },
+ {
+  "id": "daytoday",
+  "name": "Day to Day",
+  "url": "https://daytoday.ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://daytoday.ae/"
+ },
+ {
+  "id": "viva",
+  "name": "Viva Supermarket",
+  "url": "https://myviva.com/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://myviva.com/promotions/",
+    "text": "Promotions",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://myviva.com/"
+ },
+ {
+  "id": "unioncoop",
+  "name": "Union Coop",
+  "url": "https://www.unioncoop.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "sharjahcoop",
+  "name": "Sharjah Coop",
+  "url": "https://www.sharjahcoop.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-eggs-speciality-eggs/c/c130703",
+    "text": "Speciality Eggs",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-bakery-bread-protein-speciality-breads/c/c100103",
+    "text": "Protein & Speciality Breads",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-bakery-cakes-special/c/c100603",
+    "text": "Special",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-bakery-cakes-fruit-special/c/c100605",
+    "text": "Fruit Special",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-long-life-powdered-milk-speciality-milk/c/c121504",
+    "text": "Speciality Milk",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-home-kitchen-kitchen-home-appliances-specialty-appliances/c/c270726",
+    "text": "Specialty Appliances",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-flowers-cakes-gifts-plants-flowers-flower-bundles/c/c340004",
+    "text": "Flower Bundles",
+    "allowed": true
+   },
+   {
+    "url": "https://www.sharjahcoop.ae/en/categories-flowers-cakes-gifts-plants-gifts-gift-bundles/c/c340301",
+    "text": "Gift Bundles",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.sharjahcoop.ae"
+ },
+ {
+  "id": "ajmancoop",
+  "name": "Ajman Coop",
+  "url": "https://www.ajmancoop.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://ajmancoop.ae/promotion/",
+    "text": "PROMOTION",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://ajmancoop.ae/"
+ },
+ {
+  "id": "spinneys",
+  "name": "Spinneys",
+  "url": "https://www.spinneys.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.spinneys.com/country/preference"
+ },
+ {
+  "id": "waitrose",
+  "name": "Waitrose",
+  "url": "https://www.waitrose.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/offer/?selected_facets=is_christmas%3Atrue&sort_by=boost-value",
+    "text": "Christmas",
+    "allowed": true
+   },
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/category/seafood/caviar-speciality_590/",
+    "text": "Caviar &amp; Speciality",
+    "allowed": true
+   },
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/category/frozen/desserts-ice-cream-lollies/dietary-speciality-ice-cream_684/",
+    "text": "Dietary &amp; Speciality Ice Cream",
+    "allowed": true
+   },
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/category/food-cupboard/cooking-ingredients-oils/coconut-ghee-speciality-oils_498/",
+    "text": "Coconut, Ghee &amp; Speciality Oils",
+    "allowed": true
+   },
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/category/beverages/tea/speciality_376/",
+    "text": "Speciality",
+    "allowed": true
+   },
+   {
+    "url": "https://www.waitrose.ae/en-ae/catalogue/offer/?selected_facets=is_christmas%3ATrue&sort_by=boost-value",
+    "text": "Christmas",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.waitrose.ae/en-ae/"
+ },
+ {
+  "id": "choithrams",
+  "name": "Choithrams",
+  "url": "https://choithrams.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://choithrams.com"
+ },
+ {
+  "id": "almaya",
+  "name": "Al Maya Supermarket",
+  "url": "https://www.almaya.ae/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.almaya.ae/blog.php",
+    "text": "News & Offers",
+    "allowed": true
+   },
+   {
+    "url": "https://www.almaya.ae/offerdetails.php?id=345",
+    "text": "View",
+    "allowed": true
+   },
+   {
+    "url": "https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf",
+    "text": "Brochure&nbsp;&nbsp;&nbsp;",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.almaya.ae/"
+ },
+ {
+  "id": "magrabi",
+  "name": "MAGRABi",
+  "url": "https://www.magrabi.com/ae-en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "eyewa",
+  "name": "eyewa",
+  "url": "https://eyewa.com/ae-en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://eyewa.com/ae-en/mega-deals.html",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://eyewa.com/ae-en"
+ },
+ {
+  "id": "emirates-co-op",
+  "name": "Emirates Co-op",
+  "url": "https://apps.apple.com/app/id1464895916",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://apps.apple.com/us/app/emirates-coop/id1464895916"
+ },
+ {
+  "id": "afcoop-hypermarket",
+  "name": "AFCOOP Hypermarket",
+  "url": "https://www.afcoop.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.pdf",
+    "text": "See Our Latest Promotion",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.afcoop.ae"
+ },
+ {
+  "id": "safari-hypermarket",
+  "name": "Safari Hypermarket",
+  "url": "https://safarihypermarket.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://safarihypermarket.ae/en"
+ },
+ {
+  "id": "ramez",
+  "name": "Ramez",
+  "url": "https://ramezgroup.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://ramezgroup.com"
+ },
+ {
+  "id": "safeer-market",
+  "name": "Safeer Market",
+  "url": "https://www.safeermarket.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.safeermarket.ae"
+ },
+ {
+  "id": "mark-save",
+  "name": "Mark & Save",
+  "url": "https://www.markandsave.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.markandsave.com"
+ },
+ {
+  "id": "shaklan",
+  "name": "Shaklan",
+  "url": "https://shaklangroup.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://shaklangroup.com/offers/",
+    "text": "Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://shaklangroup.com"
+ },
+ {
+  "id": "mango-hypermarket",
+  "name": "Mango Hypermarket",
+  "url": "https://www.mangohypermarket.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.mangohypermarket.com"
+ },
+ {
+  "id": "kenz-hypermarket",
+  "name": "Kenz Hypermarket",
+  "url": "https://www.kenzhypermarket.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://kenzhypermarket.com/offers/",
+    "text": "Offers",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://kenzhypermarket.com/"
+ },
+ {
+  "id": "hashim-hypermarket",
+  "name": "Hashim Hypermarket",
+  "url": "https://hashimhypermarket.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://hashimhypermarket.com/offers",
+    "text": "Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://hashimhypermarket.com"
+ },
+ {
+  "id": "grand-emirates-market",
+  "name": "Grand Emirates Market",
+  "url": "https://grandemiratesmarket.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://grandemiratesmarket.com"
+ },
+ {
+  "id": "baniyas-spike",
+  "name": "Baniyas Spike",
+  "url": "https://www.baniyasspike.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.baniyasspike.com"
+ },
+ {
+  "id": "big-mart",
+  "name": "Big Mart",
+  "url": "https://www.bigmart.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.bigmart.ae/promotions.html",
+    "text": "Promotions",
+    "allowed": true
+   },
+   {
+    "url": "https://www.bigmart.ae/hotoffers.pdf",
+    "text": "Hot Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.bigmart.ae"
+ },
+ {
+  "id": "aiko-mall-hypermarket",
+  "name": "AIKO Mall & Hypermarket",
+  "url": "https://www.aikohyper.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.aikohyper.com/public/storage/images/pdf/1717745534_Big3 Days Aiko.pdf",
+    "text": "Offers",
+    "allowed": false
+   },
+   {
+    "url": "https://www.aikohyper.com/images/brochure.pdf",
+    "text": "Offers",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.aikohyper.com"
+ },
+ {
+  "id": "day-star-department-store",
+  "name": "Day Star Department Store",
+  "url": "https://daystaruae.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://daystaruae.com"
+ },
+ {
+  "id": "grand-mart-supermarket",
+  "name": "Grand Mart Supermarket",
+  "url": "https://www.grandmart.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.grandmart.ae/promotions",
+    "text": "Promotions",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.grandmart.ae"
+ },
+ {
+  "id": "smart-baby",
+  "name": "Smart Baby",
+  "url": "https://smartbaby.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://smartbaby.ae"
+ },
+ {
+  "id": "revibe",
+  "name": "Revibe",
+  "url": "https://revibe.me",
+  "shopify": [
+   {
+    "url": "https://revibe.me/collections/offers/products.json?limit=250",
+    "products": 2
+   }
+  ],
+  "links": [],
+  "error": "",
+  "final": "https://revibe.me",
+  "shopify_site": true
+ },
+ {
+  "id": "refab",
+  "name": "Refab",
+  "url": "https://www.refab.me",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.refab.me",
+  "shopify_site": true
+ },
+ {
+  "id": "renewed-ae",
+  "name": "Renewed.ae",
+  "url": "https://renewed.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://renewed.ae/collections/iphone-installments-tabby-tamara",
+    "text": "Pay in 4 – Tabby & Tamara",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://renewed.ae",
+  "shopify_site": true
+ },
+ {
+  "id": "hylomart",
+  "name": "Hylomart",
+  "url": "https://hylomart.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://hylomart.com/products?filter=featured",
+    "text": "Today&#x27;s Hot Deals",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://hylomart.com"
+ },
+ {
+  "id": "peekabox",
+  "name": "Peekabox",
+  "url": "https://apps.apple.com/app/id6762754847",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://apps.apple.com/us/app/peekabox-food-groceries/id6762754847"
+ },
+ {
+  "id": "platable",
+  "name": "Platable",
+  "url": "https://www.platablenow.com/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.platablenow.com/"
+ },
+ {
+  "id": "yabalash",
+  "name": "YaBalash",
+  "url": "https://apps.apple.com/app/id6476609550",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://apps.apple.com/us/app/bite-back/id6759361119",
+    "text": "View                          Bite-Back         Discount surplus food nearby",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://apps.apple.com/us/app/yabalash-food-more/id6476609550"
+ },
+ {
+  "id": "geant",
+  "name": "Géant",
+  "url": "https://geantuae.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://geantuae.com/offers/",
+    "text": "Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://geantuae.com"
+ },
+ {
+  "id": "baqer-mohebi",
+  "name": "Baqer Mohebi Supermarket",
+  "url": "https://mohebi.com/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://mohebi.com/"
+ },
+ {
+  "id": "daiso",
+  "name": "Daiso Japan",
+  "url": "https://daisome.com/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "brands-for-less",
+  "name": "Brands For Less",
+  "url": "https://www.brandsforless.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "home-centre",
+  "name": "Home Centre",
+  "url": "https://www.homecentre.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "pan-home",
+  "name": "Pan Home",
+  "url": "https://www.panhomestores.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/weekly-offer/furniture",
+    "text": "Shop All Furniture",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/offers",
+    "text": "Offers",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/sales/order/history/",
+    "text": "Purchases",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/furniture/mattresses",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/furniture/outdoor",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/furniture/bedroom-furniture/beds",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/household/bedding",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/furniture/sofas-couches/3-seater-couches",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/household/cushions-throws",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/furniture/dining-room-furniture/dining-tables",
+    "text": "",
+    "allowed": false
+   },
+   {
+    "url": "https://www.panhomestores.com/uae_en/pan-friday-deals/household/tabletop",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.panhomestores.com/uae_en/"
+ },
+ {
+  "id": "ace-hardware",
+  "name": "ACE",
+  "url": "https://www.aceuae.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.aceuae.com/en/category/offers",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/shop-all-offers",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/buy-4-pay-for-3",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/home-appliances-offers/Small-Appliances",
+    "text": "Small Appliances  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/deals-under-10",
+    "text": "Deals Under AED 9  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/deals-under-49",
+    "text": "Deals Under AED 49  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/deals-under-99",
+    "text": "Deals Under AED 99  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/deals-under-149",
+    "text": "Deals Under AED 149  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/deals-under-199",
+    "text": "Deals Under AED 199  Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/diy-tools/makita-offers",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aceuae.com/en/category/offers/clearance-deals",
+    "text": "",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.aceuae.com/en"
+ },
+ {
+  "id": "mumuso",
+  "name": "Mumuso",
+  "url": "https://www.mumuso.ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.mumuso.ae/"
+ },
+ {
+  "id": "zoom",
+  "name": "ENOC Zoom",
+  "url": "https://www.enoc.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "adnoc-oasis",
+  "name": "ADNOC Oasis",
+  "url": "https://www.adnocdistribution.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.adnocdistribution.ae/en/business/lubricants/specialty-lubricants",
+    "text": "Specialized Lubricants",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.adnocdistribution.ae"
+ },
+ {
+  "id": "kibsons",
+  "name": "Kibsons",
+  "url": "https://www.kibsons.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "noon",
+  "name": "noon",
+  "url": "https://www.noon.com/uae-en/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "amazon-ae",
+  "name": "Amazon.ae",
+  "url": "https://www.amazon.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.amazon.ae/deals?ref_=nav_cs_gb",
+    "text": "Today's Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.amazon.ae/deals/?_encoding=UTF8&amp;pd_rd_w=A2Va5&amp;content-id=amzn1.sym.3476c745-bab9-4949-b367-72125f3ab323&amp;pf_rd_p=3476c745-bab9-4949-b367-72125f3ab323&amp;pf_rd_r=31GHPE59N05Q39VZMDYB&amp;pd_rd_wg=n7Xip&amp;pd_rd_r=25b36dee-c2e7-4476-8195-6d6debd88044&amp;ref_=pd_hp_d_r_atf_unk",
+    "text": "Great prices, all year round    Everyday Deals",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.amazon.ae"
+ },
+ {
+  "id": "namshi",
+  "name": "Namshi",
+  "url": "https://www.namshi.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "centrepoint",
+  "name": "Centrepoint",
+  "url": "https://www.centrepointstores.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "max-fashion",
+  "name": "Max Fashion",
+  "url": "https://www.maxfashion.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "babyshop",
+  "name": "Babyshop",
+  "url": "https://www.babyshopstores.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "splash",
+  "name": "Splash",
+  "url": "https://www.splashfashions.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "lifestyle",
+  "name": "Lifestyle",
+  "url": "https://www.lifestyleshops.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "sun-and-sand-sports",
+  "name": "Sun & Sand Sports",
+  "url": "https://en-ae.sssports.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "decathlon",
+  "name": "Decathlon",
+  "url": "https://www.decathlon.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://decathlon.ae/",
+  "shopify_site": true
+ },
+ {
+  "id": "ikea",
+  "name": "IKEA",
+  "url": "https://www.ikea.com/ae/en/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.ikea.com/ae/en/offers/",
+    "text": "Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.ikea.com/ae/en/"
+ },
+ {
+  "id": "marina-home",
+  "name": "Marina Home",
+  "url": "https://www.marinahomeinteriors.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.marinahomeinteriors.com/en-uae/"
+ },
+ {
+  "id": "mothercare",
+  "name": "Mothercare",
+  "url": "https://locations.alshaya.com/mothercare/ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://locations.alshaya.com/mothercare/ae"
+ },
+ {
+  "id": "eros-digital-home",
+  "name": "EROS",
+  "url": "https://www.eros.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.eros.ae"
+ },
+ {
+  "id": "dubai-optical",
+  "name": "Dubai Optical",
+  "url": "https://www.dubaioptical.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://dubaioptical.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "rivoli-eyezone",
+  "name": "Rivoli EyeZone",
+  "url": "https://www.rivolieyezone.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.rivolieyezone.com/ae-en"
+ },
+ {
+  "id": "lenskart",
+  "name": "Lenskart",
+  "url": "https://www.lenskart.ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.lenskart.com/en-us"
+ },
+ {
+  "id": "al-jaber-optical",
+  "name": "Al Jaber Optical",
+  "url": "https://www.aljaberoptical.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.aljaberoptical.com/59-aed-lens-offer/",
+    "text": "✨ Limited-Time Offer: Only AED 59!",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aljaberoptical.com/exchange-policy/",
+    "text": "Browse for best deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aljaberoptical.com/offer/",
+    "text": "FLASH SALE      15% OFF  On Every Category   Limited time only! Hurry, offer end",
+    "allowed": true
+   },
+   {
+    "url": "https://www.aljaberoptical.com/offers/",
+    "text": "more offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.aljaberoptical.com"
+ },
+ {
+  "id": "yateem-optician",
+  "name": "Yateem Optician",
+  "url": "https://yateem.com/ae-en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://yateem.com/ae-en/products/sale",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://yateem.com/ae-en"
+ },
+ {
+  "id": "aster-opticals",
+  "name": "Aster Opticals",
+  "url": "https://www.asteropticals.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://asteropticals.com/sale.html",
+    "text": "Sale",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://asteropticals.com/"
+ },
+ {
+  "id": "owndays",
+  "name": "OWNDAYS",
+  "url": "https://www.owndays.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.owndays.com/ae/en"
+ },
+ {
+  "id": "barakat-optical",
+  "name": "Barakat Optical",
+  "url": "https://www.barakatoptical.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.barakatoptical.com"
+ },
+ {
+  "id": "poco-optics",
+  "name": "POCO Optics",
+  "url": "https://www.pocooptics.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://pocooptics.com/"
+ },
+ {
+  "id": "optifashion",
+  "name": "Optifashion",
+  "url": "https://www.optifashion.com/uae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.optifashion.com/uae/sales",
+    "text": "Sale",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.optifashion.com/uae/"
+ },
+ {
+  "id": "optivision",
+  "name": "Optivision",
+  "url": "https://www.optivision.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://535734.us16.myftpupload.com/"
+ },
+ {
+  "id": "spar",
+  "name": "SPAR",
+  "url": "https://www.spar-uae.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "talabat-mart",
+  "name": "Talabat Mart",
+  "url": "https://www.talabat.com/uae/talabat-mart",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.talabat.com/uae/talabat-mart"
+ },
+ {
+  "id": "careem-quik",
+  "name": "Careem Quik",
+  "url": "https://www.careem.com/en-AE/quik/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "instashop",
+  "name": "Instashop",
+  "url": "https://instashop.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "elgrocer",
+  "name": "elGrocer",
+  "url": "https://elgrocer.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://elgrocer.com"
+ },
+ {
+  "id": "patchi",
+  "name": "Patchi",
+  "url": "https://www.patchi.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://patchi.com/us/en/products/best-deals-products",
+    "text": "Last Chance Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://patchi.com/us/en"
+ },
+ {
+  "id": "al-rifai",
+  "name": "Al Rifai",
+  "url": "https://www.alrifai.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.alrifai.com"
+ },
+ {
+  "id": "bateel",
+  "name": "Bateel",
+  "url": "https://bateel.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://bateel.com/en_us/"
+ },
+ {
+  "id": "ajmal-perfumes",
+  "name": "Ajmal Perfumes",
+  "url": "https://www.ajmalperfume.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "swiss-arabian",
+  "name": "Swiss Arabian",
+  "url": "https://swissarabian.com/",
+  "shopify": [
+   {
+    "url": "https://swissarabian.com/collections/sale/products.json?limit=250",
+    "products": 79
+   }
+  ],
+  "links": [
+   {
+    "url": "https://swissarabian.com/collections/bundles",
+    "text": "BUNDLES",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://swissarabian.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "rasasi",
+  "name": "Rasasi",
+  "url": "https://www.rasasi.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.rasasi.com"
+ },
+ {
+  "id": "bath-body-works",
+  "name": "Bath & Body Works",
+  "url": "https://www.bathandbodyworks.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "the-body-shop",
+  "name": "The Body Shop",
+  "url": "https://thebodyshop.ae/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://thebodyshop.ae/collections/sale-25-75-percent-off",
+    "text": "Shop Now",
+    "allowed": true
+   },
+   {
+    "url": "https://thebodyshop.ae/pages/offers",
+    "text": "View All Offers",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://thebodyshop.ae/",
+  "shopify_site": true
+ },
+ {
+  "id": "sephora",
+  "name": "Sephora",
+  "url": "https://www.sephora.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "kiko-milano",
+  "name": "KIKO Milano",
+  "url": "https://www.kikocosmetics.com/en-ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.kikocosmetics.com/en-ae/"
+ },
+ {
+  "id": "arabian-oud",
+  "name": "Arabian Oud",
+  "url": "https://www.arabianoud.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://us.arabianoud.com/en"
+ },
+ {
+  "id": "lush",
+  "name": "Lush",
+  "url": "https://www.lush.com/mena/en_ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "faces",
+  "name": "Faces",
+  "url": "https://www.faces.ae/en",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.faces.ae/en/black-friday-sale",
+    "text": "Big Beauty Sale, 25%-70% Off",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/black-friday-sale-fragrance",
+    "text": "Fragrance",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/black-friday-sale-makeup",
+    "text": "Makeup",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/black-friday-sale-skincare",
+    "text": "Skincare",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/black-friday-sale-haircare",
+    "text": "Haircare",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/beauty-free-gift-offers.html",
+    "text": "Offers",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/beauty-sale",
+    "text": "View All Offers",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/exclusive-bundles",
+    "text": "Exclusive Bundles",
+    "allowed": false
+   },
+   {
+    "url": "https://www.faces.ae/en/faces-promo-code-2",
+    "text": "",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.faces.ae/en"
+ },
+ {
+  "id": "microless",
+  "name": "Microless",
+  "url": "https://uae.microless.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "samsung-store",
+  "name": "Samsung Experience Store",
+  "url": "https://www.samsung.com/ae/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.samsung.com/ae/offer/",
+    "text": "Shop",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/holiday/",
+    "text": "Holiday",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/samsung-care-plus/",
+    "text": "Samsung Care+",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/mobile-trade-in/",
+    "text": "Trade-in",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/student-discounts/",
+    "text": "Student Offers   Student Offers",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/buy-more-save-more/",
+    "text": "Buy more. Save more   Buy more. Save more",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/dare-to-change/",
+    "text": "Dare to change   Dare to change",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/samsung-health-products/",
+    "text": "Watches Picks   Watches Picks",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/galaxy-z8-series/",
+    "text": "Shop New Foldables   Shop New Foldables",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/offers/",
+    "text": "Top Picks   Top Picks",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/osn-tv/",
+    "text": "OSN TV   OSN TV",
+    "allowed": false
+   },
+   {
+    "url": "https://www.samsung.com/ae/offer/adcb-traveller-card/",
+    "text": "ADCB Traveller Card Offer   ADCB Traveller Card Offer",
+    "allowed": false
+   }
+  ],
+  "error": "",
+  "final": "https://www.samsung.com/ae/"
+ },
+ {
+  "id": "apple-store",
+  "name": "Apple Store",
+  "url": "https://www.apple.com/ae/retail/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.apple.com/ae/shop/goto/help/sales_refunds",
+    "text": "Sales and Refunds",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.apple.com/ae/retail/"
+ },
+ {
+  "id": "huawei-store",
+  "name": "Huawei Experience Store",
+  "url": "https://consumer.huawei.com/ae-en/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/",
+    "text": "Store",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-smartphones/",
+    "text": "Smartphone",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-wearables/",
+    "text": "Wearable",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-tablets/",
+    "text": "Tablet",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-audio/",
+    "text": "Audio",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-laptops/",
+    "text": "PC",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/accessories/",
+    "text": "Accessory",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-points/",
+    "text": "Membership",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/installment/",
+    "text": "Installment",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/trade-in/",
+    "text": "Trade In",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/eid-promotion/",
+    "text": "Learn More",
+    "allowed": true
+   },
+   {
+    "url": "https://consumer.huawei.com/ae-en/offer/huawei-smartphones/nova16s-pro-buy/",
+    "text": "Buy",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://consumer.huawei.com/ae-en/"
+ },
+ {
+  "id": "xiaomi-store",
+  "name": "Xiaomi Store",
+  "url": "https://www.mi.com/ae-en/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.mi.com/ae-en/support/guidance/after-sales-customer-guide/",
+    "text": "After Sales Customer Guide",
+    "allowed": true
+   },
+   {
+    "url": "https://www.mi.com/ae-en/launch/xiaomi-18-pro-series/",
+    "text": "&gt;&gt;Xiaomi 18 Pro Series pre-sale is live",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.mi.com/ae-en/"
+ },
+ {
+  "id": "jashanmal",
+  "name": "Jashanmal",
+  "url": "https://www.jashanmal.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.jashanmal.com/collections/travel-on-sale",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/appliances-on-sale",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/home-on-sale",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/fashion-on-sale-1",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/beauty-on-sale",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/books-on-sale",
+    "text": "Sale",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/collections/fashion-on-sale",
+    "text": "Fashion",
+    "allowed": true
+   },
+   {
+    "url": "https://www.jashanmal.com/pages/outlet",
+    "text": "Outlet",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.jashanmal.com",
+  "shopify_site": true
+ },
+ {
+  "id": "zara-home",
+  "name": "Zara Home",
+  "url": "https://www.zarahome.com/ae/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "crate-barrel",
+  "name": "Crate & Barrel",
+  "url": "https://crateandbarrel.me",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "muji",
+  "name": "MUJI",
+  "url": "https://www.muji.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "pottery-barn",
+  "name": "Pottery Barn",
+  "url": "https://www.potterybarn.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "the-one",
+  "name": "THE One",
+  "url": "https://www.theone.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.theone.com"
+ },
+ {
+  "id": "west-elm",
+  "name": "West Elm",
+  "url": "https://www.westelm.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "hm",
+  "name": "H&M",
+  "url": "https://ae.hm.com",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "mango-fashion",
+  "name": "Mango",
+  "url": "https://shop.mango.com/ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "marks-spencer",
+  "name": "Marks & Spencer",
+  "url": "https://www.marksandspencer.ae/en/fashion",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.marksandspencer.ae/en/fashion/category/all-offers",
+    "text": "Offers",
+    "allowed": true
+   },
+   {
+    "url": "https://www.marksandspencer.ae/en/fashion/category/summer-sale",
+    "text": "Sale",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.marksandspencer.ae/en/fashion"
+ },
+ {
+  "id": "zara",
+  "name": "Zara",
+  "url": "https://www.zara.com/ae/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "lc-waikiki",
+  "name": "LC Waikiki",
+  "url": "https://www.apparelgroup.com/en/lc-waikiki/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.apparelgroup.com/en/lc-waikiki/"
+ },
+ {
+  "id": "shoe-mart",
+  "name": "Shoe Mart",
+  "url": "https://www.shoemartstores.com/ae/en/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "ounass",
+  "name": "Ounass",
+  "url": "https://www.ounass.ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.ounass.ae"
+ },
+ {
+  "id": "styli",
+  "name": "Styli",
+  "url": "https://stylishop.com/ae/en",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://stylishop.com/ae/en"
+ },
+ {
+  "id": "lego-store",
+  "name": "LEGO Store",
+  "url": "https://www.lego.com/en-ae/stores",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "build-a-bear",
+  "name": "Build-A-Bear Workshop",
+  "url": "https://www.buildabear.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.buildabear.ae/product-category/build-a-bear-collections/bundles/",
+    "text": "Bundles",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.buildabear.ae"
+ },
+ {
+  "id": "adidas",
+  "name": "Adidas",
+  "url": "https://www.adidas.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "nike",
+  "name": "Nike",
+  "url": "https://www.nike.ae/en/home/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.nike.ae/en/sale/mens/shoes",
+    "text": "Cyber Week Shoes",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/mens/clothing",
+    "text": "Cyber Week Clothing",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/mens/accessories-and-equipment",
+    "text": "Cyber Week Accessories",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/womens/shoes",
+    "text": "Cyber Week Shoes",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/womens/clothing",
+    "text": "Cyber Week Clothing",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/womens/accessories-and-equipment",
+    "text": "Cyber Week Accessories",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/kids/shoes",
+    "text": "Cyber Week Shoes",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/kids/clothing",
+    "text": "Cyber Week Clothing",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale/kids/accessories-and-equipment",
+    "text": "Cyber Week Accessories",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale",
+    "text": "Highlights",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale?prefn1=division&amp;prefv1=FOOTWEAR",
+    "text": "Cyber Week Shoes",
+    "allowed": true
+   },
+   {
+    "url": "https://www.nike.ae/en/sale?prefn1=division&amp;prefv1=APPAREL",
+    "text": "Cyber Week Clothes",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.nike.ae/en/home/"
+ },
+ {
+  "id": "adventure-hq",
+  "name": "Adventure HQ",
+  "url": "https://adventurehq.ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://adventurehq.ae/",
+  "shopify_site": true
+ },
+ {
+  "id": "wolfis",
+  "name": "Wolfi's Bike Shop",
+  "url": "https://wolfis.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://wolfis.ae/pages/sales-department",
+    "text": "SALES DEPARTMENT",
+    "allowed": true
+   },
+   {
+    "url": "https://wolfis.ae/pages/100percent-eyewear",
+    "text": "100%",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://wolfis.ae",
+  "shopify_site": true
+ },
+ {
+  "id": "grandiose",
+  "name": "Grandiose",
+  "url": "https://www.grandiose.ae",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.grandiose.ae/deals",
+    "text": "Deals",
+    "allowed": true
+   },
+   {
+    "url": "https://www.grandiose.ae/sales/order/history/",
+    "text": "Track Orders",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.grandiose.ae"
+ },
+ {
+  "id": "arqoob",
+  "name": "Arqoob",
+  "url": "https://arqoob.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://arqoob.com/offers",
+    "text": "Offers",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/offers?brand=3&amp;only_available=1",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/offers?brand=4",
+    "text": "",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40847/brave-30w-usb-c-to-lightning-braided-cable-2m-bdc-62",
+    "text": "SALE           BRAVE Goldline Series 30W USB-C to Lightning Braided Fast Chargi…",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40846/brave-30w-usb-c-to-lightning-braided-cable-1m-bdc-61",
+    "text": "SALE           BRAVE Goldline Series 30W USB-C to Lightning Braided Fast Chargi…",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40845/brave-goldline-100w-c-to-c-braided-fast-charging-cable-2m-bdc-60-gold",
+    "text": "SALE           BRAVE Goldline Series 100W USB-C To USB-C Braided Fast Charging… ",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40844/brave-100w-usb-c-to-usb-c-braided-fast-charging-cable-1m-gold-bdc-59",
+    "text": "SALE           BRAVE Goldline Series 100W USB-C To USB-C Braided Fast Charging… ",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40843/brave-60w-c-to-c-braided-fast-charging-cable-3m-gold-bdc-58",
+    "text": "SALE           BRAVE Goldline Series 60W USB-C To USB-C Braided Fast Charging C…",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40842/brave-60w-c-to-c-braided-fast-charging-cable-2m-gold-bdc-57",
+    "text": "SALE           BRAVE Goldline Series 60W USB-C To USB-C Braided Fast Charging C…",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40841/brave-goldline-series-60w-usb-c-to-usb-c-braided-cable-1m-bdc-56-gold",
+    "text": "SALE           BRAVE Goldline Series 60W USB-C To USB-C Braided Fast Charging C…",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40834/brave-maggrip-3-in-1-magnetic-phone-grip-burgundy",
+    "text": "FLASH SALE           BRAVE MagGrip 3-in-1 Magnetic Phone Grip &amp; Kickstand – ",
+    "allowed": true
+   },
+   {
+    "url": "https://arqoob.com/product/40832/brave-guard-iphone-18-pro-max-dark-protective-case-clear",
+    "text": "SALE           BRAVE Guard IPhone 18 Pro Max Dark Protective Case With MagSafe,…",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://arqoob.com"
+ },
+ {
+  "id": "claires",
+  "name": "Claire's",
+  "url": "https://locations.alshaya.com/claire-s/ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://locations.alshaya.com/claire-s/ae"
+ },
+ {
+  "id": "parfois",
+  "name": "Parfois",
+  "url": "https://www.parfois.com/en/ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.parfois.com/en/us/country/"
+ },
+ {
+  "id": "swarovski",
+  "name": "Swarovski",
+  "url": "https://www.swarovski.com/en-AE/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "pandora",
+  "name": "Pandora",
+  "url": "https://ae.pandora.net/",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ },
+ {
+  "id": "hanayen",
+  "name": "Hanayen",
+  "url": "https://hanayen.com/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://hanayen.com/collections/last-peices",
+    "text": "Clearance",
+    "allowed": true
+   },
+   {
+    "url": "https://hanayen.com/collections/sale",
+    "text": "SALE",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://hanayen.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "habayeb",
+  "name": "Habayeb",
+  "url": "https://habayeb.ae/",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://habayeb.ae/en"
+ },
+ {
+  "id": "mauzan",
+  "name": "Mauzan",
+  "url": "https://mauzan.com/",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://mauzan.com/collections/sale",
+    "text": "Sale",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://mauzan.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "kamin",
+  "name": "KAMIN",
+  "url": "https://kamin.ae/",
+  "shopify": [
+   {
+    "url": "https://kamin.ae/collections/sale/products.json?limit=250",
+    "products": 34
+   }
+  ],
+  "links": [
+   {
+    "url": "https://kamin.ae/collections/sale",
+    "text": "SALE",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://kamin.ae/",
+  "shopify_site": true
+ },
+ {
+  "id": "cas-abaya",
+  "name": "CAS Abaya",
+  "url": "https://casbasics.com/en-ae",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://casbasics.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "malabar-gold",
+  "name": "Malabar Gold & Diamonds",
+  "url": "https://www.malabargoldanddiamonds.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.malabargoldanddiamonds.com/us/"
+ },
+ {
+  "id": "joyalukkas",
+  "name": "Joyalukkas",
+  "url": "https://www.joyalukkas.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://www.joyalukkas.com/us/"
+ },
+ {
+  "id": "kalyan-jewellers",
+  "name": "Kalyan Jewellers",
+  "url": "https://www.kalyanjewellers.net",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://www.kalyanjewellers.net/brands/special-diamond-jewellery-laya.php",
+    "text": "Laya",
+    "allowed": true
+   },
+   {
+    "url": "https://www.kalyanjewellers.net/brands/special-occasion-diamond-jewellery-apoorva.php",
+    "text": "Apoorva",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://www.kalyanjewellers.net"
+ },
+ {
+  "id": "al-romaizan",
+  "name": "Al Romaizan Gold & Jewellery",
+  "url": "https://www.alromaizan.com",
+  "shopify": [],
+  "links": [
+   {
+    "url": "https://alromaizan.com/page/offers",
+    "text": "SALES !",
+    "allowed": true
+   }
+  ],
+  "error": "",
+  "final": "https://alromaizan.com/"
+ },
+ {
+  "id": "jawhara",
+  "name": "Jawhara Jewellery",
+  "url": "https://www.jawharajewellery.com",
+  "shopify": [],
+  "links": [],
+  "error": "",
+  "final": "https://jawharajewellery.com/",
+  "shopify_site": true
+ },
+ {
+  "id": "tanishq",
+  "name": "Tanishq",
+  "url": "https://www.tanishq.ae",
+  "shopify": [],
+  "links": [],
+  "error": "home page did not open"
+ }
+]
