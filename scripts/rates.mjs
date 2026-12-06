@@ -35,14 +35,14 @@ async function gold() {
   let txt = '';
   try { const r = await fetch(GOLD_URL, { headers: { 'User-Agent': 'OfferSouqBot/1.0 (+https://hashmianwaar-ship-it.github.io/offer-souq/)' }, signal: AbortSignal.timeout(30000) }); txt = r.ok ? await r.text() : ''; } catch {}
   const parse = (t) => {
-    const s = String(t).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-    const at = s.search(/Today'?s gold rate/i); if (at < 0) return null;
+    const s = String(t).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&#0?39;|&#8217;|&rsquo;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+    const at = s.search(/Today.{0,2}s gold rate/i); if (at < 0) return null;
     const part = s.slice(at, at + 600), out = {};
     for (const k of ['24', '22', '21', '18', '14']) { const m = part.match(new RegExp(k + 'K\\s*([\\d,]+\\.\\d{1,2})')); if (m) out['k' + k] = Number(m[1].replace(/,/g, '')); }
     return out.k24 && out.k22 ? out : null;
   };
   let r = parse(txt);
-  if (!r && process.env.DEBUG_GOLD) { const i = txt.search(/gold rate/i); console.log('HTML', txt.length, txt.slice(Math.max(0, i - 300), i + 1500)); console.log('SRCS', [...txt.matchAll(/(?:src|data-[a-z-]+)=["']([^"']+)["']/g)].map((m) => m[1]).filter((u) => /rate|gold|widget|api|json/i.test(u)).slice(0, 40).join(' | ')); }
+  if (!r && process.env.DEBUG_GOLD) { const i = txt.search(/24K/); console.log('HTML', txt.length, txt.slice(Math.max(0, i - 300), i + 1500)); console.log('SRCS', [...txt.matchAll(/(?:src|data-[a-z-]+)=["']([^"']+)["']/g)].map((m) => m[1]).filter((u) => /rate|gold|widget|api|json/i.test(u)).slice(0, 40).join(' | ')); }
   if (!r) r = parse(await apifyFetch(GOLD_URL, 'text', 5000)); // the rate box is filled in by a script
   if (!r) throw new Error('gold rate not found on the page (layout may have changed)');
   if (!(r.k24 > 100 && r.k24 < 3000 && r.k22 < r.k24 && (!r.k18 || r.k18 < r.k22))) throw new Error('gold rate failed the sanity check: ' + JSON.stringify(r));
