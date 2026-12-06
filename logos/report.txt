@@ -1,4 +1,16 @@
-FAIL fathima: HTTP Error 403: Forbidden
+OK   alfuttaim-auto-centers: https://dam.alfuttaim.com/dx/api/dam/v1/collections/dd71eac0-cf99-42d4-8bff-2a08b7142167/items/ee273407-b8cc-42ca-9478-7389a1b7d53b/renditions/1fb72f19-5adf-460f-8864-1b0014fc9dcc?binary=true&amp;version=Sun Dec 06 2026 05:26:40 GMT+0000 (Coordinated Universal Time)
+OK   arqoob: https://arqoob.com/assets/frontend/img/logo-white-en.svg
+FAIL autopro: Command '['convert', '/tmp/autopro.img[0]', '-trim', '-resize', '320x160>', '-strip', 'logos/autopro.png']' returned non-zero exit status 1.
+FAIL dynatrade: HTTP Error 403: Forbidden
+OK   express-auto-wash: https://eawuae.com/wp-content/uploads/2019/06/eaw-site-logo.png
+OK   max-garage: https://maxgarage.ae/wp-content/uploads/2020/06/homepage_Logo_white-150x48.png
+OK   petromin-express: https://www.petrominexpress.com/images/petromin-express-logo.webp
+OK   pitstoparabia: https://www.pitstoparabia.com/media/logo/stores/1/logo.jpeg
+FAIL popular-auto-parts: no website
+FAIL prowash: HTTP Error 502: Bad Gateway
+OK   servicemycar: https://resources.servicemycar.com/public/assets/logo/logo.svg
+OK   tyreplus: https://alrostamanigroup.ae/wp-content/uploads/2024/04/Logo-1-1.svg
+OK   zdegree: https://www.myzdegree.com/storage/assets/img/logo/logo.png
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
