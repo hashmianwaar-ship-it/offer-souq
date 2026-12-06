@@ -23575,7 +23575,7 @@
     "Ras Al Khaimah",
     "Fujairah"
    ],
-   "online": "https://www.elgrocer.com",
+   "online": "https://elgrocer.com",
    "perm": "not-asked",
    "branches": [],
    "createdAt": 1796500545621,
@@ -36327,7 +36327,7 @@
     "Dubai",
     "Ras Al Khaimah"
    ],
-   "online": "http://www.fathimagroup.com/",
+   "online": "",
    "perm": "not-asked",
    "branches": [
     {
@@ -38808,7 +38808,7 @@
     "Abu Dhabi",
     "Dubai"
    ],
-   "online": "http://www.dynatradeuae.com",
+   "online": "",
    "perm": "not-asked",
    "branches": [
     {
@@ -38949,6 +38949,53 @@
    "branches": [],
    "createdAt": 1796533933148,
    "notes": "Online car accessories shop delivering across the UAE."
+  },
+  "al-ain-pharmacy": {
+   "name": "Al Ain Pharmacy",
+   "type": "pharmacy",
+   "cat": "health",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "https://apps.apple.com/ae/app/al-ain-pharmacy/id6474293110",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "o0",
+     "name": "Al Ain Pharmacy",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.24511,
+     "lng": 55.75307
+    },
+    {
+     "id": "o1",
+     "name": "Al Ain Pharmacy",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.4355,
+     "lng": 54.45589
+    },
+    {
+     "id": "o2",
+     "name": "Al Ain Pharmacy",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22523,
+     "lng": 55.75867
+    },
+    {
+     "id": "o3",
+     "name": "Al Ain Pharmacy",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.22787,
+     "lng": 55.73742
+    }
+   ],
+   "createdAt": 1796536262995,
+   "notes": "Pharmacy chain founded in 1976 with 50+ branches (mostly Abu Dhabi and Al Ain). It has no working website, so the link is its official app. Branches are from OpenStreetMap."
   }
  },
  "flyers": {

@@ -30,7 +30,7 @@ CHAINS = {
                    'Multi-brand garage in Al Quoz with free pick and drop and 24/7 recovery.'),
     'zdegree': ('ZDegree', 'autocare', 'https://www.myzdegree.com/', ['Dubai'], r'z ?degree', None,
                 'Tyre shop and car service in Dubai, with an online tyre store and mobile fitting.'),
-    'dynatrade': ('Dynatrade Auto Service', 'autocare', 'http://www.dynatradeuae.com', [], r'dynatrade', None,
+    'dynatrade': ('Dynatrade Auto Service', 'autocare', '', [], r'dynatrade', None,
                   'Independent service centre for German and other makes, in Dubai and Abu Dhabi.'),
     'express-auto-wash': ('Express Auto Wash', 'carwash', 'https://eawuae.com/', ['Abu Dhabi'], r'express auto wash', None,
                           'Touchless automatic car wash at Mushrif Mall, Abu Dhabi; wash bundles sold online.'),

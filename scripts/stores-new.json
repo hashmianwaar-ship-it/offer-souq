@@ -2767,7 +2767,7 @@
    "Ras Al Khaimah",
    "Fujairah"
   ],
-  "online": "https://www.elgrocer.com",
+  "online": "https://elgrocer.com",
   "perm": "not-asked",
   "branches": [],
   "createdAt": 1796500545621,
@@ -5412,7 +5412,7 @@
    "Dubai",
    "Ras Al Khaimah"
   ],
-  "online": "http://www.fathimagroup.com/",
+  "online": "",
   "perm": "not-asked",
   "branches": [],
   "createdAt": 1796530684806,
@@ -5784,5 +5784,20 @@
   "createdAt": 1796530684806,
   "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal.",
   "re": "^quick super"
+ },
+ "al-ain-pharmacy": {
+  "name": "Al Ain Pharmacy",
+  "type": "pharmacy",
+  "cat": "health",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://apps.apple.com/ae/app/al-ain-pharmacy/id6474293110",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796536262995,
+  "notes": "Pharmacy chain founded in 1976 with 50+ branches (mostly Abu Dhabi and Al Ain). It has no working website, so the link is its official app. Branches are from OpenStreetMap.",
+  "re": "^(al ?ain|alain) pharmacy"
  }
 }
