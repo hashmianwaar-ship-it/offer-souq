@@ -23,16 +23,27 @@ def title_of(h):
     m = re.search(r'<title[^>]*>(.*?)</title>', h, re.I | re.S)
     return html.unescape(re.sub(r'\s+', ' ', m.group(1)).strip())[:120] if m else ''
 
+def about(h):  # what the site says it sells: meta description + menu link words
+    m = re.search(r'<meta[^>]+name=["\']description["\'][^>]*content=["\']([^"\']*)', h, re.I) or re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]*name=["\']description', h, re.I)
+    og = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]*content=["\']([^"\']*)', h, re.I)
+    desc = html.unescape((m or og).group(1)).strip()[:300] if (m or og) else ''
+    words = []
+    for a in re.findall(r'<a[^>]*>(.*?)</a>', h, re.I | re.S):
+        t = html.unescape(re.sub(r'<[^>]+>|\s+', ' ', a)).strip()
+        if 2 < len(t) < 30 and t.lower() not in [w.lower() for w in words]: words.append(t)
+        if len(words) >= 40: break
+    return desc, ' | '.join(words)
+
 def check(item):
     sid, name, u = item
-    r = {'id': sid, 'name': name, 'url': u}
+    r = {'id': sid, 'name': name, 'url': u, 'desc': '', 'nav': ''}
     try:
-        st, final, h = fetch(u); r.update(status=st, final=final, title=title_of(h), via='direct')
+        st, final, h = fetch(u); r.update(status=st, final=final, title=title_of(h), via='direct'); r['desc'], r['nav'] = about(h)
     except Exception as e:
         r.update(status=getattr(e, 'code', None), error=str(e)[:120], via='direct')
         if r['status'] in (401, 403, 429, 503, None):
             a = via_apify(u)
-            if a: r.update(status=a[0], final=a[1], title=title_of(a[2]), via='apify', error='')
+            if a: r.update(status=a[0], final=a[1], title=title_of(a[2]), via='apify', error=''); r['desc'], r['nav'] = about(a[2]) if a else ('', '')
     t = (r.get('title') or '').lower(); key = [w for w in re.findall(r'[a-z]{3,}', name.lower()) if w not in ('the', 'and', 'hypermarket', 'supermarket', 'market', 'store', 'center', 'centre', 'department', 'llc', 'pharmacy', 'optical', 'opticals', 'optician')]
     host = urllib.parse.urlparse(r.get('final') or u).netloc.lower()
     if not r.get('status') or r['status'] >= 400: r['verdict'] = 'broken'
