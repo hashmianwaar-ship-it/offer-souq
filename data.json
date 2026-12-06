@@ -117946,6 +117946,16 @@
    "on": false,
    "wait": 8000,
    "note": "Listing page did not load or read on 6 Dec; needs its own parser (left for the daily scout)"
+  },
+  "grandiose-deals": {
+   "storeId": "grandiose",
+   "title": "Deals",
+   "url": "https://www.grandiose.ae/deals",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
