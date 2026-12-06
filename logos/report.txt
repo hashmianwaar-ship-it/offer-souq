@@ -1,7 +1,4 @@
-OK   adnoc: https://www.adnocdistribution.ae/-/media/adnoc-distribution-v3-images-consumer/consumer/home/white_logo.svg?iar=0&amp;hash=B1E24BC9DE0068C4885E65B7489F6786
-OK   emarat: https://www.emarat.ae/media/l31apyym/logo.svg
-FAIL enoc: no logo found
-FAIL eppco: no logo found
+FAIL fathima: HTTP Error 403: Forbidden
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
