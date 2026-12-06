@@ -1,3 +1,3 @@
-pitstop: list ok, links 22, offers 18
+pitstop: list ok, links 22, offers 17
 alac: list ok, links 5, offers 5
-total 139
+total 138
