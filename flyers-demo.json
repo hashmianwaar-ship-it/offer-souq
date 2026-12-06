@@ -31,7 +31,7 @@
     "flyers/viva-weekly/p20.jpg"
    ],
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-almaya-bbq",
@@ -58,7 +58,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -85,7 +85,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -112,7 +112,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-nesto-national-day",
@@ -147,7 +147,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-nesto-camp-vibe",
@@ -179,7 +179,7 @@
     "flyers/nesto-camp-vibe/p20.jpg"
    ],
    "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-gmj",
@@ -214,7 +214,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-gcm2",
@@ -249,7 +249,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-gsj",
@@ -283,7 +283,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-ghw",
@@ -311,7 +311,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-gms",
@@ -346,7 +346,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-grand-ghb",
@@ -381,7 +381,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-almadina-winter",
@@ -394,35 +394,22 @@
     "flyers/almadina-winter/p1.jpg"
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-westzone-latest",
    "storeId": "westzone",
    "title": "Latest flyer",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "file": "https://www.newwestzone.com/wp-content/uploads/2026/11/27th-Nov-6th-Dec-National-Day-WZ-Aniversary-2026-1-1.pdf",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
    "pages": [
     "flyers/westzone-latest/p1.jpg",
     "flyers/westzone-latest/p2.jpg",
-    "flyers/westzone-latest/p3.jpg",
-    "flyers/westzone-latest/p4.jpg",
-    "flyers/westzone-latest/p5.jpg",
-    "flyers/westzone-latest/p6.jpg",
-    "flyers/westzone-latest/p7.jpg",
-    "flyers/westzone-latest/p8.jpg",
-    "flyers/westzone-latest/p9.jpg",
-    "flyers/westzone-latest/p10.jpg",
-    "flyers/westzone-latest/p11.jpg",
-    "flyers/westzone-latest/p12.jpg",
-    "flyers/westzone-latest/p13.jpg",
-    "flyers/westzone-latest/p14.jpg",
-    "flyers/westzone-latest/p15.jpg",
-    "flyers/westzone-latest/p16.jpg"
+    "flyers/westzone-latest/p3.jpg"
    ],
-   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/11/27th-Nov-6th-Dec-National-Day-WZ-Aniversary-2026-1-1.pdf",
-   "fetched": "2026-12-05"
+   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-geant-cluster2",
@@ -458,7 +445,7 @@
     "flyers/geant-cluster2/p24.jpg"
    ],
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-kenz-latest",
@@ -494,7 +481,7 @@
     "flyers/kenz-latest/p24.jpg"
    ],
    "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -512,7 +499,7 @@
     "flyers/markandsave-christmas/p6.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   },
   {
    "id": "demo-markandsave-plasto",
@@ -528,7 +515,7 @@
     "flyers/markandsave-plasto/p4.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-05"
+   "fetched": "2026-12-06"
   }
  ]
 }
