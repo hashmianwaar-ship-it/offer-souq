@@ -435,24 +435,6 @@
   "max": 20
  },
  {
-  "id": "pitstop",
-  "name": "PitStopArabia",
-  "kind": "carwash",
-  "emirates": [
-   "Dubai",
-   "Abu Dhabi",
-   "Sharjah",
-   "Ajman"
-  ],
-  "home": "https://www.pitstoparabia.com",
-  "list": [
-   "https://www.pitstoparabia.com/en/offers"
-  ],
-  "link": "^/en/offers/[a-z0-9-]+/?$",
-  "max": 25,
-  "noPrice": true
- },
- {
   "id": "vox",
   "name": "VOX Cinemas",
   "kind": "fun",
@@ -816,5 +798,47 @@
    "https://www.globalvillage.ae/sitemap.xml"
   ],
   "datedPages": true
+ },
+ {
+  "id": "pitstop",
+  "name": "PitStopArabia",
+  "kind": "autocare",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.pitstoparabia.com",
+  "list": [
+   "https://www.pitstoparabia.com/en/offers"
+  ],
+  "link": "^/en/offers/[A-Za-z0-9_-]+$",
+  "max": 30,
+  "noPrice": true,
+  "skip": "valet-to-tyreshop|drive_now_pay_later|people_of_determination|frontline-heroes"
+ },
+ {
+  "id": "alac",
+  "name": "Al-Futtaim Auto Centers",
+  "kind": "autocare",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "home": "https://www.autocenters.ae/en/",
+  "list": [
+   "https://www.autocenters.ae/en/offers/"
+  ],
+  "link": "^/en/offers/[^/]+/?$",
+  "max": 15,
+  "noPrice": true
  }
 ]

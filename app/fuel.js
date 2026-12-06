@@ -64,7 +64,7 @@ function vFuel() {
       <div class="chips" role="group" aria-label="${esc(t('fu_brand'))}"><button class="chip ${!f.brand ? 'on' : ''}" data-act="fuBrand" data-b="">${esc(t('all'))}</button>${brands.map((s) => `<button class="chip ${f.brand === s.id ? 'on' : ''}" data-act="fuBrand" data-b="${esc(s.id)}">${esc(s.name)} <small>${(s.branches || []).length}</small></button>`).join('')}</div>
       <div class="chips" role="group" aria-label="${esc(t('fu_need'))}">${FUEL_SVCS.map(([k, i]) => `<button class="chip ${f.svc.includes(k) ? 'on' : ''}" data-act="fuSvc" data-s="${esc(k)}" aria-pressed="${f.svc.includes(k)}">${i} ${esc(svcLabel(k))}</button>`).join('')}</div>
       ${rows.length ? `<ul class="list fuel">${shown.map(card).join('')}</ul>${rows.length > shown.length ? `<p><button data-act="fuMore">${esc(t('fu_more', { n: rows.length - shown.length }))}</button></p>` : ''}` : `<p class="note">${esc(t('fu_none'))}</p>`}
-      <p class="note">${esc(t('fu_osm'))}</p></section>`;
+      <p class="note">${esc(t('fu_osm'))} <a href="#auto">${esc(t('au_from_fuel'))}</a></p></section>`;
 }
 
 function fuelClick(a, b) {

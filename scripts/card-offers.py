@@ -71,7 +71,7 @@ def short(note):  # first plain sentence of the page summary, without search-eng
     parts = [x.strip() for x in re.split(r'(?<=[.!])\s+', note) if x.strip() and not re.search(r'near me|best .* in dubai|book (now|online)|call us', x, re.I)]
     t = parts[0] if parts else ''
     return t if len(t) <= 140 else t[:137].rsplit(' ', 1)[0] + '…'
-SCAT = {'optical': 'eye', 'fun': 'toys', 'play': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
+SCAT = {'autocare': 'auto', 'autoparts': 'auto', 'carwash': 'auto', 'optical': 'eye', 'fun': 'toys', 'play': 'toys', 'clinic': 'health', 'aesthetic': 'beau', 'salon': 'beau', 'vet': 'health'}
 soon = (datetime.date.today() + datetime.timedelta(days=14)).isoformat()
 nsvc = 0
 for path in sorted(glob.glob('scripts/svc-offers-*.tsv')):

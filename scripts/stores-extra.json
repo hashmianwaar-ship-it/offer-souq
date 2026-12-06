@@ -37456,5 +37456,980 @@
   ],
   "createdAt": 1796530684806,
   "notes": "Neighbourhood grocery chain. Branches are from OpenStreetMap. Offers when the store sends its flyer or price sheet through the store portal."
+ },
+ "autopro": {
+  "name": "AutoPro",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.autopro.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "AutoPro",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "24/7",
+    "lat": 24.66879,
+    "lng": 54.76217,
+    "osm": "node/1260845691"
+   },
+   {
+    "id": "a1",
+    "name": "AutoPro",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "24/7",
+    "lat": 24.67143,
+    "lng": 54.75994,
+    "osm": "node/6761512387"
+   },
+   {
+    "id": "a2",
+    "name": "AutoPro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.09944,
+    "lng": 55.17187,
+    "osm": "node/2037732300"
+   },
+   {
+    "id": "a3",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.15061,
+    "lng": 55.24435,
+    "osm": "node/3570136528"
+   },
+   {
+    "id": "a4",
+    "name": "AutoPro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.2089,
+    "lng": 55.41706,
+    "osm": "node/4426433562"
+   },
+   {
+    "id": "a5",
+    "name": "autopro",
+    "emirate": "Dubai",
+    "address": "Al Awir Road",
+    "phone": "",
+    "hours": "",
+    "lat": 25.17386,
+    "lng": 55.43576,
+    "osm": "node/4550209118"
+   },
+   {
+    "id": "a6",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.96782,
+    "lng": 55.0772,
+    "osm": "node/4584828424"
+   },
+   {
+    "id": "a7",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.16398,
+    "lng": 55.47506,
+    "osm": "node/4893628290"
+   },
+   {
+    "id": "a8",
+    "name": "AutoPro",
+    "emirate": "Dubai",
+    "address": "Al Wuheida Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.29119,
+    "lng": 55.34472,
+    "osm": "node/4942780257"
+   },
+   {
+    "id": "a9",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.12852,
+    "lng": 55.41517,
+    "osm": "node/5568910606"
+   },
+   {
+    "id": "a10",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.06597,
+    "lng": 55.21801,
+    "osm": "node/6130596020"
+   },
+   {
+    "id": "a11",
+    "name": "Auto pro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "24/7",
+    "lat": 25.0926,
+    "lng": 55.18659,
+    "osm": "node/6297394885"
+   },
+   {
+    "id": "a12",
+    "name": "autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.27393,
+    "lng": 55.36625,
+    "osm": "node/12398609844"
+   },
+   {
+    "id": "a13",
+    "name": "Autopro 7086",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.06453,
+    "lng": 55.15447,
+    "osm": "node/13611157325"
+   },
+   {
+    "id": "a14",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.23259,
+    "lng": 55.31143,
+    "osm": "node/13849979156"
+   },
+   {
+    "id": "a15",
+    "name": "Enoc Auto pro - 7185",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.08178,
+    "lng": 55.33258,
+    "osm": "node/14218827601"
+   },
+   {
+    "id": "a16",
+    "name": "AutoPro - 7194",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.06376,
+    "lng": 55.31375,
+    "osm": "node/14218943601"
+   },
+   {
+    "id": "a17",
+    "name": "Auto pro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+971 4 395 7188",
+    "hours": "07:00-23:00",
+    "lat": 25.09671,
+    "lng": 55.16508,
+    "osm": "way/118263528"
+   },
+   {
+    "id": "a18",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "Al Rebat Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.21546,
+    "lng": 55.37986,
+    "osm": "way/450958297"
+   },
+   {
+    "id": "a19",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.13225,
+    "lng": 55.19925,
+    "osm": "way/500805468"
+   },
+   {
+    "id": "a20",
+    "name": "Autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.17853,
+    "lng": 55.25328,
+    "osm": "way/799333374"
+   },
+   {
+    "id": "a21",
+    "name": "autopro",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "24/7",
+    "lat": 25.18343,
+    "lng": 55.22715,
+    "osm": "way/1141864503"
+   },
+   {
+    "id": "a22",
+    "name": "AutoPro at ENOC",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.15022,
+    "lng": 55.24439
+   },
+   {
+    "id": "a23",
+    "name": "AutoPro at ENOC (Hessa Street)",
+    "emirate": "Dubai",
+    "address": "Hessa Street",
+    "lat": 25.09246,
+    "lng": 55.18642
+   },
+   {
+    "id": "a24",
+    "name": "AutoPro at ENOC (Al Wasl Road)",
+    "emirate": "Dubai",
+    "address": "Al Wasl Road",
+    "lat": 25.13254,
+    "lng": 55.19914
+   },
+   {
+    "id": "a25",
+    "name": "AutoPro at ENOC",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.17831,
+    "lng": 55.25339
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "ENOC's car service network: oil change, tyres, batteries, brakes, AC and emission testing, mostly at ENOC and EPPCO stations. YES Rewards points apply. Branches are from OpenStreetMap."
+ },
+ "prowash": {
+  "name": "ProWash",
+  "type": "carwash",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.autopro.ae",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "ProWash",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.46227,
+    "lng": 54.67239,
+    "osm": "way/1259309718"
+   },
+   {
+    "id": "a1",
+    "name": "ProWash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.09957,
+    "lng": 55.17211,
+    "osm": "node/2037732301"
+   },
+   {
+    "id": "a2",
+    "name": "prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.06431,
+    "lng": 55.15479,
+    "osm": "node/4348638882"
+   },
+   {
+    "id": "a3",
+    "name": "Pro Wash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.03933,
+    "lng": 55.11486,
+    "osm": "node/4762154243"
+   },
+   {
+    "id": "a4",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "Al Wuheida Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.29107,
+    "lng": 55.34485,
+    "osm": "node/4942780256"
+   },
+   {
+    "id": "a5",
+    "name": "Enoc Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.1504,
+    "lng": 55.24469,
+    "osm": "node/14079342973"
+   },
+   {
+    "id": "a6",
+    "name": "Enoc ProWash 1085",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.08164,
+    "lng": 55.33248,
+    "osm": "node/14218831301"
+   },
+   {
+    "id": "a7",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.17447,
+    "lng": 55.37078,
+    "osm": "way/221974734"
+   },
+   {
+    "id": "a8",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.2324,
+    "lng": 55.31171,
+    "osm": "way/385743729"
+   },
+   {
+    "id": "a9",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.23203,
+    "lng": 55.31612,
+    "osm": "way/385743739"
+   },
+   {
+    "id": "a10",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.21312,
+    "lng": 55.31512,
+    "osm": "way/385764389"
+   },
+   {
+    "id": "a11",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "Al Rebat Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.21529,
+    "lng": 55.38,
+    "osm": "way/450958295"
+   },
+   {
+    "id": "a12",
+    "name": "ProWash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.03973,
+    "lng": 55.1158,
+    "osm": "way/545645531"
+   },
+   {
+    "id": "a13",
+    "name": "ProWash 1029",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "24/7",
+    "lat": 25.03784,
+    "lng": 55.14546,
+    "osm": "way/1075797294"
+   },
+   {
+    "id": "a14",
+    "name": "prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.29071,
+    "lng": 55.39302,
+    "osm": "way/1118320944"
+   },
+   {
+    "id": "a15",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.28249,
+    "lng": 55.33411,
+    "osm": "way/1124103139"
+   },
+   {
+    "id": "a16",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.19778,
+    "lng": 55.24657,
+    "osm": "way/1145544309"
+   },
+   {
+    "id": "a17",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.19764,
+    "lng": 55.24655,
+    "osm": "way/1145544315"
+   },
+   {
+    "id": "a18",
+    "name": "Prowash",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.17842,
+    "lng": 55.25355,
+    "osm": "way/1442553805"
+   },
+   {
+    "id": "a19",
+    "name": "ProWash at ENOC",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "lat": 24.46226,
+    "lng": 54.6726
+   },
+   {
+    "id": "a20",
+    "name": "ProWash at ENOC",
+    "emirate": "Dubai",
+    "address": "",
+    "lat": 25.17455,
+    "lng": 55.37098
+   },
+   {
+    "id": "a21",
+    "name": "ProWash at ENOC (Al Sohool Street, Springs)",
+    "emirate": "Dubai",
+    "address": "Al Sohool Street, Springs",
+    "lat": 25.06478,
+    "lng": 55.15467
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "ENOC's car wash brand: automatic, manual and Xtreme washes at ENOC stations. Branches are from OpenStreetMap."
+ },
+ "petromin-express": {
+  "name": "Petromin Express",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Ras Al Khaimah"
+  ],
+  "online": "https://petromin.express/ae/en",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Petromin Express",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "+971 50 909 3125;+971 54 728 0041",
+    "hours": "Fr 09:00-12:00,15:00-22:00; Mo-Th,Sa-Su 09:00-22:00",
+    "lat": 24.37399,
+    "lng": 54.51168,
+    "osm": "node/12063008866"
+   },
+   {
+    "id": "a1",
+    "name": "Petromin Express",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+971 56 526 4592",
+    "hours": "Fr 09:00-12:00,15:00-20:00; Mo-Th,Sa-Su 09:00-20:00",
+    "lat": 25.11791,
+    "lng": 55.21556,
+    "osm": "node/12063008867"
+   },
+   {
+    "id": "a2",
+    "name": "Petromin Express",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+971 56 447 5932",
+    "hours": "Fr 09:00-12:00,15:00-23:00; Mo-Th,Sa-Su 09:00-23:00",
+    "lat": 25.29342,
+    "lng": 55.39166,
+    "osm": "node/12063008868"
+   },
+   {
+    "id": "a3",
+    "name": "Petromin Express",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+971 56 603 0853",
+    "hours": "Fr 09:00-12:00,15:00-22:00; Mo-Th,Sa-Su 09:00-22:00",
+    "lat": 25.22423,
+    "lng": 55.36503,
+    "osm": "node/12063052469"
+   },
+   {
+    "id": "a4",
+    "name": "Petromin Express",
+    "emirate": "Ras Al Khaimah",
+    "address": "",
+    "phone": "+971 50 210 3055",
+    "hours": "Fr 09:00-12:00,15:00-23:00; Mo-Th,Sa-Su 09:00-23:00",
+    "lat": 25.78293,
+    "lng": 55.96957,
+    "osm": "node/12063052471"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Quick car service: oil change, tyres, batteries and AC. Offers are listed once Petromin sends them; their website does not allow automated reading. Branches are from OpenStreetMap."
+ },
+ "tyreplus": {
+  "name": "TyrePlus",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://alrostamanigroup.ae/en/ourbusinesses/al-rostamani-auto-service",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Tyre Plus",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.37281,
+    "lng": 54.51347,
+    "osm": "way/473747041"
+   },
+   {
+    "id": "a1",
+    "name": "Tyre Plus",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.36825,
+    "lng": 54.51556,
+    "osm": "way/482384798"
+   },
+   {
+    "id": "a2",
+    "name": "Tyre Plus",
+    "emirate": "Dubai",
+    "address": "4th Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.16676,
+    "lng": 55.24001,
+    "osm": "node/4911679306"
+   },
+   {
+    "id": "a3",
+    "name": "Tyre Plus",
+    "emirate": "Dubai",
+    "address": "5 Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.22286,
+    "lng": 55.37507,
+    "osm": "node/4931266626"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Michelin's tyre and car service network (Al Rostamani Auto Service Center and partners). Branches are from OpenStreetMap."
+ },
+ "pitstoparabia": {
+  "name": "PitStopArabia",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.pitstoparabia.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796533933148,
+  "notes": "Online tyre shop with fitting at partner workshops across the UAE; regular buy-3-get-1 and cashback tyre offers."
+ },
+ "alfuttaim-auto-centers": {
+  "name": "Al-Futtaim Auto Centers",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://www.autocenters.ae/en/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Al-Futtaim Auto Centers",
+    "emirate": "Dubai",
+    "address": "13 Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.23392,
+    "lng": 55.36378,
+    "osm": "node/4938905122"
+   },
+   {
+    "id": "a1",
+    "name": "Al Futtaim Auto Centers",
+    "emirate": "Dubai",
+    "address": "38c Street",
+    "phone": "",
+    "hours": "",
+    "lat": 25.27044,
+    "lng": 55.31178,
+    "osm": "node/4940598675"
+   },
+   {
+    "id": "a2",
+    "name": "Al-Futtaim AutoCenters",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "80069227",
+    "hours": "Mo-Su 08:00-22:00",
+    "lat": 25.11066,
+    "lng": 55.37441,
+    "osm": "node/10767977581"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Multi-brand service for all makes: tyres, batteries, brakes, oil and AC, with 18+ branches. Branches are from OpenStreetMap."
+ },
+ "servicemycar": {
+  "name": "ServiceMyCar",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah"
+  ],
+  "online": "https://www.servicemycar.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796533933148,
+  "notes": "Car service with free pickup and delivery in Dubai and Abu Dhabi."
+ },
+ "max-garage": {
+  "name": "Max Garage",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://maxgarage.ae/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Max Garage",
+    "emirate": "Dubai",
+    "address": "Umm Suqeim Street",
+    "phone": "+971 4 340 8200;+971 52 981 2599;+971 800 869",
+    "hours": "Mo-Th,Sa-Su 08:30-18:00",
+    "lat": 25.11522,
+    "lng": 55.21432,
+    "osm": "node/4915226379"
+   },
+   {
+    "id": "a1",
+    "name": "Max Garage",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+971 4 321 3540;+971 52 981 2599;+971 800 869",
+    "hours": "Mo-Th,Sa-Su 08:30-18:00",
+    "lat": 25.11149,
+    "lng": 55.22373,
+    "osm": "node/8944232403"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Multi-brand garage in Al Quoz with free pick and drop and 24/7 recovery. Branches are from OpenStreetMap."
+ },
+ "zdegree": {
+  "name": "ZDegree",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.myzdegree.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "ZDEGREE Tires",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.15263,
+    "lng": 55.26024,
+    "osm": "way/450967319"
+   },
+   {
+    "id": "a1",
+    "name": "ZDEGREE Tires",
+    "emirate": "Dubai",
+    "address": "Street 4, دبي",
+    "phone": "+971 800 9334733",
+    "hours": "",
+    "lat": 25.11655,
+    "lng": 55.2234,
+    "osm": "way/488331232"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Tyre shop and car service in Dubai, with an online tyre store and mobile fitting. Branches are from OpenStreetMap."
+ },
+ "dynatrade": {
+  "name": "Dynatrade Auto Service",
+  "type": "autocare",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "http://www.dynatradeuae.com",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Dynatrade Auto Service",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.28897,
+    "lng": 54.5644,
+    "osm": "node/5346542525"
+   },
+   {
+    "id": "a1",
+    "name": "Dynatrade Auto Service",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "+97143285511",
+    "hours": "Sa-Th 07:30-19:30",
+    "lat": 25.15357,
+    "lng": 55.23308,
+    "osm": "node/4321344089"
+   },
+   {
+    "id": "a2",
+    "name": "dynatrade auto service rashidiyah",
+    "emirate": "Dubai",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 25.18389,
+    "lng": 55.37952,
+    "osm": "node/4929295127"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Independent service centre for German and other makes, in Dubai and Abu Dhabi. Branches are from OpenStreetMap."
+ },
+ "express-auto-wash": {
+  "name": "Express Auto Wash",
+  "type": "carwash",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://eawuae.com/",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "EXPRESS AUTO WASH",
+    "emirate": "Abu Dhabi",
+    "address": "أبو ظبي",
+    "phone": "+971 2 554 4282;+971 50 969 7274",
+    "hours": "Mo-Su 08:00-23:00",
+    "lat": 24.43522,
+    "lng": 54.41166,
+    "osm": "node/5839567185"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Touchless automatic car wash at Mushrif Mall, Abu Dhabi; wash bundles sold online. Branches are from OpenStreetMap."
+ },
+ "popular-auto-parts": {
+  "name": "Popular Auto Parts",
+  "type": "autoparts",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "branches": [
+   {
+    "id": "a0",
+    "name": "Popular Auto Parts",
+    "emirate": "Abu Dhabi",
+    "address": "17th Street",
+    "phone": "",
+    "hours": "",
+    "lat": 24.37971,
+    "lng": 54.51487,
+    "osm": "node/4758181051"
+   },
+   {
+    "id": "a1",
+    "name": "Popular auto parts",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.34619,
+    "lng": 54.4989,
+    "osm": "node/5873508187"
+   },
+   {
+    "id": "a2",
+    "name": "Popular Auto Parts",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.37282,
+    "lng": 54.51406,
+    "osm": "way/483042928"
+   },
+   {
+    "id": "a3",
+    "name": "Popular Auto Parts",
+    "emirate": "Abu Dhabi",
+    "address": "",
+    "phone": "",
+    "hours": "",
+    "lat": 24.38043,
+    "lng": 54.51431,
+    "osm": "way/483071532"
+   }
+  ],
+  "createdAt": 1796533933148,
+  "notes": "Spare parts, batteries, fluids and tyres; established 1979 in Abu Dhabi. Branches are from OpenStreetMap."
+ },
+ "arqoob": {
+  "name": "Arqoob",
+  "type": "autoparts",
+  "cat": "auto",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai",
+   "Sharjah",
+   "Ajman",
+   "Umm Al Quwain",
+   "Ras Al Khaimah",
+   "Fujairah"
+  ],
+  "online": "https://arqoob.com",
+  "perm": "not-asked",
+  "branches": [],
+  "createdAt": 1796533933148,
+  "notes": "Online car accessories shop delivering across the UAE."
  }
 }
