@@ -5,7 +5,7 @@ import json, os, re, urllib.request, urllib.parse, urllib.robotparser, importlib
 spec = importlib.util.spec_from_file_location('lc', 'scripts/link-check.py'); lc = importlib.util.module_from_spec(spec); spec.loader.exec_module(lc)
 D = json.load(open('data.json'))['stores']
 ids = [i.strip() for i in os.environ.get('SALE_HUNT', '').split(',') if i.strip()]
-SALE = re.compile(r'(sale|offer|promo|deal|clearance|discount|outlet|special|bundle|black-?friday|white-?friday|tabby|%25|percent)', re.I)
+SALE = re.compile(r'(sale|offer|promo|deal|clearance|discount|outlet|special|bundle|dsf|shopping-?festival|black-?friday|white-?friday|tabby|%25|percent)', re.I)
 def get(u, text=True):
     try: s, f, h = lc.fetch(u)
     except Exception:
