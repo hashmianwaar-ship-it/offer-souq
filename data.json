@@ -41809,7 +41809,7 @@
    "seen": "2026-12-06",
    "start": "2026-12-06",
    "end": "2026-12-09",
-   "count": 34,
+   "count": 4,
    "campaign": "",
    "emirates": [
     "Dubai"
@@ -41830,7 +41830,7 @@
    "seen": "2026-12-06",
    "start": "2026-12-06",
    "end": "2026-12-09",
-   "count": 120,
+   "count": 1,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -119262,7 +119262,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119271,7 +119271,8 @@
    "url": "https://mauzan.com/products/me18389-7544b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/Screenshot2025-06-23at12.52.28PM_ccca58cf-5181-4fc1-8275-8b4d227d86b4.png?v=1794468153",
    "auto": true,
-   "createdAt": 1796539849563
+   "createdAt": 1796539849563,
+   "gone": true
   },
   "a1qdz17b": {
    "flyerId": "mauzan-sale",
@@ -119288,7 +119289,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119297,7 +119298,8 @@
    "url": "https://mauzan.com/products/mo17722-7428a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a18fccdf-40a7-4232-8d67-b87bf4dddedb.jpg?v=1794551173",
    "auto": true,
-   "createdAt": 1796539849563
+   "createdAt": 1796539849563,
+   "gone": true
   },
   "aljm9wv": {
    "flyerId": "mauzan-sale",
@@ -119314,7 +119316,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119323,7 +119325,8 @@
    "url": "https://mauzan.com/products/mo19486-7855a-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_21dcb701-b95c-44d6-beb9-4ab754d49239.jpg?v=1795086640",
    "auto": true,
-   "createdAt": 1796539849563
+   "createdAt": 1796539849563,
+   "gone": true
   },
   "a1jkd3eg": {
    "flyerId": "mauzan-sale",
@@ -119340,7 +119343,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119349,7 +119352,8 @@
    "url": "https://mauzan.com/products/mo17694-7418a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_57089f7e-c4be-4634-95f1-3a0e604e1edb.jpg?v=1794551026",
    "auto": true,
-   "createdAt": 1796539849563
+   "createdAt": 1796539849563,
+   "gone": true
   },
   "ajwndbc": {
    "flyerId": "mauzan-sale",
@@ -119366,7 +119370,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119375,7 +119379,8 @@
    "url": "https://mauzan.com/products/mo17895-7482a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_9e718d1b-47ca-4955-888c-a640055d111c.jpg?v=1794384552",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a5nb1co": {
    "flyerId": "mauzan-sale",
@@ -119392,7 +119397,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119401,7 +119406,8 @@
    "url": "https://mauzan.com/products/sr-mo19264a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_e49383c1-0808-4d10-ab98-09f68c69fcc5.jpg?v=1795084844",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a87bnvu": {
    "flyerId": "mauzan-sale",
@@ -119418,7 +119424,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119427,7 +119433,8 @@
    "url": "https://mauzan.com/products/mo17721-7428a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_15476bfe-a130-4a79-938b-3cd726fda2ae.jpg?v=1794550805",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "aovgq1t": {
    "flyerId": "mauzan-sale",
@@ -119444,7 +119451,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119453,7 +119460,8 @@
    "url": "https://mauzan.com/products/mo18268-7516c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/Screenshot2025-06-23at3.26.47PM_b58568d3-4aeb-4b48-aa0a-239aec428635.png?v=1794467981",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1j3mhci": {
    "flyerId": "mauzan-sale",
@@ -119496,7 +119504,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119505,7 +119513,8 @@
    "url": "https://mauzan.com/products/mo17697-7419a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/front_1660_8c2f10b0-83bc-4f60-9da3-dfa3e3d426de.jpg?v=1794550183",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "aqi18lv": {
    "flyerId": "mauzan-sale",
@@ -119522,7 +119531,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119531,7 +119540,8 @@
    "url": "https://mauzan.com/products/mo18391-7554b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_84ea9afd-990a-4e96-bf0c-36fb76fa1561.jpg?v=1794467822",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a18jv35v": {
    "flyerId": "mauzan-sale",
@@ -119548,7 +119558,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119557,7 +119567,8 @@
    "url": "https://mauzan.com/products/mo17723-7428a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_929ddb2b-e210-4002-a579-4467fd548772.jpg?v=1794549955",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "aiqf2sa": {
    "flyerId": "mauzan-sale",
@@ -119574,7 +119585,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119583,7 +119594,8 @@
    "url": "https://mauzan.com/products/mo18172-7497d-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2df5e014-30b2-4fc0-b8fe-1c33a7246ba1.jpg?v=1794384461",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1cww8z9": {
    "flyerId": "mauzan-sale",
@@ -119600,7 +119612,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119609,7 +119621,8 @@
    "url": "https://mauzan.com/products/mo17758-7435b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_cccb2923-b993-463a-8868-86f7ac6446c7.jpg?v=1794549855",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "ax7f2tk": {
    "flyerId": "mauzan-sale",
@@ -119626,7 +119639,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119635,7 +119648,8 @@
    "url": "https://mauzan.com/products/mo17710-7424b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_16377d35-d661-4ad6-9aed-c846994476db.jpg?v=1794549663",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "awvh0m1": {
    "flyerId": "mauzan-sale",
@@ -119652,7 +119666,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119661,7 +119675,8 @@
    "url": "https://mauzan.com/products/mo17884-7440b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_b0ef9cdc-f54a-4598-b5c6-5f03a17f0162.jpg?v=1794552541",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1rnfzqd": {
    "flyerId": "mauzan-sale",
@@ -119678,7 +119693,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119687,7 +119702,8 @@
    "url": "https://mauzan.com/products/oud-amber-azrak",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/OUDAMBERAZRAK250-1.jpg?v=1761809337",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1jbxlkl": {
    "flyerId": "mauzan-sale",
@@ -119704,7 +119720,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119713,7 +119729,8 @@
    "url": "https://mauzan.com/products/mo18335-7542b-2",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2f8f2323-9fa4-4d9b-8f49-1469aedd97e1.jpg?v=1794467452",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1dlo5nj": {
    "flyerId": "mauzan-sale",
@@ -119730,7 +119747,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119739,7 +119756,8 @@
    "url": "https://mauzan.com/products/mo17736-7433b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_ddf66914-009e-405b-bf27-85866ee0df9b.jpg?v=1794549545",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "azfb752": {
    "flyerId": "mauzan-sale",
@@ -119756,7 +119774,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119765,7 +119783,8 @@
    "url": "https://mauzan.com/products/mo17696-7418a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_d12ab001-1646-4185-aecb-5953fe80713d.jpg?v=1794549437",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "alojblo": {
    "flyerId": "mauzan-sale",
@@ -119782,7 +119801,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119791,7 +119810,8 @@
    "url": "https://mauzan.com/products/mo17711-7424b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_7774afc3-6ddd-4ba1-a612-ce53ab80e097.jpg?v=1794549174",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a5tmpsv": {
    "flyerId": "mauzan-sale",
@@ -119808,7 +119828,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119817,7 +119837,8 @@
    "url": "https://mauzan.com/products/sr-mo19304a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_ad1a0229-82f7-44de-8c63-4c12528d658a.jpg?v=1795086567",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1m7ez6h": {
    "flyerId": "mauzan-sale",
@@ -119834,7 +119855,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119843,7 +119864,8 @@
    "url": "https://mauzan.com/products/mo20032p-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_9b6b5f7b-f10f-478f-b2ee-c7272c517ff5.jpg?v=1795085401",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1brfybc": {
    "flyerId": "mauzan-sale",
@@ -119860,7 +119882,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119869,7 +119891,8 @@
    "url": "https://mauzan.com/products/mo18164-7495a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_6eba4d27-369d-4f15-8dc4-7aa7067c67cf.jpg?v=1794383909",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1o9exdr": {
    "flyerId": "mauzan-sale",
@@ -119886,7 +119909,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119895,7 +119918,8 @@
    "url": "https://mauzan.com/products/mo18276-7520a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_d74f704c-e1f9-4af0-9bc0-df081e7cedf2.jpg?v=1794466887",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1az1l9i": {
    "flyerId": "mauzan-sale",
@@ -119912,7 +119936,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119921,7 +119945,8 @@
    "url": "https://mauzan.com/products/mo18168-7484a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_5de4e760-a998-4172-96d9-1b412795dc0e.jpg?v=1794383803",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1o4sd2t": {
    "flyerId": "mauzan-sale",
@@ -119938,7 +119963,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119947,7 +119972,8 @@
    "url": "https://mauzan.com/products/mo17693-7418a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2f5ff76c-9923-4f7d-b1d5-eea5490dae3b.jpg?v=1794548815",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1vw9alj": {
    "flyerId": "mauzan-sale",
@@ -119964,7 +119990,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119973,7 +119999,8 @@
    "url": "https://mauzan.com/products/mo18171-7497a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_1cfd4594-0217-45a9-b2ea-f00832ad0d32.jpg?v=1794577904",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1ih4l52": {
    "flyerId": "mauzan-sale",
@@ -119990,7 +120017,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -119999,7 +120026,8 @@
    "url": "https://mauzan.com/products/mo18171-7497a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_1cfd4594-0217-45a9-b2ea-f00832ad0d32.jpg?v=1794577904",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1xbpkpw": {
    "flyerId": "mauzan-sale",
@@ -120016,7 +120044,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120025,7 +120053,8 @@
    "url": "https://mauzan.com/products/mo17719-7427b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a5afde2d-3a06-4837-8cc4-dc7f5834cad6.jpg?v=1794548653",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1uxrvlo": {
    "flyerId": "mauzan-sale",
@@ -120042,7 +120071,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120051,7 +120080,8 @@
    "url": "https://mauzan.com/products/mo18304-7532a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_4aee4998-fc92-4de2-9315-2b6357c45e85.jpg?v=1766830143",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "awuaoir": {
    "flyerId": "mauzan-sale",
@@ -120068,7 +120098,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120077,7 +120107,8 @@
    "url": "https://mauzan.com/products/mo18390-7554c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a9b7c60d-b347-415f-be9e-cf54f7430759.jpg?v=1794466137",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "arusz8p": {
    "flyerId": "mauzan-sale",
@@ -120094,7 +120125,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120103,7 +120134,8 @@
    "url": "https://mauzan.com/products/mo17714-7425b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_33f0e89c-615f-45aa-b56d-22f04280d806.jpg?v=1794548370",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "aum56y5": {
    "flyerId": "mauzan-sale",
@@ -120120,7 +120152,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120129,7 +120161,8 @@
    "url": "https://mauzan.com/products/mo18375-7516a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_cf24326d-e463-4f44-be4e-3c2f575b137c.jpg?v=1794574831",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "ac7f58g": {
    "flyerId": "mauzan-sale",
@@ -120146,7 +120179,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120155,7 +120188,8 @@
    "url": "https://mauzan.com/products/mo18325-7539b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_7645d5d4-0908-4f6d-a046-d121d841d51d.jpg?v=1794574411",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a2ht1yf": {
    "flyerId": "mauzan-sale",
@@ -120172,7 +120206,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120181,7 +120215,8 @@
    "url": "https://mauzan.com/products/mo18325-7539b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_7645d5d4-0908-4f6d-a046-d121d841d51d.jpg?v=1794574411",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1r1um0r": {
    "flyerId": "mauzan-sale",
@@ -120198,7 +120233,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120207,7 +120242,8 @@
    "url": "https://mauzan.com/products/mo18306-7532b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_724b4204-c80a-44e1-abdb-9adf88e77b67.jpg?v=1794465784",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1em2yy": {
    "flyerId": "mauzan-sale",
@@ -120224,7 +120260,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120233,7 +120269,8 @@
    "url": "https://mauzan.com/products/mo18114-7487a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_925ef0ec-6f1c-4ea6-bfdb-2eea2a225db3.jpg?v=1794383332",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "at3ji3t": {
    "flyerId": "mauzan-sale",
@@ -120250,7 +120287,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120259,7 +120296,8 @@
    "url": "https://mauzan.com/products/mo18305-7532c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_83331a46-4464-49a1-bd7d-a7adb601b658.jpg?v=1794465697",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1926qcg": {
    "flyerId": "mauzan-sale",
@@ -120276,7 +120314,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120285,7 +120323,8 @@
    "url": "https://mauzan.com/products/mo18197-7492c-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_95b5c683-cb10-4921-a563-4ab8d579f2f4.jpg?v=1794576046",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a1swd46n": {
    "flyerId": "mauzan-sale",
@@ -120302,7 +120341,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120311,7 +120350,8 @@
    "url": "https://mauzan.com/products/mo17021-7279p-b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_421c306e-7b6a-45c1-84cd-d9b8c7beb153.jpg?v=1794482338",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a80osl4": {
    "flyerId": "mauzan-sale",
@@ -120328,7 +120368,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120337,7 +120377,8 @@
    "url": "https://mauzan.com/products/mo17021-7279p-b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_421c306e-7b6a-45c1-84cd-d9b8c7beb153.jpg?v=1794482338",
    "auto": true,
-   "createdAt": 1796539849564
+   "createdAt": 1796539849564,
+   "gone": true
   },
   "a5vahbz": {
    "flyerId": "mauzan-sale",
@@ -120354,7 +120395,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120363,7 +120404,8 @@
    "url": "https://mauzan.com/products/mo18165-7495a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_43722728-7377-4d3a-b447-bf0a215bde21.jpg?v=1794382886",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "az7oi9w": {
    "flyerId": "mauzan-sale",
@@ -120380,7 +120422,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120389,7 +120431,8 @@
    "url": "https://mauzan.com/products/mo17709-7424a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_5157c892-7dc9-4079-bf45-e7ff0dde38dc.jpg?v=1794548096",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "avkewrt": {
    "flyerId": "mauzan-sale",
@@ -120406,7 +120449,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120415,7 +120458,8 @@
    "url": "https://mauzan.com/products/mo17024-7279p-d-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_0bfda2a3-2e83-4137-9b87-b4a236a76922.jpg?v=1794575314",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1rrbj2g": {
    "flyerId": "mauzan-sale",
@@ -120432,7 +120476,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120441,7 +120485,8 @@
    "url": "https://mauzan.com/products/mo17024-7279p-d",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_0bfda2a3-2e83-4137-9b87-b4a236a76922.jpg?v=1794575314",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "axygl9x": {
    "flyerId": "mauzan-sale",
@@ -120458,7 +120503,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120467,7 +120512,8 @@
    "url": "https://mauzan.com/products/mo18163-7495a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_3ca164de-41b4-40aa-8765-1f4ad6268593.jpg?v=1794382541",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "amju051": {
    "flyerId": "mauzan-sale",
@@ -120484,7 +120530,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120493,7 +120539,8 @@
    "url": "https://mauzan.com/products/mo17536-7369p-b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_3d7bd84e-e841-4c98-890b-356267ab58e5.jpg?v=1794402972",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ae5j5uc": {
    "flyerId": "mauzan-sale",
@@ -120510,7 +120557,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120519,7 +120566,8 @@
    "url": "https://mauzan.com/products/mo17536-7369p-b",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_3d7bd84e-e841-4c98-890b-356267ab58e5.jpg?v=1794402972",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ake73fs": {
    "flyerId": "mauzan-sale",
@@ -120536,7 +120584,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120545,7 +120593,8 @@
    "url": "https://mauzan.com/products/mo17535-7369p-a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2ca28109-7739-4382-90c2-47292c7dac4c.jpg?v=1794402615",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a14w1xnx": {
    "flyerId": "mauzan-sale",
@@ -120562,7 +120611,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120571,7 +120620,8 @@
    "url": "https://mauzan.com/products/mm17654-7407p-c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a80f0adf-d7cb-47bf-8fd5-eee982676a1c.jpg?v=1794484076",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1snbdu8": {
    "flyerId": "mauzan-sale",
@@ -120588,7 +120638,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120597,7 +120647,8 @@
    "url": "https://mauzan.com/products/mo17755-7396b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_3a717e2c-e0ab-4ca4-bc1c-a54e94cbff6c.jpg?v=1794547863",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1u6zuqy": {
    "flyerId": "mauzan-sale",
@@ -120614,7 +120665,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120623,7 +120674,8 @@
    "url": "https://mauzan.com/products/mo18198-7492b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_177a9287-67af-4e4f-be02-c828f9bb82ce.jpg?v=1794573878",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a17m1abf": {
    "flyerId": "mauzan-sale",
@@ -120640,7 +120692,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120649,7 +120701,8 @@
    "url": "https://mauzan.com/products/mo1707-1588p-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT2_1d5f4d7c-69b3-4bc4-b920-894381e37d81.jpg?v=1794379468",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "am9gi72": {
    "flyerId": "mauzan-sale",
@@ -120666,7 +120719,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120675,7 +120728,8 @@
    "url": "https://mauzan.com/products/mo18368-7554a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_8cca1b45-cfe2-4a1a-b176-ed5211d5ac21.jpg?v=1794465361",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "aqy594k": {
    "flyerId": "mauzan-sale",
@@ -120692,7 +120746,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120701,7 +120755,8 @@
    "url": "https://mauzan.com/products/mo18361-7558p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_8ff6893b-d6db-40e2-851f-d746f8992d6b.jpg?v=1794465243",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a9ii8it": {
    "flyerId": "mauzan-sale",
@@ -120718,7 +120773,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120727,7 +120782,8 @@
    "url": "https://mauzan.com/products/mo16775-7265a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_9e1cf680-7d76-4ad2-8ad9-98c717820e9a.jpg?v=1794474278",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1ycuf85": {
    "flyerId": "mauzan-sale",
@@ -120744,7 +120800,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120753,7 +120809,8 @@
    "url": "https://mauzan.com/products/mo17352-7353p-b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_4763a1b1-fdfa-4fcf-8452-d1276e0b1b36.jpg?v=1758268482",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ajiq1cr": {
    "flyerId": "mauzan-sale",
@@ -120770,7 +120827,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120779,7 +120836,8 @@
    "url": "https://mauzan.com/products/mo17874-7436p-a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_11c69ae1-1370-47dd-bb5b-0b208d2d9d70.jpg?v=1763378691",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1ylqk83": {
    "flyerId": "mauzan-sale",
@@ -120796,7 +120854,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120805,7 +120863,8 @@
    "url": "https://mauzan.com/products/mo18173-7498b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_71f739a4-de95-470c-a420-44a6e03e497e.jpg?v=1794571428",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a5yowme": {
    "flyerId": "mauzan-sale",
@@ -120822,7 +120881,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120831,7 +120890,8 @@
    "url": "https://mauzan.com/products/mo17731-7431a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_03bec1c1-df08-423b-b639-0c0108822c6d.jpg?v=1794572970",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a16ixn9": {
    "flyerId": "mauzan-sale",
@@ -120848,7 +120908,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120857,7 +120917,8 @@
    "url": "https://mauzan.com/products/mm18395-7547p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_038731f1-c017-4d6d-a95c-9d8cc3db61a2.jpg?v=1764846922",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1r39mz": {
    "flyerId": "mauzan-sale",
@@ -120874,7 +120935,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120883,7 +120944,8 @@
    "url": "https://mauzan.com/products/mo19103a-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_dea753fe-1cc2-4cd3-a0ee-a7a3843e6975.jpg?v=1795083682",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1opkv6z": {
    "flyerId": "mauzan-sale",
@@ -120900,7 +120962,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120909,7 +120971,8 @@
    "url": "https://mauzan.com/products/mm18369-7536p-b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_58356dd3-f4ed-415b-b0de-78763158e6c9.jpg?v=1794464775",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a17fkyvd": {
    "flyerId": "mauzan-sale",
@@ -120926,7 +120989,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120935,7 +120998,8 @@
    "url": "https://mauzan.com/products/mo17681-7414a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2e8608c1-b9eb-4f95-a87c-8639f47c668d.jpg?v=1794484217",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1q04fsy": {
    "flyerId": "mauzan-sale",
@@ -120952,7 +121016,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120961,7 +121025,8 @@
    "url": "https://mauzan.com/products/mo17729-7431c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_aaa9b4a2-f5f0-4411-8ce1-171952af3883.jpg?v=1794570818",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1owba8r": {
    "flyerId": "mauzan-sale",
@@ -120978,7 +121043,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -120987,7 +121052,8 @@
    "url": "https://mauzan.com/products/mm17778-7439p-b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_c474d8f5-b64c-4fc6-8314-6e294466c646.jpg?v=1794568249",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a11l1keg": {
    "flyerId": "mauzan-sale",
@@ -121004,7 +121070,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121013,7 +121079,8 @@
    "url": "https://mauzan.com/products/mm18313-7535p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_25d6e570-794a-4906-91c1-c026103e66e1.jpg?v=1794552339",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a15lwupc": {
    "flyerId": "mauzan-sale",
@@ -121030,7 +121097,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121039,7 +121106,8 @@
    "url": "https://mauzan.com/products/mm15653-7011p-d",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_16bac19a-aede-408f-b48b-10823d285fae.jpg?v=1794568905",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1otgys8": {
    "flyerId": "mauzan-sale",
@@ -121056,7 +121124,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121065,7 +121133,8 @@
    "url": "https://mauzan.com/products/mm17659-7408p-b",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_ba1dbb25-c8ea-4f79-81a9-72dbe342afe9.jpg?v=1794483893",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1a8q0hk": {
    "flyerId": "mauzan-sale",
@@ -121082,7 +121151,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121091,7 +121160,8 @@
    "url": "https://mauzan.com/products/mm18316-7536p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_b3dc9d75-599b-4df4-aed3-f399b4d8f50a.jpg?v=1794464556",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1i0d7wq": {
    "flyerId": "mauzan-sale",
@@ -121108,7 +121178,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121117,7 +121187,8 @@
    "url": "https://mauzan.com/products/mm8029-3026p-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT2_ccde607a-19a8-4bd2-8eec-7b9f2fe2286a.jpg?v=1794378513",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a14s37gs": {
    "flyerId": "mauzan-sale",
@@ -121134,7 +121205,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121143,7 +121214,8 @@
    "url": "https://mauzan.com/products/mo17112-7299p-b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_868dd213-cd93-44be-8591-6d2bfd31c860.jpg?v=1784358992",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a131m0bd": {
    "flyerId": "mauzan-sale",
@@ -121160,7 +121232,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121169,7 +121241,8 @@
    "url": "https://mauzan.com/products/mo17008-7276a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_8f180817-f648-4f74-9d38-649665a6c4b7.jpg?v=1794483477",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a183b9my": {
    "flyerId": "mauzan-sale",
@@ -121186,7 +121259,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121195,7 +121268,8 @@
    "url": "https://mauzan.com/products/mo16745-7256e",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a6189c19-fe67-4213-8071-fc84431687bb.jpg?v=1794483269",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "awz483p": {
    "flyerId": "mauzan-sale",
@@ -121212,7 +121286,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121221,7 +121295,8 @@
    "url": "https://mauzan.com/products/mo17440-7378a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_cfac2a7e-b50c-413e-85f4-ca0786f5ce09.jpg?v=1794463912",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1215s6c": {
    "flyerId": "mauzan-sale",
@@ -121238,7 +121313,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121247,7 +121322,8 @@
    "url": "https://mauzan.com/products/mo17440-7378a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_cfac2a7e-b50c-413e-85f4-ca0786f5ce09.jpg?v=1794463912",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "aem73bg": {
    "flyerId": "mauzan-sale",
@@ -121264,7 +121340,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121273,7 +121349,8 @@
    "url": "https://mauzan.com/products/mo1181p-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT2-Copy.jpg?v=1794378954",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ai4esbl": {
    "flyerId": "mauzan-sale",
@@ -121290,7 +121367,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121299,7 +121376,8 @@
    "url": "https://mauzan.com/products/mo1180p-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_2_2162f233-2066-4dbd-b41d-d2f9581e4080.jpg?v=1794378792",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a3zwrlj": {
    "flyerId": "mauzan-sale",
@@ -121316,7 +121394,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121325,7 +121403,8 @@
    "url": "https://mauzan.com/products/mo17666-7410b-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_6f015e69-4232-4e94-9ec1-c7f00aa8a997.jpg?v=1794569525",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1m3p29c": {
    "flyerId": "mauzan-sale",
@@ -121342,7 +121421,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121351,7 +121430,8 @@
    "url": "https://mauzan.com/products/mo17666-7410b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_6f015e69-4232-4e94-9ec1-c7f00aa8a997.jpg?v=1794569525",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "anu65hv": {
    "flyerId": "mauzan-sale",
@@ -121368,7 +121448,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121377,7 +121457,8 @@
    "url": "https://mauzan.com/products/mo17416-7374p-b",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_bb6ea8c6-0654-437a-aa54-e42ddae49bba.jpg?v=1794986787",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1cubwhz": {
    "flyerId": "mauzan-sale",
@@ -121394,7 +121475,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121403,7 +121484,8 @@
    "url": "https://mauzan.com/products/mo17416-7374p-a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a902f3c8-2549-4508-b5bc-30a8ff077f8d.jpg?v=1794385457",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a14rcvol": {
    "flyerId": "mauzan-sale",
@@ -121420,7 +121502,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121429,7 +121511,8 @@
    "url": "https://mauzan.com/products/mo16736-7253a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_9e006134-2f3a-474d-b6b3-bdcef5bd0863.jpg?v=1794482922",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "azdgsxx": {
    "flyerId": "mauzan-sale",
@@ -121446,7 +121529,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121455,7 +121538,8 @@
    "url": "https://mauzan.com/products/mo17381-7365a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_d9a4a089-ccdd-49e5-9503-70cb796e0d19.jpg?v=1794462727",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a67o7z8": {
    "flyerId": "mauzan-sale",
@@ -121472,7 +121556,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121481,7 +121565,8 @@
    "url": "https://mauzan.com/products/mo17381-7365a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_d9a4a089-ccdd-49e5-9503-70cb796e0d19.jpg?v=1794462727",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a4t77vn": {
    "flyerId": "mauzan-sale",
@@ -121498,7 +121583,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121507,7 +121592,8 @@
    "url": "https://mauzan.com/products/mm17774-7439p-f-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_f78bf894-2bed-4beb-873b-b63487d4834b.jpg?v=1794556357",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "al6jrt0": {
    "flyerId": "mauzan-sale",
@@ -121524,7 +121610,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121533,7 +121619,8 @@
    "url": "https://mauzan.com/products/mm17774-7439p-f-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_f78bf894-2bed-4beb-873b-b63487d4834b.jpg?v=1794556357",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ab4lfge": {
    "flyerId": "mauzan-sale",
@@ -121550,7 +121637,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121559,7 +121646,8 @@
    "url": "https://mauzan.com/products/mm17418-7375p-a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_b363e16b-f4cb-490c-8732-19910d4583d2.jpg?v=1794986368",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1f12jge": {
    "flyerId": "mauzan-sale",
@@ -121576,7 +121664,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121585,7 +121673,8 @@
    "url": "https://mauzan.com/products/mo17380-7365a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_85eb29cb-c65d-476b-b685-c1850ac686b2.jpg?v=1794462555",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ahe469b": {
    "flyerId": "mauzan-sale",
@@ -121602,7 +121691,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121611,7 +121700,8 @@
    "url": "https://mauzan.com/products/mo17380-7365a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_85eb29cb-c65d-476b-b685-c1850ac686b2.jpg?v=1794462555",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1wsp7hb": {
    "flyerId": "mauzan-sale",
@@ -121628,7 +121718,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121637,7 +121727,8 @@
    "url": "https://mauzan.com/products/mm15935-7040p-c-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_d32db08e-0d32-4a3d-b2d4-f49c6a942ade.jpg?v=1794567122",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1gpjzl7": {
    "flyerId": "mauzan-sale",
@@ -121654,7 +121745,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121663,7 +121754,8 @@
    "url": "https://mauzan.com/products/mo16747-7256c-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a173d000-00ba-4ed9-aa8e-f59d5ef35a67.jpg?v=1794482678",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ai7cmnc": {
    "flyerId": "mauzan-sale",
@@ -121680,7 +121772,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121689,7 +121781,8 @@
    "url": "https://mauzan.com/products/mm17296-7322p-b-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_11dd2e0e-36b4-4b79-8276-148bc5d2aff7.jpg?v=1794380014",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1udcgqv": {
    "flyerId": "mauzan-sale",
@@ -121706,7 +121799,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121715,7 +121808,8 @@
    "url": "https://mauzan.com/products/mm17822-7460p-c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_ef049dd8-4918-47f0-a148-af71db12f1e9.jpg?v=1794555851",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a18gptpj": {
    "flyerId": "mauzan-sale",
@@ -121732,7 +121826,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121741,7 +121835,8 @@
    "url": "https://mauzan.com/products/mm18349-7540p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_266ca440-df65-4b4e-a974-cd414dbc74f8.jpg?v=1794464421",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "aei86wh": {
    "flyerId": "mauzan-sale",
@@ -121758,7 +121853,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121767,7 +121862,8 @@
    "url": "https://mauzan.com/products/mo17108-7299p-a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_bd3b9d06-57f0-479c-95aa-54ccfbe8733a.jpg?v=1784359754",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1ytxb42": {
    "flyerId": "mauzan-sale",
@@ -121784,7 +121880,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121793,7 +121889,8 @@
    "url": "https://mauzan.com/products/mo17108-7299p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_bd3b9d06-57f0-479c-95aa-54ccfbe8733a.jpg?v=1784359754",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a5o8ktz": {
    "flyerId": "mauzan-sale",
@@ -121810,7 +121907,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121819,7 +121916,8 @@
    "url": "https://mauzan.com/products/mm17748-7438p-a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_56bbddfb-463f-457f-b0b2-004ce57b26d8.jpg?v=1794483745",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "aqzwzvo": {
    "flyerId": "mauzan-sale",
@@ -121836,7 +121934,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121845,7 +121943,8 @@
    "url": "https://mauzan.com/products/mm17539-7371p-a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_4bc2d424-e3d9-444c-9d97-3e1f7c1f9e8e.jpg?v=1794384762",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "aa6g219": {
    "flyerId": "mauzan-sale",
@@ -121862,7 +121961,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121871,7 +121970,8 @@
    "url": "https://mauzan.com/products/mm17539-7371p-a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_4bc2d424-e3d9-444c-9d97-3e1f7c1f9e8e.jpg?v=1794384762",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1fp3r4u": {
    "flyerId": "mauzan-sale",
@@ -121888,7 +121988,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121897,7 +121997,8 @@
    "url": "https://mauzan.com/products/mo16715-7242a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_be8b7de6-c065-4702-b6a1-3fd2997b111f.jpg?v=1794575812",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1pyvipi": {
    "flyerId": "mauzan-sale",
@@ -121914,7 +122015,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121923,7 +122024,8 @@
    "url": "https://mauzan.com/products/mo17109-7299p-e-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_86718330-55a5-4653-87a1-0ff9e2d45502.jpg?v=1784359480",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a17dm58d": {
    "flyerId": "mauzan-sale",
@@ -121940,7 +122042,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121949,7 +122051,8 @@
    "url": "https://mauzan.com/products/mo17109-7299p-e-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_86718330-55a5-4653-87a1-0ff9e2d45502.jpg?v=1784359480",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a13o5kv9": {
    "flyerId": "mauzan-sale",
@@ -121966,7 +122069,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -121975,7 +122078,8 @@
    "url": "https://mauzan.com/products/mo17009-7276a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a3dc6477-84fb-4358-b53f-4932605660a9.jpg?v=1794482108",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1v7pih0": {
    "flyerId": "mauzan-sale",
@@ -121992,7 +122096,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122001,7 +122105,8 @@
    "url": "https://mauzan.com/products/mo17009-7276a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_a3dc6477-84fb-4358-b53f-4932605660a9.jpg?v=1794482108",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a9og6kg": {
    "flyerId": "mauzan-sale",
@@ -122018,7 +122123,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122027,7 +122132,8 @@
    "url": "https://mauzan.com/products/mo19852a-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_230710dd-7d31-4527-932b-0643ec89ce59.jpg?v=1795085484",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1u6czrg": {
    "flyerId": "mauzan-sale",
@@ -122044,7 +122150,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122053,7 +122159,8 @@
    "url": "https://mauzan.com/products/mm18307-7533p-b",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_efd5933a-aad8-43f6-80e7-e9f63df378bf.jpg?v=1794464229",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "azuhd7w": {
    "flyerId": "mauzan-sale",
@@ -122070,7 +122177,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122079,7 +122186,8 @@
    "url": "https://mauzan.com/products/mo17456-7383a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_e8260d9c-2387-438d-b282-2337e9c34368.jpg?v=1794402306",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "ax0fwhh": {
    "flyerId": "mauzan-sale",
@@ -122096,7 +122204,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122105,7 +122213,8 @@
    "url": "https://mauzan.com/products/mo17456-7383a",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_e8260d9c-2387-438d-b282-2337e9c34368.jpg?v=1794402306",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a1wx799g": {
    "flyerId": "mauzan-sale",
@@ -122122,7 +122231,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122131,7 +122240,8 @@
    "url": "https://mauzan.com/products/mm17297-7322p-c-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_0af577c6-cce6-4fc9-aaba-3753559cb586.jpg?v=1794379941",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "a19h1l1o": {
    "flyerId": "mauzan-sale",
@@ -122148,7 +122258,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122157,7 +122267,8 @@
    "url": "https://mauzan.com/products/mm19970p-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_e1c24318-0b6b-4b45-81bd-940802d35473.jpg?v=1795085968",
    "auto": true,
-   "createdAt": 1796539849565
+   "createdAt": 1796539849565,
+   "gone": true
   },
   "akh27ps": {
    "flyerId": "mauzan-sale",
@@ -122174,7 +122285,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122183,7 +122294,8 @@
    "url": "https://mauzan.com/products/mo17084-7291a-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_27d7388b-b9f1-4eb9-82fb-4302accac507.jpg?v=1794380878",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "aok5lr": {
    "flyerId": "mauzan-sale",
@@ -122200,7 +122312,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122209,7 +122321,8 @@
    "url": "https://mauzan.com/products/mm17776-7439p-d-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_8ce24c3f-cac2-455b-aa3e-4f028f946b69.jpg?v=1794555468",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "aojlz9d": {
    "flyerId": "mauzan-sale",
@@ -122226,7 +122339,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122235,7 +122348,8 @@
    "url": "https://mauzan.com/products/mm17776-7439p-d-2",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_8ce24c3f-cac2-455b-aa3e-4f028f946b69.jpg?v=1794555468",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a1u0anw9": {
    "flyerId": "mauzan-sale",
@@ -122252,7 +122366,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122261,7 +122375,8 @@
    "url": "https://mauzan.com/products/mm17775-7439p-e-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_f0540b1e-6bdc-47f4-8eef-073055ef4852.jpg?v=1794555182",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a1jqpd8a": {
    "flyerId": "mauzan-sale",
@@ -122278,7 +122393,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122287,7 +122402,8 @@
    "url": "https://mauzan.com/products/mm17775-7439p-e-1",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_f0540b1e-6bdc-47f4-8eef-073055ef4852.jpg?v=1794555182",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a1guze6v": {
    "flyerId": "mauzan-sale",
@@ -122304,7 +122420,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122313,7 +122429,8 @@
    "url": "https://mauzan.com/products/mo20030p-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_39e6553d-f7b4-480e-9c55-c971d4ed66e1.jpg?v=1795084907",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a11ekebc": {
    "flyerId": "mauzan-sale",
@@ -122330,7 +122447,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122339,7 +122456,8 @@
    "url": "https://mauzan.com/products/mo19043-7721a-1-rmo",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/ai_1d319b6c-402c-4615-a018-c38f2e32813a.jpg?v=1795084335",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a8dt2ve": {
    "flyerId": "mauzan-sale",
@@ -122356,7 +122474,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-09",
+   "end": "2026-12-05",
    "emirates": [
     "Abu Dhabi",
     "Dubai"
@@ -122365,7 +122483,8 @@
    "url": "https://mauzan.com/products/mo17441-7378a-l",
    "img": "https://cdn.shopify.com/s/files/1/0924/6677/4321/files/FRONT_da1821a0-b66e-4fc5-8ba5-901d524e3f3b.jpg?v=1794395367",
    "auto": true,
-   "createdAt": 1796539849566
+   "createdAt": 1796539849566,
+   "gone": true
   },
   "a10ecfj5": {
    "flyerId": "hanayen-sale",
@@ -126752,24 +126871,14 @@
  },
  "meta": {
   "updated": "2026-12-06",
-  "ranAt": "2026-12-06T06:51:11.381Z",
+  "ranAt": "2026-12-06T07:13:58.197Z",
   "runs": [
    {
     "id": "kamin-sale",
     "title": "Abaya sale",
     "ok": true,
-    "found": 34,
-    "added": 34,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "mauzan-sale",
-    "title": "Abaya sale",
-    "ok": true,
-    "found": 120,
-    "added": 120,
+    "found": 4,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -126779,10 +126888,20 @@
     "title": "Abaya sale",
     "ok": true,
     "found": 120,
-    "added": 120,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
+   },
+   {
+    "id": "mauzan-sale",
+    "title": "Abaya sale",
+    "ok": true,
+    "found": 1,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 119
    }
   ],
   "imgCache": {
