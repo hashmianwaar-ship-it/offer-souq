@@ -6,6 +6,7 @@ on:
       shops: { description: 'OSM shop values (regex)', required: false, default: 'supermarket|convenience|grocery|greengrocer|wholesale|department_store' }
       extra: { description: 'Extra Overpass statements', required: false, default: '' }
       out: { description: 'Output file name', required: false, default: 'groceries.json' }
+      ems: { description: 'Only these emirates (comma-separated); empty = all', required: false, default: '' }
 permissions: { contents: write }
 jobs:
   map:
@@ -14,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/groceries.py
-        env: { SHOPS: '${{ inputs.shops }}', EXTRA: '${{ inputs.extra }}', OUT: '${{ inputs.out }}' }
+        env: { SHOPS: '${{ inputs.shops }}', EXTRA: '${{ inputs.extra }}', OUT: '${{ inputs.out }}', EMS: '${{ inputs.ems }}' }
       - run: |
           cd out && git init -q -b groceries && git add -A
           git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "groceries ${{ github.run_id }}"

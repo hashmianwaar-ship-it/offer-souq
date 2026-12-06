@@ -18,8 +18,10 @@ def overpass(q):
 SHOPS = os.environ.get('SHOPS', 'supermarket|convenience|grocery|greengrocer|wholesale|department_store')
 EXTRA = os.environ.get('EXTRA', '')
 OUT = os.environ.get('OUT', 'groceries.json')
+ONLY = [x.strip() for x in os.environ.get('EMS', '').split(',') if x.strip()]
 out = []
 for iso, em in EMS:
+    if ONLY and em not in ONLY: continue
     q = f'[out:json][timeout:220];area["ISO3166-2"="{iso}"]->.a;(nwr(area.a)["shop"~"^({SHOPS})$"];{EXTRA});out center tags;'
     j = overpass(q)
     if not j: print(em, 'FAILED'); continue
