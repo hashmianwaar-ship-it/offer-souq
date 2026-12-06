@@ -59,6 +59,7 @@ V.addEventListener('click', async (e) => {
   try {
     if (typeof fuelClick === 'function' && fuelClick(a, b)) { e.preventDefault(); return; }
     if (typeof autoClick === 'function' && autoClick(a, b)) { e.preventDefault(); return; }
+    if (typeof styleClick === 'function' && styleClick(a, b)) { e.preventDefault(); return; }
     if (await partnerClick(a, b)) { e.preventDefault(); return; }
     if (team() && ((await colClick(a, b)) || (await subsClick(a, b)))) { e.preventDefault(); return; }
     if (await shopClick(a, b)) { if (b.tagName === 'A' || b.tagName === 'BUTTON') { if (b.tagName === 'BUTTON' || a !== 'wsearch') e.preventDefault(); } return; }

@@ -404,7 +404,7 @@
  },
  "baniyas-spike": {
   "name": "Baniyas Spike",
-  "type": "hyper",
+  "type": "wholesale",
   "cat": "groc",
   "emirates": [
    "Abu Dhabi",
@@ -1181,7 +1181,7 @@
  },
  "smart-baby": {
   "name": "Smart Baby",
-  "type": "super",
+  "type": "other",
   "cat": "kids",
   "emirates": [
    "Abu Dhabi",
@@ -1703,7 +1703,7 @@
  "kmtrading": {},
  "zoom": {
   "name": "ENOC Zoom",
-  "type": "super",
+  "type": "convenience",
   "cat": "groc",
   "emirates": [
    "Abu Dhabi",
@@ -1724,7 +1724,7 @@
  },
  "adnoc-oasis": {
   "name": "ADNOC Oasis",
-  "type": "super",
+  "type": "convenience",
   "cat": "groc",
   "emirates": [
    "Abu Dhabi",
@@ -1745,8 +1745,8 @@
  },
  "booba": {
   "name": "Booba Supermarket",
-  "type": "super",
-  "cat": "groc",
+  "type": "food",
+  "cat": "bev",
   "emirates": [
    "Dubai"
   ],
@@ -1754,7 +1754,7 @@
   "perm": "not-asked",
   "createdAt": 1796427700647,
   "local": true,
-  "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "notes": "Bubble tea café chain.",
   "social": {
    "ig": "boobame",
    "fb": "Booba.TasteTells"
@@ -2429,7 +2429,7 @@
    "Abu Dhabi",
    "Sharjah"
   ],
-  "online": "https://www.lenskart.ae",
+  "online": "https://www.lenskart.ae/",
   "perm": "not-asked",
   "branches": [],
   "createdAt": 1796469789665,
@@ -3684,7 +3684,7 @@
    "Dubai",
    "Abu Dhabi"
   ],
-  "online": "https://www.pluginselectronix.com",
+  "online": "",
   "perm": "not-asked",
   "branches": [],
   "createdAt": 1796500545621,

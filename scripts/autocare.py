@@ -1,12 +1,12 @@
 """Car care & parts segment: chains (stores with branches) + a finder list of every workshop, tyre shop, spare-parts /
 accessories shop and car wash mapped on OpenStreetMap.
-Input: auto.json from the groceries workflow (shops=car_parts|tyres|car_repair|car_accessories, extra=car_wash), passed as argv[1].
+Input: one or more JSON files from the groceries workflow (car shops and car washes; motorbike shops), passed as arguments.
 Writes: data.json + scripts/stores-extra.json (chain stores, cat 'auto'), app/auto.json (finder list)."""
 import json, re, sys, time, collections
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/tmp/au/auto.json'
-places = json.load(open(SRC))
-KIND = {'car_repair': 'service', 'tyres': 'tyres', 'car_parts': 'parts', 'car_accessories': 'parts', 'car_wash': 'wash'}
+places = []
+for SRC in (sys.argv[1:] or ['/tmp/au/auto.json']): places += json.load(open(SRC))
+KIND = {'car_repair': 'service', 'tyres': 'tyres', 'car_parts': 'parts', 'car_accessories': 'parts', 'car_wash': 'wash', 'motorcycle': 'moto', 'motorcycle_repair': 'moto', 'motorcycle_parts': 'moto'}
 EMS = ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah']
 NOW = int(time.time() * 1000)
 
@@ -36,14 +36,20 @@ CHAINS = {
                           'Touchless automatic car wash at Mushrif Mall, Abu Dhabi; wash bundles sold online.'),
     'popular-auto-parts': ('Popular Auto Parts', 'autoparts', '', [], r'popular auto parts', None,
                            'Spare parts, batteries, fluids and tyres; established 1979 in Abu Dhabi.'),
-    'arqoob': ('Arqoob', 'autoparts', 'https://arqoob.com', ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'], r'arqoob', None,
-               'Online car accessories shop delivering across the UAE.'),
+    'al-yousuf-yamaha': ('Al Yousuf Motors (Yamaha)', 'motoparts', 'https://www.alyousuf.com', ['Dubai', 'Abu Dhabi', 'Ajman', 'Ras Al Khaimah'], r'al yousuf', None,
+                         'Yamaha motorcycle dealer with workshops and spare-parts counters in Dubai, Abu Dhabi, Ajman and Ras Al Khaimah.', 'moto'),
+    'honda-motorcycles': ('Honda Motorcycles (Trading Enterprises)', 'motoparts', 'https://honda-mideast.com/en-ae', ['Dubai', 'Abu Dhabi'], r'^honda$', None,
+                          'Al-Futtaim\'s Honda motorcycle dealer: sales, genuine parts and service, with a motorcycle service centre on Sheikh Zayed Road.', 'moto'),
+    'harley-davidson-uae': ('Harley-Davidson UAE', 'motoparts', '', ['Dubai'], r'harley', None, 'Harley-Davidson dealer: parts, riding gear and service.', 'moto'),
+    'duseja-motorcycles': ('Duseja Motorcycles', 'motoparts', '', ['Dubai'], r'duseja', None,
+                           'Importer and dealer in Al Quoz for scooters, motorcycles and quads, with accessories and spare parts (Vespa, Aprilia, Piaggio, Triumph and more).', 'moto'),
 }
 # Places that belong to chains we already list (fuel companies): shown in the finder, linked to that store.
 OWNED = [(r'adnoc', 'adnoc'), (r'fast ?track', 'emarat')]
 
-def chain_of(name):
+def chain_of(name, kind=''):
     for cid, c in CHAINS.items():
+        if len(c) > 7 and c[7] != kind: continue
         if re.search(c[4], name, re.I): return cid
     for pat, sid in OWNED:
         if re.search(pat, name, re.I): return sid
@@ -59,7 +65,7 @@ for x in places:
     name = (x.get('name') or '').strip()
     if not name or x.get('lat') is None: continue
     kind = KIND.get(x.get('shop'), 'service')
-    cid = chain_of(name)
+    cid = chain_of(name, kind)
     if cid in CHAINS:
         branches[cid].append({'id': f'a{len(branches[cid])}', 'name': name, 'emirate': x['emirate'], 'address': x.get('address', ''), 'phone': x.get('phone', ''),
                               'hours': x.get('hours', ''), 'lat': x['lat'], 'lng': x['lng'], 'osm': x.get('osm', '')})
@@ -77,7 +83,7 @@ for sid in ('enoc', 'eppco'):
                                           'emirate': b['emirate'], 'address': b.get('address', ''), 'lat': b['lat'], 'lng': b['lng']})
                     rows.append([branches[cid][-1]['name'], 'wash' if cid == 'prowash' else 'service', b['emirate'], round(b['lat'], 5), round(b['lng'], 5), '', '', cid])
 
-for cid, (name, typ, web, ems, _p, _s, notes) in CHAINS.items():
+for cid, (name, typ, web, ems, _p, _s, notes, *_k) in CHAINS.items():
     br = branches.get(cid, [])
     em = sorted(set(ems) | {b['emirate'] for b in br}, key=EMS.index)
     rec = {'name': name, 'type': typ, 'cat': 'auto', 'emirates': em, 'online': web, 'perm': 'not-asked', 'branches': br,

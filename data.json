@@ -9588,7 +9588,7 @@
   },
   "baniyas-spike": {
    "name": "Baniyas Spike",
-   "type": "hyper",
+   "type": "wholesale",
    "cat": "groc",
    "emirates": [
     "Abu Dhabi",
@@ -11272,7 +11272,7 @@
   },
   "smart-baby": {
    "name": "Smart Baby",
-   "type": "super",
+   "type": "other",
    "cat": "kids",
    "emirates": [
     "Dubai",
@@ -15822,7 +15822,7 @@
   },
   "zoom": {
    "name": "ENOC Zoom",
-   "type": "super",
+   "type": "convenience",
    "cat": "groc",
    "emirates": [
     "Abu Dhabi",
@@ -17130,7 +17130,7 @@
   },
   "adnoc-oasis": {
    "name": "ADNOC Oasis",
-   "type": "super",
+   "type": "convenience",
    "cat": "groc",
    "emirates": [
     "Abu Dhabi",
@@ -21555,8 +21555,8 @@
   },
   "booba": {
    "name": "Booba Supermarket",
-   "type": "super",
-   "cat": "groc",
+   "type": "food",
+   "cat": "bev",
    "emirates": [
     "Dubai"
    ],
@@ -21564,7 +21564,7 @@
    "perm": "not-asked",
    "createdAt": 1796427700647,
    "local": true,
-   "notes": "Nationwide retailer. Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+   "notes": "Bubble tea café chain.",
    "branches": [
     {
      "id": "o0",
@@ -22964,7 +22964,7 @@
     "Abu Dhabi",
     "Sharjah"
    ],
-   "online": "https://www.lenskart.ae",
+   "online": "https://www.lenskart.ae/",
    "perm": "not-asked",
    "branches": [],
    "createdAt": 1796469789665,
@@ -24468,7 +24468,7 @@
     "Dubai",
     "Abu Dhabi"
    ],
-   "online": "https://www.pluginselectronix.com",
+   "online": "",
    "perm": "not-asked",
    "branches": [],
    "createdAt": 1796500545621,
@@ -38968,8 +38968,8 @@
   },
   "arqoob": {
    "name": "Arqoob",
-   "type": "autoparts",
-   "cat": "auto",
+   "type": "elec",
+   "cat": "elec",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -38983,7 +38983,7 @@
    "perm": "not-asked",
    "branches": [],
    "createdAt": 1796533933148,
-   "notes": "Online car accessories shop delivering across the UAE."
+   "notes": "Online shop for mobile and car accessories, chargers, cables and gadgets, delivering across the UAE."
   },
   "al-ain-pharmacy": {
    "name": "Al Ain Pharmacy",
@@ -39031,6 +39031,558 @@
    ],
    "createdAt": 1796536262995,
    "notes": "Pharmacy chain founded in 1976 with 50+ branches (mostly Abu Dhabi and Al Ain). It has no working website, so the link is its official app. Branches are from OpenStreetMap."
+  },
+  "al-yousuf-yamaha": {
+   "name": "Al Yousuf Motors (Yamaha)",
+   "type": "motoparts",
+   "cat": "auto",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Ajman",
+    "Ras Al Khaimah"
+   ],
+   "online": "https://www.alyousuf.com",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "a0",
+     "name": "Al Yousuf Industrial LLC",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "04 347 4111",
+     "hours": "",
+     "lat": 25.12603,
+     "lng": 55.21879,
+     "osm": "node/4548385890"
+    }
+   ],
+   "createdAt": 1796539267462,
+   "notes": "Yamaha motorcycle dealer with workshops and spare-parts counters in Dubai, Abu Dhabi, Ajman and Ras Al Khaimah. Branches are from OpenStreetMap."
+  },
+  "honda-motorcycles": {
+   "name": "Honda Motorcycles (Trading Enterprises)",
+   "type": "motoparts",
+   "cat": "auto",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "https://honda-mideast.com/en-ae",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "a0",
+     "name": "Honda",
+     "emirate": "Abu Dhabi",
+     "address": "8th Street",
+     "phone": "",
+     "hours": "",
+     "lat": 24.37259,
+     "lng": 54.50497,
+     "osm": "node/4758617772"
+    }
+   ],
+   "createdAt": 1796539267462,
+   "notes": "Al-Futtaim's Honda motorcycle dealer: sales, genuine parts and service, with a motorcycle service centre on Sheikh Zayed Road. Branches are from OpenStreetMap."
+  },
+  "harley-davidson-uae": {
+   "name": "Harley-Davidson UAE",
+   "type": "motoparts",
+   "cat": "auto",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "a0",
+     "name": "Harley-Davidson",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.16602,
+     "lng": 55.23759,
+     "osm": "node/2706909316"
+    },
+    {
+     "id": "a1",
+     "name": "Harley Davidson of U.A.E",
+     "emirate": "Dubai",
+     "address": "3 a Street, دبي",
+     "phone": "",
+     "hours": "",
+     "lat": 25.16554,
+     "lng": 55.23712,
+     "osm": "node/4892417033"
+    }
+   ],
+   "createdAt": 1796539267462,
+   "notes": "Harley-Davidson dealer: parts, riding gear and service. Branches are from OpenStreetMap."
+  },
+  "duseja-motorcycles": {
+   "name": "Duseja Motorcycles",
+   "type": "motoparts",
+   "cat": "auto",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539267462,
+   "notes": "Importer and dealer in Al Quoz for scooters, motorcycles and quads, with accessories and spare parts (Vespa, Aprilia, Piaggio, Triumph and more)."
+  },
+  "lovisa": {
+   "name": "Lovisa",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Lovisa",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48876,
+     "lng": 54.6101,
+     "osm": "node/5042212299"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Fashion jewellery and accessories, with new styles every week and ear piercing in store. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "claires": {
+   "name": "Claire's",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Fujairah"
+   ],
+   "online": "https://locations.alshaya.com/claire-s/ae",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Claire's",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48824,
+     "lng": 54.60985,
+     "osm": "node/5042213888"
+    },
+    {
+     "id": "f1",
+     "name": "claire's",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 441 9 0599",
+     "hours": "09:00-22:00",
+     "lat": 25.05407,
+     "lng": 55.17124,
+     "osm": "node/13428148228"
+    },
+    {
+     "id": "f2",
+     "name": "claire's",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29729,
+     "lng": 55.37248,
+     "osm": "node/12498810749"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Fashion jewellery and hair accessories for girls, teens and women; 11 stores in the UAE (Alshaya). Branches are from OpenStreetMap and may be incomplete."
+  },
+  "accessorize": {
+   "name": "Accessorize",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539681620,
+   "notes": "Fashion accessories: jewellery, bags, scarves and hair accessories."
+  },
+  "parfois": {
+   "name": "Parfois",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://www.parfois.com/en/ae/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Parfois",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48976,
+     "lng": 54.60874,
+     "osm": "node/4077706176"
+    },
+    {
+     "id": "f1",
+     "name": "Parfois",
+     "emirate": "Dubai",
+     "address": "1, The Springs Souk",
+     "phone": "",
+     "hours": "10:00-22:00",
+     "lat": 25.06641,
+     "lng": 55.19236,
+     "osm": "node/13444634086"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Fashion accessories, bags, jewellery and shoes (Al Shamsi Holdings). Branches are from OpenStreetMap and may be incomplete."
+  },
+  "aldo-accessories": {
+   "name": "Aldo Accessories",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Aldo Accessories",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.22033,
+     "lng": 55.35268,
+     "osm": "node/13849979071"
+    },
+    {
+     "id": "f1",
+     "name": "ALDO Accessories",
+     "emirate": "Ajman",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.39955,
+     "lng": 55.47882,
+     "osm": "node/13900228654"
+    },
+    {
+     "id": "f2",
+     "name": "Aldo Accessories",
+     "emirate": "Sharjah",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.29725,
+     "lng": 55.37134,
+     "osm": "node/12358137065"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Bags, jewellery, belts and sunglasses. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "swarovski": {
+   "name": "Swarovski",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://www.swarovski.com/en-AE/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Swarovski",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48952,
+     "lng": 54.60877,
+     "osm": "node/4077706628"
+    },
+    {
+     "id": "f1",
+     "name": "Swarovski",
+     "emirate": "Dubai",
+     "address": "المرقبات, دبي",
+     "phone": "",
+     "hours": "",
+     "lat": 25.26946,
+     "lng": 55.3171,
+     "osm": "node/6292999193"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Crystal jewellery and accessories, with 2-hour delivery in Dubai. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "pandora": {
+   "name": "Pandora",
+   "type": "fashacc",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah"
+   ],
+   "online": "https://ae.pandora.net/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Pandora",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48996,
+     "lng": 54.6082,
+     "osm": "node/4077706175"
+    },
+    {
+     "id": "f1",
+     "name": "Pandora",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.48963,
+     "lng": 54.60848,
+     "osm": "node/5042303228"
+    },
+    {
+     "id": "f2",
+     "name": "Pandora",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 25.21674,
+     "lng": 55.25294,
+     "osm": "node/6301250708"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Charms, bracelets, rings and earrings in silver and plated metals. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "hanayen": {
+   "name": "Hanayen",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "https://hanayen.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Hanayen Women's Clothing",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.489,
+     "lng": 54.61033,
+     "osm": "node/4077677043"
+    },
+    {
+     "id": "f1",
+     "name": "Hanayen",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 220 6000;+971 4 222 2121;+971 4 223 4007",
+     "hours": "Mo-We,Su 10:00-22:00;Th-Sa 10:00-00:00",
+     "lat": 25.26798,
+     "lng": 55.31805,
+     "osm": "node/9047304452"
+    },
+    {
+     "id": "f2",
+     "name": "Hanayen",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 220 6000;+971 4 341 3222;+971 4 341 4142",
+     "hours": "Mo-We,Su 10:00-22:00;Th-Sa 10:00-00:00",
+     "lat": 25.11871,
+     "lng": 55.20208,
+     "osm": "node/9047304453"
+    },
+    {
+     "id": "f3",
+     "name": "Hanayen",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 220 6000;+971 4 284 3666",
+     "hours": "Mo-We,Su 10:00-22:00; Th-Sa 10:00-24:00",
+     "lat": 25.21789,
+     "lng": 55.40826,
+     "osm": "node/9047304456"
+    },
+    {
+     "id": "f4",
+     "name": "Hanayen",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 220 6000;+971 4 339 8818",
+     "hours": "Mo-We,Su 10:00-23:00;Th-Sa 10:00-00:00",
+     "lat": 25.19819,
+     "lng": 55.27864,
+     "osm": "node/9047304457"
+    },
+    {
+     "id": "f5",
+     "name": "Hanayen",
+     "emirate": "Dubai",
+     "address": "",
+     "phone": "+971 4 220 6000;+971 4 548 1994",
+     "hours": "Mo-We,Su 10:00-22:00;Th-Sa 10:00-00:00",
+     "lat": 25.19756,
+     "lng": 55.28062,
+     "osm": "node/9047304458"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Homegrown abaya and sheila brand since 1990; stores in Dubai Mall and Mall of the Emirates, and online. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "habayeb": {
+   "name": "Habayeb",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "https://habayeb.ae/",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539681620,
+   "notes": "Abayas and sheilas at Dubai Mall and online."
+  },
+  "mauzan": {
+   "name": "Mauzan",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "https://mauzan.com/",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Mauzan",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47136,
+     "lng": 54.34086,
+     "osm": "node/4003623942"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Designer abayas and kaftans; stores in Dubai Mall and Yas Mall. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "kamin": {
+   "name": "KAMIN",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "https://kamin.ae/",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539681620,
+   "notes": "Abayas, patterned and embellished pieces for everyday and occasions; online."
+  },
+  "cas-abaya": {
+   "name": "CAS Abaya",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Ajman"
+   ],
+   "online": "https://casbasics.com/en-ae",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539681620,
+   "notes": "Abayas from AED 250, ready-to-wear and made to measure; store in Ajman, delivery across the UAE."
+  },
+  "al-kholooj": {
+   "name": "Al Kholooj Abaya & Sheila",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [],
+   "createdAt": 1796539681620,
+   "notes": "Abayas, sheilas and hijabs; branches across the UAE including Dalma Mall."
+  },
+  "sweet-lady-abaya": {
+   "name": "Sweet Lady Abaya",
+   "type": "abaya",
+   "cat": "fash",
+   "emirates": [
+    "Abu Dhabi"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "branches": [
+    {
+     "id": "f0",
+     "name": "Sweet Lady",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "phone": "",
+     "hours": "",
+     "lat": 24.47507,
+     "lng": 54.35138,
+     "osm": "node/4158704989"
+    }
+   ],
+   "createdAt": 1796539681620,
+   "notes": "Abayas, sheilas, fabrics and perfumes; Abu Dhabi and other emirates. Branches are from OpenStreetMap and may be incomplete."
   }
  },
  "flyers": {

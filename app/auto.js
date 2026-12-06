@@ -1,8 +1,8 @@
 // Car care & parts: offers from service chains, tyre shops and car washes, plus a finder for every workshop, tyre shop,
 // spare-parts / accessories shop and car wash mapped on OpenStreetMap (app/auto.json, loaded on first visit).
 
-const AUTO_KINDS = [['service', '🔧'], ['tyres', '🛞'], ['parts', '⚙️'], ['wash', '🚿']];
-const AUTO_TYPES = ['autocare', 'autoparts', 'carwash'];
+const AUTO_KINDS = [['service', '🔧'], ['tyres', '🛞'], ['parts', '⚙️'], ['wash', '🚿'], ['moto', '🏍️']];
+const AUTO_TYPES = ['autocare', 'autoparts', 'carwash', 'motoparts'];
 // Car sections of big stores we already list (their own category pages).
 const AUTO_SHOPS = [['noon', 'https://www.noon.com/uae-en/automotive/'], ['amazon-ae', 'https://www.amazon.ae/s?i=automotive'], ['sharaf-dg', 'https://uae.sharafdg.com/c/automobile/']];
 const autoStores = () => S.stores.filter((s) => s.cat === 'auto' && !s.hidden);
