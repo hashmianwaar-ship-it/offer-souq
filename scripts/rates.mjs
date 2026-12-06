@@ -42,6 +42,7 @@ async function gold() {
     return out.k24 && out.k22 ? out : null;
   };
   let r = parse(txt);
+  if (!r && process.env.DEBUG_GOLD) { const i = txt.search(/gold rate/i); console.log('HTML', txt.length, txt.slice(Math.max(0, i - 300), i + 1500)); console.log('SRCS', [...txt.matchAll(/(?:src|data-[a-z-]+)=["']([^"']+)["']/g)].map((m) => m[1]).filter((u) => /rate|gold|widget|api|json/i.test(u)).slice(0, 40).join(' | ')); }
   if (!r) r = parse(await apifyFetch(GOLD_URL, 'text', 5000)); // the rate box is filled in by a script
   if (!r) throw new Error('gold rate not found on the page (layout may have changed)');
   if (!(r.k24 > 100 && r.k24 < 3000 && r.k22 < r.k24 && (!r.k18 || r.k18 < r.k22))) throw new Error('gold rate failed the sanity check: ' + JSON.stringify(r));
