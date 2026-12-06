@@ -819,7 +819,9 @@
   "link": "^/en/offers/[A-Za-z0-9_-]+$",
   "max": 30,
   "noPrice": true,
-  "skip": "valet-to-tyreshop|drive_now_pay_later|people_of_determination|frontline-heroes"
+  "skip": "valet-to-tyreshop|drive_now_pay_later|people_of_determination|frontline-heroes",
+  "pctTitle": true,
+  "skipTitle": "^\\d+\\s*%$"
  },
  {
   "id": "alac",
@@ -839,6 +841,8 @@
   ],
   "link": "^/en/offers/[^/]+/?$",
   "max": 15,
-  "noPrice": true
+  "noPrice": true,
+  "pctTitle": true,
+  "skipTitle": "^\\d+\\s*%$"
  }
 ]

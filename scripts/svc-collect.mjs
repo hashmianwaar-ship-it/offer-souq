@@ -95,7 +95,7 @@ function readOffer(html, url, src) {
   const cand = (after.length ? after : found).slice(0, 6).map((f) => f.n);
   if (cand.length) { now = cand[0]; const w = was.find((x) => x > now) || (cand[1] && cand[1] > now && cand[1] < now * 4 && /was|original|regular|instead|save/i.test(body) ? cand[1] : null); before = w || null; }
   if (before && was.length && cand.includes(was[0]) && cand.length > 1) { const lower = cand.filter((n) => n < was[0]); if (lower.length) now = lower[0]; }
-  let pct = ''; for (const m of (title + ' ' + (h1at >= 0 ? body.slice(h1at, h1at + 600) : '')).matchAll(/(\d{1,2})\s?%\s*(?:off|discount)([^.]{0,50})/gi)) if (!/code|pharmacy|1st|first|purchase|app\b|order/i.test(m[2])) { pct = m[1]; break; }
+  let pct = ''; for (const m of (title + ' ' + (h1at >= 0 && !src.pctTitle ? body.slice(h1at, h1at + 600) : '')).matchAll(/(\d{1,2})\s?%\s*(?:off|discount)([^.]{0,50})/gi)) if (!/code|pharmacy|1st|first|purchase|app\b|order/i.test(m[2])) { pct = m[1]; break; }
   const vm = /(?:valid|available|offer ends?|ends|until|till|through)\s+(?:until|till|up to|through|on|from [^.]{0,40}? to)?\s*([^.;|]{4,40})/i.exec(body);
   let end = vm ? parseDate(vm[1]) : '';
   const all = [...body.matchAll(/(\d{1,2})(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*,?\s+(20\d\d)|(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)/gi)].map((m) => parseDate(m[0])).filter(Boolean);
