@@ -702,5 +702,29 @@
  "microless": {
   "file": "logos/microless.png",
   "from": "https://cdn.microless.com/microless-svg-logo-next-xmas-v2.svg"
+ },
+ "amazon-ae": {
+  "file": "logos/amazon-ae.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_logo.svg"
+ },
+ "bath-body-works": {
+  "file": "logos/bath-body-works.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Bath_%26_Body_Works_logo.svg"
+ },
+ "hm": {
+  "file": "logos/hm.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/H%26M-Logo.svg"
+ },
+ "kiko-milano": {
+  "file": "logos/kiko-milano.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiko_Milano_logo.svg"
+ },
+ "sephora": {
+  "file": "logos/sephora.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Sephora_logo.svg"
+ },
+ "spar": {
+  "file": "logos/spar.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/SPAR_Logo.svg"
  }
 }
