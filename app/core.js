@@ -57,7 +57,9 @@ const pct = (o) => (o.was && o.now && o.was > o.now ? Math.round((1 - o.now / o.
 window.STORE_LOGOS = window.STORE_LOGOS || {};
 const mark = (st) => { const f = st && window.STORE_LOGOS[st.id]; return f ? `<img class="slogo" src="${esc(f)}" alt="${esc(st.name || '')}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${initials(st.name).replace(/'/g, '')}'))">` : initials(st?.name); };
 // store name with its small logo in front (plain name when there is no logo)
-const lname = (st) => { if (!st) return ''; const f = window.STORE_LOGOS[st.id]; return `<span class="lname">${f ? `<img class="ilogo" src="${esc(f)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${esc(st.name || '')}</span>`; };
+window.STORE_AR = window.STORE_AR || {}; // Arabic store names (store-names-ar.json), shown when the page is in Arabic
+const sname = (st) => (st ? (LANG === 'ar' && window.STORE_AR[st.id]) || st.name || '' : '');
+const lname = (st) => { if (!st) return ''; const f = window.STORE_LOGOS[st.id]; return `<span class="lname">${f ? `<img class="ilogo" src="${esc(f)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${esc(sname(st))}</span>`; };
 const initials = (n) => esc(String(n || '?').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
 // Bulk / multi-pack deals and near-expiry (short-dated) deals.
 const PACK_RE = /\bpack of \d+|\b\d+\s*x\s*\d|\bvalue pack|\bbulk\b|\b\d+\s*(?:rolls|pcs|pieces|bags)\b|\bpack of\b|\bmulti-?pack\b|\bcombo\b/i;
@@ -133,7 +135,7 @@ function loadSvcDir(ems) {
 function svcRows(cat) { const out = []; for (const d of Object.values(SVCDIR)) for (const r of d.rows || []) if (!cat || r[1] === cat) out.push({ name: r[0], cat: r[1], lat: r[2], lng: r[3], area: r[4], osm: r[5], emirate: d.emirate }); return out; }
 const liveFlyers = () => S.flyers.filter((f) => !f.card && flyerState(f) === 'live' && !storeOf(f.storeId)?.hidden && ((f.pages || []).length || f.count)).sort((a, b) => (b.publishedAt || 0) - (a.publishedAt || 0));
 const wordRes = (q) => q.trim().split(/\s+/).filter(Boolean).slice(0, 6).map((w) => new RegExp('(^|[^\\p{L}\\p{N}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu'));
-const hay = (o) => o.title + ' ' + (o.brand || '') + ' ' + (storeOf(o.storeId)?.name || '') + ' ' + (o.promo || '') + ' ' + catName(o.cat);
+const hay = (o) => o.title + ' ' + (o.brand || '') + ' ' + (storeOf(o.storeId)?.name || '') + ' ' + (window.STORE_AR[o.storeId] || '') + ' ' + (o.promo || '') + ' ' + catName(o.cat);
 function filterOffers(list, f = {}) {
   const words = wordRes(f.q || '');
   const r = list.filter((o) => (!f.cat || o.cat === f.cat) && (!f.em || (o.emirates || []).includes(f.em)) && (!f.store || o.storeId === f.store) && (!f.type || storeOf(o.storeId)?.type === f.type) && (!f.min || pct(o) >= f.min) && (!f.campaign || o.campaign === f.campaign) && words.every((w) => w.test(hay(o))));

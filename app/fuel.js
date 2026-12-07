@@ -13,7 +13,7 @@ function fuelPricesCard() {
     return `<div class="fp"><div class="fpn">${esc(n)}</div><div class="fpv">AED <b>${esc(p.toFixed(2))}</b><small>/${esc(t('fu_litre'))}</small></div>${d ? `<div class="fpd ${d < 0 ? 'down' : 'up'}">${d < 0 ? '▼' : '▲'} ${esc(Math.abs(d).toFixed(2))} ${esc(t('fu_vs_last'))}</div>` : ''}</div>`; }).join('');
   const tank = F.prices.special95 ? `<p class="note">${esc(t('fu_tank', { l: 60, p: money(F.prices.special95 * 60) }))}</p>` : '';
   return `<section class="panel fuelp"><div class="sech"><h2>${esc(t('fu_prices', { m: month }))}</h2></div><div class="fpgrid">${rows}</div>${tank}
-    <p class="note">${esc(t('fu_same'))} ${(F.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join(' · ')}</p></section>`;
+    <p class="note">${esc(t('fu_same'))} ${(F.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener nofollow">${esc(sname(s))}</a>`).join(' · ')}</p></section>`;
 }
 
 function fuelHomeStrip() {
@@ -51,7 +51,7 @@ function vFuel() {
   const brands = fuelStores();
   const offers = liveServiceOffers().concat(liveCardOffers(), liveOffers()).filter((o) => brands.some((s) => s.id === o.storeId) || o.cat === 'fuel');
   const near = areaNear;
-  const card = ({ st, b, km }) => `<li class="frow"><a class="fmark" href="#store-${esc(st.id)}" aria-label="${esc(st.name)}">${mark(st)}</a><div class="grow"><b>${esc(b.name && b.name !== st.name ? b.name : st.name)}</b>
+  const card = ({ st, b, km }) => `<li class="frow"><a class="fmark" href="#store-${esc(st.id)}" aria-label="${esc(sname(st))}">${mark(st)}</a><div class="grow"><b>${esc(b.name && b.name !== st.name ? b.name : st.name)}</b>
       <div class="note">${esc([near(b), b.emirate].filter(Boolean).join(', '))}${km != null ? ' · ' + esc(km < 1 ? Math.round(km * 1000) + ' m' : km.toFixed(1) + ' km') : ''}${b.h24 ? ' · ' + esc(t('fu_24h')) : ''}</div>
       ${(b.services || []).length ? `<div class="fsvc">${b.services.map((s) => `<span>${(FUEL_SVCS.find((x) => x[0] === s) || ['', ''])[1]} ${esc(svcLabel(s))}</span>`).join('')}</div>` : ''}
       ${(b.shops || []).length ? `<div class="note">${esc(t('fu_at_station'))}: ${esc(b.shops.join(', '))}</div>` : ''}</div>
@@ -61,7 +61,7 @@ function vFuel() {
     ${offers.length ? `<section class="sec"><div class="sech"><h2>${esc(t('fu_offers'))}</h2></div>${grid(offers.slice(0, 12), '')}</section>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('fu_find_title'))}</h2><span class="note">${esc(t('fu_count', { n: rows.length }))}</span></div>
       ${svcNearbyHint()}
-      <div class="chips" role="group" aria-label="${esc(t('fu_brand'))}"><button class="chip ${!f.brand ? 'on' : ''}" data-act="fuBrand" data-b="">${esc(t('all'))}</button>${brands.map((s) => `<button class="chip ${f.brand === s.id ? 'on' : ''}" data-act="fuBrand" data-b="${esc(s.id)}">${esc(s.name)} <small>${(s.branches || []).length}</small></button>`).join('')}</div>
+      <div class="chips" role="group" aria-label="${esc(t('fu_brand'))}"><button class="chip ${!f.brand ? 'on' : ''}" data-act="fuBrand" data-b="">${esc(t('all'))}</button>${brands.map((s) => `<button class="chip ${f.brand === s.id ? 'on' : ''}" data-act="fuBrand" data-b="${esc(s.id)}">${esc(sname(s))} <small>${(s.branches || []).length}</small></button>`).join('')}</div>
       <div class="chips" role="group" aria-label="${esc(t('fu_need'))}">${FUEL_SVCS.map(([k, i]) => `<button class="chip ${f.svc.includes(k) ? 'on' : ''}" data-act="fuSvc" data-s="${esc(k)}" aria-pressed="${f.svc.includes(k)}">${i} ${esc(svcLabel(k))}</button>`).join('')}</div>
       ${rows.length ? `<ul class="list fuel">${shown.map(card).join('')}</ul>${rows.length > shown.length ? `<p><button data-act="fuMore">${esc(t('fu_more', { n: rows.length - shown.length }))}</button></p>` : ''}` : `<p class="note">${esc(t('fu_none'))}</p>`}
       <p class="note">${esc(t('fu_osm'))} <a href="#auto">${esc(t('au_from_fuel'))}</a></p></section>`;

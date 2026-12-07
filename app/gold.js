@@ -50,7 +50,7 @@ function vGold() {
   const st = (id) => S.stores.find((s) => s.id === id);
   const shown = sh ? sh.slice(0, S.gdMore ? 300 : 25) : [];
   const card = ({ b, km }) => { const s = b.store && st(b.store);
-    return `<li class="frow">${s ? `<a class="fmark" href="#store-${esc(s.id)}" aria-label="${esc(s.name)}">${mark(s)}</a>` : `<span class="fmark aukind" aria-hidden="true">💍</span>`}<div class="grow"><b>${esc(b.name)}</b>
+    return `<li class="frow">${s ? `<a class="fmark" href="#store-${esc(s.id)}" aria-label="${esc(sname(s))}">${mark(s)}</a>` : `<span class="fmark aukind" aria-hidden="true">💍</span>`}<div class="grow"><b>${esc(b.name)}</b>
       <div class="note">${esc([areaNear(b), b.emirate].filter(Boolean).join(', '))}${km != null ? ' · ' + esc(km < 1 ? Math.round(km * 1000) + ' m' : km.toFixed(1) + ' km') : ''}</div></div>
       <a class="btn small" href="https://www.google.com/maps/dir/?api=1&destination=${b.lat},${b.lng}" target="_blank" rel="noopener nofollow">${esc(t('fu_directions'))}</a></li>`; };
   const hist = g ? (g.history || []).slice(-90).map((p) => ({ d: p.d, v: p['k' + (f.ck || '22')] })).filter((p) => p.v) : [];
@@ -69,7 +69,7 @@ function vGold() {
       <dl class="gdsum"><div><dt>${esc(t('gd_gold_value'))}</dt><dd>${aed2(goldVal)}</dd></div><div><dt>${esc(t('gd_making_amt'))}</dt><dd>${aed2(mcAmt)}</dd></div><div><dt>${esc(t('gd_vat'))}</dt><dd>${aed2(vat)}</dd></div><div class="tot"><dt>${esc(t('gd_total'))}</dt><dd>${aed2(goldVal + mcAmt + vat)}</dd></div></dl>
       <p class="note">${esc(t('gd_calc_note'))}</p></section>` : `<p class="note">${esc(t('gd_none'))}</p>`}
     ${offers.length ? `<section class="sec"><div class="sech"><h2>${esc(t('gd_offers'))}</h2><span class="note">${esc(t('n_offers', { n: offers.length }))}</span></div>${grid(offers.slice(0, 24), '')}</section>` : ''}
-    ${jew.length ? `<section class="sec"><div class="sech"><h2>${esc(t('gd_stores'))}</h2></div><div class="aushops">${jew.sort((a, b) => (b.branches || []).length - (a.branches || []).length).map((s) => `<a class="aushop" href="#store-${esc(s.id)}">${mark(s)}<span>${esc(s.name)}</span></a>`).join('')}</div></section>` : ''}
+    ${jew.length ? `<section class="sec"><div class="sech"><h2>${esc(t('gd_stores'))}</h2></div><div class="aushops">${jew.sort((a, b) => (b.branches || []).length - (a.branches || []).length).map((s) => `<a class="aushop" href="#store-${esc(s.id)}">${mark(s)}<span>${esc(sname(s))}</span></a>`).join('')}</div></section>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('gd_find'))}</h2>${sh ? `<span class="note">${esc(t('au_count', { n: sh.length }))}</span>` : ''}</div>${svcNearbyHint()}
       ${!sh ? `<p class="note">${esc(t('au_loading'))}</p>` : sh.length ? `<ul class="list fuel">${shown.map(card).join('')}</ul>${sh.length > shown.length ? `<p><button data-act="gdMore">${esc(t('fu_more', { n: sh.length - shown.length }))}</button></p>` : ''}` : `<p class="note">${esc(t('fu_none'))}</p>`}
       <p class="note">${esc(t('au_osm'))}</p></section>`;

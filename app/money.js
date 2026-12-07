@@ -29,7 +29,7 @@ function vMoney() {
   const st = (id) => S.stores.find((s) => s.id === id);
   const shown = pl ? pl.slice(0, S.mnMore ? 300 : 25) : [];
   const card = ({ b, km }) => { const s = b.store && st(b.store);
-    return `<li class="frow">${s ? `<a class="fmark" href="#store-${esc(s.id)}" aria-label="${esc(s.name)}">${mark(s)}</a>` : `<span class="fmark aukind" aria-hidden="true">💱</span>`}<div class="grow"><b>${esc(b.name)}</b>
+    return `<li class="frow">${s ? `<a class="fmark" href="#store-${esc(s.id)}" aria-label="${esc(sname(s))}">${mark(s)}</a>` : `<span class="fmark aukind" aria-hidden="true">💱</span>`}<div class="grow"><b>${esc(b.name)}</b>
       <div class="note">${esc([areaNear(b), b.emirate].filter(Boolean).join(', '))}${km != null ? ' · ' + esc(km < 1 ? Math.round(km * 1000) + ' m' : km.toFixed(1) + ' km') : ''}</div></div>
       <a class="btn small" href="https://www.google.com/maps/dir/?api=1&destination=${b.lat},${b.lng}" target="_blank" rel="noopener nofollow">${esc(t('fu_directions'))}</a></li>`; };
   const hist = f ? (f.history || []).slice(-90).map((p) => ({ d: p.d, v: p[m.c] })).filter((p) => p.v) : [];
@@ -42,9 +42,9 @@ function vMoney() {
       <p class="note">${esc(t('mn_note'))} <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">${esc(t('mn_attr'))}</a></p></section>
     <section class="sec"><div class="sech"><h2>${esc(t('mn_trend', { c: m.c }))}</h2></div><div class="trendbox">${trendSvg(hist, t('mn_trend', { c: m.c }))}</div></section>` : `<p class="note">${esc(t('mn_none'))}</p>`}
     ${offers.length ? `<section class="sec"><div class="sech"><h2>${esc(t('mn_offers'))}</h2><span class="note">${esc(t('n_offers', { n: offers.length }))}</span></div>${grid(offers.slice(0, 24), '')}</section>` : ''}
-    ${houses.length ? `<section class="sec"><div class="sech"><h2>${esc(t('mn_houses'))}</h2></div><p class="note">${esc(t('mn_houses_note'))}</p><div class="aushops">${houses.sort((a, b) => (b.branches || []).length - (a.branches || []).length).map((s) => `<a class="aushop" href="#store-${esc(s.id)}">${mark(s)}<span>${esc(s.name)}</span></a>`).join('')}</div></section>` : ''}
+    ${houses.length ? `<section class="sec"><div class="sech"><h2>${esc(t('mn_houses'))}</h2></div><p class="note">${esc(t('mn_houses_note'))}</p><div class="aushops">${houses.sort((a, b) => (b.branches || []).length - (a.branches || []).length).map((s) => `<a class="aushop" href="#store-${esc(s.id)}">${mark(s)}<span>${esc(sname(s))}</span></a>`).join('')}</div></section>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('mn_find'))}</h2>${pl ? `<span class="note">${esc(t('au_count', { n: pl.length }))}</span>` : ''}</div>${svcNearbyHint()}
-      ${chains.length ? `<div class="chips" role="group"><button class="chip ${!m.h ? 'on' : ''}" data-act="mnHouse" data-h="">${esc(t('au_any'))}</button>${chains.map((s) => `<button class="chip ${m.h === s.id ? 'on' : ''}" data-act="mnHouse" data-h="${esc(s.id)}">${esc(s.name)} <small>${s.branches.length}</small></button>`).join('')}</div>` : ''}
+      ${chains.length ? `<div class="chips" role="group"><button class="chip ${!m.h ? 'on' : ''}" data-act="mnHouse" data-h="">${esc(t('au_any'))}</button>${chains.map((s) => `<button class="chip ${m.h === s.id ? 'on' : ''}" data-act="mnHouse" data-h="${esc(s.id)}">${esc(sname(s))} <small>${s.branches.length}</small></button>`).join('')}</div>` : ''}
       ${!pl ? `<p class="note">${esc(t('au_loading'))}</p>` : pl.length ? `<ul class="list fuel">${shown.map(card).join('')}</ul>${pl.length > shown.length ? `<p><button data-act="mnMore">${esc(t('fu_more', { n: pl.length - shown.length }))}</button></p>` : ''}` : `<p class="note">${esc(t('fu_none'))}</p>`}
       <p class="note">${esc(t('au_osm'))}</p></section>`;
 }
