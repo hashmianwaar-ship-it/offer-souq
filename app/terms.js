@@ -92,4 +92,4 @@ window.TERMS = {
     contact: 'تواصل معنا',
   },
 };
-window.CONTACT_EMAIL = '';
+window.CONTACT_EMAIL = 'hello.offersouq@gmail.com';
