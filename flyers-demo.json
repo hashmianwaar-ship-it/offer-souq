@@ -31,7 +31,7 @@
     "flyers/viva-weekly/p20.jpg"
    ],
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-almaya-bbq",
@@ -58,7 +58,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -85,7 +85,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -112,276 +112,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-nesto-national-day",
-   "storeId": "nesto",
-   "title": "55th UAE National Day",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf",
-   "pages": [
-    "flyers/nesto-national-day/p1.jpg",
-    "flyers/nesto-national-day/p2.jpg",
-    "flyers/nesto-national-day/p3.jpg",
-    "flyers/nesto-national-day/p4.jpg",
-    "flyers/nesto-national-day/p5.jpg",
-    "flyers/nesto-national-day/p6.jpg",
-    "flyers/nesto-national-day/p7.jpg",
-    "flyers/nesto-national-day/p8.jpg",
-    "flyers/nesto-national-day/p9.jpg",
-    "flyers/nesto-national-day/p10.jpg",
-    "flyers/nesto-national-day/p11.jpg",
-    "flyers/nesto-national-day/p12.jpg",
-    "flyers/nesto-national-day/p13.jpg",
-    "flyers/nesto-national-day/p14.jpg",
-    "flyers/nesto-national-day/p15.jpg",
-    "flyers/nesto-national-day/p16.jpg",
-    "flyers/nesto-national-day/p17.jpg",
-    "flyers/nesto-national-day/p18.jpg",
-    "flyers/nesto-national-day/p19.jpg",
-    "flyers/nesto-national-day/p20.jpg"
-   ],
-   "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46468&pdf=46457&page=1",
-   "emirates": [
-    "Sharjah"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-nesto-camp-vibe",
-   "storeId": "nesto",
-   "title": "Camp Vibe offers",
-   "start": "2026-11-20",
-   "end": "2026-12-06",
-   "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf",
-   "pages": [
-    "flyers/nesto-camp-vibe/p1.jpg",
-    "flyers/nesto-camp-vibe/p2.jpg",
-    "flyers/nesto-camp-vibe/p3.jpg",
-    "flyers/nesto-camp-vibe/p4.jpg",
-    "flyers/nesto-camp-vibe/p5.jpg",
-    "flyers/nesto-camp-vibe/p6.jpg",
-    "flyers/nesto-camp-vibe/p7.jpg",
-    "flyers/nesto-camp-vibe/p8.jpg",
-    "flyers/nesto-camp-vibe/p9.jpg",
-    "flyers/nesto-camp-vibe/p10.jpg",
-    "flyers/nesto-camp-vibe/p11.jpg",
-    "flyers/nesto-camp-vibe/p12.jpg",
-    "flyers/nesto-camp-vibe/p13.jpg",
-    "flyers/nesto-camp-vibe/p14.jpg",
-    "flyers/nesto-camp-vibe/p15.jpg",
-    "flyers/nesto-camp-vibe/p16.jpg",
-    "flyers/nesto-camp-vibe/p17.jpg",
-    "flyers/nesto-camp-vibe/p18.jpg",
-    "flyers/nesto-camp-vibe/p19.jpg",
-    "flyers/nesto-camp-vibe/p20.jpg"
-   ],
-   "sourceUrl": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-gmj",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GMJ",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gmj/p1.jpg",
-    "flyers/grand-gmj/p2.jpg",
-    "flyers/grand-gmj/p3.jpg",
-    "flyers/grand-gmj/p4.jpg",
-    "flyers/grand-gmj/p5.jpg",
-    "flyers/grand-gmj/p6.jpg",
-    "flyers/grand-gmj/p7.jpg",
-    "flyers/grand-gmj/p8.jpg",
-    "flyers/grand-gmj/p9.jpg",
-    "flyers/grand-gmj/p10.jpg",
-    "flyers/grand-gmj/p11.jpg",
-    "flyers/grand-gmj/p12.jpg",
-    "flyers/grand-gmj/p13.jpg",
-    "flyers/grand-gmj/p14.jpg",
-    "flyers/grand-gmj/p15.jpg",
-    "flyers/grand-gmj/p16.jpg",
-    "flyers/grand-gmj/p17.jpg",
-    "flyers/grand-gmj/p18.jpg",
-    "flyers/grand-gmj/p19.jpg",
-    "flyers/grand-gmj/p20.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b961130283dbb49612f",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-gcm2",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GCM",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gcm2/p1.jpg",
-    "flyers/grand-gcm2/p2.jpg",
-    "flyers/grand-gcm2/p3.jpg",
-    "flyers/grand-gcm2/p4.jpg",
-    "flyers/grand-gcm2/p5.jpg",
-    "flyers/grand-gcm2/p6.jpg",
-    "flyers/grand-gcm2/p7.jpg",
-    "flyers/grand-gcm2/p8.jpg",
-    "flyers/grand-gcm2/p9.jpg",
-    "flyers/grand-gcm2/p10.jpg",
-    "flyers/grand-gcm2/p11.jpg",
-    "flyers/grand-gcm2/p12.jpg",
-    "flyers/grand-gcm2/p13.jpg",
-    "flyers/grand-gcm2/p14.jpg",
-    "flyers/grand-gcm2/p15.jpg",
-    "flyers/grand-gcm2/p16.jpg",
-    "flyers/grand-gcm2/p17.jpg",
-    "flyers/grand-gcm2/p18.jpg",
-    "flyers/grand-gcm2/p19.jpg",
-    "flyers/grand-gcm2/p20.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9a581130283dbb49612d",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-gsj",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GSJ",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gsj/p1.jpg",
-    "flyers/grand-gsj/p2.jpg",
-    "flyers/grand-gsj/p3.jpg",
-    "flyers/grand-gsj/p4.jpg",
-    "flyers/grand-gsj/p5.jpg",
-    "flyers/grand-gsj/p6.jpg",
-    "flyers/grand-gsj/p7.jpg",
-    "flyers/grand-gsj/p8.jpg",
-    "flyers/grand-gsj/p9.jpg",
-    "flyers/grand-gsj/p10.jpg",
-    "flyers/grand-gsj/p11.jpg",
-    "flyers/grand-gsj/p12.jpg",
-    "flyers/grand-gsj/p13.jpg",
-    "flyers/grand-gsj/p14.jpg",
-    "flyers/grand-gsj/p15.jpg",
-    "flyers/grand-gsj/p16.jpg",
-    "flyers/grand-gsj/p17.jpg",
-    "flyers/grand-gsj/p18.jpg",
-    "flyers/grand-gsj/p19.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e525c1130283dbb495aa9",
-   "emirates": [
-    "Sharjah"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-ghw",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GHW",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-ghw/p1.jpg",
-    "flyers/grand-ghw/p2.jpg",
-    "flyers/grand-ghw/p3.jpg",
-    "flyers/grand-ghw/p4.jpg",
-    "flyers/grand-ghw/p5.jpg",
-    "flyers/grand-ghw/p6.jpg",
-    "flyers/grand-ghw/p7.jpg",
-    "flyers/grand-ghw/p8.jpg",
-    "flyers/grand-ghw/p9.jpg",
-    "flyers/grand-ghw/p10.jpg",
-    "flyers/grand-ghw/p11.jpg",
-    "flyers/grand-ghw/p12.jpg",
-    "flyers/grand-ghw/p13.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e4f671130283dbb495a95",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-gms",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GMS",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gms/p1.jpg",
-    "flyers/grand-gms/p2.jpg",
-    "flyers/grand-gms/p3.jpg",
-    "flyers/grand-gms/p4.jpg",
-    "flyers/grand-gms/p5.jpg",
-    "flyers/grand-gms/p6.jpg",
-    "flyers/grand-gms/p7.jpg",
-    "flyers/grand-gms/p8.jpg",
-    "flyers/grand-gms/p9.jpg",
-    "flyers/grand-gms/p10.jpg",
-    "flyers/grand-gms/p11.jpg",
-    "flyers/grand-gms/p12.jpg",
-    "flyers/grand-gms/p13.jpg",
-    "flyers/grand-gms/p14.jpg",
-    "flyers/grand-gms/p15.jpg",
-    "flyers/grand-gms/p16.jpg",
-    "flyers/grand-gms/p17.jpg",
-    "flyers/grand-gms/p18.jpg",
-    "flyers/grand-gms/p19.jpg",
-    "flyers/grand-gms/p20.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e510d1130283dbb495a9e",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-grand-ghb",
-   "storeId": "grand",
-   "title": "Eid Al Etihad offers \u00b7 branch GHB",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf",
-   "pages": [
-    "flyers/grand-ghb/p1.jpg",
-    "flyers/grand-ghb/p2.jpg",
-    "flyers/grand-ghb/p3.jpg",
-    "flyers/grand-ghb/p4.jpg",
-    "flyers/grand-ghb/p5.jpg",
-    "flyers/grand-ghb/p6.jpg",
-    "flyers/grand-ghb/p7.jpg",
-    "flyers/grand-ghb/p8.jpg",
-    "flyers/grand-ghb/p9.jpg",
-    "flyers/grand-ghb/p10.jpg",
-    "flyers/grand-ghb/p11.jpg",
-    "flyers/grand-ghb/p12.jpg",
-    "flyers/grand-ghb/p13.jpg",
-    "flyers/grand-ghb/p14.jpg",
-    "flyers/grand-ghb/p15.jpg",
-    "flyers/grand-ghb/p16.jpg",
-    "flyers/grand-ghb/p17.jpg",
-    "flyers/grand-ghb/p18.jpg",
-    "flyers/grand-ghb/p19.jpg",
-    "flyers/grand-ghb/p20.jpg"
-   ],
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b061130283dbb49612e",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-almadina-winter",
@@ -394,7 +125,7 @@
     "flyers/almadina-winter/p1.jpg"
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-westzone-latest",
@@ -409,7 +140,7 @@
     "flyers/westzone-latest/p3.jpg"
    ],
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-geant-cluster2",
@@ -445,43 +176,7 @@
     "flyers/geant-cluster2/p24.jpg"
    ],
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359",
-   "fetched": "2026-12-06"
-  },
-  {
-   "id": "demo-kenz-latest",
-   "storeId": "kenz-hypermarket",
-   "title": "Latest flyer",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "file": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf",
-   "pages": [
-    "flyers/kenz-latest/p1.jpg",
-    "flyers/kenz-latest/p2.jpg",
-    "flyers/kenz-latest/p3.jpg",
-    "flyers/kenz-latest/p4.jpg",
-    "flyers/kenz-latest/p5.jpg",
-    "flyers/kenz-latest/p6.jpg",
-    "flyers/kenz-latest/p7.jpg",
-    "flyers/kenz-latest/p8.jpg",
-    "flyers/kenz-latest/p9.jpg",
-    "flyers/kenz-latest/p10.jpg",
-    "flyers/kenz-latest/p11.jpg",
-    "flyers/kenz-latest/p12.jpg",
-    "flyers/kenz-latest/p13.jpg",
-    "flyers/kenz-latest/p14.jpg",
-    "flyers/kenz-latest/p15.jpg",
-    "flyers/kenz-latest/p16.jpg",
-    "flyers/kenz-latest/p17.jpg",
-    "flyers/kenz-latest/p18.jpg",
-    "flyers/kenz-latest/p19.jpg",
-    "flyers/kenz-latest/p20.jpg",
-    "flyers/kenz-latest/p21.jpg",
-    "flyers/kenz-latest/p22.jpg",
-    "flyers/kenz-latest/p23.jpg",
-    "flyers/kenz-latest/p24.jpg"
-   ],
-   "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -499,7 +194,7 @@
     "flyers/markandsave-christmas/p6.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "id": "demo-markandsave-plasto",
@@ -515,7 +210,7 @@
     "flyers/markandsave-plasto/p4.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   }
  ]
 }

@@ -2,14 +2,14 @@ OK   viva-weekly: 20 pages from ['https://myviva.com/wp-content/uploads/2021/09/
 OK   almaya-bbq: 12 pages from ['https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf']
 OK   aswaaq-national-day: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-27112026.webp']
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
-OK   nesto-national-day: 20 pages from ['https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf']
-OK   nesto-camp-vibe: 20 pages from ['https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf']
-OK   grand-gmj: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
-OK   grand-gcm2: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
-OK   grand-gsj: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
-OK   grand-ghw: 13 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
-OK   grand-gms: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf']
-OK   grand-ghb: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf']
+FAIL nesto-national-day: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf
+FAIL nesto-camp-vibe: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf
+FAIL grand-gmj: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
+FAIL grand-gcm2: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
+FAIL grand-gsj: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
+FAIL grand-ghw: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
+FAIL grand-gms: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
+FAIL grand-ghb: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
@@ -21,7 +21,7 @@ OK   geant-cluster2: 24 pages from ['https://geantuae.com/wp-content/uploads/clu
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
 FAIL afcoop-month: flyer file not updated in the last 14 days: https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF
-OK   kenz-latest: 24 pages from ['https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Fill-Kart-Weekend-Deals-3-DEC-7AM-to-6-DEC-2026pdf.pdf']
+FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
 FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
@@ -31,3 +31,4 @@ FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
 FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
+DEL  kenz-latest: ended or no longer available
