@@ -129915,6 +129915,36 @@
    "parser": "shopify",
    "on": true,
    "only": "abaya|kaftan|sheila|shayla|jalabiya|dress|cape|bisht|kimono|hijab"
+  },
+  "lulu-tea": {
+   "storeId": "lulu",
+   "title": "Tea deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/grocery-food-cupboard-beverage-tea/?sorter=-discount_ratio&page_size=50",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "lulu-tissue": {
+   "storeId": "lulu",
+   "title": "Tissues & toilet roll deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/grocery-household-tissue-paper-wipes/?sorter=-discount_ratio&page_size=50",
+   "cat": "house",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
+  },
+  "lulu-poultry": {
+   "storeId": "lulu",
+   "title": "Chicken & poultry deals",
+   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-poultry/?sorter=-discount_ratio&page_size=50",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000
   }
  },
  "meta": {
