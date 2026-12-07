@@ -138494,8 +138494,18 @@
  },
  "meta": {
   "updated": "2026-12-07",
-  "ranAt": "2026-12-07T16:37:09.950Z",
+  "ranAt": "2026-12-07T18:01:10.396Z",
   "runs": [
+   {
+    "id": "kib-fruits",
+    "title": "Fruits",
+    "ok": true,
+    "found": 11,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
    {
     "id": "kib-bakery",
     "title": "Bakery",
@@ -138503,31 +138513,11 @@
     "err": "read 32 products, none on offer"
    },
    {
-    "id": "kib-dairy",
-    "title": "Dairy",
-    "ok": true,
-    "found": 1,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
     "id": "kib-meat",
     "title": "Meat",
     "ok": true,
     "found": 6,
-    "added": 6,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "kib-fruits",
-    "title": "Fruits",
-    "ok": true,
-    "found": 11,
-    "added": 11,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
@@ -138537,14 +138527,42 @@
     "title": "Vegetables",
     "ok": true,
     "found": 8,
-    "added": 8,
+    "added": 0,
     "changed": 0,
     "drops": 0,
     "gone": 0
    },
    {
+    "id": "kib-water",
+    "title": "Water",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
+    "id": "kib-dairy",
+    "title": "Dairy",
+    "ok": true,
+    "found": 1,
+    "added": 0,
+    "changed": 0,
+    "drops": 0,
+    "gone": 0
+   },
+   {
+    "id": "kib-coffee",
+    "title": "Coffee",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
     "id": "kib-drinks",
-    "title": "Drinks",
+    "title": "Juice",
+    "ok": false,
+    "err": "no products found (layout may have changed)"
+   },
+   {
+    "id": "kib-tea",
+    "title": "Tea",
     "ok": false,
     "err": "no products found (layout may have changed)"
    }
@@ -138559,6 +138577,10 @@
     "at": "2026-12-07"
    },
    "https://www.carrefouruae.com/mafuae/en/root-vegetables/beetroot/p/71561": {
+    "miss": true,
+    "at": "2026-12-07"
+   },
+   "https://myviva.com/promotions/": {
     "miss": true,
     "at": "2026-12-07"
    }
