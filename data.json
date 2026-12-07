@@ -138462,7 +138462,8 @@
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": true
+   "on": false,
+   "note": "Kibsons drink pages list products only in the browser (7 Dec); left off"
   },
   "kib-water": {
    "storeId": "kibsons",
@@ -138471,7 +138472,8 @@
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": true
+   "on": false,
+   "note": "Kibsons drink pages list products only in the browser (7 Dec); left off"
   },
   "kib-tea": {
    "storeId": "kibsons",
@@ -138480,7 +138482,8 @@
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": true
+   "on": false,
+   "note": "Kibsons drink pages list products only in the browser (7 Dec); left off"
   },
   "kib-coffee": {
    "storeId": "kibsons",
@@ -138489,7 +138492,8 @@
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": true
+   "on": false,
+   "note": "Kibsons drink pages list products only in the browser (7 Dec); left off"
   }
  },
  "meta": {
