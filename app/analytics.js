@@ -1,7 +1,7 @@
 // Privacy-friendly visit and search counts for the public site, through GoatCounter (no cookies, no personal data,
 // respects "Do Not Track"). Off until ANALYTICS_CODE is set to the GoatCounter site code (the part before
 // .goatcounter.com). Never runs inside the Claude app, which blocks outside requests anyway.
-window.ANALYTICS_CODE = '';
+window.ANALYTICS_CODE = 'offersouq';
 
 const AN = { on: false, q: [] };
 function anStart() {
