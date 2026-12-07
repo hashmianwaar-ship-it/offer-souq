@@ -38272,7 +38272,7 @@
     "Abu Dhabi",
     "Dubai"
    ],
-   "online": "https://www.autopro.ae",
+   "online": "https://www.autopro.ae/prowash",
    "perm": "not-asked",
    "branches": [
     {
@@ -43247,6 +43247,63 @@
    ],
    "createdAt": 1796550959843,
    "notes": "Money transfer and foreign exchange; GCC Exchange app. Branches are from OpenStreetMap and may be incomplete."
+  },
+  "al-huzaifa": {
+   "name": "Al Huzaifa Furniture",
+   "type": "home",
+   "cat": "home",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "https://www.alhuzaifa.com/en/",
+   "perm": "not-asked",
+   "createdAt": 1796622405528,
+   "local": false,
+   "notes": "UAE furniture and home decor chain (checked on its own website, Dec 2026). Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+   "branches": [
+    {
+     "id": "o0",
+     "name": "AL Huzaifa Furniture",
+     "emirate": "Dubai",
+     "address": "Umm Hurair Road",
+     "lat": 25.24128,
+     "lng": 55.30802
+    },
+    {
+     "id": "o1",
+     "name": "Al Huzaifa Furniture",
+     "emirate": "Dubai",
+     "address": "Umm Hurair Road",
+     "lat": 25.24183,
+     "lng": 55.30848
+    },
+    {
+     "id": "o2",
+     "name": "Al Huzaifa Furniture",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.49341,
+     "lng": 54.36681
+    }
+   ]
+  },
+  "firstcry": {
+   "name": "FirstCry",
+   "type": "other",
+   "cat": "kids",
+   "emirates": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+   ],
+   "online": "https://www.firstcry.ae/",
+   "perm": "not-asked",
+   "createdAt": 1796622405529,
+   "local": false,
+   "notes": "Baby and kids retailer with an online shop and UAE stores (checked on firstcry.ae, which has a store locator, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+   "branches": [],
+   "locator": "https://www.firstcry.ae/store-locator"
   }
  },
  "flyers": {

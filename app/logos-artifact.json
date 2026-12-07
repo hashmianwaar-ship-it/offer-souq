@@ -778,5 +778,21 @@
  "lulu-exchange": {
   "file": "logos/lulu-exchange.png",
   "from": "https://luluexchange.com/wp-content/uploads/2022/07/LuLu-Exchange-Logo.svg"
+ },
+ "instashop": {
+  "file": "logos/instashop.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg"
+ },
+ "muji": {
+  "file": "logos/muji.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg"
+ },
+ "pottery-barn": {
+  "file": "logos/pottery-barn.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg"
+ },
+ "west-elm": {
+  "file": "logos/west-elm.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg"
  }
 }

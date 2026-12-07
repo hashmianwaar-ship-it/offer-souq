@@ -5799,5 +5799,39 @@
   "createdAt": 1796536262995,
   "notes": "Pharmacy chain founded in 1976 with 50+ branches (mostly Abu Dhabi and Al Ain). It has no working website, so the link is its official app. Branches are from OpenStreetMap.",
   "re": "^(al ?ain|alain) pharmacy"
+ },
+ "al-huzaifa": {
+  "name": "Al Huzaifa Furniture",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.alhuzaifa.com/en/",
+  "perm": "not-asked",
+  "createdAt": 1796622405528,
+  "local": false,
+  "notes": "UAE furniture and home decor chain (checked on its own website, Dec 2026). Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "re": "^al ?huzaifa"
+ },
+ "firstcry": {
+  "name": "FirstCry",
+  "type": "other",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Sharjah"
+  ],
+  "online": "https://www.firstcry.ae/",
+  "perm": "not-asked",
+  "createdAt": 1796622405529,
+  "local": false,
+  "notes": "Baby and kids retailer with an online shop and UAE stores (checked on firstcry.ae, which has a store locator, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
+  "branches": [],
+  "locator": "https://www.firstcry.ae/store-locator",
+  "re": "^first ?cry"
  }
 }

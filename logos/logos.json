@@ -1,22 +1,18 @@
 {
  "instashop": {
-  "file": "logos/instashop.svg",
+  "file": "logos/instashop.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg"
  },
  "muji": {
-  "file": "logos/muji.svg",
+  "file": "logos/muji.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg"
  },
- "pandora": {
-  "file": "logos/pandora.svg",
-  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_logo.svg"
- },
  "pottery-barn": {
-  "file": "logos/pottery-barn.svg",
+  "file": "logos/pottery-barn.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg"
  },
  "west-elm": {
-  "file": "logos/west-elm.svg",
+  "file": "logos/west-elm.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg"
  },
  "al-ansari-exchange": {

@@ -42,9 +42,10 @@
   "sephora": "https://commons.wikimedia.org/wiki/Special:FilePath/Sephora_logo.svg",
   "instashop": "https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg",
   "muji": "https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg",
-  "pandora": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_logo.svg",
   "pottery-barn": "https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg",
-  "west-elm": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg"
+  "west-elm": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg",
+  "al-huzaifa": "https://www.alhuzaifa.com/static/version1796318066/frontend/Primariu/alhuzaifa/en_US/images/logo.svg",
+  "autopro": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
  },
  "skip": [
   "adnoc-oasis",
@@ -156,7 +157,11 @@
   "hm",
   "kiko-milano",
   "sephora",
-  "spar"
+  "spar",
+  "instashop",
+  "muji",
+  "pottery-barn",
+  "west-elm"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
