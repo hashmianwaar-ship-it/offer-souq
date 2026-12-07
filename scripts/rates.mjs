@@ -38,7 +38,8 @@ async function gold() {
     const s = String(t).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&#0?39;|&#8217;|&rsquo;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
     const at = s.search(/Today.{0,2}s gold rate/i); if (at < 0) return null;
     const part = s.slice(at, at + 600), out = {};
-    for (const k of ['24', '22', '21', '18', '14']) { const m = part.match(new RegExp(k + 'K\\s*([\\d,]+\\.\\d{1,2})')); if (m) out['k' + k] = Number(m[1].replace(/,/g, '')); }
+    // a change line ("▼ 4.25 since yesterday") may sit between the karat and the price
+    for (const k of ['24', '22', '21', '18', '14']) { const m = part.match(new RegExp(k + 'K\\s*(?:[▲▼+\\-]?\\s*[\\d.,]+\\s*since yesterday\\s*)?([\\d,]+\\.\\d{1,2})', 'i')); if (m) out['k' + k] = Number(m[1].replace(/,/g, '')); }
     return out.k24 && out.k22 ? out : null;
   };
   let r = parse(txt);

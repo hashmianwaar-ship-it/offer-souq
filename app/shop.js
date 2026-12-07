@@ -35,6 +35,8 @@ function render(force) {
       <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
   $('.foot').style.display = con ? 'none' : '';
+  { let fb = $('#fbbtn'); if (!fb) { fb = document.createElement('a'); fb.id = 'fbbtn'; fb.className = 'fbbtn'; fb.href = '#report'; fb.setAttribute('data-fb', ''); document.body.appendChild(fb); }
+    fb.textContent = '💬 ' + t('fb_btn'); fb.style.display = con || cur === 'report' ? 'none' : ''; }
   document.body.classList.toggle('con', con);
   $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
@@ -165,10 +167,10 @@ function vTerms() {
 }
 // Report a problem or ask for content to be removed. In the app it goes to the reports list; on the public site it
 // opens a pre-filled email (or a GitHub issue until a contact email is set).
-const RP_KEYS = ['wrong_price', 'expired', 'not_in_store', 'removal', 'missing', 'other'];
+const RP_KEYS = ['idea', 'wrong_price', 'expired', 'not_in_store', 'removal', 'missing', 'other'];
 function vReport() {
   const c = S.rq || {}, o = c.offer ? offerOf(c.offer) : null, st = c.store ? storeOf(c.store) : o ? storeOf(o.storeId) : null;
-  const item = o ? o.title + (st ? ' – ' + st.name : '') : st ? st.name : '';
+  const item = o ? o.title + (st ? ' – ' + st.name : '') : st ? st.name : c.page ? t('fb_page') + ': ' + c.page : '';
   if (S.rqSent) return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1></div><section class="panel"><p><b>✓ ${esc(t('rp_sent'))}</b></p><p><a class="btn" href="#home">${esc(t('home'))}</a></p></section>`;
   return `<div class="pagehead"><h1>${esc(t('rp_title'))}</h1><p class="sub">${esc(t('rp_sub'))}</p></div>
   <form class="panel" id="rpForm" style="display:grid;gap:14px;max-width:640px">
@@ -654,3 +656,6 @@ async function shopClick(a, b) {
   if (a === 'bprev' || a === 'bnext') { const el = $('#banners'); if (el) el.scrollBy({ left: (a === 'bnext' ? 1 : -1) * el.clientWidth * (document.documentElement.dir === 'rtl' ? -1 : 1), behavior: 'smooth' }); return true; }
   return false;
 }
+
+// Feedback button (every page): opens the report form set to "Suggestion or feedback", noting the page it came from.
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-fb]'); if (!b) return; e.preventDefault(); S.rq = { reason: 'idea', page: (location.hash || '#home').slice(1) || 'home' }; S.rqSent = false; location.hash = 'report'; });
