@@ -1,4 +1,16 @@
 {
+ "al-huzaifa": {
+  "file": "logos/al-huzaifa.svg",
+  "from": "https://www.alhuzaifa.com/static/version1796318066/frontend/Primariu/alhuzaifa/en_US/images/logo.svg"
+ },
+ "autopro": {
+  "file": "logos/autopro.png",
+  "from": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
+ },
+ "firstcry": {
+  "file": "logos/firstcry.png",
+  "from": "https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png"
+ },
  "instashop": {
   "file": "logos/instashop.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg"

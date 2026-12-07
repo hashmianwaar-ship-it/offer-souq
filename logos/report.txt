@@ -1,8 +1,6 @@
-OK   instashop: https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg
-OK   muji: https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg
-OK   pandora: https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_logo.svg
-OK   pottery-barn: https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg
-OK   west-elm: https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg
+OK   al-huzaifa: https://www.alhuzaifa.com/static/version1796318066/frontend/Primariu/alhuzaifa/en_US/images/logo.svg
+OK   autopro: https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png
+OK   firstcry: https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
