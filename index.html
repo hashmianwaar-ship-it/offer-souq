@@ -658,7 +658,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 <script>
 window.__STATIC = true; window.__SNAP = null;
 (function () {
-  const load = fetch('data.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => { window.__UPDATED = d.meta && d.meta.updated; return d; });
+  const load = fetch('data.min.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).catch(() => fetch('data.json', { cache: 'no-cache' }).then((r) => r.json())).then((d) => { window.__UPDATED = d.meta && d.meta.updated; return d; });
   const coll = (n) => ({ onSnapshot(cb) { load.then((SNAP) => cb({ docs: Object.entries(SNAP[n] || {}).map(([id, v]) => ({ id, data: () => v })), metadata: { fromCache: false } })).catch(() => cb({ docs: [], metadata: { fromCache: false } })); return () => {}; }, async add() { return { id: 'x' }; } });
   const doc = () => ({ onSnapshot(cb) { setTimeout(() => cb({ exists: false, data: () => null }), 0); return () => {}; }, async set() {}, async update() {}, async delete() {} });
   window.claude = { use: async (n) => (n === 'db' ? { collection: coll, doc } : null) };
@@ -1906,7 +1906,7 @@ function flyerCard(f) {
   const st = storeOf(f.storeId);
   const pg = (f.pages || []).length, d = left(f.end), k = CATCOLOR[catKey(st?.cat)];
   const top = liveOffers().filter((o) => o.flyerId === f.id && o.now != null).sort((a, b) => promoPct(b) - promoPct(a)).slice(0, 3);
-  const cover = pg ? `<img alt="" src="${esc(pageSrc(f.pages[0]))}" loading="lazy">`
+  const cover = pg ? `<img alt="" src="${esc(pageSrc(f.thumb || f.pages[0]))}" loading="lazy">`
     : `<span class="mini" style="--k:${k}"><span class="mband"><b>${esc(sname(st))}</b><span>${esc(f.title || '')}</span></span>${top.map((o) => `<span class="mrow"><span class="mic" style="--k:${CATCOLOR[catKey(o.cat)]}">${art(isSvcStore(st) ? Object.assign({ svc: st.type }, o) : o)}</span><span class="mtxt"><span class="mname">${esc(o.title)}</span><b class="shelf sm"><small>AED</small>${esc(money(o.now))}</b></span></span>`).join('')}</span>`;
   return `<a class="fcard" href="#fly-${esc(f.id)}"><span class="fcov">${cover}<span class="fbadges"><span class="fb">${pg ? esc(t('pages', { n: pg })) : esc(t('n_offers', { n: f.count || 0 }))}</span>${d <= 1 ? `<span class="fb hotb">${esc(endsTxt(f.end))}</span>` : ''}</span>${f.campaign && CAMPAIGNS[f.campaign] && d > 1 ? `<span class="camp">${esc(CAMPAIGNS[f.campaign])}</span>` : ''}</span>
   <span class="fcb"><span class="st"><i style="--k:${k}">${mark(st)}</i><b>${esc(sname(st))}</b></span><span class="ft">${esc(f.title || '')}</span><span class="fd">${esc(fmtD(f.start))} – ${esc(fmtD(f.end))}${d > 1 ? ' · ' + esc(endsTxt(f.end)) : ''}</span></span></a>`;

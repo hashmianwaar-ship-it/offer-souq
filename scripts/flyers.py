@@ -145,8 +145,11 @@ def main():
                 if dd or (s.get('pdfs') or s.get('images')) or old.get('file') in (None, urls[0]):
                     shutil.rmtree(d, ignore_errors=True); raise Stale(f'flyer ended {end}: {urls[0]}')
                 start, end = today, (datetime.date.fromisoformat(today) + datetime.timedelta(days=6)).isoformat()
+            thumb = f'{d}/thumb.jpg'  # small cover for flyer cards (the full first page is 200-300 KB)
+            try: subprocess.run(['convert', pages[0], '-resize', '420x600>', '-strip', '-quality', '72', thumb], check=True, timeout=60)
+            except Exception: thumb = ''
             out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': start, 'end': end, 'file': urls[0],
-                        'pages': pages, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
+                        'pages': pages, 'thumb': thumb, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
         except Exception as e:
             report.append(f'FAIL {fid}: {e}')

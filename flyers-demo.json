@@ -31,7 +31,8 @@
     "flyers/viva-weekly/p20.jpg"
    ],
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/viva-weekly/thumb.jpg"
   },
   {
    "id": "demo-almaya-bbq",
@@ -58,7 +59,8 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/almaya-bbq/thumb.jpg"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -85,7 +87,8 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/aswaaq-national-day/thumb.jpg"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -112,7 +115,8 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/aswaaq-outdoor/thumb.jpg"
   },
   {
    "id": "demo-almadina-winter",
@@ -125,7 +129,8 @@
     "flyers/almadina-winter/p1.jpg"
    ],
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/almadina-winter/thumb.jpg"
   },
   {
    "id": "demo-westzone-latest",
@@ -140,7 +145,8 @@
     "flyers/westzone-latest/p3.jpg"
    ],
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/westzone-latest/thumb.jpg"
   },
   {
    "id": "demo-geant-cluster2",
@@ -176,7 +182,8 @@
     "flyers/geant-cluster2/p24.jpg"
    ],
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/geant-cluster2/thumb.jpg"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -194,12 +201,13 @@
     "flyers/markandsave-christmas/p6.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/markandsave-christmas/thumb.jpg"
   },
   {
    "id": "demo-markandsave-plasto",
    "storeId": "mark-save",
-   "title": "Plasto Craze \u2013 big sale",
+   "title": "Plasto Craze – big sale",
    "start": "2026-11-27",
    "end": "2026-12-15",
    "file": "https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf",
@@ -210,7 +218,8 @@
     "flyers/markandsave-plasto/p4.jpg"
    ],
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-07"
+   "fetched": "2026-12-07",
+   "thumb": "flyers/markandsave-plasto/thumb.jpg"
   }
  ]
 }

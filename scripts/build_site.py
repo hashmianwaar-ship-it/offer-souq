@@ -9,7 +9,7 @@ snap='null'
 shim='''
 window.__STATIC = true; window.__SNAP = %s;
 (function () {
-  const load = fetch('data.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => { window.__UPDATED = d.meta && d.meta.updated; return d; });
+  const load = fetch('data.min.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject())).catch(() => fetch('data.json', { cache: 'no-cache' }).then((r) => r.json())).then((d) => { window.__UPDATED = d.meta && d.meta.updated; return d; });
   const coll = (n) => ({ onSnapshot(cb) { load.then((SNAP) => cb({ docs: Object.entries(SNAP[n] || {}).map(([id, v]) => ({ id, data: () => v })), metadata: { fromCache: false } })).catch(() => cb({ docs: [], metadata: { fromCache: false } })); return () => {}; }, async add() { return { id: 'x' }; } });
   const doc = () => ({ onSnapshot(cb) { setTimeout(() => cb({ exists: false, data: () => null }), 0); return () => {}; }, async set() {}, async update() {}, async delete() {} });
   window.claude = { use: async (n) => (n === 'db' ? { collection: coll, doc } : null) };

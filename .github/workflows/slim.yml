@@ -1,0 +1,21 @@
+name: Slim data copy
+# Keeps data.min.json (the smaller copy the public site loads) in step whenever data.json is pushed.
+on:
+  push:
+    branches: [main]
+    paths: ['data.json']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  slim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/slim-data.py
+      - run: |
+          git config user.name "offer-souq-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.min.json
+          git diff --cached --quiet || git commit -m "Slim data copy"
+          git pull --rebase -X theirs || git pull --rebase
+          git push
