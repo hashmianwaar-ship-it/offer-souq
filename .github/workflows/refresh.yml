@@ -23,6 +23,9 @@ jobs:
           ONLY: ${{ inputs.only }}
         timeout-minutes: 45
         run: node scripts/collect.mjs
+      - name: Items read from flyer pictures (marks ended ones, keeps the rest)
+        continue-on-error: true
+        run: node scripts/flyer-items.mjs
       - name: Service providers' own offers (clinics, salons, vets, car care, gyms, cinemas)
         continue-on-error: true
         timeout-minutes: 16
