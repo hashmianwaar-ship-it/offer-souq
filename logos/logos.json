@@ -1,4 +1,24 @@
 {
+ "instashop": {
+  "file": "logos/instashop.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg"
+ },
+ "muji": {
+  "file": "logos/muji.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg"
+ },
+ "pandora": {
+  "file": "logos/pandora.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_logo.svg"
+ },
+ "pottery-barn": {
+  "file": "logos/pottery-barn.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg"
+ },
+ "west-elm": {
+  "file": "logos/west-elm.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg"
+ },
  "al-ansari-exchange": {
   "file": "logos/al-ansari-exchange.png",
   "from": "https://alansariexchange.com/wp-content/uploads/2019/10/Al-Ansari-Exchange-Logo.png"

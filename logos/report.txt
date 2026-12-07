@@ -1,3 +1,8 @@
+OK   instashop: https://commons.wikimedia.org/wiki/Special:FilePath/Instashop_logo.svg
+OK   muji: https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg
+OK   pandora: https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_logo.svg
+OK   pottery-barn: https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg
+OK   west-elm: https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
