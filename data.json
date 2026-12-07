@@ -43287,23 +43287,6 @@
      "lng": 54.36681
     }
    ]
-  },
-  "firstcry": {
-   "name": "FirstCry",
-   "type": "other",
-   "cat": "kids",
-   "emirates": [
-    "Dubai",
-    "Abu Dhabi",
-    "Sharjah"
-   ],
-   "online": "https://www.firstcry.ae/",
-   "perm": "not-asked",
-   "createdAt": 1796622405529,
-   "local": false,
-   "notes": "Baby and kids retailer with an online shop and UAE stores (checked on firstcry.ae, which has a store locator, Dec 2026). Offers appear here once the store publishes them on its own website or shares them.",
-   "branches": [],
-   "locator": "https://www.firstcry.ae/store-locator"
   }
  },
  "flyers": {
