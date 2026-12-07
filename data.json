@@ -131150,16 +131150,6 @@
    "parser": "listing",
    "on": true,
    "wait": 8000
-  },
-  "lulu-poultry": {
-   "storeId": "lulu",
-   "title": "Chicken & poultry deals",
-   "url": "https://gcc.luluhypermarket.com/en-ae/fresh-food-poultry/?sorter=-discount_ratio&page_size=50",
-   "cat": "fresh",
-   "campaign": "",
-   "parser": "listing",
-   "on": true,
-   "wait": 8000
   }
  },
  "meta": {
