@@ -100,7 +100,12 @@ function deriveAuto() {
   S._v = (S._v || 0) + 1;
 }
 const dropped = (o) => !!(o.prev && o.now && o.prev > o.now && o.dropAt && (left(o.dropAt) ?? -99) >= -7);
-function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); return !!(st && !st.hidden && f && f.status === 'published' && (left(o.end) ?? -1) >= 0 && (left(o.start) ?? 0) <= 0 && !(/^\d{4}-\d{2}-\d{2}$/.test(o.bb || '') && left(o.bb) < 0)); }
+// Freshness: an automatically collected list counts as checked on the day its source was last read ('seen').
+// Lists not re-checked for more than 2 days are hidden until the next successful check.
+const checkedDays = (f) => (f && f.auto && /^\d{4}-\d{2}-\d{2}$/.test(f.seen || '') ? -left(f.seen) : null);
+const isStaleList = (f) => (checkedDays(f) ?? 0) > 2;
+function checkedTxt(o) { const n = checkedDays(flyerOf(o.flyerId)); return n == null ? '' : n <= 0 ? t('chk_today') : n === 1 ? t('chk_yday') : t('chk_ago', { d: n }); }
+function isLive(o) { const st = storeOf(o.storeId), f = flyerOf(o.flyerId); return !!(st && !st.hidden && f && f.status === 'published' && !isStaleList(f) && (left(o.end) ?? -1) >= 0 && (left(o.start) ?? 0) <= 0 && !(/^\d{4}-\d{2}-\d{2}$/.test(o.bb || '') && left(o.bb) < 0)); }
 let _liveCache = null, _liveKey = '';
 function liveOffers() {
   const key = S.offers.length + ':' + S.flyers.length + ':' + S.stores.length + ':' + (S._v || 0);
