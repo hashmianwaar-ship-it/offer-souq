@@ -128710,7 +128710,7 @@
    "title": "TV deals – sorted by discount",
    "url": "https://gcc.luluhypermarket.com/en-ae/electronics-tv/?sorter=-discount_ratio&page_size=50",
    "cat": "elec",
-   "campaign": "national-day",
+   "campaign": "",
    "parser": "listing",
    "on": true
   },
@@ -128776,7 +128776,7 @@
    "title": "UHD TV deals",
    "url": "https://www.carrefouruae.com/mafuae/en/c/NF4080404",
    "cat": "elec",
-   "campaign": "national-day",
+   "campaign": "",
    "parser": "listing",
    "on": true
   },

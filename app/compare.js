@@ -29,9 +29,9 @@ const STAPLES = [
   ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal|date sugar/],
   ['milk', 'Milk', 'حليب', /\bmilk\b/, /bread|\bbuns?\b|rolls?\b|toast|loaf|rusk|chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce|cocoa|chips|flavou?r|banana|strawberry|\bdates?\b|juice|protein|shake/],
   ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker|quail/],
-  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma/],
+  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
-  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b/],
+  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b|buckwheat|herbal|chamomile|camomile|rooibos|hibiscus|sweet nights/],
   ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister/],
   ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|water bottle|kettle|indicator|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|ma.?a?moul|cake|update|milk|shake|pickle|rusk|juice/],
@@ -85,7 +85,7 @@ function cmpQueryOk(o) {
 // Words that name a variant (scent, flavour, colour): two titles that each have a different one are different products.
 const VARIANT = new Set('rose sandalwood lavender jasmine oud musk vanilla lemon lime garlic onion orange apple mango strawberry cherry berry blueberry raspberry peach banana pineapple coconut mint chocolate caramel honey cinnamon cardamom saffron original classic spicy hot mild sweet salted cheese tomato ocean citrus floral fresh black white blue red green pink grey gray silver purple yellow brown beige navy'.split(' '));
 const GROC_CATS = new Set(['groc', 'fresh', 'bev', 'house', 'baby']), BRAND_SKIP = new Set(['al', 'el', 'the']);
-const SPECIAL = new Set('omega organic selenium vitamin lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior'.split(' '));
+const SPECIAL = new Set('omega organic selenium vitamin lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior cubes cube'.split(' '));
 let _grpKey = '', _grp = [];
 function sameProductGroups(pool) {
   const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;
