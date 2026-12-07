@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 c = json.load(open(os.path.join(R, 'card-offers.json'))); d = json.load(open(os.path.join(R, 'data.json')))
 # Stores added after the app's own store list was set up (Dec 2026 batches) also get their offers from here.
 NEW = {k for k, v in d['stores'].items() if v.get('createdAt', 0) > 1796480000000}
-def keep(o): return o.get('refurb') or o.get('storeId') in ('choithrams',) or o.get('cat') == 'eye' or o.get('storeId') in NEW
+def keep(o): return o.get('refurb') or o.get('fromFlyer') or o.get('storeId') in ('choithrams', 'kibsons') or o.get('cat') == 'eye' or o.get('storeId') in NEW
 n = 0
 for k, o in d['offers'].items():
     if keep(o) and not o.get('gone'):
