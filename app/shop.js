@@ -1,6 +1,10 @@
 // Offer Souq pilot: shopper app (views and their events) and the page shell.
 
 // ---------- shell ----------
+// Data arrives in many small pieces at start-up; drawing the page once per animation frame instead of once per piece
+// keeps phones responsive (a full draw of ~2,700 offers is costly on a slow phone).
+let RS = 0, RSF = false;
+function renderSoon(force) { RSF = RSF || !!force; clearTimeout(RS); RS = setTimeout(() => { const f = RSF; RS = 0; RSF = false; render(f); }, S.ready ? 30 : 120); }
 function render(force) {
   const a = document.activeElement;
   if (!force && a && $('#view').contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.type !== 'checkbox' && a.type !== 'file' && a.type !== 'range') { S.pending = true; return; }

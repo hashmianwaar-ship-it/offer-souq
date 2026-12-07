@@ -97,22 +97,22 @@ route();
   const c = window.claude;
   if (!c || !c.use) { S.ready = true; render(true); return; }
   // Neighbourhood chains and branch locations (OpenStreetMap) ship as a file with the app and are merged into the store list.
-  fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); render(true); } }).catch(() => {});
-  fetch('areas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.ems) { window.AREAS = j.ems; if (ME.area && !S.loc) setArea(ME.area); render(true); } }).catch(() => {});
-  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = (window.LOGO_PACK && window.LOGO_PACK[k]) || v.file; render(true); } }).catch(() => {});
+  fetch('stores-extra.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.EXTRA_STORES = j; mergeExtraStores(); renderSoon(true); } }).catch(() => {});
+  fetch('areas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.ems) { window.AREAS = j.ems; if (ME.area && !S.loc) setArea(ME.area); renderSoon(true); } }).catch(() => {});
+  fetch('logos/logos.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.STORE_LOGOS[k] = (window.LOGO_PACK && window.LOGO_PACK[k]) || v.file; renderSoon(true); } }).catch(() => {});
   // In the app, logos come bundled in logos-pack-*.json (keeps it under its file limit); the site uses the files.
-  if (!window.__STATIC) Promise.all([1, 2].map((n) => fetch('logos-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.LOGO_PACK = k; Object.assign(window.STORE_LOGOS, k); render(true); } });
-  fetch('store-names-ar.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.STORE_AR = j; if (LANG === 'ar') render(true); } }).catch(() => {});
-  fetch('dsf.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.start) { window.DSF = j; render(true); } }).catch(() => {});
-  fetch('gold.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.GOLD = j; render(true); } }).catch(() => {});
-  fetch('fx.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.FX = j; render(true); } }).catch(() => {});
-  fetch('fuel.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.prices) { window.FUEL = j; render(true); } }).catch(() => {});
-  fetch('prices.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.items) { window.SHELF_PRICES = j; render(true); } }).catch(() => {});
-  fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; render(true); } }).catch(() => {});
-  fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); render(true); } }).catch(() => {});
+  if (!window.__STATIC) Promise.all([1, 2].map((n) => fetch('logos-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.LOGO_PACK = k; Object.assign(window.STORE_LOGOS, k); renderSoon(true); } });
+  fetch('store-names-ar.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.STORE_AR = j; if (LANG === 'ar') renderSoon(true); } }).catch(() => {});
+  fetch('dsf.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.start) { window.DSF = j; renderSoon(true); } }).catch(() => {});
+  fetch('gold.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.GOLD = j; renderSoon(true); } }).catch(() => {});
+  fetch('fx.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.rates) { window.FX = j; renderSoon(true); } }).catch(() => {});
+  fetch('fuel.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.prices) { window.FUEL = j; renderSoon(true); } }).catch(() => {});
+  fetch('prices.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.items) { window.SHELF_PRICES = j; renderSoon(true); } }).catch(() => {});
+  fetch('logos/banks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { for (const [k, v] of Object.entries(j)) window.BANK_LOGOS[k] = v.file; renderSoon(true); } }).catch(() => {});
+  fetch('card-offers.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { window.CARD_OFFERS = j; mergeCardOffers(); renderSoon(true); } }).catch(() => {});
   // Demo flyers: page images taken from each store's own website, shipped as files with the app.
-  Promise.all([1, 2].map((n) => fetch('kinds-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.KIND_PACK = k; render(true); } });
-  fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); render(true); } }).catch(() => {});
+  Promise.all([1, 2].map((n) => fetch('kinds-pack-' + n + '.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})))).then((ps) => { const k = Object.assign({}, ...ps); if (Object.keys(k).length) { window.KIND_PACK = k; renderSoon(true); } });
+  fetch('flyers-demo.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && Array.isArray(j.flyers)) { window.DEMO_FLYERS = j.flyers; mergeDemoFlyers(); renderSoon(true); } }).catch(() => {});
   const db = await c.use('db');
   if (!db) { S.ready = true; render(true); return; }
   S.db = db;
@@ -131,7 +131,7 @@ route();
       if (!snap.metadata || !snap.metadata.fromCache) got[name] = true;
       if (must.every((n) => got[n]) && !S.ready) { S.ready = true; clearTimeout(timer); if (S.route.name === 'fly' || S.route.name === 'c-flyer' || S.route.name === 'c-store') route(); }
       if (S.route.name === 'c-flyer' && S.fd && !S.busy) { const f = flyerOf(S.fd.id); if (!f) S.fd = null; }
-      render();
+      renderSoon();
     }, (err) => {
       if (!must.includes(name)) { got[name] = true; return; } // optional collections (reports may be write-only for some viewers)
       clearTimeout(timer); S.ready = true; toast(err && err.code === 'revoked' ? 'Access to this data has ended.' : 'Lost connection to the data. Reload to reconnect.', true); render();
