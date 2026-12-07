@@ -132117,7 +132117,8 @@
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": true
+   "on": false,
+   "note": "Drinks page uses a different layout; parser reads none (7 Dec)"
   }
  },
  "meta": {
