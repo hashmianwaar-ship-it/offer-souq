@@ -138457,13 +138457,39 @@
   },
   "kib-drinks": {
    "storeId": "kibsons",
-   "title": "Drinks",
-   "url": "https://www.kibsons.com/en/drinks",
+   "title": "Juice",
+   "url": "https://www.kibsons.com/en/drinks/juice",
    "cat": "bev",
    "campaign": "",
    "parser": "kibsons",
-   "on": false,
-   "note": "Drinks page uses a different layout; parser reads none (7 Dec)"
+   "on": true
+  },
+  "kib-water": {
+   "storeId": "kibsons",
+   "title": "Water",
+   "url": "https://www.kibsons.com/en/drinks/water",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-tea": {
+   "storeId": "kibsons",
+   "title": "Tea",
+   "url": "https://www.kibsons.com/en/drinks/tea",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-coffee": {
+   "storeId": "kibsons",
+   "title": "Coffee",
+   "url": "https://www.kibsons.com/en/drinks/coffee",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
   }
  },
  "meta": {
