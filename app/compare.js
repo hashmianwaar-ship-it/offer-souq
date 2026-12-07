@@ -32,7 +32,7 @@ const STAPLES = [
   ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
   ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b|buckwheat|herbal|chamomile|camomile|rooibos|hibiscus|sweet nights/],
-  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister/],
+  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister|\bcans?\b|can drinks?|drink|latte|iced|\d\s*ml\b/],
   ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|water bottle|kettle|indicator|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|ma.?a?moul|cake|update|milk|shake|pickle|rusk|juice/],
   ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],

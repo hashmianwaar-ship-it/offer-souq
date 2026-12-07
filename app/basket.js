@@ -18,10 +18,10 @@ const ITEMS = [
   ['sugar', 'Sugar', 'سكر', null, null, { q: 2, b: 'kg' }, 'weekly'],
   ['flour', 'Flour & atta', 'طحين', null, null, { q: 5, b: 'kg' }, 'weekly'],
   ['chicken', 'Chicken', 'دجاج', null, null, { q: 2, b: 'kg' }, 'weekly'],
-  ['lentils', 'Lentils & dal', 'عدس', /\blentils?\b|\bdal\b|\bdhal\b|masoor|moong|toor|chana/, /soup|chips|snack|noodle/, { q: 1, b: 'kg' }, 'weekly'],
+  ['lentils', 'Lentils & dal', 'عدس', /\blentils?\b|\bdal\b|\bdhal\b|\bmasoor\b|\bmoong\b|\btoor\b|\bchana\b/, /soup|chips|snack|noodle|rice|masoori|flour|besan|chana chor|roasted/, { q: 1, b: 'kg' }, 'weekly'],
   ['pasta', 'Pasta', 'معكرونة', /\bpasta\b|spaghetti|macaroni|penne|fusilli|vermicelli/, /sauce|maker|cooker|salad|ready|cup/, { q: 1, b: 'kg' }, 'weekly'],
-  ['cheese', 'Cheese', 'جبن', /\bcheese\b/, /cake|biscuit|cracker|sauce|chips|puffs|flavou?r|snack|grater|knife|burger|pizza|cream cheese spread cookies/, null, 'weekly'],
-  ['butter', 'Butter & ghee', 'زبدة وسمن', /\bbutter\b|\bghee\b/, /peanut|cookie|biscuit|popcorn|chicken|knife|dish|cocoa|shea|body|croissant|pastry|puff|cake|bun|naan|paratha|crackers?/, null, 'weekly'],
+  ['cheese', 'Cheese', 'جبن', /\bcheese\b/, /cake|biscuit|cracker|sauce|chips|puffs|flavou?r|snack|grater|knife|burger|pizza|cream cheese spread cookies|pufak|puffs?\b|corn|crispo|balls flavou?r|curls|nachos|popcorn/, null, 'weekly'],
+  ['butter', 'Butter & ghee', 'زبدة وسمن', /\bbutter\b|\bghee\b/, /peanut|cookie|biscuit|popcorn|chicken|knife|dish|cocoa|shea|body|croissant|pastry|puff|cake|bun|naan|paratha|crackers?|bread|toast|rusk/, null, 'weekly'],
   ['potatoes', 'Potatoes', 'بطاطس', /\bpotato(es)?\b/, /chips|crisps|fries|wedges|starch|flakes|salad|smiles|mash mix/, { q: 1, b: 'kg' }, 'weekly'],
   ['apples', 'Apples', 'تفاح', /\bapples?\b/, /juice|cider|vinegar|watch|iphone|ipad|mac|airpods|pie|chips|flavou?r|sauce|pencil|tv/, { q: 1, b: 'kg' }, 'weekly'],
   ['dates', 'Dates', 'تمور', null, null, { q: 1, b: 'kg' }, 'weekly'],
@@ -68,7 +68,7 @@ function basketStores(pool) {
     const online = !(st.branches || []).some((b) => b.lat != null);
     if (online) return S.bkOnline ? { st, online: true } : null;
     if (S.loc) { const nb = nearestBranch(st); return nb && nb.km <= R ? { st, km: nb.km, branch: nb.b } : null; }
-    if (S.pf.em) return branchesIn(st, S.pf.em) ? { st } : null;
+    if (S.pf.em) return branchesIn(st, S.pf.em) || (st.emirates || []).includes(S.pf.em) ? { st } : null; // the store's own emirate list counts where map data has no branch there yet
     return { st };
   }).filter(Boolean);
 }
