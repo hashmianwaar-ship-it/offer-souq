@@ -131150,6 +131150,60 @@
    "parser": "listing",
    "on": true,
    "wait": 8000
+  },
+  "kib-fruits": {
+   "storeId": "kibsons",
+   "title": "Fruits",
+   "url": "https://www.kibsons.com/en/fruits",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-veg": {
+   "storeId": "kibsons",
+   "title": "Vegetables",
+   "url": "https://www.kibsons.com/en/vegetables",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-dairy": {
+   "storeId": "kibsons",
+   "title": "Dairy",
+   "url": "https://www.kibsons.com/en/dairy",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-bakery": {
+   "storeId": "kibsons",
+   "title": "Bakery",
+   "url": "https://www.kibsons.com/en/bakery",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-meat": {
+   "storeId": "kibsons",
+   "title": "Meat",
+   "url": "https://www.kibsons.com/en/meat",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
+  },
+  "kib-drinks": {
+   "storeId": "kibsons",
+   "title": "Drinks",
+   "url": "https://www.kibsons.com/en/drinks",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "kibsons",
+   "on": true
   }
  },
  "meta": {

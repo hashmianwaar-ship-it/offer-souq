@@ -246,7 +246,29 @@ function parseYateem(md) {
   }
   return [...out.values()];
 }
-const PARSERS = { yateem: { fmt: 'markdown', fn: parseYateem }, shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa }, choithrams: { fmt: 'markdown', fn: parseChoithrams } };
+// Kibsons (kibsons.com category pages, server-rendered): "[![CODE](img)](…/en/product/…)" then the name, an origin link,
+// and either "179.05" + "182.70/carton" (offer: now, then old price with unit) or just "16.75/bag".
+function parseKibsons(md) {
+  const re = /\[!\[[^\]\n]*\]\((https:\/\/cdn\.kibsons\.com\/products\/[^)\s]+)\)\]\((https:\/\/www\.kibsons\.com\/en\/product\/[^)\s]+)\)/g;
+  const hits = []; let m; while ((m = re.exec(md))) hits.push({ i: m.index, end: re.lastIndex, img: m[1], url: m[2] });
+  const out = new Map();
+  hits.forEach((h, k) => {
+    if (out.has(h.url)) return;
+    const lines = toks(md.slice(h.end, k + 1 < hits.length ? hits[k + 1].i : md.length));
+    const title = lines.find((x) => !/^\[|^!\[|^[\d.,]+/.test(x)); if (!title || title.length < 3) return;
+    let now = null, was = null, unit = '';
+    for (const x of lines) {
+      const a = /^([\d,]+\.\d{2})$/.exec(x), b = /^([\d,]+\.\d{2})\/(\w[\w ]{0,15})$/.exec(x);
+      if (a && now == null) now = n2(a[1]);
+      else if (b) { if (now == null) now = n2(b[1]); else was = n2(b[1]); unit = b[2]; break; }
+    }
+    if (!now) return;
+    const sz = lines.find((x) => /^Approx\b|^\d+(?:\.\d+)?\s*(?:g|kg|ml|l|pcs?)\b/i.test(x)) || '';
+    out.set(h.url, { title: (title + (sz ? ' ' + sz.replace(/^Approx\s*/i, '') : unit ? ' (per ' + unit + ')' : '')).slice(0, 160), url: h.url, now, was: was && was > now ? was : null, img: h.img });
+  });
+  return [...out.values()];
+}
+const PARSERS = { kibsons: { fmt: 'markdown', fn: parseKibsons }, yateem: { fmt: 'markdown', fn: parseYateem }, shopify: { fmt: 'text', fn: parseShopify }, listing: { fmt: 'markdown', fn: parseListing }, sdg: { fmt: 'text', fn: parseSdgText }, danube: { fmt: 'markdown', fn: parseDanube }, life: { fmt: 'markdown', fn: parseLife }, jumbo: { fmt: 'markdown', fn: parseJumbo }, tmn: { fmt: 'markdown', fn: parseTmn }, crfbulk: { fmt: 'markdown', fn: parseCrfBulk }, tradeling: { fmt: 'markdown', fn: parseTradeling }, virgin: { fmt: 'markdown', fn: parseVirgin }, scs: { fmt: 'markdown', fn: parseScs }, magrabi: { fmt: 'markdown', fn: parseMagrabi }, eyewa: { fmt: 'markdown', fn: parseEyewa }, choithrams: { fmt: 'markdown', fn: parseChoithrams } };
 const parserFor = (url) => (/sharafdg\.com/i.test(url) ? 'sdg' : /danubehome\.com/i.test(url) ? 'danube' : /lifepharmacy\.com/i.test(url) ? 'life' : /jumbo\.ae/i.test(url) ? 'jumbo' : /sharjahcoop\.ae/i.test(url) ? 'scs' : /virginmegastore\.ae/i.test(url) ? 'virgin' : /tradeling\.com/i.test(url) ? 'tradeling' : /throwmenot\.ae/i.test(url) ? 'tmn' : /carrefouruae\.com\/.*\/c\/bulk-buys/i.test(url) ? 'crfbulk' : 'listing');
 
 // ---------- categories ----------
@@ -280,4 +302,4 @@ const brandOf = (t0) => { const w = String(t0).split(/\s+/); return (['Al', 'Pur
 function hashId(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return 'a' + (h >>> 0).toString(36); }
 
 
-export { parseYateem, parseShopify, robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
+export { parseKibsons, parseYateem, parseShopify, robotsRules, robotsAllows, parseListing, parseSdgText, parseDanube, parseLife, parseJumbo, parseTmn, parseCrfBulk, parseTradeling, parseVirgin, parseScs, PARSERS, parserFor, catFor, unitOf, brandOf, hashId };
