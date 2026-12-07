@@ -1,28 +1,3 @@
-FAIL al-ahalia-exchange: no website
-OK   al-ansari-exchange: https://alansariexchange.com/wp-content/uploads/2019/10/Al-Ansari-Exchange-Logo.png
-FAIL al-fardan-exchange: The read operation timed out
-FAIL al-ghurair-exchange: no website
-FAIL al-romaizan: no logo found
-OK   al-rostamani-exchange: https://alrostamaniexchange.com/wp-content/uploads/2025/10/ARIE-Logo-SVG.svg
-FAIL bhima-jewellers: no website
-FAIL damas: no website
-FAIL gcc-exchange: robots.txt
-OK   jawhara: https://jawharajewellery.com/cdn/shop/files/jawhara-logo.png?v=1770101669&amp;width=600
-OK   joyalukkas: https://www.joyalukkas.com/media/jas-assets/android-chrome-512x512.png
-FAIL joyalukkas-exchange: HTTP Error 502: Bad Gateway
-OK   kalyan-jewellers: https://www.kalyanjewellers.net/images/kalyan_logo.svg
-FAIL khazana-jewellery: no website
-FAIL lari-exchange: no website
-OK   lulu-exchange: https://luluexchange.com/wp-content/uploads/2022/07/LuLu-Exchange-Logo.svg
-FAIL malabar-gold: no logo found
-FAIL meena-jewellers: no website
-FAIL orient-exchange: no website
-FAIL pure-gold: no website
-FAIL sharaf-exchange: no website
-FAIL sky-jewellery: no website
-OK   tanishq: https://www.tanishq.ae/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw588c32d0/Tlogo.svg
-FAIL travelex: no website
-FAIL wall-street-exchange: no website
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
