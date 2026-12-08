@@ -44,7 +44,10 @@
   "muji": "https://commons.wikimedia.org/wiki/Special:FilePath/MUJI_logo.svg",
   "pottery-barn": "https://commons.wikimedia.org/wiki/Special:FilePath/Pottery_Barn_logo.svg",
   "west-elm": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Elm_logo.svg",
-  "autopro": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
+  "autopro": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png",
+  "pandora": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_Logo_2019.svg",
+  "swarovski": "https://commons.wikimedia.org/wiki/Special:FilePath/Swarovski_new_logo.svg",
+  "owndays": "https://commons.wikimedia.org/wiki/Special:FilePath/Owndays.png"
  },
  "skip": [
   "adnoc-oasis",
@@ -161,7 +164,10 @@
   "muji",
   "pottery-barn",
   "west-elm",
-  "autopro"
+  "autopro",
+  "pandora",
+  "swarovski",
+  "owndays"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",

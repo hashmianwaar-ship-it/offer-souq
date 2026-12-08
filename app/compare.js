@@ -68,8 +68,12 @@ function stapleOffers(st, pool) {
 }
 function countOf(o) {
   const s = String(o.title || '').toLowerCase(); let m, n = null;
-  // The largest count wins: 'Omega 3 Eggs 15 pcs' is 15 eggs, not 3.
-  for (const x of s.matchAll(/(\d+)\s*(?:'s|’s|s\b|pcs|pieces|piece|pc|eggs|diapers|nappies|pants|rolls|count|ct|boxes)\b/g)) if (n == null || +x[1] > n) { n = +x[1]; m = x; }
+  // The largest count wins: 'Omega 3 Eggs 15 pcs' is 15 eggs, not 3. A count with a unit (rolls, pcs) wins over a bare "400's",
+  // which is often sheets per roll: 'Toilet Rolls 400's x 2 Ply, 10 Rolls' is 10 rolls.
+  for (const re of [/(\d+)\s*(?:pcs|pieces|piece|pc|eggs|diapers|nappies|pants|rolls?|count|ct|boxes)\b/g, /(\d+)\s*(?:'s|’s|s)\b/g]) {
+    for (const x of s.matchAll(re)) if (n == null || +x[1] > n) { n = +x[1]; m = x; }
+    if (n != null) break;
+  }
   const pk = /pack of (\d+)/.exec(s);
   if (n && pk && !new RegExp('pack of ' + n + '\\b').test(s.slice(0, m.index + 20))) n *= +pk[1];
   else if (!n && pk) n = +pk[1];
@@ -85,7 +89,7 @@ function cmpQueryOk(o) {
 // Words that name a variant (scent, flavour, colour): two titles that each have a different one are different products.
 const VARIANT = new Set('rose sandalwood lavender jasmine oud musk vanilla lemon lime garlic onion orange apple mango strawberry cherry berry blueberry raspberry peach banana pineapple coconut mint chocolate caramel honey cinnamon cardamom saffron original classic spicy hot mild sweet salted cheese tomato ocean citrus floral fresh black white blue red green pink grey gray silver purple yellow brown beige navy'.split(' '));
 const GROC_CATS = new Set(['groc', 'fresh', 'bev', 'house', 'baby']), BRAND_SKIP = new Set(['al', 'el', 'the']);
-const SPECIAL = new Set('omega organic selenium vitamin lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior cubes cube'.split(' '));
+const SPECIAL = new Set('omega organic selenium vitamin b12 d3 lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior cubes cube'.split(' '));
 let _grpKey = '', _grp = [];
 function sameProductGroups(pool) {
   const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;

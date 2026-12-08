@@ -5815,5 +5815,21 @@
   "notes": "UAE furniture and home decor chain (checked on its own website, Dec 2026). Branches are from OpenStreetMap; offers appear here once the store publishes them on its own website or shares them.",
   "branches": [],
   "re": "^al ?huzaifa"
+ },
+ "united-furniture": {
+  "name": "United Furniture",
+  "type": "home",
+  "cat": "home",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "",
+  "perm": "not-asked",
+  "createdAt": 1796709482420,
+  "local": false,
+  "notes": "UAE furniture and furnishings chain, founded in 1975, with showrooms in malls such as Ibn Battuta and Times Square Center. Branches are from OpenStreetMap. No official website could be confirmed (Dec 2026); offers appear here once the store publishes or shares them.",
+  "branches": [],
+  "re": "^united furniture"
  }
 }

@@ -106,9 +106,9 @@
   "id": "grand-gmj-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GMJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1638b61130283dbb49895b",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422759-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",
@@ -121,9 +121,9 @@
   "id": "grand-gcm-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GCM",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639271130283dbb49895c",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618535235-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",
@@ -136,9 +136,9 @@
   "id": "grand-gsj-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GSJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a4f1130283dbb498983",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618831148-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",
@@ -151,13 +151,13 @@
   "id": "grand-ghw-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GHW",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b16398a1130283dbb498968",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634294-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "emirates": [
    "Dubai"
   ]
@@ -166,24 +166,24 @@
   "id": "grand-gms-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GMS",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639e11130283dbb498970",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721844-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",
   "end": "2026-12-09",
   "emirates": [
-   "Dubai"
+   "Sharjah"
   ]
  },
  {
   "id": "grand-ghb-carnival",
   "store": "grand",
   "title": "Grand Fresh Food Carnival · branch GHB",
-  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a9b1130283dbb498984",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618907250-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
   "start": "2026-12-07",

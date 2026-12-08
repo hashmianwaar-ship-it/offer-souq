@@ -798,5 +798,17 @@
  "autopro": {
   "file": "logos/autopro.png",
   "from": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
+ },
+ "pandora": {
+  "file": "logos/pandora.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_Logo_2019.svg"
+ },
+ "swarovski": {
+  "file": "logos/swarovski.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Swarovski_new_logo.svg"
+ },
+ "owndays": {
+  "file": "logos/owndays.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Owndays.png"
  }
 }

@@ -43287,6 +43287,46 @@
      "lng": 54.36681
     }
    ]
+  },
+  "united-furniture": {
+   "name": "United Furniture",
+   "type": "home",
+   "cat": "home",
+   "emirates": [
+    "Abu Dhabi",
+    "Dubai"
+   ],
+   "online": "",
+   "perm": "not-asked",
+   "createdAt": 1796709482420,
+   "local": false,
+   "notes": "UAE furniture and furnishings chain, founded in 1975, with showrooms in malls such as Ibn Battuta and Times Square Center. Branches are from OpenStreetMap. No official website could be confirmed (Dec 2026); offers appear here once the store publishes or shares them.",
+   "branches": [
+    {
+     "id": "o0",
+     "name": "United Furniture",
+     "emirate": "Dubai",
+     "address": "3 a Street",
+     "lat": 25.16865,
+     "lng": 55.23995
+    },
+    {
+     "id": "o1",
+     "name": "United Furniture",
+     "emirate": "Dubai",
+     "address": "Umm Hurair Road",
+     "lat": 25.24441,
+     "lng": 55.31077
+    },
+    {
+     "id": "o2",
+     "name": "United Furniture",
+     "emirate": "Abu Dhabi",
+     "address": "",
+     "lat": 24.246,
+     "lng": 55.7266
+    }
+   ]
   }
  },
  "flyers": {
@@ -142005,6 +142045,17 @@
    "parser": "kibsons",
    "on": false,
    "note": "Kibsons drink pages list products only in the browser (7 Dec); left off"
+  },
+  "lulu-px-chicken": {
+   "storeId": "lulu",
+   "title": "Fresh chicken – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=fresh%20chicken&page_size=50",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
   }
  },
  "meta": {
