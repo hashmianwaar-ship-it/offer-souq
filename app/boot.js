@@ -92,6 +92,8 @@ window.addEventListener('hashchange', () => { if (!VW.el.hidden && S.route.name 
 
 // ---------- boot ----------
 ME = loadLocal(); if (ME.lang && STR[ME.lang]) LANG = ME.lang; if (ME.em) S.pf.em = ME.em;
+// A visit starts after 30 minutes away; remember when the previous one started, for "new since your last visit".
+if (Date.now() - (ME.visit || 0) > 30 * 60e3) setMe({ prevVisit: ME.visit || 0, visit: Date.now() });
 route();
 (async () => {
   const c = window.claude;

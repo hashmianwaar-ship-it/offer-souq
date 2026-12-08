@@ -5,7 +5,7 @@ import json, os, datetime
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 d = json.load(open(os.path.join(R, 'data.json')))
 cut = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=4) - datetime.timedelta(days=1)).strftime('%Y-%m-%d')
-DROP = ('createdAt', 'box', 'auto', 'dropAt')
+DROP = ('box', 'auto', 'dropAt')  # createdAt stays: "new since your last visit" needs it
 offers = {k: {kk: vv for kk, vv in o.items() if kk not in DROP and vv not in ('', None, [], False)} for k, o in d['offers'].items() if (o.get('end') or '9999') >= cut}
 live = {o['flyerId'] for o in offers.values()}
 flyers = {k: {kk: vv for kk, vv in f.items() if kk not in ('draft', 'createdAt', 'publishedAt')} for k, f in d['flyers'].items() if f.get('status') == 'published' and ((f.get('end') or '9999') >= cut or k in live)}

@@ -372,6 +372,12 @@ document.addEventListener('click', (e) => {
   else if (b.hasAttribute('data-ws-done')) { setMe({ setup: 1 }); S.wsKeep = false; }
   render(true);
 });
+// Offers added since the shopper's previous visit, from their favourite stores or matching their watch words.
+function newSince(lo) {
+  const since = ME.prevVisit || 0; if (!since) return [];
+  const w = (ME.watches || []).map((x) => wordRes(x));
+  return lo.filter((o) => (o.createdAt || 0) > since && ((ME.fav || []).includes(o.storeId) || w.some((rs) => rs.every((r) => r.test(hay(o)))))).sort((a, b) => promoPct(b) - promoPct(a));
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
@@ -393,6 +399,7 @@ function vHome() {
     <section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2><div class="tabs2">${T('top', 'top_picks')}${T('latest', 'latest')}${T('ending', 'ending_soon')}</div></div>
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
       ${sorted.length > 8 ? `<p><a class="btn" href="#flyers">${esc(t('see_all'))}</a></p>` : ''}</section>
+    ${ME.prevVisit ? rowSection(t('new_since', { n: newSince(lo).length }), newSince(lo), '') : ''}
     ${rowSection(t('your_stores'), mine, '')}
     ${typeof fuelHomeStrip === 'function' ? fuelHomeStrip() : ''}${typeof dsfHomeBanner === 'function' ? dsfHomeBanner() : ''}${typeof goldHomeStrip === 'function' ? goldHomeStrip() : ''}${typeof moneyHomeStrip === 'function' ? moneyHomeStrip() : ''}${typeof autoHomeStrip === 'function' ? autoHomeStrip() : ''}${typeof compareStrip === 'function' ? compareStrip() : ''}
     ${rowSection(t('trending'), trending, 'deals')}
