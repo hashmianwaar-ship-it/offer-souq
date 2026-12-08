@@ -103,91 +103,91 @@
   "end": "2026-12-06"
  },
  {
-  "id": "grand-gmj",
+  "id": "grand-gmj-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GMJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b961130283dbb49612f",
+  "title": "Grand Fresh Food Carnival · branch GMJ",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422759-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-02",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-10",
   "emirates": [
    "Dubai"
   ]
  },
  {
-  "id": "grand-gcm2",
+  "id": "grand-gcm-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GCM",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9a581130283dbb49612d",
+  "title": "Grand Fresh Food Carnival · branch GCM",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618535235-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-02",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-10",
   "emirates": [
    "Dubai"
   ]
  },
  {
-  "id": "grand-gsj",
+  "id": "grand-gsj-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GSJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e525c1130283dbb495aa9",
+  "title": "Grand Fresh Food Carnival · branch GSJ",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618831148-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-01",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
   "emirates": [
    "Sharjah"
   ]
  },
  {
-  "id": "grand-ghw",
+  "id": "grand-ghw-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GHW",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e4f671130283dbb495a95",
+  "title": "Grand Fresh Food Carnival · branch GHW",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634294-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-01",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
   "emirates": [
    "Dubai"
   ]
  },
  {
-  "id": "grand-gms",
+  "id": "grand-gms-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GMS",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0e510d1130283dbb495a9e",
+  "title": "Grand Fresh Food Carnival · branch GMS",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721844-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-01",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
   "emirates": [
    "Dubai"
   ]
  },
  {
-  "id": "grand-ghb",
+  "id": "grand-ghb-carnival",
   "store": "grand",
-  "title": "Eid Al Etihad offers · branch GHB",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b0f9b061130283dbb49612e",
+  "title": "Grand Fresh Food Carnival · branch GHB",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618907250-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-02",
-  "end": "2026-12-06",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
   "emirates": [
    "Dubai"
   ]
