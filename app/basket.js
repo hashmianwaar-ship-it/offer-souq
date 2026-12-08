@@ -53,7 +53,7 @@ const qtyTxt = (w) => (w.b === 'pc' ? `${w.q} ${t('cmp_pcs')}` : `${w.q} ${w.b}`
 function basketItems() {
   if (S.bk === 'mine') {
     return ME.list.filter((i) => !i.done).map((i) => {
-      const txt = String(i.text).toLowerCase();
+      const txt = enText(String(i.text)).toLowerCase(); // everyday words (doodh, رز, gatas…) count as their English item
       const known = ITEMS.find((it) => { const st = STAPLES.find((s) => s[0] === it[0]); const inc = st ? st[3] : it[3]; return inc && inc.test(txt); });
       return known ? { it: known, label: i.text } : { text: i.text, label: i.text };
     });

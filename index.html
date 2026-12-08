@@ -1122,7 +1122,59 @@ function loadSvcDir(ems) {
 }
 function svcRows(cat) { const out = []; for (const d of Object.values(SVCDIR)) for (const r of d.rows || []) if (!cat || r[1] === cat) out.push({ name: r[0], cat: r[1], lat: r[2], lng: r[3], area: r[4], osm: r[5], emirate: d.emirate }); return out; }
 const liveFlyers = () => S.flyers.filter((f) => !f.card && flyerState(f) === 'live' && !storeOf(f.storeId)?.hidden && ((f.pages || []).length || f.count)).sort((a, b) => (b.publishedAt || 0) - (a.publishedAt || 0));
-const wordRes = (q) => q.trim().split(/\s+/).filter(Boolean).slice(0, 6).map((w) => new RegExp('(^|[^\\p{L}\\p{N}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu'));
+// Everyday words in Arabic, Urdu, Hindi, Malayalam and Tagalog (script and Roman spelling) → the English words product
+// titles use. Search and "my list" understand them, e.g. "doodh", "دودھ", "gatas" all find milk. Also groundwork for voice.
+const WORDS = (() => {
+  const g = {
+    milk: 'doodh dudh dood paal paalu gatas حليب دودھ दूध പാൽ',
+    rice: 'chawal chaawal chaval ari bigas kanin رز أرز ارز چاول चावल അരി',
+    flour: 'atta aata maida harina طحين آٹا آٹے मैदा आटा ആട്ട മൈദ',
+    egg: 'anda ande anday mutta itlog بيض انڈے انڈا अंडा अंडे മുട്ട',
+    sugar: 'cheeni chini panchasara asukal سكر چینی चीनी പഞ്ചസാര',
+    oil: 'tel enna mantika زيت تیل तेल എണ്ണ',
+    onion: 'pyaz pyaaz piyaz kanda ulli sibuyas بصل پیاز प्याज ഉള്ളി',
+    tomato: 'tamatar thakkali kamatis طماطم بندورة ٹماٹر टमाटर തക്കാളി',
+    potato: 'aloo alu urulakizhangu patatas بطاطس بطاطا آلو आलू ഉരുളക്കിഴങ്ങ്',
+    lentil: 'daal dal parippu دال عدس दाल പരിപ്പ്',
+    chicken: 'murgi murgh murga kozhi manok دجاج مرغی मुर्गा मुर्गी കോഴി',
+    meat: 'gosht gosh irachi karne لحم گوشت मांस ഇറച്ചി',
+    mutton: 'bakra lamb kambing',
+    fish: 'machli machhi macchi meen isda سمك مچھلی मछली മീൻ',
+    tea: 'chai chaya chaaya tsaa شاي چائے चाय ചായ',
+    coffee: 'kape kaapi قهوة کافی कॉफी കാപ്പി',
+    water: 'paani pani vellam tubig ماء مياه پانی पानी വെള്ളം',
+    bread: 'roti khubz khubus tinapay pao خبز روٹی डबलरोटी ബ്രെഡ്',
+    butter: 'makhan makkhan venna mantikilya زبدة مکھن मक्खन വെണ്ണ',
+    ghee: 'desi ghee neyyu سمن گھی घी നെയ്യ്',
+    yoghurt: 'dahi curd thayir laban yogurt لبن زبادي دہی दही തൈര്',
+    cheese: 'paneer keso جبن پنیر पनीर ചീസ്',
+    salt: 'namak uppu asin ملح نمک नमक ഉപ്പ്',
+    banana: 'kela pazham saging موز کیلا केला പഴം',
+    apple: 'saeb seb mansanas تفاح سیب सेब ആപ്പിൾ',
+    dates: 'khajoor khajur eethapazham تمر تمور کھجور खजूर ഈന്തപ്പഴം',
+    soap: 'sabun sabon soppu صابون صابن साबुन സോപ്പ്',
+    detergent: 'surf sabun powder sabong panlaba منظف ڈٹرجنٹ',
+    shampoo: 'شامبو شیمپو शैम्पू',
+    toothpaste: 'manjan معجون ٹوتھ پیسٹ',
+    tissue: 'tishu مناديل ٹشو',
+    diaper: 'diapers lampin حفاضات ڈائپر',
+    vegetable: 'sabzi sabji gulay خضار سبزی सब्जी പച്ചക്കറി',
+    fruit: 'phal prutas فاكهة پھل फल പഴങ്ങൾ',
+    juice: 'jus juus عصير جوس जूस',
+    spices: 'masala masalay pampalasa بهارات مسالہ मसाला മസാല',
+    abaya: 'عباية عبايه عبایا',
+    gold: 'sona sone ginto ذهب سونا सोना സ്വർണം',
+    mobile: 'phone jawwal جوال هاتف موبائل फोन',
+    tv: 'television telebisyon تلفزيون ٹی وی टीवी',
+  };
+  const m = {};
+  for (const [en, ws] of Object.entries(g)) for (const w of ws.split(/\s+/)) if (w) (m[w.toLowerCase()] ||= new Set()).add(en);
+  return m;
+})();
+const enOf = (w) => [...(WORDS[String(w).toLowerCase()] || [])];
+const enText = (text) => String(text).split(/\s+/).flatMap((w) => [w, ...enOf(w)]).join(' ');
+const reEsc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const wordRes = (q) => q.trim().split(/\s+/).filter(Boolean).slice(0, 6).map((w) => new RegExp('(^|[^\\p{L}\\p{N}])(?:' + [w, ...enOf(w)].map(reEsc).join('|') + ')', 'iu'));
 const hay = (o) => o.title + ' ' + (o.brand || '') + ' ' + (storeOf(o.storeId)?.name || '') + ' ' + (window.STORE_AR[o.storeId] || '') + ' ' + (o.promo || '') + ' ' + catName(o.cat);
 function filterOffers(list, f = {}) {
   const words = wordRes(f.q || '');
@@ -2639,7 +2691,7 @@ const qtyTxt = (w) => (w.b === 'pc' ? `${w.q} ${t('cmp_pcs')}` : `${w.q} ${w.b}`
 function basketItems() {
   if (S.bk === 'mine') {
     return ME.list.filter((i) => !i.done).map((i) => {
-      const txt = String(i.text).toLowerCase();
+      const txt = enText(String(i.text)).toLowerCase(); // everyday words (doodh, رز, gatas…) count as their English item
       const known = ITEMS.find((it) => { const st = STAPLES.find((s) => s[0] === it[0]); const inc = st ? st[3] : it[3]; return inc && inc.test(txt); });
       return known ? { it: known, label: i.text } : { text: i.text, label: i.text };
     });
