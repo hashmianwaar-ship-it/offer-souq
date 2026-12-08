@@ -4,12 +4,12 @@ OK   aswaaq-national-day: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
 FAIL nesto-national-day: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf
 FAIL nesto-camp-vibe: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf
-FAIL grand-gmj: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184981871-GMJ%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
-FAIL grand-gcm2: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184663482-GCM%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
-FAIL grand-gsj: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100700317-GSJ%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
-FAIL grand-ghw: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796099942138-GHW%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
-FAIL grand-gms: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796100364431-GMS%20EID%20Al%20Etihad%2001%20to%2006%20Dec.pdf
-FAIL grand-ghb: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796184837875-GHB%20EID%20Al%20Etihad%2002%20to%2006%20Dec.pdf
+FAIL grand-gmj-carnival: HTTP Error 403: Forbidden
+FAIL grand-gcm-carnival: HTTP Error 403: Forbidden
+FAIL grand-gsj-carnival: HTTP Error 403: Forbidden
+FAIL grand-ghw-carnival: HTTP Error 403: Forbidden
+FAIL grand-gms-carnival: HTTP Error 403: Forbidden
+FAIL grand-ghb-carnival: HTTP Error 403: Forbidden
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
@@ -31,4 +31,3 @@ FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
 FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
-DEL  westzone-latest: ended or no longer available
