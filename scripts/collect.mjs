@@ -64,6 +64,15 @@ async function doSource(id, src) {
     const P = PARSERS[src.parser] || PARSERS[parserFor(src.url)];
     let all = P.fn(await fetchPage(src.url, P.fmt, src.wait), src.url);
     if (src.only) { const rx = new RegExp(src.only, 'i'); all = all.filter((x) => rx.test(x.title + ' ' + (x.kind || ''))); } // e.g. only abayas from a store that also sells homeware
+    // A store's own product feed (Shopify products.json) answering with no products, or none on offer, means the sale is over:
+    // end its offers now rather than keeping them for two more days. A web page with nothing found may just have changed layout.
+    const feed = /products\.json/.test(src.url);
+    const saleOver = (why) => {
+      let gone = 0; for (const [, o] of Object.entries(D.offers)) if (o.flyerId === id && !o.gone && o.end >= T) { o.gone = true; o.end = addDays(T, -1); gone++; }
+      const f = D.flyers[id]; if (f) Object.assign(f, { seen: T, end: addDays(T, -1), count: 0 });
+      Object.assign(row, { ok: true, found: 0, added: 0, changed: 0, drops: 0, gone, note: why });
+    };
+    if (!all.length && feed) { saleOver('feed empty: sale over'); console.log(`✓ ${row.title}: sale over (feed empty), ${row.gone} ended`); results.push(row); return; }
     if (!all.length) throw new Error('no products found (layout may have changed)');
     if (src.prices || GROC.has(src.cat)) {
       const reg = all.filter((x) => x.now > 0 && !(x.was && x.was > x.now) && !(x.pct > 0) && !x.bb).slice(0, 150);
@@ -71,6 +80,7 @@ async function doSource(id, src) {
     }
     if (src.prices) { Object.assign(row, { ok: true, found: 0, prices: (PR.items[id]?.list || []).length, added: 0, changed: 0, drops: 0, gone: 0 }); console.log(`✓ ${row.title}: ${row.prices} shelf prices`); results.push(row); return; }
     const items = all.filter((x) => (x.was && x.was > x.now) || x.pct > 0).slice(0, 120);
+    if (!items.length && feed) { saleOver('no discounted products left'); console.log(`✓ ${row.title}: sale over (${all.length} products, none discounted), ${row.gone} ended`); results.push(row); return; }
     if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
     const mine = Object.entries(D.offers).filter(([, o]) => o.flyerId === id);
     const byUrl = new Map(Object.entries(D.offers).filter(([, o]) => o.url && o.storeId === src.storeId).map(([k, o]) => [o.url, k]));
