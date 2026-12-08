@@ -13,7 +13,7 @@ FAIL grand-ghb: flyer ended 2026-12-06: https://uae-image-bucket.s3.ap-south-1.a
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
-OK   westzone-latest: 3 pages from ['https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf']
+FAIL westzone-latest: no new flyer on https://www.newwestzone.com/promotions/, https://www.newwestzone.com/
 FAIL daytoday-latest: no new flyer on https://daytoday.ae/
 FAIL aiko-latest: no new flyer on https://www.aikohyper.com/
 FAIL unioncoop-latest: no new flyer on https://corporate.unioncoop.ae/en/promotions-2/, https://corporate.unioncoop.ae/en/online-store-offers/
@@ -31,3 +31,4 @@ FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
 FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
+DEL  westzone-latest: ended or no longer available

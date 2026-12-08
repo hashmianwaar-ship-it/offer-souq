@@ -30,9 +30,9 @@
     "flyers/viva-weekly/p19.jpg",
     "flyers/viva-weekly/p20.jpg"
    ],
+   "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/viva-weekly/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-almaya-bbq",
@@ -55,12 +55,12 @@
     "flyers/almaya-bbq/p11.jpg",
     "flyers/almaya-bbq/p12.jpg"
    ],
+   "thumb": "flyers/almaya-bbq/thumb.jpg",
    "sourceUrl": "https://www.almaya.ae/offerdetails.php?id=345",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07",
-   "thumb": "flyers/almaya-bbq/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -83,12 +83,12 @@
     "flyers/aswaaq-national-day/p11.jpg",
     "flyers/aswaaq-national-day/p12.jpg"
    ],
+   "thumb": "flyers/aswaaq-national-day/thumb.jpg",
    "sourceUrl": "https://aswaaq.ae/offers/",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07",
-   "thumb": "flyers/aswaaq-national-day/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -111,12 +111,12 @@
     "flyers/aswaaq-outdoor/p11.jpg",
     "flyers/aswaaq-outdoor/p12.jpg"
    ],
+   "thumb": "flyers/aswaaq-outdoor/thumb.jpg",
    "sourceUrl": "https://aswaaq.ae/offers/",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-07",
-   "thumb": "flyers/aswaaq-outdoor/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-almadina-winter",
@@ -128,25 +128,9 @@
    "pages": [
     "flyers/almadina-winter/p1.jpg"
    ],
+   "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/almadina-winter/thumb.jpg"
-  },
-  {
-   "id": "demo-westzone-latest",
-   "storeId": "westzone",
-   "title": "Latest flyer",
-   "start": "2026-12-05",
-   "end": "2026-12-07",
-   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
-   "pages": [
-    "flyers/westzone-latest/p1.jpg",
-    "flyers/westzone-latest/p2.jpg",
-    "flyers/westzone-latest/p3.jpg"
-   ],
-   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/5th-7th-Dec-FnV-Promotion-Final.pdf",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/westzone-latest/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-geant-cluster2",
@@ -181,9 +165,9 @@
     "flyers/geant-cluster2/p23.jpg",
     "flyers/geant-cluster2/p24.jpg"
    ],
+   "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/geant-cluster2/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -200,14 +184,14 @@
     "flyers/markandsave-christmas/p5.jpg",
     "flyers/markandsave-christmas/p6.jpg"
    ],
+   "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/markandsave-christmas/thumb.jpg"
+   "fetched": "2026-12-08"
   },
   {
    "id": "demo-markandsave-plasto",
    "storeId": "mark-save",
-   "title": "Plasto Craze – big sale",
+   "title": "Plasto Craze \u2013 big sale",
    "start": "2026-11-27",
    "end": "2026-12-15",
    "file": "https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf",
@@ -217,9 +201,9 @@
     "flyers/markandsave-plasto/p3.jpg",
     "flyers/markandsave-plasto/p4.jpg"
    ],
+   "thumb": "flyers/markandsave-plasto/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-07",
-   "thumb": "flyers/markandsave-plasto/thumb.jpg"
+   "fetched": "2026-12-08"
   }
  ]
 }
