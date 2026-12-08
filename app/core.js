@@ -1,6 +1,8 @@
 // Offer Souq pilot: shared state, helpers, data, personal storage, routing, viewer.
 const APP_URL = 'https://claude.ai/artifact/DtT4USc2NXCkHWfT8porRN';
 const EM = ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'];
+const EM_AR = { 'Abu Dhabi': 'أبوظبي', Dubai: 'دبي', Sharjah: 'الشارقة', Ajman: 'عجمان', 'Umm Al Quwain': 'أم القيوين', 'Ras Al Khaimah': 'رأس الخيمة', Fujairah: 'الفجيرة' };
+const emName = (e) => (typeof LANG !== 'undefined' && LANG === 'ar' && EM_AR[e]) || e;
 const CATS = [
   ['groc', '#0f8a4a'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
   ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#e0661b'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#a16207'], ['money', '#047857'],

@@ -23,7 +23,7 @@ function render(force) {
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
     $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer') + L('compare', t('nav_compare'), cur === 'compare') + L('services', t('services'), SEG_OF[cur] === 'services') + L('stores', t('stores'), cur === 'stores' || cur === 'store' || cur === 'near') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
-    $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option ${S.pf.em === e ? 'selected' : ''}>${esc(e)}</option>`).join('')}</select>${S.pf.em && (window.AREAS[S.pf.em] || []).length ? `<select id="area" class="areas" aria-label="${esc(t('area_pick'))}"><option value="">${esc(t('area_all', { e: S.pf.em }))}</option>${[...window.AREAS[S.pf.em]].sort((a, b) => areaLabel(a).localeCompare(areaLabel(b))).map((a) => `<option value="${esc(a[0])}" ${areaOf() === a[0] ? 'selected' : ''}>${esc(areaLabel(a))}</option>`).join('')}</select>` : ''}</label><button type="button" class="nearb${S.loc && !S.loc.area ? ' on' : ''}" id="nearbtn" aria-pressed="${!!(S.loc && !S.loc.area)}" aria-label="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
+    $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option value="${esc(e)}" ${S.pf.em === e ? 'selected' : ''}>${esc(emName(e))}</option>`).join('')}</select>${S.pf.em && (window.AREAS[S.pf.em] || []).length ? `<select id="area" class="areas" aria-label="${esc(t('area_pick'))}"><option value="">${esc(t('area_all', { e: S.pf.em }))}</option>${[...window.AREAS[S.pf.em]].sort((a, b) => areaLabel(a).localeCompare(areaLabel(b))).map((a) => `<option value="${esc(a[0])}" ${areaOf() === a[0] ? 'selected' : ''}>${esc(areaLabel(a))}</option>`).join('')}</select>` : ''}</label><button type="button" class="nearb${S.loc && !S.loc.area ? ' on' : ''}" id="nearbtn" aria-pressed="${!!(S.loc && !S.loc.area)}" aria-label="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
     if ($('#sugg').childElementCount !== sug.length) $('#sugg').innerHTML = sug.map((x) => `<option value="${esc(x)}">`).join('');
@@ -351,6 +351,27 @@ function topFlyers(fl) {
   for (const f of all) (seen.has(f.storeId) ? rest : (seen.add(f.storeId), first)).push(f);
   return first.concat(rest);
 }
+// First-visit setup: language, emirate and favourite stores, saved on this device (or the account) only.
+function welcomeCard(lo) {
+  if (ME.setup || ((ME.fav || []).length && !S.wsKeep)) return '';
+  const cnt = new Map(); for (const o of lo) cnt.set(o.storeId, (cnt.get(o.storeId) || 0) + 1);
+  const top = [...cnt.entries()].sort((a, b) => b[1] - a[1]).map(([id]) => storeOf(id)).filter((st) => st && !st.hidden).slice(0, 14);
+  const B = (attr, v, on, label) => `<button type="button" class="chip${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${label}</button>`;
+  return `<section class="panel welcome" aria-labelledby="wsH"><h2 id="wsH">${esc(t('ws_title'))}</h2><p class="note">${esc(t('ws_sub'))}</p>
+    <h3>${esc(t('language'))}</h3><div class="chips">${LANGS.map(([k, n]) => B('data-ws-lang', k, LANG === k, esc(n))).join('')}</div>
+    <h3>${esc(t('ws_em'))}</h3><div class="chips">${EM.map((e) => B('data-ws-em', e, S.pf.em === e, esc(emName(e)))).join('')}</div>
+    <h3>${esc(t('ws_fav'))}</h3><div class="chips">${top.map((st) => B('data-ws-fav', st.id, (ME.fav || []).includes(st.id), lname(st))).join('')}</div>
+    <div class="actions" style="margin-top:12px"><button type="button" class="pri" data-ws-done>${esc(t('ws_done'))}</button><button type="button" class="small" data-ws-done="skip">${esc(t('ws_skip'))}</button></div>
+    <p class="note">${esc(t('ws_privacy'))}</p></section>`;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-ws-lang],[data-ws-em],[data-ws-fav],[data-ws-done]'); if (!b) return; e.preventDefault();
+  if (b.dataset.wsLang) { LANG = b.dataset.wsLang; setMe({ lang: LANG }); }
+  else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); }
+  else if (b.dataset.wsFav) { const id = b.dataset.wsFav, f = ME.fav || []; setMe({ fav: f.includes(id) ? f.filter((x) => x !== id) : [...f, id] }); S.wsKeep = true; }
+  else if (b.hasAttribute('data-ws-done')) { setMe({ setup: 1 }); S.wsKeep = false; }
+  render(true);
+});
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
@@ -365,6 +386,7 @@ function vHome() {
   const ending = lo.filter((o) => left(o.end) <= 1).sort((a, b) => promoPct(b) - promoPct(a));
   const T = (k, l) => `<button class="tab" data-act="ftab" data-k="${k}" aria-pressed="${tab === k}">${esc(t(l))}</button>`;
   return `${storeStrip()}<div class="lay">${sideCats('')}<div class="mainc">
+    ${welcomeCard(lo)}
     <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/UAE|الإمارات/, S.pf.em) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
     ${catRail('')}
     ${camps.length ? `<div class="chips">${camps.map((c) => `<a class="chip camp" href="#campaign-${esc(c)}">${esc(CAMPAIGNS[c])}</a>`).join('')}</div>` : ''}
