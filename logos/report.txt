@@ -1,6 +1,14 @@
-OK   al-huzaifa: https://www.alhuzaifa.com/static/version1796318066/frontend/Primariu/alhuzaifa/en_US/images/logo.svg
-OK   autopro: https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png
-OK   firstcry: https://cdn.ae1stcry.com/brainbees/images/n/fclogo_en_ae.png
+FAIL al-fardan-exchange: The read operation timed out
+FAIL al-romaizan: no logo found
+FAIL barakat: no logo found
+FAIL fun-city: no logo found
+FAIL gcc-exchange: robots.txt
+FAIL hanayen: HTTP Error 404: Not Found
+FAIL joyalukkas-exchange: HTTP Error 502: Bad Gateway
+FAIL magic-planet: HTTP Error 502: Bad Gateway
+FAIL optivision: no logo found
+FAIL pan-emirates: The read operation timed out
+FAIL randb: no logo found
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
