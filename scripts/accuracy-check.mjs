@@ -30,17 +30,34 @@ async function page(url, wait) {
   return await r.text();
 }
 const nums = (t) => [...String(t).matchAll(/(?<![\d.])(\d{1,3}(?:,\d{3})*|\d+)(?:\.(\d{1,2}))?(?![\d])/g)].map((m) => Number(m[1].replace(/,/g, '') + (m[2] ? '.' + m[2] : '')));
+// Some sites draw the price as "39" with the cents in a separate small element: accept "39" followed closely by "95" / ".95".
+function split(txt, v) {
+  const whole = Math.floor(v), cents = Math.round((v - whole) * 100); if (!cents) return false;
+  const c2 = String(cents).padStart(2, '0'), c1 = c2.replace(/0$/, '');
+  return new RegExp(`(?<![\\d.,])${whole.toLocaleString('en-US').replace(/,/g, ',?')}\\s*[.,]?\\s*(?:${c2}|${c1})(?!\\d)`).test(txt);
+}
 const results = [];
 let stop = false;
 async function check([id, o]) {
-  const st = D.stores[o.storeId], src = (D.sources || {})[o.flyerId] || {};
+  const st = D.stores[o.storeId], src = (D.sources || {})[o.src || o.flyerId] || Object.values(D.sources || {}).find((x) => x.storeId === o.storeId) || {};
   const row = { id, store: st.name, title: o.title.slice(0, 90), now: o.now, was: o.was || null, url: o.url };
   if (stop) return results.push({ ...row, result: 'skipped' });
   try {
     if (!(await allowed(o.url))) return results.push({ ...row, result: 'robots' });
+    if (src.parser === 'shopify' || /\/products\/[^/?#]+$/.test(o.url) && /products\.json/.test(src.url || '')) {
+      // Shopify shows prices in the visitor's currency (the checker runs abroad), so read the product's own data instead.
+      const r = await fetch(o.url.replace(/[?#].*$/, '') + '.js', { signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'Mozilla/5.0 OfferSouqCheck' } });
+      if (r.status === 404) return results.push({ ...row, result: 'gone' });
+      if (r.ok) {
+        const j = await r.json(), vs = (j.variants || []).map((v) => ({ p: v.price / 100, c: v.compare_at_price ? v.compare_at_price / 100 : null, a: v.available }));
+        const hit = vs.find((v) => Math.abs(v.p - o.now) < 0.011);
+        if (hit) return results.push({ ...row, result: o.was && hit.c && Math.abs(hit.c - o.was) > 0.011 ? 'ok_was_differs' : 'ok', oos: !hit.a });
+        return results.push({ ...row, result: 'differs', seen: [...new Set(vs.map((v) => v.p))].slice(0, 6), oos: !vs.some((v) => v.a) });
+      }
+    }
     const txt = await page(o.url, src.wait || 0);
     if (/page (?:not|cannot be) found|404 not found|no longer available|product not found/i.test(txt.slice(0, 4000)) && txt.length < 20000) return results.push({ ...row, result: 'gone' });
-    const ns = nums(txt), has = (v) => ns.some((x) => Math.abs(x - v) < 0.006);
+    const ns = nums(txt), has = (v) => ns.some((x) => Math.abs(x - v) < 0.006) || split(txt, v);
     const oos = /out of stock|sold out|currently unavailable|notify me when available/i.test(txt);
     if (has(o.now)) return results.push({ ...row, result: o.was && !has(o.was) ? 'ok_was_differs' : 'ok', oos });
     // Near-miss: prices close to ours suggest the price changed.
