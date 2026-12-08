@@ -119,6 +119,153 @@
    "fetched": "2026-12-08"
   },
   {
+   "id": "demo-grand-gmj-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GMJ",
+   "start": "2026-12-07",
+   "end": "2026-12-10",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gmj-carnival/p1.jpg",
+    "flyers/grand-gmj-carnival/p2.jpg",
+    "flyers/grand-gmj-carnival/p3.jpg",
+    "flyers/grand-gmj-carnival/p4.jpg",
+    "flyers/grand-gmj-carnival/p5.jpg",
+    "flyers/grand-gmj-carnival/p6.jpg",
+    "flyers/grand-gmj-carnival/p7.jpg",
+    "flyers/grand-gmj-carnival/p8.jpg",
+    "flyers/grand-gmj-carnival/p9.jpg",
+    "flyers/grand-gmj-carnival/p10.jpg",
+    "flyers/grand-gmj-carnival/p11.jpg",
+    "flyers/grand-gmj-carnival/p12.jpg",
+    "flyers/grand-gmj-carnival/p13.jpg",
+    "flyers/grand-gmj-carnival/p14.jpg",
+    "flyers/grand-gmj-carnival/p15.jpg",
+    "flyers/grand-gmj-carnival/p16.jpg",
+    "flyers/grand-gmj-carnival/p17.jpg",
+    "flyers/grand-gmj-carnival/p18.jpg",
+    "flyers/grand-gmj-carnival/p19.jpg",
+    "flyers/grand-gmj-carnival/p20.jpg"
+   ],
+   "thumb": "flyers/grand-gmj-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b1638b61130283dbb49895b",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "demo-grand-gcm-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GCM",
+   "start": "2026-12-07",
+   "end": "2026-12-10",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-carnival/p1.jpg",
+    "flyers/grand-gcm-carnival/p2.jpg",
+    "flyers/grand-gcm-carnival/p3.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639271130283dbb49895c",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "demo-grand-gsj-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GSJ",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gsj-carnival/p1.jpg",
+    "flyers/grand-gsj-carnival/p2.jpg"
+   ],
+   "thumb": "flyers/grand-gsj-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a4f1130283dbb498983",
+   "emirates": [
+    "Sharjah"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "demo-grand-ghw-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GHW",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghw-carnival/p1.jpg",
+    "flyers/grand-ghw-carnival/p2.jpg",
+    "flyers/grand-ghw-carnival/p3.jpg",
+    "flyers/grand-ghw-carnival/p4.jpg",
+    "flyers/grand-ghw-carnival/p5.jpg",
+    "flyers/grand-ghw-carnival/p6.jpg",
+    "flyers/grand-ghw-carnival/p7.jpg",
+    "flyers/grand-ghw-carnival/p8.jpg",
+    "flyers/grand-ghw-carnival/p9.jpg",
+    "flyers/grand-ghw-carnival/p10.jpg"
+   ],
+   "thumb": "flyers/grand-ghw-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b16398a1130283dbb498968",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "demo-grand-gms-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GMS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gms-carnival/p1.jpg",
+    "flyers/grand-gms-carnival/p2.jpg",
+    "flyers/grand-gms-carnival/p3.jpg",
+    "flyers/grand-gms-carnival/p4.jpg",
+    "flyers/grand-gms-carnival/p5.jpg",
+    "flyers/grand-gms-carnival/p6.jpg",
+    "flyers/grand-gms-carnival/p7.jpg",
+    "flyers/grand-gms-carnival/p8.jpg",
+    "flyers/grand-gms-carnival/p9.jpg",
+    "flyers/grand-gms-carnival/p10.jpg",
+    "flyers/grand-gms-carnival/p11.jpg"
+   ],
+   "thumb": "flyers/grand-gms-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639e11130283dbb498970",
+   "emirates": [
+    "Sharjah"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "demo-grand-ghb-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 branch GHB",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghb-carnival/p1.jpg",
+    "flyers/grand-ghb-carnival/p2.jpg",
+    "flyers/grand-ghb-carnival/p3.jpg",
+    "flyers/grand-ghb-carnival/p4.jpg",
+    "flyers/grand-ghb-carnival/p5.jpg"
+   ],
+   "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a9b1130283dbb498984",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-08"
+  },
+  {
    "id": "demo-almadina-winter",
    "storeId": "almadina",
    "title": "Winter Dreams: spend AED 1, win prizes (AED 500,000 vouchers)",
