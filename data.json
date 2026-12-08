@@ -45333,10 +45333,10 @@
    "sourceUrl": "https://thebodyshop.ae/collections/sale-25-75-percent-off/products.json?limit=250",
    "status": "published",
    "auto": true,
-   "seen": "2026-12-07",
+   "seen": "2026-12-08",
    "start": "2026-12-06",
-   "end": "2026-12-10",
-   "count": 120,
+   "end": "2026-12-07",
+   "count": 0,
    "campaign": "",
    "emirates": [
     "Abu Dhabi",
@@ -100535,7 +100535,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100546,7 +100546,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-skin-clearing-facial-wash",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1033429_TEA_TREE_SKIN_CLEARING_FACIAL_WASH_AX_250ML_BRONZE_INAEVPS022.jpg?v=1751961075",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1836dm4": {
    "flyerId": "bodyshop-sale",
@@ -100563,7 +100564,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100574,7 +100575,8 @@
    "url": "https://thebodyshop.ae/products/shea-body-butter",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1013189_BODY_BUTTER_SHEA_400ML_BRNZ_SHOPIFY_INABCPS092.png?v=1760005203",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ai43450": {
    "flyerId": "bodyshop-sale",
@@ -100591,7 +100593,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100602,7 +100604,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-shower-gel",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1019363_Shower_Gel_British_Rose_750ml_Bronze_INABUPS202_FAFAFA.jpg?v=1760612823",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1867lkc": {
    "flyerId": "bodyshop-sale",
@@ -100619,7 +100622,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100630,7 +100633,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-boosting-moisturiser",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026047_MOISTURE_DAY_CREAM_VIT_C_50ML_A0X_BRONZE_INACLPS075.jpg?v=1751961142",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "al0d7rw": {
    "flyerId": "bodyshop-sale",
@@ -100647,7 +100651,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100658,7 +100662,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-cleansing-polish",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026048_FACE_POLISH_VITAMIN_C_100ML_A0X_BRONZE_INACLPS076.jpg?v=1751961143",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ayg3o52": {
    "flyerId": "bodyshop-sale",
@@ -100675,7 +100680,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100686,7 +100691,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-e-gentle-facial-wash",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026960_VITAMIN_E_FACE_WASH_125ML_BRONZE_INAEHPS066_156110be-c8a5-4d56-adba-46988ba60993.jpg?v=1751961164",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "akrnq09": {
    "flyerId": "bodyshop-sale",
@@ -100703,7 +100709,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100714,7 +100720,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-skin-clearing-toner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1033427_TEA_TREE_SKIN_CLEARING_TONER_AX_250ML_BRONZE_INAEVPS047.jpg?v=1751961084",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1sj647y": {
    "flyerId": "bodyshop-sale",
@@ -100731,7 +100738,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100742,7 +100749,8 @@
    "url": "https://thebodyshop.ae/products/almond-milk-body-butter",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1012943_BODY_BUTTER_ALMOND_MILK_400ML_BRNZ_INABCPS086_FAFAFA.png?v=1751975782",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ag1w6d0": {
    "flyerId": "bodyshop-sale",
@@ -100788,7 +100796,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100799,7 +100807,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-body-butter",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1012940_BODY_BUTTER_BRITISH_ROSE_400ML_BRNZ_AMZ_INABCPS088_FAFAFA.jpg?v=1758606956",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ailg6f6": {
    "flyerId": "bodyshop-sale",
@@ -100816,7 +100825,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100827,7 +100836,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-e-nourishing-night-cream",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027003_VITAMIN_E_NIGHT_LOTION_50ML_BRONZE_INAEHPS067_3a1cd76c-dc40-4cea-a11a-4bab39d85b91.jpg?v=1751961176",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "afm01fi": {
    "flyerId": "bodyshop-sale",
@@ -100844,7 +100854,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100855,7 +100865,8 @@
    "url": "https://thebodyshop.ae/products/edelweiss-daily-serum-concentrate",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/RESIZED_EDELWEISS_DAILY_SERUM_CONCENTRATE_30ml_1_INABUPS064.jpg?v=1751960419",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1vqudof": {
    "flyerId": "bodyshop-sale",
@@ -100872,7 +100883,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100883,7 +100894,8 @@
    "url": "https://thebodyshop.ae/products/grapeseed-glossing-serum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/GRAPESEED_GLOSSING_SERUM_60ML_1_INECMPS446_3fedf079-9d0c-4a5d-9a13-d469ddeb96cc.jpg?v=1751960571",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a4tnl6t": {
    "flyerId": "bodyshop-sale",
@@ -100900,7 +100912,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100911,7 +100923,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1033438_TEA_TREE_OIL_A0X_AEU_10ML_BRONZE_AMZ_INAEVPS055.png?v=1752098876",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ad2rvm": {
    "flyerId": "bodyshop-sale",
@@ -100928,7 +100941,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100939,7 +100952,8 @@
    "url": "https://thebodyshop.ae/products/lip-balm-swipe-it",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1016782_LIP_BALM_SWIPE_IT_KIWI_6G_A0X_BRONZE_INADCPS185.jpg?v=1751960666",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ahg0hrp": {
    "flyerId": "bodyshop-sale",
@@ -100956,7 +100970,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100967,7 +100981,8 @@
    "url": "https://thebodyshop.ae/products/shea-intense-repair-hair-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/SHEA_INTENSE_REPAIR_HAIR_MASK_240ml_1_INAAUPS026_43bab322-149a-4264-adbb-c2c04d84cdc4.jpg?v=1751960946",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "aq35gfj": {
    "flyerId": "bodyshop-sale",
@@ -100984,7 +100999,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -100995,7 +101010,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-revealing-liquid-peel",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027144_LIQUID_PEEL_VITAMIN_C_100ML_BRNZ_INAEUPS019.jpg?v=1751961145",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "au2uqfo": {
    "flyerId": "bodyshop-sale",
@@ -101012,7 +101028,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101023,7 +101039,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-e-moisturising-toner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026962_Vitamin_E_Toner_250ml_BRNZ_INAEHPS065.jpg?v=1751961173",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1h3w5ya": {
    "flyerId": "bodyshop-sale",
@@ -101040,7 +101057,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101051,7 +101068,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-purifying-balancing-shampoo",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1042609_TEA_TREE_PURIFY_SHAMPOO_250ML_BRONZE_INAGRPS289_FAFAFA_copy.jpg?v=1752099202",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "awryauc": {
    "flyerId": "bodyshop-sale",
@@ -101068,7 +101086,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101079,7 +101097,8 @@
    "url": "https://thebodyshop.ae/products/banana-truly-nourishing-hair-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/BANANA_TRULY_NOURISHING_HAIR_MASK_240ml_1_INAAUPS019_5e7e0715-571a-470b-aa60-06912109ff47.jpg?v=1751960205",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1w8ud9s": {
    "flyerId": "bodyshop-sale",
@@ -101096,7 +101115,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101107,7 +101126,8 @@
    "url": "https://thebodyshop.ae/products/ginger-scalp-serum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1042587_GINGER_SCALP_CARE_SERUM_50ML_BRONZE_SHOPIFY_INAGRPS305.jpg?v=1751995033",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "ayk4ekr": {
    "flyerId": "bodyshop-sale",
@@ -101124,7 +101144,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101135,7 +101155,8 @@
    "url": "https://thebodyshop.ae/products/almond-milk-honey-soothing-restoring-body-lotion",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1034543_BODY_LOTION_ALMOND_MILK_200ML_A0X_BRZ_INAAUPS366.png?v=1751967731",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "aszfk06": {
    "flyerId": "bodyshop-sale",
@@ -101152,7 +101173,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101163,7 +101184,8 @@
    "url": "https://thebodyshop.ae/products/almond-milk-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1037037_BODY_YOGURT_ALMOND_MILK_200ML_A0X_Bronze_INAGCPS293.jpg?v=1751978188",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "aplsc1s": {
    "flyerId": "bodyshop-sale",
@@ -101180,7 +101202,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101191,7 +101213,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-eye-glow-serum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027212_EYE_SERUM_VITAMIN_C_10ML_BRNZ_INAEUPS023.jpg?v=1751961135",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1ilpyyz": {
    "flyerId": "bodyshop-sale",
@@ -101208,7 +101231,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101219,7 +101242,8 @@
    "url": "https://thebodyshop.ae/products/tobacco-flower-body-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/JPGExport-14573037-fef4-480e-b5ef-9b4903a09be7.jpg?v=1752101231",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a1id4won": {
    "flyerId": "bodyshop-sale",
@@ -101236,7 +101260,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101247,7 +101271,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-revealing-tonic",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027778_GLOW_TONIC_VIT_C_150ML_BRNZ_INAEUPS024.jpg?v=1751961149",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a11d7kys": {
    "flyerId": "bodyshop-sale",
@@ -101264,7 +101289,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101275,7 +101300,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-daily-solution",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1038333_TEA_TREE_DAILY_SOLUTION_AX_50ML_BRONZE_INAEVPS112.jpg?v=1751961058",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a14pitlx": {
    "flyerId": "bodyshop-sale",
@@ -101292,7 +101318,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101303,7 +101329,8 @@
    "url": "https://thebodyshop.ae/products/white-musk-perfume-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/WHITE_MUSK_PERFUME_OIL_20ml_1_INAAUPS355_30502528-a9c4-49af-8e3c-e8cb70610a45.jpg?v=1751961228",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "aebgtek": {
    "flyerId": "bodyshop-sale",
@@ -101349,7 +101376,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101360,7 +101387,8 @@
    "url": "https://thebodyshop.ae/products/shea-intense-repair-shampoo",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1042596_SHEA_INTENSE_REPAIR_SHAMPOO_250ML_BRONZE_INAGRPS276.jpg?v=1752094084",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a16xyc9q": {
    "flyerId": "bodyshop-sale",
@@ -101377,7 +101405,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101388,7 +101416,8 @@
    "url": "https://thebodyshop.ae/products/seaweed-oil-control-face-wash",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026860_SEAWEED_GEL_CLEANSER_125ML_BRONZE_INAEHPS075_0be1287e-6f53-4e3d-9702-89825b8a665f.jpg?v=1752091377",
    "auto": true,
-   "createdAt": 1796500939251
+   "createdAt": 1796500939251,
+   "gone": true
   },
   "a215rao": {
    "flyerId": "bodyshop-sale",
@@ -101405,7 +101434,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101416,7 +101445,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-e-bi-phase-serum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027033_BI_PHASE_SERUM_VITAMIN_E_30ML_A0X_BRONZE_INAEHPS071_6008a21d-cdb3-41b3-abbe-e50d0dbf8d5c.jpg?v=1751961157",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a5m4whz": {
    "flyerId": "bodyshop-sale",
@@ -101433,7 +101463,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101444,7 +101474,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-revealing-microdermabrasion",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027148_MICRODMBRSN_VITAMIN_C_100ML_BRNZ_INAEUPS021.jpg?v=1751961146",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a152e09x": {
    "flyerId": "bodyshop-sale",
@@ -101461,7 +101492,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101472,7 +101503,8 @@
    "url": "https://thebodyshop.ae/products/shea-butter-richly-replenishing-conditioner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222515873.jpg?v=1752093212",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a11agsu1": {
    "flyerId": "bodyshop-sale",
@@ -101489,7 +101521,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101500,7 +101532,8 @@
    "url": "https://thebodyshop.ae/products/shea-body-scrub",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1037677_BODY_SCRUB_Shea_240ml_BRNZ_INAGBPS022.jpg?v=1752092954",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a9lfeb1": {
    "flyerId": "bodyshop-sale",
@@ -101517,7 +101550,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101528,7 +101561,8 @@
    "url": "https://thebodyshop.ae/products/charcoal-pore-minimising-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027162_CHARCOAL_PORE_MINIMISING_MASK_75ML_BRONZE_INAGRPS262_e2a5aaec-ddad-4ede-92ce-1a7c6cfb3b4a.jpg?v=1752053029",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ays5ftr": {
    "flyerId": "bodyshop-sale",
@@ -101545,7 +101579,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101556,7 +101590,8 @@
    "url": "https://thebodyshop.ae/products/peppermint-invigorating-foot-cream",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1025310_PEPPERMINT_FOOT_CREAM_100ML_BRONZE_INAEVPS240.jpg?v=1751960821",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1tyrld5": {
    "flyerId": "bodyshop-sale",
@@ -101573,7 +101608,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101584,7 +101619,8 @@
    "url": "https://thebodyshop.ae/products/life-is-body-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/JPGExport-c55e21c8-ebae-4f75-a476-94475f8a86f6.jpg?v=1752073613",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1js79u9": {
    "flyerId": "bodyshop-sale",
@@ -101601,7 +101637,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101612,7 +101648,8 @@
    "url": "https://thebodyshop.ae/products/banana-truly-nourishing-conditioner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1042593_BANANA_SMOOTH_SHINE_CONDITIONER_250ML_BRZ_INAGRPS269.jpg?v=1751960202",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "anwyvmy": {
    "flyerId": "bodyshop-sale",
@@ -101629,7 +101666,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101640,7 +101677,8 @@
    "url": "https://thebodyshop.ae/products/vitamin-c-glow-sheet-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1027153_SHEET_MASK_VITAMIN_C_18ML_BRNZ_INAEUPS022.jpg?v=1751961151",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a171xptl": {
    "flyerId": "bodyshop-sale",
@@ -101657,7 +101695,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101668,7 +101706,8 @@
    "url": "https://thebodyshop.ae/products/sleep-rejuvenating-body-scrub-in-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017707-SLEEP-REJUVENATING-BODY-SCRUB-IN-OIL-275G-BRONZE-INABUPS020.png?v=1752095883",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "axearn2": {
    "flyerId": "bodyshop-sale",
@@ -101685,7 +101724,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101696,7 +101735,8 @@
    "url": "https://thebodyshop.ae/products/edelweiss-liquid-peel",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017969_EDELWEISS_LIQUID_PEEL_100ML_BRONZE_INABUPS062_ec3629c3-c074-425b-b2c9-6be5115e8197.jpg?v=1751960425",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aelqe8v": {
    "flyerId": "bodyshop-sale",
@@ -101713,7 +101753,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101724,7 +101764,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-skin-clearing-facial-wash-400ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1033429_TEA_TREE_SKIN_CLEARING_FACIAL_WASH_AX_250ML_BRONZE_INAEVPS022.jpg?v=1751961075",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "arktadz": {
    "flyerId": "bodyshop-sale",
@@ -101741,7 +101782,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101752,7 +101793,8 @@
    "url": "https://thebodyshop.ae/products/coconut-oil-brilliantly-nourishing-pre-shampoo-hair-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/COCONUT_OIL_BRILLIANTLY_NOURISHING_PRE-SHAMPOO_HAIR_OIL_200ML_1_INRSLPS644_2be50697-85b1-4a4f-bd1c-06723017b2c3.jpg?v=1751960350",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1bhx625": {
    "flyerId": "bodyshop-sale",
@@ -101769,7 +101811,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101780,7 +101822,8 @@
    "url": "https://thebodyshop.ae/products/jamaican-black-castor-oil-cleansing-conditioner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026008_Jamaican_Black_Castor_Oil_Cleansing_Conditioner_400ML_A0X_BRONZE_INADCPS083.jpg?v=1751960595",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1t7psmy": {
    "flyerId": "bodyshop-sale",
@@ -101797,7 +101840,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101808,7 +101851,8 @@
    "url": "https://thebodyshop.ae/products/moringa-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1037036_BODY_YOGURT_MORINGA_200ML_A0X_Bronze_INAGCPS291.jpg?v=1751960725",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1kcp33p": {
    "flyerId": "bodyshop-sale",
@@ -101825,7 +101869,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101836,7 +101880,8 @@
    "url": "https://thebodyshop.ae/products/shea-lip-butter",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017274_Shea_Lip_Butter_10ml_BRNZ_INAAUPS142.jpg?v=1751960949",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1mzjkk": {
    "flyerId": "bodyshop-sale",
@@ -101853,7 +101898,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101864,7 +101909,8 @@
    "url": "https://thebodyshop.ae/products/edelweiss-cleansing-concentrate",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017989_EDELWEISS_CLEANSING_CONCENTRATE_100ML_BRONZE_INABUPS065_67ba7801-0972-4da4-b157-03a3060372f2.jpg?v=1751960413",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a118njwm": {
    "flyerId": "bodyshop-sale",
@@ -101881,7 +101927,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101892,7 +101938,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-cleansing-face-body-bar",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1025099_SOAP_BRITISH_ROSE_100G_A0X_BRNZ_INAEHPS015.jpg?v=1751960289",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1pefqez": {
    "flyerId": "bodyshop-sale",
@@ -101909,7 +101956,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101920,7 +101967,8 @@
    "url": "https://thebodyshop.ae/products/mango-shower-gel-750ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1089146-SHOWER_GEL_MANGO_750ML_A0X--INAIQPS049_FAFAFA.jpg?v=1752077286",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a18vmxau": {
    "flyerId": "bodyshop-sale",
@@ -101937,7 +101985,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101948,7 +101996,8 @@
    "url": "https://thebodyshop.ae/products/moringa-shower-gel-750ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1024898_Shower_Gel_Moringa_750ml_Bronze_INABUPS204_FAFAFA.jpg?v=1759322868",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1m8qzuh": {
    "flyerId": "bodyshop-sale",
@@ -101965,7 +102014,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -101976,7 +102025,8 @@
    "url": "https://thebodyshop.ae/products/pro-active-waterproof-lip-stylo",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222520873_d1f94e82-0402-4374-819a-267c53c5844c.jpg?v=1769669578",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a57hla2": {
    "flyerId": "bodyshop-sale",
@@ -101993,7 +102043,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102004,7 +102054,8 @@
    "url": "https://thebodyshop.ae/products/sleep-relaxing-massage-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017701_SLEEP_RELAXING_MASSAGE_OIL_100ML_BRONZE_INABUPS019_f6240df4-990c-449d-8f4e-c128e36b6b0f.jpg?v=1751960985",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1ni8w6h": {
    "flyerId": "bodyshop-sale",
@@ -102021,7 +102072,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102032,7 +102083,8 @@
    "url": "https://thebodyshop.ae/products/pink-grapefruit-cleansing-face-body-bar",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1025114_SOAP_PINK_GRAPEFRUIT_100G_A0X_BRONZE_1_INACLPS056.jpg?v=1751960840",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1tdbeel": {
    "flyerId": "bodyshop-sale",
@@ -102049,7 +102101,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102060,7 +102112,8 @@
    "url": "https://thebodyshop.ae/products/maca-root-aloe-softening-shaving-cream-for-men",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/MACA_ROOT_AND_ALOE_SOFTENING_SHAVING_CREAM_200ML_1_INRSDPS213_88b30240-4541-4650-a026-1e36b01955e3.jpg?v=1751960686",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1mwv6bi": {
    "flyerId": "bodyshop-sale",
@@ -102077,7 +102130,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102088,7 +102141,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-lotion-to-milk",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1097356_BODY_LOTION_BRITISH_ROSE_BRNZ_INAAUPS139.jpg?v=1752049816",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "axb42ez": {
    "flyerId": "bodyshop-sale",
@@ -102105,7 +102159,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102116,7 +102170,8 @@
    "url": "https://thebodyshop.ae/products/mango-shower-gel",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/MANGO_SHOWER_GEL_250ml_1_INABCPS072_a4ceb7e1-e0f8-4f49-baa7-7f4b97a46845.jpg?v=1751960704",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1dtvp7h": {
    "flyerId": "bodyshop-sale",
@@ -102133,7 +102188,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102144,7 +102199,8 @@
    "url": "https://thebodyshop.ae/products/vintage-flower-body-velvet-touch-130ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222535892_79fb7167-68f0-4a38-9271-350ac121ef1c.jpg?v=1769667800",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aqo1x5r": {
    "flyerId": "bodyshop-sale",
@@ -102161,7 +102217,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102172,7 +102228,8 @@
    "url": "https://thebodyshop.ae/products/refreshing-passionfruit-body-scrub",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/216371368.jpg?v=1752090580",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "auf0ihz": {
    "flyerId": "bodyshop-sale",
@@ -102189,7 +102246,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102200,7 +102257,8 @@
    "url": "https://thebodyshop.ae/products/mango-lip-scrub",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017153_MANGO_LIP_SRUB_BRNZ_INADQPS476.jpg?v=1751960702",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ami4tpi": {
    "flyerId": "bodyshop-sale",
@@ -102217,7 +102275,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102228,7 +102286,8 @@
    "url": "https://thebodyshop.ae/products/black-musk-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1097150_BLACK_MUSK_EAU_DE_TOILETTE_60ml_FAFAFA_INECOPS078.jpg?v=1770190726",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aewlngm": {
    "flyerId": "bodyshop-sale",
@@ -102245,7 +102304,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102256,7 +102315,8 @@
    "url": "https://thebodyshop.ae/products/mango-lip-butter",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/MANGO_LIP_BUTTER_10ml_1_INAAUPS154_24498379-1f03-4af6-becd-6d4e099a8ba2.jpg?v=1751960702",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ar1vmtj": {
    "flyerId": "bodyshop-sale",
@@ -102273,7 +102333,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102284,7 +102344,8 @@
    "url": "https://thebodyshop.ae/products/satsuma-shower-gel-750ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026076_SHOWER_GEL_SATSUMA_750ML_A0X_BRZ_INABUPS201_FAFAFA.jpg?v=1764228722",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a16ioqis": {
    "flyerId": "bodyshop-sale",
@@ -102301,7 +102362,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102312,7 +102373,8 @@
    "url": "https://thebodyshop.ae/products/passionfruit-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047031-BODYYOGURTPASSIONFRT200MLA0X--INAIQPS044-FAFAFA.jpg?v=1752085851",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a19ymj05": {
    "flyerId": "bodyshop-sale",
@@ -102329,7 +102391,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102340,7 +102402,8 @@
    "url": "https://thebodyshop.ae/products/tea-tree-purifying-balancing-conditioner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1042610_TEA_TREE_PURIFY_CONDITIONER_250ML_BRONZE_INAGRPS291_FAFAFA_copy.jpg?v=1751961064",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1swex3z": {
    "flyerId": "bodyshop-sale",
@@ -102357,7 +102420,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102368,7 +102431,8 @@
    "url": "https://thebodyshop.ae/products/aloe-soothing-sheet-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1026803_ALOE_SHEET_MASK_18ML_BRONZE_INAEHPS082_d0395984-eb4f-4e1a-b537-a63638a5e37a.jpg?v=1751960179",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a499utk": {
    "flyerId": "bodyshop-sale",
@@ -102385,7 +102449,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102396,7 +102460,8 @@
    "url": "https://thebodyshop.ae/products/vintage-flower-body-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222541367_a14a8a7d-e373-4f53-8a69-c8f715a49a7a.jpg?v=1769667851",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1q0fgla": {
    "flyerId": "bodyshop-sale",
@@ -102413,7 +102478,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102424,7 +102489,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-body-butter-200ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/BRITISH_ROSE_BODY_BUTTER_200ml_1_INECMPS053_e248cd82-4f36-44f6-906f-6df4c480de82.jpg?v=1751960288",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a8s2ns7": {
    "flyerId": "bodyshop-sale",
@@ -102441,7 +102507,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102452,7 +102518,8 @@
    "url": "https://thebodyshop.ae/products/black-musk-night-bloom-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1098092_BLACK_MUSK_NIGHT_BLOOM_EAU_DE_TOILETTE_60ml_BRNZ_INECOPS080_ad666051-38bd-44d4-9e86-4866b74e3761.jpg?v=1770196515",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1yaqf5e": {
    "flyerId": "bodyshop-sale",
@@ -102469,7 +102536,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102480,7 +102547,8 @@
    "url": "https://thebodyshop.ae/products/mango-hand-balm",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1015516_MANGO_HAND_BALM_30ML_BRONZE_INAEHPS042.jpg?v=1751960700",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1fdvjop": {
    "flyerId": "bodyshop-sale",
@@ -102497,7 +102565,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102508,7 +102576,8 @@
    "url": "https://thebodyshop.ae/products/mango-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1037035_BODY_YOGURT_MANGO_200ML_A0X_Bronze_INAGCPS289.jpg?v=1751960696",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ayy1123": {
    "flyerId": "bodyshop-sale",
@@ -102525,7 +102594,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102536,7 +102605,8 @@
    "url": "https://thebodyshop.ae/products/edelweiss-serum-concentrate-sheet-mask",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017978_EDELWEISS_SERUM_CONCENTRATE_SHEET_MASK_21ML_BRONZE_INABUPS068_5cbd236b-f57d-4a19-b2fc-b20784d7a4fb.jpg?v=1751960429",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a198sgqz": {
    "flyerId": "bodyshop-sale",
@@ -102553,7 +102623,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102564,7 +102634,8 @@
    "url": "https://thebodyshop.ae/products/cranberry-crush-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1046832-BODY-YOGURT-CRANBERRY-200ML-INAJMPS365.png?v=1758190973",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a8z526f": {
    "flyerId": "bodyshop-sale",
@@ -102581,7 +102652,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102592,7 +102663,8 @@
    "url": "https://thebodyshop.ae/products/cotton-candy-kiss-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047246-FRA-MIST-CTN-CANDY-KISS-100ML-A0X-INAIQPS056_FAFAFA.png?v=1758796668",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a11n3rnp": {
    "flyerId": "bodyshop-sale",
@@ -102609,7 +102681,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102620,7 +102692,8 @@
    "url": "https://thebodyshop.ae/products/long-wear-precision-brow-pencil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/906.jpg?v=1765974350",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1544cq0": {
    "flyerId": "bodyshop-sale",
@@ -102637,7 +102710,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102648,7 +102721,8 @@
    "url": "https://thebodyshop.ae/products/sugarplum-passion-body-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047149-BODY-MIST-PLUM-100ML-INAJMPS366.png?v=1758185966",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a10jz68u": {
    "flyerId": "bodyshop-sale",
@@ -102665,7 +102739,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102676,7 +102750,8 @@
    "url": "https://thebodyshop.ae/products/velvet-fig-pistachio-hand-balm",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047563_HAND_BALM_FIG_PISTACHIO_30ML_A0X_FAFAFA_INAKDPS022.png?v=1770473545",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1w1jlch": {
    "flyerId": "bodyshop-sale",
@@ -102693,7 +102768,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102704,7 +102779,8 @@
    "url": "https://thebodyshop.ae/products/vintage-flower-eau-de-parfum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222541366_03758bf0-2e36-4491-86b5-d909ca2a6069.jpg?v=1769667736",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a2i17yp": {
    "flyerId": "bodyshop-sale",
@@ -102721,7 +102797,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102732,7 +102808,8 @@
    "url": "https://thebodyshop.ae/products/tender-tonka-body-cream",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1043228-BODYCREAMTENDERTONKA200MLA0X--INAIQPS046_FAFAFA.jpg?v=1754919523",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a8f93k1": {
    "flyerId": "bodyshop-sale",
@@ -102749,7 +102826,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102760,7 +102837,8 @@
    "url": "https://thebodyshop.ae/products/edelweiss-smoothing-day-cream",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1017964_EDELWEISS_SMOOTHING_DAY_CREAM_50ML_BRONZE_INABUPS061_0505bc02-5264-4e8f-a637-339a4af52966.jpg?v=1755776490",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "al54b8k": {
    "flyerId": "bodyshop-sale",
@@ -102777,7 +102855,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102788,7 +102866,8 @@
    "url": "https://thebodyshop.ae/products/white-tea-elderflower-hand-cream",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047569_WHITE_TEA_AND_ELDERFLOWER_HAND_CREAM_30ML_FOP_88_INAKFPS022.png?v=1770473565",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "atotoa": {
    "flyerId": "bodyshop-sale",
@@ -102805,7 +102884,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102816,7 +102895,8 @@
    "url": "https://thebodyshop.ae/products/strawberry-essentials",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222565409.jpg?v=1752097529",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1191elr": {
    "flyerId": "bodyshop-sale",
@@ -102833,7 +102913,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102844,7 +102924,8 @@
    "url": "https://thebodyshop.ae/products/sugarplum-passion-body-yogurt",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047142-BODY-YOGURT-PLUM-200ML-INAJMPS364.png?v=1758190424",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1xdgh6e": {
    "flyerId": "bodyshop-sale",
@@ -102861,7 +102942,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102872,7 +102953,8 @@
    "url": "https://thebodyshop.ae/products/posh-matte-liquid-lipstick",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222520889_cdd46146-9a03-4638-86fe-201a07f2ca65.jpg?v=1769669246",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1fxmg84": {
    "flyerId": "bodyshop-sale",
@@ -102889,7 +102971,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102900,7 +102982,8 @@
    "url": "https://thebodyshop.ae/products/cranberry-crush-body-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1046851-BODY-MIST-CRANBERRY-100ML-INAJMPS367.png?v=1758190713",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1jabhl2": {
    "flyerId": "bodyshop-sale",
@@ -102917,7 +103000,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102928,7 +103011,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-hand-cream-100ml",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1031397_BRITISH_ROSE_HAND_CREAM_100ML_BRONZE_INAEHPS035_688ce797-23ee-426a-81fd-35537b326313.jpg?v=1752049426",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "abqdwdh": {
    "flyerId": "bodyshop-sale",
@@ -102945,7 +103029,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102956,7 +103040,8 @@
    "url": "https://thebodyshop.ae/products/ultra-matte-precision-liquid-eyeliner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222520877_793d47a9-8913-4415-9515-b0a11b5c2eb5.jpg?v=1769669053",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1ich6cu": {
    "flyerId": "bodyshop-sale",
@@ -102973,7 +103058,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -102984,7 +103069,8 @@
    "url": "https://thebodyshop.ae/products/kistna-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1041663_KISTNA_EAU_DE_TOILETTE_INAGCPS303.jpg?v=1751960619",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aadodv6": {
    "flyerId": "bodyshop-sale",
@@ -103001,7 +103087,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103012,7 +103098,8 @@
    "url": "https://thebodyshop.ae/products/mango-essentials-gift",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1044993_G3_SMALL_MANGO_AR25_A0X_Bronze_INAIWIM024_FAFAFA.jpg?v=1752076949",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "arcvbse": {
    "flyerId": "bodyshop-sale",
@@ -103029,7 +103116,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103040,7 +103127,8 @@
    "url": "https://thebodyshop.ae/products/oriental-bloom-velvet-touch",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222575889.jpg?v=1770473553",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1vewmx7": {
    "flyerId": "bodyshop-sale",
@@ -103057,7 +103145,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103068,7 +103156,8 @@
    "url": "https://thebodyshop.ae/products/oriental-bloom-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222575888.jpg?v=1770473551",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1ft178o": {
    "flyerId": "bodyshop-sale",
@@ -103085,7 +103174,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103096,7 +103185,8 @@
    "url": "https://thebodyshop.ae/products/ajwa-date-honey-hand-balm",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047556_HAND_BALM_DATE_HONEY_30ML_A0X_FAFAFA_INAKDPS014.png?v=1770473537",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a45au2j": {
    "flyerId": "bodyshop-sale",
@@ -103113,7 +103203,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103124,7 +103214,8 @@
    "url": "https://thebodyshop.ae/products/small-perfume-gift-set",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1234563902467-_2.jpg?v=1770473612",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1yxknxx": {
    "flyerId": "bodyshop-sale",
@@ -103141,7 +103232,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103152,7 +103243,8 @@
    "url": "https://thebodyshop.ae/products/velvet-fig-pistachio-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047564_FRAG_MIST_FIG_PISTACHIO_100ML.png?v=1770473547",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a3pv9zw": {
    "flyerId": "bodyshop-sale",
@@ -103169,7 +103261,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103180,7 +103272,8 @@
    "url": "https://thebodyshop.ae/products/dewberry-mini-gift",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047607_G2_MINI_DEWBERRY_AR26_A0X_FOP_288_COMP_INAJYPS032.jpg?v=1769085447",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1lx2qxz": {
    "flyerId": "bodyshop-sale",
@@ -103197,7 +103290,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103208,7 +103301,8 @@
    "url": "https://thebodyshop.ae/products/youre-my-jam-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047243-FRA-MIST-YOURE-MY-JAM-100ML-A0X-INAIQPS054_FAFAFA.png?v=1758796870",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "azo364c": {
    "flyerId": "bodyshop-sale",
@@ -103225,7 +103319,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103236,7 +103330,8 @@
    "url": "https://thebodyshop.ae/products/violet-whispers-reed-diffuser",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222509449_b5839ed4-3bf9-4225-b4e5-366986506fec.jpg?v=1769670124",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a163o5ja": {
    "flyerId": "bodyshop-sale",
@@ -103253,7 +103348,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103264,7 +103359,8 @@
    "url": "https://thebodyshop.ae/products/matiffying-make-up-primer-prime",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/PRIMER---2_76e3d2ff-d9de-4378-b064-2afeba0a0674.jpg?v=1769668744",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1ub838x": {
    "flyerId": "bodyshop-sale",
@@ -103281,7 +103377,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103292,7 +103388,8 @@
    "url": "https://thebodyshop.ae/products/tobacco-flower-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Tobacco-Flower-Eau-De-Toilette_338c1413-83a5-4cef-a884-eba4f4cdba15.jpg?v=1770202841",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a7hesy7": {
    "flyerId": "bodyshop-sale",
@@ -103309,7 +103406,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103320,7 +103417,8 @@
    "url": "https://thebodyshop.ae/products/ajwa-date-honey-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047557_FRAG_MIST_DATE_HONEY_100ML_A0X_FAFAFA_INAKDPS016.png?v=1770473539",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "at46etv": {
    "flyerId": "bodyshop-sale",
@@ -103337,7 +103435,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103348,7 +103446,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-essentials-set",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047585-G3-SMALL-BRITISH-ROSE-AR26-A0X-FOP-216-COMP-INAKCPS021.png?v=1770971108",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a19j41od": {
    "flyerId": "bodyshop-sale",
@@ -103365,7 +103464,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103376,7 +103475,8 @@
    "url": "https://thebodyshop.ae/products/peppermint-invigorating-body-gel",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1025327_Body_Gel_Peppermint_200ml_Bronze_INAGRPS310.jpg?v=1751960821",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "agidqx4": {
    "flyerId": "bodyshop-sale",
@@ -103393,7 +103493,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103404,7 +103504,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-mini",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047582-G2-MINI-BRITISH-ROSE-AR26-A0X-FOP-322-COMP-INAKCPS015.png?v=1770473628",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ac0yfh3": {
    "flyerId": "bodyshop-sale",
@@ -103421,7 +103522,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103432,7 +103533,8 @@
    "url": "https://thebodyshop.ae/products/almond-milk-collection-gift-set",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047276-G4-MEDIUM-ALMOND-MILK-XM25-A0X-INAJMPS264.png?v=1758876036",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1x64ec9": {
    "flyerId": "bodyshop-sale",
@@ -103449,7 +103551,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103460,7 +103562,8 @@
    "url": "https://thebodyshop.ae/products/blur-expert-cover",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222520884.jpg?v=1768914221",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "azdn31a": {
    "flyerId": "bodyshop-sale",
@@ -103477,7 +103580,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103488,7 +103591,8 @@
    "url": "https://thebodyshop.ae/products/ultra-gloss-precision-liquid-eyeliner",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222520878_baac1881-0c13-48c9-b66e-aa3d37de3eee.jpg?v=1769668965",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a12heigd": {
    "flyerId": "bodyshop-sale",
@@ -103505,7 +103609,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103516,7 +103620,8 @@
    "url": "https://thebodyshop.ae/products/dewberry-perfume-oil",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047073-PERFUME-OIL-DEWBERRY-14ML-A0X-FAFAFA-INAJYPS012.png?v=1767875446",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aiepers": {
    "flyerId": "bodyshop-sale",
@@ -103533,7 +103638,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103544,7 +103649,8 @@
    "url": "https://thebodyshop.ae/products/strawberry-mini",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047581-G2-MINI-STRAWBERRY-AR26-A0X-FOP-299-INAKCPS013.png?v=1770473636",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a114e9jp": {
    "flyerId": "bodyshop-sale",
@@ -103561,7 +103667,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103572,7 +103678,8 @@
    "url": "https://thebodyshop.ae/products/red-dusk-velvet-touch",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222575893-_2_aadee771-80df-4890-832c-96ea6a9b7025.jpg?v=1778479434",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1dy4l6f": {
    "flyerId": "bodyshop-sale",
@@ -103589,7 +103696,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103600,7 +103707,8 @@
    "url": "https://thebodyshop.ae/products/life-is-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/LIFE-IS-EDT-_2.jpg?v=1770207763",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "afwnpws": {
    "flyerId": "bodyshop-sale",
@@ -103617,7 +103725,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103628,7 +103736,8 @@
    "url": "https://thebodyshop.ae/products/organic-cotton-rounds-x100",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222574860.jpg?v=1772702075",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "aq1wo56": {
    "flyerId": "bodyshop-sale",
@@ -103645,7 +103754,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103656,7 +103765,8 @@
    "url": "https://thebodyshop.ae/products/cranberry-crush-duo",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/CRANBERRY-DUO1.jpg?v=1764589458",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "ae9iiwc": {
    "flyerId": "bodyshop-sale",
@@ -103673,7 +103783,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103684,7 +103794,8 @@
    "url": "https://thebodyshop.ae/products/shea-mini",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047580-G2-MINI-SHEA-AR26-A0X-FOP-309-COMP-INAKCPS011.png?v=1770971102",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "atmxj3v": {
    "flyerId": "bodyshop-sale",
@@ -103701,7 +103812,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103712,7 +103823,8 @@
    "url": "https://thebodyshop.ae/products/sugar-plum-duo",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/PLUM-DUO.jpg?v=1763055223",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1cudqom": {
    "flyerId": "bodyshop-sale",
@@ -103729,7 +103841,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103740,7 +103852,8 @@
    "url": "https://thebodyshop.ae/products/british-rose-collection-set",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047591-G4-MEDIUM-BRITISH-ROSE-AR26-A0X-FOP-451-COMP-INAKCPS031.png?v=1770971117",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a189lsgi": {
    "flyerId": "bodyshop-sale",
@@ -103757,7 +103870,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103768,7 +103881,8 @@
    "url": "https://thebodyshop.ae/products/tender-tonka-eau-de-toilette",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1043217-EDTTENDERTONKA50MLA0X--INAIQPS047_FAFAFA.jpg?v=1753875835",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "acaakx": {
    "flyerId": "bodyshop-sale",
@@ -103785,7 +103899,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103796,7 +103910,8 @@
    "url": "https://thebodyshop.ae/products/you-me-bubble-tea-fragrance-mist",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/Public-1047244-FRA-MIST-YOU-ME-_-BUBBLE-TEA-100ML-A0X-INAIQPS055_FAFAFA.png?v=1758796156",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1ys3bg1": {
    "flyerId": "bodyshop-sale",
@@ -103813,7 +103928,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103824,7 +103939,8 @@
    "url": "https://thebodyshop.ae/products/oriental-bloom-eau-de-parfum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222575887.jpg?v=1770473549",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1wcj8o0": {
    "flyerId": "bodyshop-sale",
@@ -103841,7 +103957,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103852,7 +103968,8 @@
    "url": "https://thebodyshop.ae/products/almond-milk-collection-set",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047589-G4-MEDIUM-ALMOND-MILK-AR26-A0X-FOP-429-COMP-INAKCPS029.png?v=1770971114",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a2i6n2m": {
    "flyerId": "bodyshop-sale",
@@ -103869,7 +103986,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-06",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -103880,7 +103997,8 @@
    "url": "https://thebodyshop.ae/products/cherry-blossom-duo-gift",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047630-G2-DUO-CHERRY-BLOSSOM-RM26-A0X-FAFAFA-INAKDPS052.png?v=1770473567",
    "auto": true,
-   "createdAt": 1796500939252
+   "createdAt": 1796500939252,
+   "gone": true
   },
   "a1yqc1ft": {
    "flyerId": "jashanmal-appliances",
@@ -128944,7 +129062,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-07",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -128955,7 +129073,8 @@
    "url": "https://thebodyshop.ae/products/white-tea-elderflower-collection",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/1047606_G4_COLLN_WHT_TEA_ELDRFLWR_AR26_A0X_FOP_553_COMP_INAKFPS025.png?v=1770473622",
    "auto": true,
-   "createdAt": 1796614334861
+   "createdAt": 1796614334861,
+   "gone": true
   },
   "a1bhfnsg": {
    "flyerId": "bodyshop-sale",
@@ -128972,7 +129091,7 @@
    "bb": "",
    "per": "",
    "start": "2026-12-07",
-   "end": "2026-12-10",
+   "end": "2026-12-07",
    "emirates": [
     "Abu Dhabi",
     "Dubai",
@@ -128983,7 +129102,8 @@
    "url": "https://thebodyshop.ae/products/red-dusk-eau-de-parfum",
    "img": "https://cdn.shopify.com/s/files/1/0887/7483/6594/files/222575891_28586a67-310a-439c-933e-c103575d7fd5.jpg?v=1778478420",
    "auto": true,
-   "createdAt": 1796614334862
+   "createdAt": 1796614334862,
+   "gone": true
   },
   "ajnb698": {
    "flyerId": "jashanmal-home",
@@ -141889,1768 +142009,18 @@
  },
  "meta": {
   "updated": "2026-12-08",
-  "ranAt": "2026-12-08T04:20:41.717Z",
+  "ranAt": "2026-12-08T04:41:23.988Z",
   "runs": [
    {
-    "id": "lulu-tv",
-    "title": "TV deals – sorted by discount",
-    "ok": true,
-    "found": 50,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-elec",
-    "title": "Electronics & appliances deals",
-    "ok": true,
-    "found": 17,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-groc",
-    "title": "Grocery, fresh & household savers",
-    "ok": true,
-    "found": 29,
-    "added": 10,
-    "changed": 1,
-    "drops": 0,
-    "gone": 8
-   },
-   {
-    "id": "lulu-home",
-    "title": "Home & living deals",
-    "ok": true,
-    "found": 11,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-fresh",
-    "title": "Fresh Savers – fruit & vegetables",
-    "ok": true,
-    "found": 24,
-    "added": 2,
-    "changed": 0,
-    "drops": 0,
-    "gone": 3
-   },
-   {
-    "id": "crf-stat",
-    "title": "Writing supplies deals",
-    "ok": true,
-    "found": 11,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bakery",
-    "title": "Bakery, meat & fresh food deals",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "crf-tv",
-    "title": "UHD TV deals",
-    "ok": true,
-    "found": 27,
-    "added": 1,
-    "changed": 8,
-    "drops": 5,
-    "gone": 0
-   },
-   {
-    "id": "crf-produce",
-    "title": "Fruits & Vegetables – today's deals",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-outdoor",
-    "title": "Outdoor & pool toys deals",
-    "ok": true,
-    "found": 8,
-    "added": 2,
-    "changed": 0,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "lp-dotd",
-    "title": "Deals of the day",
-    "ok": true,
-    "found": 13,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jb-friday",
-    "title": "Big Friday Sale",
-    "ok": true,
-    "found": 23,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "dh-sale",
-    "title": "Danube Home sale",
-    "ok": true,
-    "found": 18,
-    "added": 9,
-    "changed": 2,
-    "drops": 0,
-    "gone": 18
-   },
-   {
-    "id": "lp-nd",
-    "title": "Eid Al Etihad deals",
-    "ok": true,
-    "found": 7,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tmn-food-and-snacks",
-    "title": "Near-expiry food & snacks",
-    "ok": true,
-    "found": 29,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jb-monitor",
-    "title": "Monitor deals",
-    "ok": true,
-    "found": 1,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tmn-drinks",
-    "title": "Near-expiry drinks",
-    "ok": true,
-    "found": 31,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tmn-pantry",
-    "title": "Near-expiry pantry",
-    "ok": true,
-    "found": 29,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tmn-beauty",
-    "title": "Near-expiry beauty",
-    "ok": true,
-    "found": 32,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulk-household-essentials",
-    "title": "Bulk buys – household essentials",
-    "ok": true,
-    "found": 6,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tmn-cleaning-and-home",
-    "title": "Near-expiry cleaning & home",
-    "ok": true,
-    "found": 32,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tmn-health-and-wellness",
-    "title": "Near-expiry health & wellness",
-    "ok": true,
-    "found": 19,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-baby-care",
-    "title": "Bulk buys – baby care",
-    "ok": true,
-    "found": 10,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-personal-care",
-    "title": "Bulk buys – personal care",
-    "ok": true,
-    "found": 1,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-bio-organic",
-    "title": "Bulk buys – bio & organic",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tmn-baby-products",
-    "title": "Near-expiry baby products",
-    "ok": true,
-    "found": 32,
-    "added": 4,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "tr-food-beverage",
-    "title": "Wholesale food & beverage",
-    "ok": true,
-    "found": 18,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tr-baby-center",
-    "title": "Wholesale baby products",
-    "ok": true,
-    "found": 18,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tr-beauty-personal-care",
-    "title": "Wholesale beauty & personal care",
-    "ok": true,
-    "found": 21,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-home-garden-furniture",
-    "title": "Wholesale home & garden",
-    "ok": true,
-    "found": 35,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-electronics-2",
-    "title": "Wholesale electronics",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-office-stationery",
-    "title": "Wholesale office & stationery",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "vm-sale",
-    "title": "Virgin Megastore sale",
-    "ok": true,
-    "found": 120,
-    "added": 49,
-    "changed": 0,
-    "drops": 0,
-    "gone": 50
-   },
-   {
-    "id": "crf-bulk-beverages",
-    "title": "Bulk buys: Beverages",
-    "ok": false,
-    "err": "read 28 products, none on offer"
-   },
-   {
-    "id": "crf-bulk-dairy-fresh",
-    "title": "Bulk buys: Dairy & fresh",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "scs-promo",
-    "title": "In-store promotions",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "crf-bulk-water",
-    "title": "Bulk buys: Water",
-    "ok": false,
-    "err": "read 28 products, none on offer"
-   },
-   {
-    "id": "crf-bulk-pantry-essentials",
-    "title": "Bulk buys: Pantry essentials",
-    "ok": true,
-    "found": 3,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulk-frozen-food",
-    "title": "Bulk buys: Frozen food",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-cleaning-laundry",
-    "title": "Bulk buys: Cleaning & laundry",
-    "ok": true,
-    "found": 9,
-    "added": 1,
-    "changed": 1,
-    "drops": 1,
-    "gone": 0
-   },
-   {
-    "id": "scs-fresh",
-    "title": "Fresh deals",
-    "ok": true,
-    "found": 5,
-    "added": 4,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "crf-bulk-snacks",
-    "title": "Bulk buys: Snacks",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "scs-weekend",
-    "title": "Weekend offers",
-    "ok": true,
-    "found": 4,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-cleaning-household",
-    "title": "Bulk buys: Cleaning & household",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulkdec-beverages",
-    "title": "December bulk deals: Bulk beverages",
-    "ok": true,
-    "found": 14,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulkdec-buy-more-save-more",
-    "title": "December bulk deals: Buy more, save more",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "crf-bulkdec-re-stock-on-essentials",
-    "title": "December bulk deals: Restock on essentials",
-    "ok": true,
-    "found": 11,
-    "added": 0,
-    "changed": 1,
-    "drops": 0,
-    "gone": 3
-   },
-   {
-    "id": "crf-bulk-pet-foods",
-    "title": "Bulk buys: Pet foods",
-    "ok": true,
-    "found": 3,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-value-pack",
-    "title": "Value packs – bulk savings",
-    "ok": true,
-    "found": 47,
-    "added": 0,
-    "changed": 1,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "eyewa-sale",
-    "title": "End of the year sale",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "magrabi-nd",
-    "title": "UAE National Day eyewear sale",
-    "ok": true,
-    "found": 9,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "eyewa-sale-p2",
-    "title": "End of the year sale (page 2)",
-    "ok": true,
-    "found": 22,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "eyewa-sale-p3",
-    "title": "End of the year sale (page 3)",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "tr-deals-p1",
-    "title": "Wholesale deals (page 1)",
-    "ok": true,
-    "found": 22,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulkx-promo-ann1-bulk-bulk-savings",
-    "title": "Bulk buys: Bulk savings",
-    "ok": true,
-    "found": 13,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "tr-deals-p3",
-    "title": "Wholesale deals (page 3)",
-    "ok": true,
-    "found": 25,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-deals-p2",
-    "title": "Wholesale deals (page 2)",
-    "ok": true,
-    "found": 28,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "revibe-phones",
-    "title": "Refurbished smartphones",
-    "ok": true,
-    "found": 31,
-    "added": 0,
-    "changed": 21,
-    "drops": 16,
-    "gone": 0
-   },
-   {
-    "id": "revibe-macbooks",
-    "title": "Refurbished MacBooks",
-    "ok": true,
-    "found": 60,
-    "added": 0,
-    "changed": 5,
-    "drops": 2,
-    "gone": 0
-   },
-   {
-    "id": "revibe-all",
-    "title": "Refurbished devices",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 16,
-    "drops": 8,
-    "gone": 0
-   },
-   {
-    "id": "refab-laptops",
-    "title": "Refurbished laptops",
-    "ok": true,
-    "found": 3,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "refab-all",
-    "title": "Refurbished iPhones and more",
-    "ok": true,
-    "found": 68,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "renewed-all",
-    "title": "Refurbished phones",
-    "ok": false,
-    "err": "read 250 products, none on offer"
-   },
-   {
-    "id": "crf-bulkx-bulk-stnd-pantry-staples-jun26",
-    "title": "Bulk buys: Bulk pantry staples",
-    "ok": false,
-    "err": "read 15 products, none on offer"
-   },
-   {
-    "id": "crf-bulkx-bulk-buys-top-hb",
-    "title": "Bulk buys: Top bulk buys",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-mega-deals",
-    "title": "Mega deals",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "sdg-open-units",
-    "title": "Open box & refurbished",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "lulu-rice",
-    "title": "Rice deals",
-    "ok": true,
-    "found": 6,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "choithrams-deals",
-    "title": "This week's offers",
-    "ok": true,
-    "found": 30,
-    "added": 3,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-milk",
-    "title": "Fresh milk deals",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-sugar-baking",
-    "title": "Sugar & home baking deals",
-    "ok": true,
-    "found": 4,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "dubaioptical-sale",
-    "title": "Eyewear sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-baking",
-    "title": "Sugar, flour & baking deals",
-    "ok": true,
-    "found": 20,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 20
-   },
-   {
-    "id": "lulu-eggs",
-    "title": "Egg deals",
-    "ok": true,
-    "found": 12,
-    "added": 0,
-    "changed": 1,
-    "drops": 1,
-    "gone": 3
-   },
-   {
-    "id": "yateem-sale",
-    "title": "Sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "optifashion-sale",
-    "title": "Eyewear sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "yateem-sunglasses",
-    "title": "Sunglasses offers",
-    "ok": true,
-    "found": 15,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "yateem-eyeglasses",
-    "title": "Eyeglasses offers",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "yateem-lenses",
-    "title": "Contact lens offers",
-    "ok": true,
-    "found": 15,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-fruit",
-    "title": "Fruits – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-veg",
-    "title": "Vegetables – everyday prices",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-px-onion",
-    "title": "Onions – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 49,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "aster-optical-sale",
-    "title": "Eyewear sale",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-px-bakery",
-    "title": "Bakery – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 44,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-dal",
-    "title": "Lentils & dal – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 50,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-dates",
-    "title": "Dates – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-banana",
-    "title": "Bananas – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 49,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-potato",
-    "title": "Potatoes – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "gnc-sale",
-    "title": "Vitamins sale",
-    "ok": true,
-    "found": 54,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "gnc-clearance",
-    "title": "Clearance",
-    "ok": true,
-    "found": 83,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "jashanmal-home",
-    "title": "Home sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jashanmal-appliances",
-    "title": "Appliances sale",
-    "ok": true,
-    "found": 120,
-    "added": 11,
-    "changed": 3,
-    "drops": 3,
-    "gone": 11
-   },
-   {
-    "id": "jashanmal-travel",
-    "title": "Travel sale",
-    "ok": true,
-    "found": 120,
-    "added": 2,
-    "changed": 1,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "jashanmal-beauty",
-    "title": "Beauty sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jashanmal-books",
-    "title": "Books sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-px-sugar",
-    "title": "Sugar – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 37,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "hanayen-sale",
-    "title": "Abaya sale",
-    "ok": true,
-    "found": 120,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "kamin-sale",
-    "title": "Abaya sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
     "id": "bodyshop-sale",
     "title": "Body care sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "lulu-px-laban",
-    "title": "Laban – everyday prices",
     "ok": true,
     "found": 0,
-    "prices": 48,
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "kib-fruits",
-    "title": "Fruits",
-    "ok": true,
-    "found": 50,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-groc",
-    "title": "Grocery, fresh & household savers",
-    "ok": true,
-    "found": 29,
-    "added": 10,
-    "changed": 1,
-    "drops": 0,
-    "gone": 8
-   },
-   {
-    "id": "lulu-elec",
-    "title": "Electronics & appliances deals",
-    "ok": true,
-    "found": 17,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-tea",
-    "title": "Tea deals",
-    "ok": true,
-    "found": 16,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 5
-   },
-   {
-    "id": "lulu-oil",
-    "title": "Cooking oil & ghee deals",
-    "ok": true,
-    "found": 21,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "tmn-cleaning-and-home",
-    "title": "Near-expiry cleaning & home",
-    "ok": true,
-    "found": 32,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulk-baby-care",
-    "title": "Bulk buys – baby care",
-    "ok": true,
-    "found": 11,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-bio-organic",
-    "title": "Bulk buys – bio & organic",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tmn-baby-products",
-    "title": "Near-expiry baby products",
-    "ok": true,
-    "found": 32,
-    "added": 1,
-    "changed": 1,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "tr-baby-center",
-    "title": "Wholesale baby products",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "tr-food-beverage",
-    "title": "Wholesale food & beverage",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "tr-home-garden-furniture",
-    "title": "Wholesale home & garden",
-    "ok": true,
-    "found": 24,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-beauty-personal-care",
-    "title": "Wholesale beauty & personal care",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "tr-office-stationery",
-    "title": "Wholesale office & stationery",
-    "ok": true,
-    "found": 1,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "vm-sale",
-    "title": "Virgin Megastore sale",
-    "ok": true,
-    "found": 120,
-    "added": 49,
-    "changed": 0,
-    "drops": 0,
-    "gone": 50
-   },
-   {
-    "id": "tr-electronics-2",
-    "title": "Wholesale electronics",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-beverages",
-    "title": "Bulk buys: Beverages",
-    "ok": false,
-    "err": "read 28 products, none on offer"
-   },
-   {
-    "id": "crf-bulk-dairy-fresh",
-    "title": "Bulk buys: Dairy & fresh",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulk-water",
-    "title": "Bulk buys: Water",
-    "ok": false,
-    "err": "read 28 products, none on offer"
-   },
-   {
-    "id": "crf-bulk-pantry-essentials",
-    "title": "Bulk buys: Pantry essentials",
-    "ok": true,
-    "found": 3,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulk-frozen-food",
-    "title": "Bulk buys: Frozen food",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-snacks",
-    "title": "Bulk buys: Snacks",
-    "ok": true,
-    "found": 5,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulk-cleaning-laundry",
-    "title": "Bulk buys: Cleaning & laundry",
-    "ok": true,
-    "found": 9,
-    "added": 1,
-    "changed": 1,
-    "drops": 1,
-    "gone": 0
-   },
-   {
-    "id": "scs-promo",
-    "title": "In-store promotions",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "crf-bulk-cleaning-household",
-    "title": "Bulk buys: Cleaning & household",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "crf-bulk-pet-foods",
-    "title": "Bulk buys: Pet foods",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulkdec-buy-more-save-more",
-    "title": "December bulk deals: Buy more, save more",
-    "ok": true,
-    "found": 14,
-    "added": 0,
-    "changed": 1,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "crf-bulkdec-re-stock-on-essentials",
-    "title": "December bulk deals: Restock on essentials",
-    "ok": true,
-    "found": 10,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 3
-   },
-   {
-    "id": "scs-fresh",
-    "title": "Fresh deals",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "scs-weekend",
-    "title": "Weekend offers",
-    "ok": true,
-    "found": 4,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulkdec-beverages",
-    "title": "December bulk deals: Bulk beverages",
-    "ok": true,
-    "found": 14,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-value-pack",
-    "title": "Value packs – bulk savings",
-    "ok": true,
-    "found": 46,
-    "added": 21,
-    "changed": 5,
-    "drops": 2,
-    "gone": 27
-   },
-   {
-    "id": "eyewa-sale",
-    "title": "End of the year sale",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "magrabi-nd",
-    "title": "UAE National Day eyewear sale",
-    "ok": true,
-    "found": 9,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "eyewa-sale-p2",
-    "title": "End of the year sale (page 2)",
-    "ok": true,
-    "found": 22,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "eyewa-sale-p3",
-    "title": "End of the year sale (page 3)",
-    "ok": true,
-    "found": 22,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 11
-   },
-   {
-    "id": "tr-deals-p3",
-    "title": "Wholesale deals (page 3)",
-    "ok": true,
-    "found": 25,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulkx-promo-ann1-bulk-bulk-savings",
-    "title": "Bulk buys: Bulk savings",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "tr-deals-p1",
-    "title": "Wholesale deals (page 1)",
-    "ok": true,
-    "found": 22,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "crf-bulkx-bulk-stnd-pantry-staples-jun26",
-    "title": "Bulk buys: Bulk pantry staples",
-    "ok": false,
-    "err": "read 15 products, none on offer"
-   },
-   {
-    "id": "revibe-phones",
-    "title": "Refurbished smartphones",
-    "ok": true,
-    "found": 31,
-    "added": 0,
-    "changed": 21,
-    "drops": 16,
-    "gone": 0
-   },
-   {
-    "id": "revibe-macbooks",
-    "title": "Refurbished MacBooks",
-    "ok": true,
-    "found": 60,
-    "added": 0,
-    "changed": 5,
-    "drops": 2,
-    "gone": 0
-   },
-   {
-    "id": "revibe-all",
-    "title": "Refurbished devices",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 16,
-    "drops": 8,
-    "gone": 0
-   },
-   {
-    "id": "refab-laptops",
-    "title": "Refurbished laptops",
-    "ok": true,
-    "found": 3,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "refab-all",
-    "title": "Refurbished iPhones and more",
-    "ok": true,
-    "found": 68,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "renewed-all",
-    "title": "Refurbished phones",
-    "ok": false,
-    "err": "read 250 products, none on offer"
-   },
-   {
-    "id": "crf-bulkx-bulk-buys-top-hb",
-    "title": "Bulk buys: Top bulk buys",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-mega-deals",
-    "title": "Mega deals",
-    "ok": true,
-    "found": 18,
-    "added": 0,
-    "changed": 2,
-    "drops": 2,
-    "gone": 0
-   },
-   {
-    "id": "choithrams-deals",
-    "title": "This week's offers",
-    "ok": true,
-    "found": 20,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "tr-deals-p2",
-    "title": "Wholesale deals (page 2)",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-rice",
-    "title": "Rice deals",
-    "ok": true,
-    "found": 6,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "sdg-open-units",
-    "title": "Open box & refurbished",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "crf-sugar-baking",
-    "title": "Sugar & home baking deals",
-    "ok": true,
-    "found": 4,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "dubaioptical-sale",
-    "title": "Eyewear sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-milk",
-    "title": "Fresh milk deals",
-    "ok": true,
-    "found": 8,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "lulu-eggs",
-    "title": "Egg deals",
-    "ok": true,
-    "found": 12,
-    "added": 0,
-    "changed": 1,
-    "drops": 1,
-    "gone": 3
-   },
-   {
-    "id": "lulu-baking",
-    "title": "Sugar, flour & baking deals",
-    "ok": true,
-    "found": 20,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 20
-   },
-   {
-    "id": "optifashion-sale",
-    "title": "Eyewear sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "yateem-eyeglasses",
-    "title": "Eyeglasses offers",
-    "ok": true,
-    "found": 2,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "yateem-sale",
-    "title": "Sale",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "yateem-sunglasses",
-    "title": "Sunglasses offers",
-    "ok": true,
-    "found": 15,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "yateem-lenses",
-    "title": "Contact lens offers",
-    "ok": true,
-    "found": 15,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-veg",
-    "title": "Vegetables – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-fruit",
-    "title": "Fruits – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-potato",
-    "title": "Potatoes – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-bakery",
-    "title": "Bakery – everyday prices",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-px-onion",
-    "title": "Onions – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 49,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-banana",
-    "title": "Bananas – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 49,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-dal",
-    "title": "Lentils & dal – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 50,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "aster-optical-sale",
-    "title": "Eyewear sale",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-px-dates",
-    "title": "Dates – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 47,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "gnc-sale",
-    "title": "Vitamins sale",
-    "ok": true,
-    "found": 54,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "gnc-clearance",
-    "title": "Clearance",
-    "ok": true,
-    "found": 83,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 4
-   },
-   {
-    "id": "jashanmal-home",
-    "title": "Home sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jashanmal-appliances",
-    "title": "Appliances sale",
-    "ok": true,
-    "found": 120,
-    "added": 11,
-    "changed": 3,
-    "drops": 3,
-    "gone": 11
-   },
-   {
-    "id": "jashanmal-travel",
-    "title": "Travel sale",
-    "ok": true,
-    "found": 120,
-    "added": 2,
-    "changed": 1,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "jashanmal-beauty",
-    "title": "Beauty sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "jashanmal-books",
-    "title": "Books sale",
-    "ok": true,
-    "found": 120,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "bodyshop-sale",
-    "title": "Body care sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "hanayen-sale",
-    "title": "Abaya sale",
-    "ok": true,
-    "found": 120,
-    "added": 1,
-    "changed": 0,
-    "drops": 0,
-    "gone": 1
-   },
-   {
-    "id": "kamin-sale",
-    "title": "Abaya sale",
-    "ok": false,
-    "err": "no products found (layout may have changed)"
-   },
-   {
-    "id": "lulu-px-laban",
-    "title": "Laban – everyday prices",
-    "ok": true,
-    "found": 0,
-    "prices": 48,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-px-sugar",
-    "title": "Sugar – everyday prices",
-    "ok": false,
-    "err": "The operation was aborted due to timeout"
-   },
-   {
-    "id": "lulu-tea",
-    "title": "Tea deals",
-    "ok": true,
-    "found": 16,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 5
-   },
-   {
-    "id": "lulu-oil",
-    "title": "Cooking oil & ghee deals",
-    "ok": true,
-    "found": 21,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "kib-veg",
-    "title": "Vegetables",
-    "ok": true,
-    "found": 8,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "kib-dairy",
-    "title": "Dairy",
-    "ok": true,
-    "found": 1,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "kib-meat",
-    "title": "Meat",
-    "ok": true,
-    "found": 6,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 0
-   },
-   {
-    "id": "lulu-tissue",
-    "title": "Tissues & toilet roll deals",
-    "ok": true,
-    "found": 19,
-    "added": 0,
-    "changed": 0,
-    "drops": 0,
-    "gone": 2
-   },
-   {
-    "id": "kib-bakery",
-    "title": "Bakery",
-    "ok": false,
-    "err": "read 27 products, none on offer"
+    "gone": 120,
+    "note": "feed empty: sale over"
    }
   ],
   "imgCache": {
@@ -143668,42 +142038,6 @@
    },
    "https://myviva.com/promotions/": {
     "miss": true,
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/winona-tv-cabinet-white-810300300267": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810300300267/810300300267-1a-oct-13.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/spence-study-desk-with-3-drawer-white-811900900035": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/811900900035/811900900035-sp-10.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/haslem-writing-desk-grey-beige-oak-811900900003": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/811900900003/811900900003-1.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/eubank-1+4-round-dining-set-natural-oak-beige-811600100386": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/811600100386/811600100386-1.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/monro-6-drawer-dresser-with-mirror-natural-oak-810101800462": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810101800462/810101800462-1.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/topaz-tv-cabinet-dark-grey-white-810300300264": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810300300264/810300300264-1.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/zirco-2-drawer-night-stand-white-oak-810101800161": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810101800161/810101800161-1a.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/orion-2-drawer-night-stand-beige-brushed-gold-810101800488": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810101800488/810101800488-1.jpg",
-    "at": "2026-12-08"
-   },
-   "https://www.danubehome.com/ae/en/p/defne-night-stand-set-of-2-cream-black-810101800068": {
-    "img": "https://assets.danubehome.com/media/dh-seller/p/810101800068/810101800068-1-rnm.jpg",
     "at": "2026-12-08"
    }
   },
