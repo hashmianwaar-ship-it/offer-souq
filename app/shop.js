@@ -551,6 +551,18 @@ function bestStore() {
   for (const [sid, e] of per) if (!best || e.n > best.n || (e.n === best.n && e.t < best.t)) best = { sid, ...e };
   return best && { ...best, m: items.length };
 }
+// Your list priced at each store: reuses the basket's matching (sizes, staples) in "my list" mode.
+function listAtStores() {
+  if (typeof computeBasket !== 'function' || !ME.list.some((i) => !i.done)) return '';
+  const prev = S.bk; S.bk = 'mine'; let B; try { B = computeBasket(); } finally { S.bk = prev; }
+  const m = B.items.length, sp = B.split.filter(Boolean), spN = new Set(sp.map((p) => p.o.storeId)).size;
+  if (!B.perStore.length) return `<div class="panel best"><h2>${esc(t('ls_title'))}</h2><p class="note">${esc(t('bk_none'))}</p></div>`;
+  const row = (x) => `<li class="row"><div class="grow"><b>${lname(x.st)}</b><div class="note">${esc(t('bk_found', { n: x.n, m }))}${x.km != null ? ' · ' + esc(kmTxt(x.km)) : ''}</div></div><b>AED ${esc(money(Math.round(x.total * 100) / 100))}</b></li>`;
+  return `<div class="panel best"><h2>${esc(t('ls_title'))}</h2><p class="note">${esc(t('ls_sub', { e: S.loc ? (S.loc.area ? placeLabel() : t('bk_you')) : S.pf.em || t('all_uae') }))}</p>
+    <ul class="list">${B.perStore.slice(0, 4).map(row).join('')}</ul>
+    ${sp.length ? `<p class="note" style="margin-top:8px">${esc(t('ls_split', { n: sp.length, m, k: spN, t: money(Math.round(sp.reduce((s2, p) => s2 + p.cost, 0) * 100) / 100) }))}</p>` : ''}
+    <button class="small" data-act="lsfull" style="margin-top:8px">${esc(t('ls_full'))}</button></div>`;
+}
 function vList() {
   const groups = new Map();
   for (const it of ME.list) { const k = catKey(it.cat || (it.offerId && offerOf(it.offerId)?.cat) || 'groc'); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); }
@@ -565,7 +577,7 @@ function vList() {
     ${ME.list.length ? `<div class="actions" style="margin-top:12px"><button class="small" data-act="lclear">${esc(t('clear_done'))}</button><button class="small" data-act="copy" data-v="${esc(text)}">${esc(t('copy_link'))}</button><a class="btn small" href="${esc(waLink(t('list_title') + ':\n' + text))}" target="_blank" rel="noopener">${esc(t('share_list'))} · ${esc(t('whatsapp'))}</a></div>` : ''}
   </section><aside>
     ${typeof quickLists === 'function' ? quickLists() : ''}
-    ${b ? `<div class="panel best"><h2>${esc(t('best_store'))}</h2><p>${esc(t('covers', { store: storeOf(b.sid)?.name || '', n: b.n, m: b.m, t: money(Math.round(b.t * 100) / 100) }))}</p><a class="btn small" href="#store-${esc(b.sid)}">${esc(storeOf(b.sid)?.name || '')} ›</a></div>` : ''}
+    ${listAtStores()}
     <div class="panel"><h2>${esc(t('watches'))}</h2><form class="actions" id="watchForm" style="flex-wrap:nowrap"><input id="witem" placeholder="${esc(t('watch_ph'))}" maxlength="60"><button type="submit">${esc(t('watch'))}</button></form>
       <ul class="list" style="margin-top:10px">${ME.watches.map((w) => { const n = filterOffers(liveOffers(), { q: w }).length; return `<li class="row"><a class="grow" href="#home" data-act="wsearch" data-w="${esc(w)}"><b>${esc(w)}</b> <span class="note">${esc(t('matches', { n }))}</span></a><button class="ghost small" data-act="wdel" data-w="${esc(w)}">✕</button></li>`; }).join('')}</ul></div>
   </aside></div>`;
@@ -663,3 +675,5 @@ async function shopClick(a, b) {
 
 // Feedback button (every page): opens the report form set to "Suggestion or feedback", noting the page it came from.
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-fb]'); if (!b) return; e.preventDefault(); S.rq = { reason: 'idea', page: (location.hash || '#home').slice(1) || 'home' }; S.rqSent = false; location.hash = 'report'; });
+
+document.addEventListener('click', (e) => { if (!e.target.closest('[data-act="lsfull"]')) return; e.preventDefault(); S.bk = 'mine'; location.hash = 'compare'; setTimeout(() => document.getElementById('basket')?.scrollIntoView({ behavior: 'smooth' }), 400); });
