@@ -167,7 +167,18 @@
   "autopro",
   "pandora",
   "swarovski",
-  "owndays"
+  "owndays",
+  "desert-fresh-market",
+  "delta-centre",
+  "friday-center",
+  "green-gift-department-store",
+  "metro-discount-center",
+  "neomart-hypermarket",
+  "riviera-supermarket",
+  "rawabi-market",
+  "select-market",
+  "souk-al-mubarak-hypermarket",
+  "sun-and-sand-hypermarket"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
