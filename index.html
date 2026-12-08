@@ -8,20 +8,25 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Offer Souq</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Readex+Pro:wght@300..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Hind:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400..700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday shopping site on the front, calm work tool behind it
    IDEA the supermarket flyer: red masthead, yellow price tags, slashed prices; the console is the flyer desk
    PICTURE the live offer wall (shop) and the working lists (console)
    COLOUR white ground, flyer red #d7141a, tag yellow #ffd200, one colour per category; console bar near-black
-   TYPE Readex Pro (Latin + Arabic), 700 titles and prices, 400 text
+   TYPE Manrope for English and Tagalog, Readex Pro for Arabic, Noto Nastaliq Urdu, Hind for Hindi, Noto Sans Malayalam; 700 titles and prices, 400 text
    LAYOUT red bar + search + grid for shoppers; dark bar + two columns for the team; one column under 600px */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#130c0c);--ink:light-dark(#1a1212,#f6efee);--mut:light-dark(#6b5f5e,#b7a9a7);--line:light-dark(#ece4e3,#2e2222);--card:light-dark(#ffffff,#1d1414);--soft:light-dark(#fff4f3,#221616);--red:#d7141a;--redt:light-dark(#b30f14,#ff5a5f);--yel:#ffd200;--ok:light-dark(#0c7a43,#4fd18b);--warn:light-dark(#9a5b00,#ffb547);--ok2:#0c7a43}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Manrope,"Readex Pro",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+:lang(ar) body{font-family:"Readex Pro",Manrope,system-ui,sans-serif}
+:lang(ur) body{font-family:"Noto Nastaliq Urdu",Manrope,"Readex Pro",system-ui,serif;line-height:1.9}
+:lang(hi) body{font-family:Hind,Manrope,system-ui,sans-serif}
+:lang(ml) body{font-family:"Noto Sans Malayalam",Manrope,system-ui,sans-serif;line-height:1.65}
 a{color:inherit}
 img{max-width:100%}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
