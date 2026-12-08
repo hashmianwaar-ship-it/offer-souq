@@ -621,6 +621,81 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 .fdisc { margin-top: 6px; font-size: 11.5px; line-height: 1.5; opacity: .8; }
 .cmpdisc { margin-top: 8px; font-size: 12px; }
 .terms { max-width: 760px; } .terms h2 { font-size: 15px; font-weight: 600; margin: 18px 0 6px; } .terms h2:first-child { margin-top: 0; } .terms p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; }
+
+/* ===== mix, Dec 2026: light colours, one header for every tab (Home, Compare, Stores, My list), foldable category menu ===== */
+:root{--surf:light-dark(#fbfbfc,#121116);--line:light-dark(#eceef1,#2c2b33);--ink:light-dark(#1f2a37,#f3f2f6);--mut:light-dark(#5b6472,#a9a8b5);--soft:light-dark(#f3f4f6,#24232b);--tint:light-dark(#fdeeec,#2c1a1c);--tintb:light-dark(#f4c7c3,#55302f);--tintt:light-dark(#a3121a,#ff9a9e);--mint:light-dark(#eefaf3,#13241b);--mintb:light-dark(#cdebd9,#26462f);--mintt:light-dark(#0b6b37,#62d698)}
+.logo{color:var(--ink);font-weight:800;letter-spacing:-.02em}
+.logo svg{width:32px;height:32px}
+.city .cityp{border:1px solid var(--line);font-weight:600}
+.gsearch{border:1px solid transparent;background:var(--soft);border-radius:12px}
+.gsearch:focus-within{border-color:var(--tintb);background:var(--bg);box-shadow:0 0 0 3px var(--tint)}
+.gsearch button{background:transparent;color:var(--tintt);border-radius:9px;margin:3px;min-height:38px;padding:0 14px}
+.gsearch button:hover{background:var(--tint)}
+.mylp{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:12px;background:var(--tint);border:1px solid var(--tintb);color:var(--tintt);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.mylp[aria-current=page]{box-shadow:inset 0 0 0 1px var(--tintt)}
+.nav a{display:flex;align-items:center;gap:8px}
+.nav a svg{width:18px;height:18px;flex:none}
+.nav a b{background:var(--tint);color:var(--tintt)}
+.nav a[aria-current=page]{color:var(--redt)!important;border-bottom-color:var(--red)}
+.navsep{flex:1 1 12px}
+.nav a.tsec{font-weight:600;font-size:14px}
+@media(max-width:1440px){.mylp{display:none}}
+@media(max-width:1380px) and (min-width:761px){.nearb span{display:none}.nearb{padding:0 10px}.city .cityp select{max-width:150px}}
+.chip[aria-current=page],.chip.on,.welcome .chip.on{background:var(--tint);color:var(--tintt);border-color:var(--tintb)}
+.chip{border-width:1px}
+.tile .disc{background:var(--tint);color:var(--tintt)}
+.sic{background:color-mix(in srgb,var(--k) 14%,var(--card))}
+.sic svg{color:var(--k)}
+.sic.all{background:radial-gradient(circle,var(--red) 2px,transparent 2.6px) center/8px 8px,var(--tint)}
+.side a[aria-current=page]{background:var(--tint);color:var(--tintt)}
+.fbbtn{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.1)}
+/* foldable category menu (computers) */
+.sidet{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.sfold{width:36px;min-height:36px;padding:0;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mut);flex:none}
+.sfold:hover{color:var(--ink);border-color:var(--ink)}
+.sfold svg{width:18px;height:18px}
+.lay.folded{grid-template-columns:62px minmax(0,1fr)}
+.lay.folded .side{padding:8px 6px}
+.lay.folded .sideh{display:none}
+.lay.folded .sidet{justify-content:center;margin-bottom:6px}
+.lay.folded .side a{grid-template-columns:28px;justify-content:center;padding:7px 0}
+.lay.folded .side a>span:not(.sic),.lay.folded .side a>b{display:none}
+/* list card on Home */
+.lmini{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 4px;padding:12px 16px;border-radius:14px;background:var(--mint);border:1px solid var(--mintb);color:var(--ink);text-decoration:none}
+.lmini .lmt{display:block;font-size:13px;color:var(--mintt)}
+.lmini b{font-size:16px}
+.lmb{flex:none;background:var(--card);border:1px solid var(--mintb);color:var(--mintt);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px}
+/* start screen (first visit) */
+.start{max-width:520px;margin:28px auto 8px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px}
+.start h1{font-size:clamp(28px,6vw,34px);font-weight:800;letter-spacing:-.02em;margin-top:18px}
+.start .sub{margin-top:8px}
+.stlang{flex-wrap:wrap!important;overflow:visible!important}
+.stloc{width:100%;min-height:56px;border-radius:14px;font-size:17px;margin-top:22px;gap:10px}
+.stloc svg{width:22px;height:22px}
+.stor{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:14px;margin:20px 0 12px}
+.stor::before,.stor::after{content:"";flex:1;height:1px;background:var(--line)}
+.stem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stb{justify-content:flex-start;min-height:50px;font-weight:600;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.stb.on{background:var(--tint);border-color:var(--red);color:var(--tintt)}
+.stpriv{display:flex;gap:8px;align-items:flex-start;margin-top:20px}
+.stpriv svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--mintt)}
+.mlang{margin:4px 0 18px}.mlang h2{font-size:16px;margin-bottom:8px}.mlang .chips{flex-wrap:wrap;overflow:visible}
+.bnav a[aria-current=page]{color:var(--redt)}
+.mono{background:color-mix(in srgb,var(--k) 14%,var(--card));color:color-mix(in srgb,var(--k) 62%,#000)}
+body.starting .city,body.starting .gsearch,body.starting .strip{display:none!important}
+@media(max-width:760px){
+ .tabsbar{display:none!important}
+ .hbar{grid-template-columns:auto minmax(0,1fr) auto!important}
+ .hbar .city{grid-column:1/-1!important;grid-row:3!important;justify-self:stretch}
+ .hbar .city .cityp{flex:1}
+ .tools{grid-column:3!important;grid-row:1!important}
+ .gsearch{grid-column:1/-1!important;grid-row:2!important}
+ .gsearch svg{display:block}
+ .tools select,.mylp{display:none}
+ .logo{font-size:17px}.logo svg{width:28px;height:28px}
+ .city select#city{max-width:120px}
+ .start{margin:14px 0;border:0;background:transparent;padding:8px 0}
+}
 </style>
 </head>
 <body>
@@ -642,7 +717,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
   <symbol id="i-sports" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="currentColor"/><path d="M32 20l10 7-4 12H26l-4-12z" fill="#ffd200"/><path d="M32 8v12M54 26l-12 1M44 52l-6-13M20 52l6-13M10 26l12 1" stroke="#fff" stroke-opacity=".6" stroke-width="2.5"/></symbol>
   <symbol id="i-pets" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12" fill="currentColor"/><circle cx="16" cy="26" r="6" fill="currentColor"/><circle cx="26" cy="16" r="6" fill="currentColor"/><circle cx="38" cy="16" r="6" fill="currentColor"/><circle cx="48" cy="26" r="6" fill="currentColor"/><circle cx="32" cy="42" r="4" fill="#ffd200"/></symbol>
   <symbol id="i-stat" viewBox="0 0 64 64"><rect x="10" y="8" width="34" height="48" rx="3" fill="currentColor"/><path d="M16 20h22M16 28h22M16 36h14" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/><path d="M48 10l6 4-14 36-6 4 0-7z" fill="#ffd200"/></symbol>
-  <symbol id="logo" viewBox="0 0 40 40"><path d="M4 8h22l10 12-10 12H4z" fill="#ffd200"/><circle cx="11" cy="20" r="3" fill="#d7141a"/><path d="M17 26l8-12" stroke="#1a1212" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#d61f26"/><g transform="translate(8 8)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="8" cy="8" r="1.5"/></g></symbol>
 </svg>
 <header class="head" id="head">
   <div class="wrap hbar"><a class="logo" id="brand" href="#home"><svg aria-hidden="true"><use href="#logo"/></svg>Offer Souq</a><div class="city" id="cityw"></div>
@@ -715,7 +790,7 @@ const STR = {
     search_ph: 'Search rice, TV, abaya, sunscreen…', all_cat: 'All categories', all_em: 'All emirates', all_types: 'All store types', sort_disc: 'Biggest discount', sort_end: 'Ending soonest', sort_price: 'Lowest price', sort_new: 'Newest', search: 'Search', min_disc: 'Min. discount', all: 'All', clear: 'Clear',
     hero: "This week's offers across the UAE", hero_sub: "{n} live offers from {s} stores, read from each store's own website", results: '{n} offers', results_for: '{n} offers for “{q}”',
     trending: 'Trending now', new_week: 'New this week', latest_flyers: 'Latest flyers', seasonal: 'Seasonal deals', your_stores: 'Your stores', ending_soon: 'Ending soon', see_all: 'See all',
-    ends_today: 'Ends today', ends_tom: 'Ends tomorrow', ends_in: 'Ends in {d} days', ended: 'Ended', new_since: 'New since your last visit ({n})', ws_title: 'Welcome! Set up Offer Souq in a few taps', ws_sub: 'We will show offers for your emirate first and put your favourite stores on top.', ws_em: 'Your emirate', ws_fav: 'Stores you shop at (tap to choose)', ws_done: 'Done', ws_skip: 'Skip for now', ws_privacy: 'Saved on this device only. You can change it any time.', ls_title: 'Your list at each store', ls_sub: 'Current offers in {e}, cheapest first among stores with the most items', ls_split: 'Cheapest split: {n} of {m} items across {k} stores for AED {t}', ls_full: 'See item by item', fb_btn: 'Feedback', fb_page: 'Page', rp_r_idea: 'Suggestion or feedback', chk_today: 'Checked today', chk_yday: 'Checked yesterday', chk_ago: 'Checked {d} days ago', all_emirates: 'All emirates',
+    ends_today: 'Ends today', ends_tom: 'Ends tomorrow', ends_in: 'Ends in {d} days', ended: 'Ended', new_since: 'New since your last visit ({n})', side_fold: 'Fold the menu', side_open: 'Open the menu', st_title: 'Where do you shop?', st_sub: 'We show offers and prices from stores near you first.', st_loc: 'Use my current location', st_or: 'or choose your emirate', st_priv: 'Your location stays on your phone. You can change it any time from the top bar.', lm_title: 'Your list · {n} items', lm_best: 'Cheapest at {s}: AED {p}', ws_title: 'Welcome! Set up Offer Souq in a few taps', ws_sub: 'We will show offers for your emirate first and put your favourite stores on top.', ws_em: 'Your emirate', ws_fav: 'Stores you shop at (tap to choose)', ws_done: 'Done', ws_skip: 'Skip for now', ws_privacy: 'Saved on this device only. You can change it any time.', ls_title: 'Your list at each store', ls_sub: 'Current offers in {e}, cheapest first among stores with the most items', ls_split: 'Cheapest split: {n} of {m} items across {k} stores for AED {t}', ls_full: 'See item by item', fb_btn: 'Feedback', fb_page: 'Page', rp_r_idea: 'Suggestion or feedback', chk_today: 'Checked today', chk_yday: 'Checked yesterday', chk_ago: 'Checked {d} days ago', all_emirates: 'All emirates',
     save: 'Save', saved: 'Saved', add_list: 'Add to list', in_list: 'In your list', share: 'Share', copy_link: 'Copy link', whatsapp: 'WhatsApp', link_copied: 'Link copied',
     view_flyer: 'View in flyer', source: "Store's own flyer", store: 'Store', valid: 'Valid', where: 'Where', category: 'Category', promo: 'Promotion', shop_online: 'Shop online',
     compare: 'Also on offer at other stores', history: 'Price history at this store', lowest: 'Lowest price in {w} weeks', good_deal: 'Good deal', report: 'Report a wrong price',
@@ -768,7 +843,7 @@ const STR = {
     search_ph: 'ابحث عن أرز، تلفاز، عباية…', all_cat: 'كل الفئات', all_em: 'كل الإمارات', all_types: 'كل أنواع المتاجر', sort_disc: 'أكبر خصم', sort_end: 'ينتهي قريباً', sort_price: 'الأقل سعراً', sort_new: 'الأحدث', search: 'بحث', min_disc: 'أقل خصم', all: 'الكل', clear: 'مسح',
     hero: 'عروض هذا الأسبوع في الإمارات', hero_sub: '{n} عرضاً من {s} متجراً، من الموقع الإلكتروني لكل متجر', results: '{n} عرض', results_for: '{n} عرض لـ «{q}»',
     trending: 'الأكثر رواجاً', new_week: 'جديد هذا الأسبوع', latest_flyers: 'أحدث النشرات', seasonal: 'عروض المواسم', your_stores: 'متاجرك', ending_soon: 'تنتهي قريباً', see_all: 'عرض الكل',
-    ends_today: 'ينتهي اليوم', ends_tom: 'ينتهي غداً', ends_in: 'ينتهي خلال {d} أيام', ended: 'انتهى', new_since: 'جديد منذ زيارتك الأخيرة ({n})', ws_title: 'أهلاً بك! جهّز عرض سوق بنقرات قليلة', ws_sub: 'سنعرض عروض إمارتك أولاً ونضع متاجرك المفضلة في المقدمة.', ws_em: 'إمارتك', ws_fav: 'المتاجر التي تتسوق منها (اضغط للاختيار)', ws_done: 'تم', ws_skip: 'لاحقاً', ws_privacy: 'يُحفظ على هذا الجهاز فقط، ويمكنك تغييره في أي وقت.', ls_title: 'قائمتك في كل متجر', ls_sub: 'العروض الحالية في {e}، الأرخص أولاً بين المتاجر التي تغطي أكثر المنتجات', ls_split: 'أرخص توزيع: {n} من {m} منتجات في {k} متاجر بمبلغ {t} درهم', ls_full: 'عرض منتج بمنتج', fb_btn: 'ملاحظات', fb_page: 'الصفحة', rp_r_idea: 'اقتراح أو ملاحظة', chk_today: 'تم التحقق اليوم', chk_yday: 'تم التحقق أمس', chk_ago: 'تم التحقق قبل {d} أيام', all_emirates: 'كل الإمارات',
+    ends_today: 'ينتهي اليوم', ends_tom: 'ينتهي غداً', ends_in: 'ينتهي خلال {d} أيام', ended: 'انتهى', new_since: 'جديد منذ زيارتك الأخيرة ({n})', side_fold: 'طيّ القائمة', side_open: 'فتح القائمة', st_title: 'أين تتسوّق؟', st_sub: 'نعرض أولاً العروض والأسعار من المتاجر القريبة منك.', st_loc: 'استخدم موقعي الحالي', st_or: 'أو اختر إمارتك', st_priv: 'يبقى موقعك على هاتفك. يمكنك تغييره في أي وقت من الشريط العلوي.', lm_title: 'قائمتك · {n} منتجات', lm_best: 'الأرخص في {s}: {p} درهم', ws_title: 'أهلاً بك! جهّز عرض سوق بنقرات قليلة', ws_sub: 'سنعرض عروض إمارتك أولاً ونضع متاجرك المفضلة في المقدمة.', ws_em: 'إمارتك', ws_fav: 'المتاجر التي تتسوق منها (اضغط للاختيار)', ws_done: 'تم', ws_skip: 'لاحقاً', ws_privacy: 'يُحفظ على هذا الجهاز فقط، ويمكنك تغييره في أي وقت.', ls_title: 'قائمتك في كل متجر', ls_sub: 'العروض الحالية في {e}، الأرخص أولاً بين المتاجر التي تغطي أكثر المنتجات', ls_split: 'أرخص توزيع: {n} من {m} منتجات في {k} متاجر بمبلغ {t} درهم', ls_full: 'عرض منتج بمنتج', fb_btn: 'ملاحظات', fb_page: 'الصفحة', rp_r_idea: 'اقتراح أو ملاحظة', chk_today: 'تم التحقق اليوم', chk_yday: 'تم التحقق أمس', chk_ago: 'تم التحقق قبل {d} أيام', all_emirates: 'كل الإمارات',
     save: 'حفظ', saved: 'محفوظ', add_list: 'أضف إلى القائمة', in_list: 'في قائمتك', share: 'مشاركة', copy_link: 'نسخ الرابط', whatsapp: 'واتساب', link_copied: 'تم نسخ الرابط',
     view_flyer: 'شاهد في النشرة', source: 'نشرة المتجر', store: 'المتجر', valid: 'الصلاحية', where: 'المكان', category: 'الفئة', promo: 'العرض', shop_online: 'تسوق عبر الإنترنت',
     compare: 'متوفر بعرض في متاجر أخرى', history: 'سجل الأسعار في هذا المتجر', lowest: 'أقل سعر منذ {w} أسابيع', good_deal: 'صفقة جيدة', report: 'أبلغ عن سعر خاطئ',
@@ -792,7 +867,7 @@ const STR = {
     search_ph: 'چاول، ٹی وی، عبایا تلاش کریں…', all_cat: 'تمام زمرے', all_em: 'تمام امارات', all_types: 'تمام اسٹور اقسام', sort_disc: 'سب سے زیادہ رعایت', sort_end: 'جلد ختم ہونے والے', sort_price: 'کم ترین قیمت', sort_new: 'نئے', search: 'تلاش', min_disc: 'کم از کم رعایت', all: 'سب', clear: 'صاف کریں',
     hero: 'اس ہفتے امارات بھر کے آفرز', hero_sub: '{s} اسٹورز کے {n} آفرز، ہر اسٹور کی اپنی ویب سائٹ سے', results: '{n} آفرز', results_for: '«{q}» کے لیے {n} آفرز',
     trending: 'مقبول ترین', new_week: 'اس ہفتے نئے', latest_flyers: 'تازہ فلائرز', seasonal: 'موسمی آفرز', your_stores: 'آپ کے اسٹورز', ending_soon: 'جلد ختم', see_all: 'سب دیکھیں',
-    ends_today: 'آج ختم', ends_tom: 'کل ختم', ends_in: '{d} دن میں ختم', ended: 'ختم', new_since: 'آپ کے پچھلے وزٹ کے بعد نیا ({n})', ws_title: 'خوش آمدید! چند ٹیپ میں آفر سوق سیٹ کریں', ws_sub: 'ہم پہلے آپ کی امارت کی آفرز دکھائیں گے اور آپ کے پسندیدہ اسٹورز اوپر رکھیں گے۔', ws_em: 'آپ کی امارت', ws_fav: 'جن اسٹورز سے آپ خریداری کرتے ہیں (منتخب کرنے کے لیے ٹیپ کریں)', ws_done: 'ہو گیا', ws_skip: 'ابھی نہیں', ws_privacy: 'صرف اسی ڈیوائس پر محفوظ۔ آپ کبھی بھی بدل سکتے ہیں۔', ls_title: 'ہر اسٹور پر آپ کی فہرست', ls_sub: '{e} میں موجودہ آفرز، زیادہ اشیاء والے اسٹورز میں سب سے سستا پہلے', ls_split: 'سب سے سستا: {m} میں سے {n} اشیاء، {k} اسٹورز میں، AED {t}', ls_full: 'ہر چیز الگ دیکھیں', fb_btn: 'رائے', fb_page: 'صفحہ', rp_r_idea: 'تجویز یا رائے', chk_today: 'آج چیک کیا', chk_yday: 'کل چیک کیا', chk_ago: '{d} دن پہلے چیک کیا', all_emirates: 'تمام امارات',
+    ends_today: 'آج ختم', ends_tom: 'کل ختم', ends_in: '{d} دن میں ختم', ended: 'ختم', new_since: 'آپ کے پچھلے وزٹ کے بعد نیا ({n})', more: 'مزید', side_fold: 'مینو بند کریں', side_open: 'مینو کھولیں', st_title: 'آپ کہاں خریداری کرتے ہیں؟', st_sub: 'ہم پہلے آپ کے قریب کی دکانوں کی آفرز اور قیمتیں دکھاتے ہیں۔', st_loc: 'میری موجودہ لوکیشن استعمال کریں', st_or: 'یا اپنی امارت چنیں', st_priv: 'آپ کی لوکیشن آپ کے فون پر ہی رہتی ہے۔ اسے کبھی بھی اوپر والی پٹی سے بدل سکتے ہیں۔', lm_title: 'آپ کی فہرست · {n} اشیاء', lm_best: 'سب سے سستا {s} پر: {p} درہم', ws_title: 'خوش آمدید! چند ٹیپ میں آفر سوق سیٹ کریں', ws_sub: 'ہم پہلے آپ کی امارت کی آفرز دکھائیں گے اور آپ کے پسندیدہ اسٹورز اوپر رکھیں گے۔', ws_em: 'آپ کی امارت', ws_fav: 'جن اسٹورز سے آپ خریداری کرتے ہیں (منتخب کرنے کے لیے ٹیپ کریں)', ws_done: 'ہو گیا', ws_skip: 'ابھی نہیں', ws_privacy: 'صرف اسی ڈیوائس پر محفوظ۔ آپ کبھی بھی بدل سکتے ہیں۔', ls_title: 'ہر اسٹور پر آپ کی فہرست', ls_sub: '{e} میں موجودہ آفرز، زیادہ اشیاء والے اسٹورز میں سب سے سستا پہلے', ls_split: 'سب سے سستا: {m} میں سے {n} اشیاء، {k} اسٹورز میں، AED {t}', ls_full: 'ہر چیز الگ دیکھیں', fb_btn: 'رائے', fb_page: 'صفحہ', rp_r_idea: 'تجویز یا رائے', chk_today: 'آج چیک کیا', chk_yday: 'کل چیک کیا', chk_ago: '{d} دن پہلے چیک کیا', all_emirates: 'تمام امارات',
     save: 'محفوظ کریں', saved: 'محفوظ', add_list: 'فہرست میں شامل کریں', in_list: 'آپ کی فہرست میں', share: 'شیئر', copy_link: 'لنک کاپی کریں', whatsapp: 'واٹس ایپ', link_copied: 'لنک کاپی ہو گیا',
     view_flyer: 'فلائر میں دیکھیں', source: 'اسٹور کا فلائر', store: 'اسٹور', valid: 'مدت', where: 'کہاں', category: 'زمرہ', promo: 'پروموشن', shop_online: 'آن لائن خریدیں',
     compare: 'دوسرے اسٹورز پر بھی آفر', history: 'اس اسٹور پر قیمت کی تاریخ', lowest: '{w} ہفتوں میں کم ترین قیمت', good_deal: 'اچھی ڈیل', report: 'غلط قیمت کی اطلاع دیں',
@@ -816,7 +891,7 @@ const STR = {
     search_ph: 'चावल, टीवी, अबाया खोजें…', all_cat: 'सभी श्रेणियाँ', all_em: 'सभी अमीरात', all_types: 'सभी स्टोर प्रकार', sort_disc: 'सबसे बड़ी छूट', sort_end: 'जल्द ख़त्म', sort_price: 'सबसे कम दाम', sort_new: 'नए', search: 'खोजें', min_disc: 'न्यूनतम छूट', all: 'सभी', clear: 'हटाएँ',
     hero: 'इस हफ़्ते पूरे यूएई के ऑफ़र', hero_sub: '{s} स्टोर के {n} ऑफ़र, हर स्टोर की अपनी वेबसाइट से', results: '{n} ऑफ़र', results_for: '“{q}” के लिए {n} ऑफ़र',
     trending: 'ट्रेंडिंग', new_week: 'इस हफ़्ते नए', latest_flyers: 'नए फ़्लायर', seasonal: 'मौसमी ऑफ़र', your_stores: 'आपके स्टोर', ending_soon: 'जल्द ख़त्म', see_all: 'सभी देखें',
-    ends_today: 'आज ख़त्म', ends_tom: 'कल ख़त्म', ends_in: '{d} दिन में ख़त्म', ended: 'ख़त्म', new_since: 'आपकी पिछली विज़िट के बाद नया ({n})', ws_title: 'स्वागत है! कुछ टैप में Offer Souq सेट करें', ws_sub: 'हम पहले आपके अमीरात के ऑफ़र दिखाएँगे और आपके पसंदीदा स्टोर सबसे ऊपर रखेंगे।', ws_em: 'आपका अमीरात', ws_fav: 'जिन स्टोर से आप खरीदारी करते हैं (चुनने के लिए टैप करें)', ws_done: 'हो गया', ws_skip: 'अभी नहीं', ws_privacy: 'सिर्फ़ इसी डिवाइस पर सेव। आप कभी भी बदल सकते हैं।', ls_title: 'हर स्टोर पर आपकी सूची', ls_sub: '{e} में मौजूदा ऑफ़र, सबसे ज़्यादा आइटम वाले स्टोर में सबसे सस्ता पहले', ls_split: 'सबसे सस्ता: {m} में से {n} आइटम, {k} स्टोर में, AED {t}', ls_full: 'हर आइटम देखें', fb_btn: 'सुझाव', fb_page: 'पेज', rp_r_idea: 'सुझाव या राय', chk_today: 'आज जाँचा', chk_yday: 'कल जाँचा', chk_ago: '{d} दिन पहले जाँचा', all_emirates: 'सभी अमीरात',
+    ends_today: 'आज ख़त्म', ends_tom: 'कल ख़त्म', ends_in: '{d} दिन में ख़त्म', ended: 'ख़त्म', new_since: 'आपकी पिछली विज़िट के बाद नया ({n})', more: 'और', side_fold: 'मेन्यू छोटा करें', side_open: 'मेन्यू खोलें', st_title: 'आप कहाँ ख़रीदारी करते हैं?', st_sub: 'हम पहले आपके पास की दुकानों के ऑफ़र और दाम दिखाते हैं।', st_loc: 'मेरी मौजूदा लोकेशन इस्तेमाल करें', st_or: 'या अपना अमीरात चुनें', st_priv: 'आपकी लोकेशन आपके फ़ोन पर ही रहती है। इसे कभी भी ऊपर की पट्टी से बदल सकते हैं।', lm_title: 'आपकी सूची · {n} चीज़ें', lm_best: 'सबसे सस्ता {s} पर: AED {p}', ws_title: 'स्वागत है! कुछ टैप में Offer Souq सेट करें', ws_sub: 'हम पहले आपके अमीरात के ऑफ़र दिखाएँगे और आपके पसंदीदा स्टोर सबसे ऊपर रखेंगे।', ws_em: 'आपका अमीरात', ws_fav: 'जिन स्टोर से आप खरीदारी करते हैं (चुनने के लिए टैप करें)', ws_done: 'हो गया', ws_skip: 'अभी नहीं', ws_privacy: 'सिर्फ़ इसी डिवाइस पर सेव। आप कभी भी बदल सकते हैं।', ls_title: 'हर स्टोर पर आपकी सूची', ls_sub: '{e} में मौजूदा ऑफ़र, सबसे ज़्यादा आइटम वाले स्टोर में सबसे सस्ता पहले', ls_split: 'सबसे सस्ता: {m} में से {n} आइटम, {k} स्टोर में, AED {t}', ls_full: 'हर आइटम देखें', fb_btn: 'सुझाव', fb_page: 'पेज', rp_r_idea: 'सुझाव या राय', chk_today: 'आज जाँचा', chk_yday: 'कल जाँचा', chk_ago: '{d} दिन पहले जाँचा', all_emirates: 'सभी अमीरात',
     save: 'सेव करें', saved: 'सेव किया', add_list: 'सूची में जोड़ें', in_list: 'आपकी सूची में', share: 'शेयर', copy_link: 'लिंक कॉपी करें', whatsapp: 'व्हाट्सऐप', link_copied: 'लिंक कॉपी हुआ',
     view_flyer: 'फ़्लायर में देखें', source: 'स्टोर का फ़्लायर', store: 'स्टोर', valid: 'मान्य', where: 'कहाँ', category: 'श्रेणी', promo: 'प्रमोशन', shop_online: 'ऑनलाइन ख़रीदें',
     compare: 'दूसरे स्टोर पर भी ऑफ़र', history: 'इस स्टोर पर दाम का इतिहास', lowest: '{w} हफ़्तों में सबसे कम दाम', good_deal: 'अच्छी डील', report: 'ग़लत दाम बताएँ',
@@ -840,7 +915,7 @@ const STR = {
     search_ph: 'അരി, ടിവി, അബായ തിരയുക…', all_cat: 'എല്ലാ വിഭാഗങ്ങളും', all_em: 'എല്ലാ എമിറേറ്റുകളും', all_types: 'എല്ലാ സ്റ്റോർ തരങ്ങളും', sort_disc: 'ഏറ്റവും വലിയ കിഴിവ്', sort_end: 'ഉടൻ അവസാനിക്കുന്നവ', sort_price: 'കുറഞ്ഞ വില', sort_new: 'പുതിയവ', search: 'തിരയുക', min_disc: 'കുറഞ്ഞ കിഴിവ്', all: 'എല്ലാം', clear: 'മായ്ക്കുക',
     hero: 'ഈ ആഴ്ച യുഎഇയിലെ ഓഫറുകൾ', hero_sub: '{s} സ്റ്റോറുകളിൽ നിന്ന് {n} ഓഫറുകൾ, ഓരോ സ്റ്റോറിന്റെയും സ്വന്തം വെബ്സൈറ്റിൽ നിന്ന്', results: '{n} ഓഫറുകൾ', results_for: '“{q}” എന്നതിന് {n} ഓഫറുകൾ',
     trending: 'ട്രെൻഡിംഗ്', new_week: 'ഈ ആഴ്ച പുതിയത്', latest_flyers: 'പുതിയ ഫ്ലയറുകൾ', seasonal: 'സീസൺ ഓഫറുകൾ', your_stores: 'നിങ്ങളുടെ സ്റ്റോറുകൾ', ending_soon: 'ഉടൻ അവസാനിക്കും', see_all: 'എല്ലാം കാണുക',
-    ends_today: 'ഇന്ന് അവസാനിക്കും', ends_tom: 'നാളെ അവസാനിക്കും', ends_in: '{d} ദിവസത്തിൽ അവസാനിക്കും', ended: 'അവസാനിച്ചു', new_since: 'കഴിഞ്ഞ സന്ദർശനത്തിന് ശേഷം പുതിയത് ({n})', ws_title: 'സ്വാഗതം! കുറച്ച് ടാപ്പുകളിൽ Offer Souq ഒരുക്കാം', ws_sub: 'നിങ്ങളുടെ എമിറേറ്റിലെ ഓഫറുകൾ ആദ്യം കാണിക്കും, പ്രിയപ്പെട്ട സ്റ്റോറുകൾ മുകളിൽ വയ്ക്കും.', ws_em: 'നിങ്ങളുടെ എമിറേറ്റ്', ws_fav: 'നിങ്ങൾ വാങ്ങുന്ന സ്റ്റോറുകൾ (തിരഞ്ഞെടുക്കാൻ ടാപ്പ് ചെയ്യുക)', ws_done: 'പൂർത്തിയായി', ws_skip: 'പിന്നീട്', ws_privacy: 'ഈ ഉപകരണത്തിൽ മാത്രം സൂക്ഷിക്കുന്നു. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.', ls_title: 'ഓരോ സ്റ്റോറിലും നിങ്ങളുടെ ലിസ്റ്റ്', ls_sub: '{e}-ലെ നിലവിലെ ഓഫറുകൾ, കൂടുതൽ ഇനങ്ങളുള്ള സ്റ്റോറുകളിൽ വില കുറഞ്ഞത് ആദ്യം', ls_split: 'ഏറ്റവും ലാഭം: {m}-ൽ {n} ഇനങ്ങൾ {k} സ്റ്റോറുകളിൽ AED {t}', ls_full: 'ഓരോ ഇനവും കാണുക', fb_btn: 'അഭിപ്രായം', fb_page: 'പേജ്', rp_r_idea: 'നിർദ്ദേശം അല്ലെങ്കിൽ അഭിപ്രായം', chk_today: 'ഇന്ന് പരിശോധിച്ചു', chk_yday: 'ഇന്നലെ പരിശോധിച്ചു', chk_ago: '{d} ദിവസം മുമ്പ് പരിശോധിച്ചു', all_emirates: 'എല്ലാ എമിറേറ്റുകളും',
+    ends_today: 'ഇന്ന് അവസാനിക്കും', ends_tom: 'നാളെ അവസാനിക്കും', ends_in: '{d} ദിവസത്തിൽ അവസാനിക്കും', ended: 'അവസാനിച്ചു', new_since: 'കഴിഞ്ഞ സന്ദർശനത്തിന് ശേഷം പുതിയത് ({n})', more: 'കൂടുതൽ', side_fold: 'മെനു മടക്കുക', side_open: 'മെനു തുറക്കുക', st_title: 'നിങ്ങൾ എവിടെ നിന്നാണ് വാങ്ങുന്നത്?', st_sub: 'നിങ്ങളുടെ അടുത്തുള്ള കടകളിലെ ഓഫറുകളും വിലകളും ആദ്യം കാണിക്കും.', st_loc: 'എന്റെ ഇപ്പോഴത്തെ ലൊക്കേഷൻ ഉപയോഗിക്കുക', st_or: 'അല്ലെങ്കിൽ നിങ്ങളുടെ എമിറേറ്റ് തിരഞ്ഞെടുക്കുക', st_priv: 'നിങ്ങളുടെ ലൊക്കേഷൻ ഫോണിൽ മാത്രം. മുകളിലെ ബാറിൽ നിന്ന് എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.', lm_title: 'നിങ്ങളുടെ ലിസ്റ്റ് · {n} ഇനങ്ങൾ', lm_best: 'ഏറ്റവും വിലക്കുറവ് {s}-ൽ: AED {p}', ws_title: 'സ്വാഗതം! കുറച്ച് ടാപ്പുകളിൽ Offer Souq ഒരുക്കാം', ws_sub: 'നിങ്ങളുടെ എമിറേറ്റിലെ ഓഫറുകൾ ആദ്യം കാണിക്കും, പ്രിയപ്പെട്ട സ്റ്റോറുകൾ മുകളിൽ വയ്ക്കും.', ws_em: 'നിങ്ങളുടെ എമിറേറ്റ്', ws_fav: 'നിങ്ങൾ വാങ്ങുന്ന സ്റ്റോറുകൾ (തിരഞ്ഞെടുക്കാൻ ടാപ്പ് ചെയ്യുക)', ws_done: 'പൂർത്തിയായി', ws_skip: 'പിന്നീട്', ws_privacy: 'ഈ ഉപകരണത്തിൽ മാത്രം സൂക്ഷിക്കുന്നു. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.', ls_title: 'ഓരോ സ്റ്റോറിലും നിങ്ങളുടെ ലിസ്റ്റ്', ls_sub: '{e}-ലെ നിലവിലെ ഓഫറുകൾ, കൂടുതൽ ഇനങ്ങളുള്ള സ്റ്റോറുകളിൽ വില കുറഞ്ഞത് ആദ്യം', ls_split: 'ഏറ്റവും ലാഭം: {m}-ൽ {n} ഇനങ്ങൾ {k} സ്റ്റോറുകളിൽ AED {t}', ls_full: 'ഓരോ ഇനവും കാണുക', fb_btn: 'അഭിപ്രായം', fb_page: 'പേജ്', rp_r_idea: 'നിർദ്ദേശം അല്ലെങ്കിൽ അഭിപ്രായം', chk_today: 'ഇന്ന് പരിശോധിച്ചു', chk_yday: 'ഇന്നലെ പരിശോധിച്ചു', chk_ago: '{d} ദിവസം മുമ്പ് പരിശോധിച്ചു', all_emirates: 'എല്ലാ എമിറേറ്റുകളും',
     save: 'സേവ്', saved: 'സേവ് ചെയ്തു', add_list: 'ലിസ്റ്റിൽ ചേർക്കുക', in_list: 'ലിസ്റ്റിലുണ്ട്', share: 'ഷെയർ', copy_link: 'ലിങ്ക് പകർത്തുക', whatsapp: 'വാട്സ്ആപ്പ്', link_copied: 'ലിങ്ക് പകർത്തി',
     view_flyer: 'ഫ്ലയറിൽ കാണുക', source: 'സ്റ്റോറിന്റെ ഫ്ലയർ', store: 'സ്റ്റോർ', valid: 'സാധുത', where: 'എവിടെ', category: 'വിഭാഗം', promo: 'പ്രമോഷൻ', shop_online: 'ഓൺലൈനിൽ വാങ്ങുക',
     compare: 'മറ്റ് സ്റ്റോറുകളിലും ഓഫർ', history: 'ഈ സ്റ്റോറിലെ വില ചരിത്രം', lowest: '{w} ആഴ്ചയിലെ ഏറ്റവും കുറഞ്ഞ വില', good_deal: 'നല്ല ഡീൽ', report: 'തെറ്റായ വില അറിയിക്കുക',
@@ -864,7 +939,7 @@ const STR = {
     search_ph: 'Hanapin ang bigas, TV, abaya…', all_cat: 'Lahat ng kategorya', all_em: 'Lahat ng emirate', all_types: 'Lahat ng uri ng tindahan', sort_disc: 'Pinakamalaking diskwento', sort_end: 'Malapit nang matapos', sort_price: 'Pinakamurang presyo', sort_new: 'Pinakabago', search: 'Hanapin', min_disc: 'Min. diskwento', all: 'Lahat', clear: 'Burahin',
     hero: 'Mga alok ngayong linggo sa buong UAE', hero_sub: '{n} alok mula sa {s} tindahan, mula sa sariling website ng bawat tindahan', results: '{n} alok', results_for: '{n} alok para sa “{q}”',
     trending: 'Patok ngayon', new_week: 'Bago ngayong linggo', latest_flyers: 'Pinakabagong flyer', seasonal: 'Mga alok sa okasyon', your_stores: 'Iyong mga tindahan', ending_soon: 'Malapit nang matapos', see_all: 'Tingnan lahat',
-    ends_today: 'Matatapos ngayon', ends_tom: 'Matatapos bukas', ends_in: 'Matatapos sa {d} araw', ended: 'Tapos na', new_since: 'Bago mula noong huling bisita mo ({n})', ws_title: 'Maligayang pagdating! I-set up ang Offer Souq sa ilang tap', ws_sub: 'Ipapakita muna namin ang mga alok sa iyong emirate at ilalagay sa itaas ang mga paborito mong tindahan.', ws_em: 'Ang iyong emirate', ws_fav: 'Mga tindahang binibilhan mo (i-tap para pumili)', ws_done: 'Tapos', ws_skip: 'Mamaya na', ws_privacy: 'Naka-save lang sa device na ito. Mapapalitan mo anumang oras.', ls_title: 'Ang listahan mo sa bawat tindahan', ls_sub: 'Mga kasalukuyang alok sa {e}, pinakamura muna sa mga tindahang may pinakamaraming item', ls_split: 'Pinakamurang hati: {n} sa {m} item sa {k} tindahan, AED {t}', ls_full: 'Tingnan bawat item', fb_btn: 'Feedback', fb_page: 'Pahina', rp_r_idea: 'Mungkahi o feedback', chk_today: 'Nasuri ngayon', chk_yday: 'Nasuri kahapon', chk_ago: 'Nasuri {d} araw na ang nakaraan', all_emirates: 'Lahat ng emirate',
+    ends_today: 'Matatapos ngayon', ends_tom: 'Matatapos bukas', ends_in: 'Matatapos sa {d} araw', ended: 'Tapos na', new_since: 'Bago mula noong huling bisita mo ({n})', more: 'Higit pa', side_fold: 'Itiklop ang menu', side_open: 'Buksan ang menu', st_title: 'Saan ka namimili?', st_sub: 'Ipinapakita muna namin ang mga alok at presyo mula sa mga tindahang malapit sa iyo.', st_loc: 'Gamitin ang kasalukuyan kong lokasyon', st_or: 'o piliin ang iyong emirate', st_priv: 'Nananatili sa telepono mo ang iyong lokasyon. Mapapalitan mo ito anumang oras sa itaas.', lm_title: 'Listahan mo · {n} item', lm_best: 'Pinakamura sa {s}: AED {p}', ws_title: 'Maligayang pagdating! I-set up ang Offer Souq sa ilang tap', ws_sub: 'Ipapakita muna namin ang mga alok sa iyong emirate at ilalagay sa itaas ang mga paborito mong tindahan.', ws_em: 'Ang iyong emirate', ws_fav: 'Mga tindahang binibilhan mo (i-tap para pumili)', ws_done: 'Tapos', ws_skip: 'Mamaya na', ws_privacy: 'Naka-save lang sa device na ito. Mapapalitan mo anumang oras.', ls_title: 'Ang listahan mo sa bawat tindahan', ls_sub: 'Mga kasalukuyang alok sa {e}, pinakamura muna sa mga tindahang may pinakamaraming item', ls_split: 'Pinakamurang hati: {n} sa {m} item sa {k} tindahan, AED {t}', ls_full: 'Tingnan bawat item', fb_btn: 'Feedback', fb_page: 'Pahina', rp_r_idea: 'Mungkahi o feedback', chk_today: 'Nasuri ngayon', chk_yday: 'Nasuri kahapon', chk_ago: 'Nasuri {d} araw na ang nakaraan', all_emirates: 'Lahat ng emirate',
     save: 'I-save', saved: 'Naka-save', add_list: 'Idagdag sa listahan', in_list: 'Nasa listahan mo', share: 'Ibahagi', copy_link: 'Kopyahin ang link', whatsapp: 'WhatsApp', link_copied: 'Nakopya ang link',
     view_flyer: 'Tingnan sa flyer', source: 'Flyer ng tindahan', store: 'Tindahan', valid: 'Bisa', where: 'Saan', category: 'Kategorya', promo: 'Promo', shop_online: 'Mamili online',
     compare: 'May alok din sa ibang tindahan', history: 'Kasaysayan ng presyo sa tindahang ito', lowest: 'Pinakamababang presyo sa {w} linggo', good_deal: 'Magandang deal', report: 'Iulat ang maling presyo',
@@ -1770,21 +1845,23 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer') + L('compare', t('nav_compare'), cur === 'compare') + L('services', t('services'), SEG_OF[cur] === 'services') + L('stores', t('stores'), cur === 'stores' || cur === 'store' || cur === 'near') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    const IC = { home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>', compare: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', stores: '<path d="M4 9l1.5-5h13L20 9M4 9h16M4 9v11h16V9M9 20v-6h6v6"/>', list: '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>', more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>' };
+    const NI = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+    const onHome = ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur), onStores = cur === 'stores' || cur === 'store' || cur === 'near';
+    $('#nav').innerHTML = L('home', NI('home') + esc(t('home')), onHome) + L('compare', NI('compare') + esc(t('nav_compare')), cur === 'compare') + L('stores', NI('stores') + esc(t('stores')), onStores) + L('list', NI('list') + esc(t('mylist')) + (ln ? ` <b>${ln}</b>` : ''), cur === 'list')
+      + `<span class="navsep" aria-hidden="true"></span>` + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly', 'tsec') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer', 'tsec') + L('services', t('services'), SEG_OF[cur] === 'services', 'tsec') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events', 'tsec') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option value="${esc(e)}" ${S.pf.em === e ? 'selected' : ''}>${esc(emName(e))}</option>`).join('')}</select>${S.pf.em && (window.AREAS[S.pf.em] || []).length ? `<select id="area" class="areas" aria-label="${esc(t('area_pick'))}"><option value="">${esc(t('area_all', { e: S.pf.em }))}</option>${[...window.AREAS[S.pf.em]].sort((a, b) => areaLabel(a).localeCompare(areaLabel(b))).map((a) => `<option value="${esc(a[0])}" ${areaOf() === a[0] ? 'selected' : ''}>${esc(areaLabel(a))}</option>`).join('')}</select>` : ''}</label><button type="button" class="nearb${S.loc && !S.loc.area ? ' on' : ''}" id="nearbtn" aria-pressed="${!!(S.loc && !S.loc.area)}" aria-label="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
     if ($('#sugg').childElementCount !== sug.length) $('#sugg').innerHTML = sug.map((x) => `<option value="${esc(x)}">`).join('');
     $('#gbtn').textContent = t('search');
-    const B = (h, ic, l, on) => `<a href="#${h}"${on ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg><span>${esc(l)}</span></a>`;
-    $('#bnav').innerHTML = B('home', '<path d="M4 11l8-7 8 7v9H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>', t('home'), cur === 'home')
-      + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
-      + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer')
-      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits', 'terms', 'compare'].includes(cur));
+    const B = (h, ic, l, on) => `<a href="#${h}"${on ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic}</svg><span>${esc(l)}</span></a>`;
+    $('#bnav').innerHTML = B('home', IC.home, t('home'), onHome) + B('compare', IC.compare, t('nav_compare'), cur === 'compare') + B('stores', IC.stores, t('stores'), onStores)
+      + B('list', IC.list, t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
+      + B('more', IC.more, t('more'), ['more', 'cards', 'services', 'svc', 'coupons', 'events', 'credits', 'terms', 'flyers', 'fly', 'deals', 'refurb', 'bulk', 'expiry', 'category', 'offer', 'inbox', 'fuel', 'auto', 'style', 'gold', 'money', 'dsf'].includes(cur));
     const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
-      <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
+      <a class="mylp" href="#list"${cur === 'list' ? ' aria-current="page"' : ''}>${esc(t('mylist'))}${ln ? ` · ${ln}` : ''}</a><select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
   $('.foot').style.display = con ? 'none' : '';
   { let fb = $('#fbbtn'); if (!fb) { fb = document.createElement('a'); fb.id = 'fbbtn'; fb.className = 'fbbtn'; fb.href = '#report'; fb.setAttribute('data-fb', ''); document.body.appendChild(fb); }
@@ -1798,6 +1875,7 @@ function render(force) {
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
   $('#view').innerHTML = (SEG_OF[cur] ? segTabs(cur) : '') + V();
+  document.body.classList.toggle('starting', !con && cur === 'home' && !S.pf.q && needStart());
   if (cur === 'c-flyers' || cur === 'c-flyer') paintThumbs();
 }
 $('#view').addEventListener('focusout', () => { setTimeout(() => { if (S.pending) render(); }, 200); });
@@ -1907,7 +1985,7 @@ function askLocation() {
 document.addEventListener('click', (e) => { const b = e.target.closest('#nearbtn'); if (!b) return; e.preventDefault(); if (S.loc && !S.loc.area) { S.loc = null; nearestCache.clear(); render(true); } else { askLocation(); if (S.route.name !== 'near') location.hash = '#near'; } });
 function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
-  return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
+  return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><section class="mlang" aria-label="${esc(t('language'))}"><h2>${esc(t('language'))}</h2><div class="chips">${LANGS.map(([k, n]) => `<button type="button" class="chip${LANG === k ? ' on' : ''}" data-ws-lang="${k}" aria-pressed="${LANG === k}">${esc(n)}</button>`).join('')}</div></section><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
     ${it('fuel', '⛽', 'fu_title')}${it('auto', '🔧', 'au_title')}${it('style', '💍', 'sy_title')}${it('dsf', '🛍️', 'ds_title')}${it('gold', '🪙', 'gd_title')}${it('money', '💸', 'mn_title')}${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
@@ -2002,9 +2080,15 @@ function storeStrip(active) {
   const sub = (x) => { const c = n.get(x.id) || 0, r = S.loc && nearestBranch(x); return (r ? kmTxt(r.km) + ' · ' : '') + (c ? t('n_offers', { n: c }) : t('n_branches', { n: S.pf.em ? branchesIn(x, S.pf.em) || (x.branches || []).length : (x.branches || []).length })); };
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><span class="sn">${esc(sname(x))}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
+// The category menu on computers folds to a slim strip of icons; the choice is kept on this device.
+function sideFolded() { try { return localStorage.getItem('os_side') === 'folded'; } catch (e) { return false; } }
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-act="sfold"]'); if (!b) return; e.preventDefault();
+  const f = !sideFolded(); try { localStorage.setItem('os_side', f ? 'folded' : 'open'); } catch (err) { /* private mode: fold for this visit only */ }
+  document.querySelectorAll('.lay').forEach((l) => l.classList.toggle('folded', f)); render(true); const nb = document.querySelector('[data-act="sfold"]'); if (nb) nb.focus(); });
 function sideCats(active) {
   const lo = filterOffers(liveOffers(), { em: S.pf.em }), n = new Map(); for (const o of lo) n.set(catKey(o.cat), (n.get(catKey(o.cat)) || 0) + 1);
-  return `<aside class="side"><h2 class="sideh">${esc(t('categories'))}</h2><nav>${`<a href="#deals"${!active ? ' aria-current="page"' : ''}><span class="sic all"></span><span>${esc(t('all'))}</span><b>${lo.length}</b></a>`}${CATKEYS.map((k) => `<a href="#category-${k}"${active === k ? ' aria-current="page"' : ''}${n.get(k) ? '' : ' class="dim"'}><span class="sic" style="--k:${CATCOLOR[k]}">${icon(k)}</span><span>${esc(catName(k))}</span>${n.get(k) ? `<b>${n.get(k)}</b>` : ''}</a>`).join('')}</nav></aside>`;
+  const fo = sideFolded();
+  return `<aside class="side" id="side"><div class="sidet"><h2 class="sideh">${esc(t('categories'))}</h2><button type="button" class="sfold" data-act="sfold" aria-expanded="${!fo}" aria-controls="side" title="${esc(t(fo ? 'side_open' : 'side_fold'))}" aria-label="${esc(t(fo ? 'side_open' : 'side_fold'))}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/><path d="${fo ? 'M13 10l2 2-2 2' : 'M16 10l-2 2 2 2'}"/></svg></button></div><nav>${`<a href="#deals" title="${esc(t('all'))}"${!active ? ' aria-current="page"' : ''}><span class="sic all"></span><span>${esc(t('all'))}</span><b>${lo.length}</b></a>`}${CATKEYS.map((k) => `<a href="#category-${k}" title="${esc(catName(k))}"${active === k ? ' aria-current="page"' : ''}${n.get(k) ? '' : ' class="dim"'}><span class="sic" style="--k:${CATCOLOR[k]}">${icon(k)}</span><span>${esc(catName(k))}</span>${n.get(k) ? `<b>${n.get(k)}</b>` : ''}</a>`).join('')}</nav></aside>`;
 }
 function catRail(active) {
   return `<div class="chips crail">${['', ...CATKEYS].map((k) => `<a class="chip" href="${k ? '#category-' + k : '#deals'}" ${active === k ? 'aria-current="page"' : ''} ${k ? `style="--k:${CATCOLOR[k]}"` : ''}>${k ? '<i></i>' : ''}${esc(k ? catName(k) : t('all'))}</a>`).join('')}</div>`;
@@ -2013,7 +2097,7 @@ function dealsPage(title, extra = {}, activeCat = '') {
   const r = filterOffers(liveOffers(), { ...S.pf, ...extra });
   if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   const ex = S.pf.q ? searchExtras(S.pf.q) : '';
-  return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
+  return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats(activeCat)}<div class="mainc">
     <div class="phead"><h1>${esc(title)}</h1>${S.pf.q && !r.length ? '' : hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
     ${catRail(activeCat)}${filters(['cat'])}${ex}${ex ? `<div class="sech" style="margin-top:22px"><h2>${esc(t('deals'))} <span class="note">${r.length}</span></h2></div>` : ''}${grid(r, liveOffers().length ? (ex ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
 }
@@ -2115,7 +2199,7 @@ function welcomeCard(lo) {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-ws-lang],[data-ws-em],[data-ws-fav],[data-ws-done]'); if (!b) return; e.preventDefault();
   if (b.dataset.wsLang) { LANG = b.dataset.wsLang; setMe({ lang: LANG }); }
-  else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); }
+  else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); if (b.classList.contains('stb')) setMe({ setup: 1 }); }
   else if (b.dataset.wsFav) { const id = b.dataset.wsFav, f = ME.fav || []; setMe({ fav: f.includes(id) ? f.filter((x) => x !== id) : [...f, id] }); S.wsKeep = true; }
   else if (b.hasAttribute('data-ws-done')) { setMe({ setup: 1 }); S.wsKeep = false; }
   render(true);
@@ -2126,8 +2210,29 @@ function newSince(lo) {
   const w = (ME.watches || []).map((x) => wordRes(x));
   return lo.filter((o) => (o.createdAt || 0) > since && ((ME.fav || []).includes(o.storeId) || w.some((rs) => rs.every((r) => r.test(hay(o)))))).sort((a, b) => promoPct(b) - promoPct(a));
 }
+// First visit: ask where the shopper is before anything else, so the first offers they see are local.
+const needStart = () => !ME.setup && !S.pf.em && !(ME.fav || []).length && !S.loc;
+function vStart() {
+  const B = (attr, v, on, label, cls = 'chip') => `<button type="button" class="${cls}${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${label}</button>`;
+  return `<section class="start" aria-labelledby="stH"><div class="chips stlang">${LANGS.map(([k, n]) => B('data-ws-lang', k, LANG === k, esc(n))).join('')}</div>
+    <h1 id="stH">${esc(t('st_title'))}</h1><p class="sub">${esc(t('st_sub'))}</p>
+    <button type="button" class="pri stloc" data-act="stloc"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>${esc(t('st_loc'))}</button>
+    <p class="stor"><span>${esc(t('st_or'))}</span></p>
+    <div class="stem">${EM.map((e) => B('data-ws-em', e, S.pf.em === e, esc(emName(e)), 'stb')).join('')}</div>
+    <p class="note stpriv"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>${esc(t('st_priv'))}</p>
+    <p><button type="button" class="ghost" data-ws-done="skip">${esc(t('ws_skip'))}</button></p></section>`;
+}
+document.addEventListener('click', (e) => { if (!e.target.closest('[data-act="stloc"]')) return; e.preventDefault(); setMe({ setup: 1 }); askLocation(); location.hash = '#near'; });
+// Home: the shopper's list priced at nearby stores, in one line, above the deals.
+function listMini() {
+  if (typeof computeBasket !== 'function' || !ME.list.some((i) => !i.done)) return '';
+  const prev = S.bk; S.bk = 'mine'; let B; try { B = computeBasket(); } finally { S.bk = prev; }
+  const n = ME.list.filter((i) => !i.done).length, best = B.perStore[0];
+  return `<a class="lmini" href="#compare" data-act="lsfull"><span><span class="lmt">${esc(t('lm_title', { n }))}</span><b>${best ? esc(t('lm_best', { s: sname(best.st), p: money(Math.round(best.total * 100) / 100) })) : esc(t('bk_none'))}</b></span><span class="lmb">${esc(t('nav_compare'))}</span></a>`;
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
+  if (needStart()) return vStart();
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
   const fl = liveFlyers().filter(isStoreFlyer).filter((f) => !S.pf.em || !(f.emirates || []).length || f.emirates.includes(S.pf.em));
   const tab = S.ftab, tc = trendingCounts();
@@ -2139,10 +2244,10 @@ function vHome() {
   const mine = lo.filter((o) => ME.fav.includes(o.storeId)).sort((a, b) => promoPct(b) - promoPct(a));
   const ending = lo.filter((o) => left(o.end) <= 1).sort((a, b) => promoPct(b) - promoPct(a));
   const T = (k, l) => `<button class="tab" data-act="ftab" data-k="${k}" aria-pressed="${tab === k}">${esc(t(l))}</button>`;
-  return `${storeStrip()}<div class="lay">${sideCats('')}<div class="mainc">
-    ${welcomeCard(lo)}
-    <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/UAE|الإمارات/, S.pf.em) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
+  return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats('')}<div class="mainc">
+    <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/the UAE|UAE|الإمارات/, emName(S.pf.em)) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
     ${catRail('')}
+    ${listMini()}
     ${camps.length ? `<div class="chips">${camps.map((c) => `<a class="chip camp" href="#campaign-${esc(c)}">${esc(CAMPAIGNS[c])}</a>`).join('')}</div>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2><div class="tabs2">${T('top', 'top_picks')}${T('latest', 'latest')}${T('ending', 'ending_soon')}</div></div>
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>

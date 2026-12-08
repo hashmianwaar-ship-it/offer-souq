@@ -22,21 +22,23 @@ function render(force) {
     $('#tools').innerHTML = '';
   } else {
     const ln = ME.list.filter((i) => !i.done).length, un = unread();
-    $('#nav').innerHTML = L('home', t('offers'), ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur)) + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer') + L('compare', t('nav_compare'), cur === 'compare') + L('services', t('services'), SEG_OF[cur] === 'services') + L('stores', t('stores'), cur === 'stores' || cur === 'store' || cur === 'near') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events') + (team() ? L('c-today', t('team'), false, 'alt') : '');
+    const IC = { home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>', compare: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', stores: '<path d="M4 9l1.5-5h13L20 9M4 9h16M4 9v11h16V9M9 20v-6h6v6"/>', list: '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>', more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>' };
+    const NI = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+    const onHome = ['home', 'trending', 'new', 'emirate', 'campaign'].includes(cur), onStores = cur === 'stores' || cur === 'store' || cur === 'near';
+    $('#nav').innerHTML = L('home', NI('home') + esc(t('home')), onHome) + L('compare', NI('compare') + esc(t('nav_compare')), cur === 'compare') + L('stores', NI('stores') + esc(t('stores')), onStores) + L('list', NI('list') + esc(t('mylist')) + (ln ? ` <b>${ln}</b>` : ''), cur === 'list')
+      + `<span class="navsep" aria-hidden="true"></span>` + L('flyers', t('flyers'), cur === 'flyers' || cur === 'fly', 'tsec') + L('deals', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer', 'tsec') + L('services', t('services'), SEG_OF[cur] === 'services', 'tsec') + L('coupons', t('coupons'), cur === 'coupons' || cur === 'events', 'tsec') + (team() ? L('c-today', t('team'), false, 'alt') : '');
     $('#cityw').innerHTML = `<label class="cityp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg><select id="city" aria-label="${esc(t('my_emirate'))}"><option value="">${esc(t('all_uae'))}</option>${EM.map((e) => `<option value="${esc(e)}" ${S.pf.em === e ? 'selected' : ''}>${esc(emName(e))}</option>`).join('')}</select>${S.pf.em && (window.AREAS[S.pf.em] || []).length ? `<select id="area" class="areas" aria-label="${esc(t('area_pick'))}"><option value="">${esc(t('area_all', { e: S.pf.em }))}</option>${[...window.AREAS[S.pf.em]].sort((a, b) => areaLabel(a).localeCompare(areaLabel(b))).map((a) => `<option value="${esc(a[0])}" ${areaOf() === a[0] ? 'selected' : ''}>${esc(areaLabel(a))}</option>`).join('')}</select>` : ''}</label><button type="button" class="nearb${S.loc && !S.loc.area ? ' on' : ''}" id="nearbtn" aria-pressed="${!!(S.loc && !S.loc.area)}" aria-label="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}" title="${esc(t(S.loc && !S.loc.area ? 'near_off' : 'near_me'))}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2"/></svg><span>${esc(t('near_me'))}</span></button>`;
     const gq = $('#gq'); if (gq && document.activeElement !== gq) { gq.value = S.pf.q; gq.placeholder = t('search_ph'); }
     const sug = [...new Set(liveOffers().flatMap((o) => [o.title, o.brand, storeOf(o.storeId)?.name]).filter(Boolean))].slice(0, 300);
     if ($('#sugg').childElementCount !== sug.length) $('#sugg').innerHTML = sug.map((x) => `<option value="${esc(x)}">`).join('');
     $('#gbtn').textContent = t('search');
-    const B = (h, ic, l, on) => `<a href="#${h}"${on ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg><span>${esc(l)}</span></a>`;
-    $('#bnav').innerHTML = B('home', '<path d="M4 11l8-7 8 7v9H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>', t('home'), cur === 'home')
-      + B('flyers', '<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="2"/>', t('flyers'), cur === 'flyers' || cur === 'fly')
-      + B('deals', '<path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/>', t('nav_deals'), SEG_OF[cur] === 'deals' || cur === 'offer')
-      + B('list', '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
-      + B('more', '<circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/>', t('more'), ['more', 'cards', 'services', 'svc', 'near', 'stores', 'store', 'coupons', 'credits', 'terms', 'compare'].includes(cur));
+    const B = (h, ic, l, on) => `<a href="#${h}"${on ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic}</svg><span>${esc(l)}</span></a>`;
+    $('#bnav').innerHTML = B('home', IC.home, t('home'), onHome) + B('compare', IC.compare, t('nav_compare'), cur === 'compare') + B('stores', IC.stores, t('stores'), onStores)
+      + B('list', IC.list, t('mylist') + (ln ? ` (${ln})` : ''), cur === 'list')
+      + B('more', IC.more, t('more'), ['more', 'cards', 'services', 'svc', 'coupons', 'events', 'credits', 'terms', 'flyers', 'fly', 'deals', 'refurb', 'bulk', 'expiry', 'category', 'offer', 'inbox', 'fuel', 'auto', 'style', 'gold', 'money', 'dsf'].includes(cur));
     const act = $('#nav [aria-current=page]'); if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
     $('#tools').innerHTML = `<a class="bell" href="#inbox" aria-label="${esc(t('inbox'))}${un ? ` (${un})` : ''}"${cur === 'inbox' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${un ? `<b>${un}</b>` : ''}</a>
-      <select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
+      <a class="mylp" href="#list"${cur === 'list' ? ' aria-current="page"' : ''}>${esc(t('mylist'))}${ln ? ` · ${ln}` : ''}</a><select id="lang" aria-label="${esc(t('language'))}">${LANGS.map(([k, n]) => `<option value="${k}" ${k === LANG ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
   }
   $('.foot').style.display = con ? 'none' : '';
   { let fb = $('#fbbtn'); if (!fb) { fb = document.createElement('a'); fb.id = 'fbbtn'; fb.className = 'fbbtn'; fb.href = '#report'; fb.setAttribute('data-fb', ''); document.body.appendChild(fb); }
@@ -50,6 +52,7 @@ function render(force) {
     'c-today': cToday, 'c-flyers': cFlyers, 'c-flyer': cFlyer, 'c-stores': cStores, 'c-store': cEditStore, 'c-reports': cReports, 'c-coupons': cCoupons, 'c-events': cEvents, 'c-sources': cSources, 'c-subs': cSubs,
   }[cur] || vHome;
   $('#view').innerHTML = (SEG_OF[cur] ? segTabs(cur) : '') + V();
+  document.body.classList.toggle('starting', !con && cur === 'home' && !S.pf.q && needStart());
   if (cur === 'c-flyers' || cur === 'c-flyer') paintThumbs();
 }
 $('#view').addEventListener('focusout', () => { setTimeout(() => { if (S.pending) render(); }, 200); });
@@ -159,7 +162,7 @@ function askLocation() {
 document.addEventListener('click', (e) => { const b = e.target.closest('#nearbtn'); if (!b) return; e.preventDefault(); if (S.loc && !S.loc.area) { S.loc = null; nearestCache.clear(); render(true); } else { askLocation(); if (S.route.name !== 'near') location.hash = '#near'; } });
 function vMore() {
   const lo = liveOffers(), it = (h, i, k, n) => `<a href="#${h}"><i aria-hidden="true">${i}</i><div>${esc(t(k))}${n != null ? `<span>${esc(t('n_offers', { n }))}</span>` : ''}</div></a>`;
-  return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><nav class="mmenu">
+  return `<div class="pagehead"><h1>${esc(t('more'))}</h1></div><section class="mlang" aria-label="${esc(t('language'))}"><h2>${esc(t('language'))}</h2><div class="chips">${LANGS.map(([k, n]) => `<button type="button" class="chip${LANG === k ? ' on' : ''}" data-ws-lang="${k}" aria-pressed="${LANG === k}">${esc(n)}</button>`).join('')}</div></section><nav class="mmenu">
     ${it('refurb', '♻️', 'refurb', liveOffers().filter(isRefurb).length)}${it('cards', '💳', 'card_offers', liveCardOffers().length)}${it('services', '💇', 'services', liveServiceOffers().length)}${it('near', '📍', 'near_title')}${it('bulk', '📦', 'bulk_deals', lo.filter(isBulk).length)}${it('expiry', '⏳', 'near_expiry', lo.filter(isExpiry).length)}
     ${it('fuel', '⛽', 'fu_title')}${it('auto', '🔧', 'au_title')}${it('style', '💍', 'sy_title')}${it('dsf', '🛍️', 'ds_title')}${it('gold', '🪙', 'gd_title')}${it('money', '💸', 'mn_title')}${it('compare', '⚖️', 'cmp_title')}${it('stores', '🏬', 'stores')}${it('coupons', '🎟️', 'coupons')}${it('deals', '🏷️', 'deals', lo.length)}${it('flyers', '📰', 'flyers')}
     ${it('inbox', '🔔', 'inbox')}${it('credits', '📷', 'credits')}${it('terms', '📜', 'terms')}${window.__STATIC ? '' : it('partner', '🤝', 'p_footer')}</nav>`;
@@ -254,9 +257,15 @@ function storeStrip(active) {
   const sub = (x) => { const c = n.get(x.id) || 0, r = S.loc && nearestBranch(x); return (r ? kmTxt(r.km) + ' · ' : '') + (c ? t('n_offers', { n: c }) : t('n_branches', { n: S.pf.em ? branchesIn(x, S.pf.em) || (x.branches || []).length : (x.branches || []).length })); };
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><span class="sn">${esc(sname(x))}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
+// The category menu on computers folds to a slim strip of icons; the choice is kept on this device.
+function sideFolded() { try { return localStorage.getItem('os_side') === 'folded'; } catch (e) { return false; } }
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-act="sfold"]'); if (!b) return; e.preventDefault();
+  const f = !sideFolded(); try { localStorage.setItem('os_side', f ? 'folded' : 'open'); } catch (err) { /* private mode: fold for this visit only */ }
+  document.querySelectorAll('.lay').forEach((l) => l.classList.toggle('folded', f)); render(true); const nb = document.querySelector('[data-act="sfold"]'); if (nb) nb.focus(); });
 function sideCats(active) {
   const lo = filterOffers(liveOffers(), { em: S.pf.em }), n = new Map(); for (const o of lo) n.set(catKey(o.cat), (n.get(catKey(o.cat)) || 0) + 1);
-  return `<aside class="side"><h2 class="sideh">${esc(t('categories'))}</h2><nav>${`<a href="#deals"${!active ? ' aria-current="page"' : ''}><span class="sic all"></span><span>${esc(t('all'))}</span><b>${lo.length}</b></a>`}${CATKEYS.map((k) => `<a href="#category-${k}"${active === k ? ' aria-current="page"' : ''}${n.get(k) ? '' : ' class="dim"'}><span class="sic" style="--k:${CATCOLOR[k]}">${icon(k)}</span><span>${esc(catName(k))}</span>${n.get(k) ? `<b>${n.get(k)}</b>` : ''}</a>`).join('')}</nav></aside>`;
+  const fo = sideFolded();
+  return `<aside class="side" id="side"><div class="sidet"><h2 class="sideh">${esc(t('categories'))}</h2><button type="button" class="sfold" data-act="sfold" aria-expanded="${!fo}" aria-controls="side" title="${esc(t(fo ? 'side_open' : 'side_fold'))}" aria-label="${esc(t(fo ? 'side_open' : 'side_fold'))}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/><path d="${fo ? 'M13 10l2 2-2 2' : 'M16 10l-2 2 2 2'}"/></svg></button></div><nav>${`<a href="#deals" title="${esc(t('all'))}"${!active ? ' aria-current="page"' : ''}><span class="sic all"></span><span>${esc(t('all'))}</span><b>${lo.length}</b></a>`}${CATKEYS.map((k) => `<a href="#category-${k}" title="${esc(catName(k))}"${active === k ? ' aria-current="page"' : ''}${n.get(k) ? '' : ' class="dim"'}><span class="sic" style="--k:${CATCOLOR[k]}">${icon(k)}</span><span>${esc(catName(k))}</span>${n.get(k) ? `<b>${n.get(k)}</b>` : ''}</a>`).join('')}</nav></aside>`;
 }
 function catRail(active) {
   return `<div class="chips crail">${['', ...CATKEYS].map((k) => `<a class="chip" href="${k ? '#category-' + k : '#deals'}" ${active === k ? 'aria-current="page"' : ''} ${k ? `style="--k:${CATCOLOR[k]}"` : ''}>${k ? '<i></i>' : ''}${esc(k ? catName(k) : t('all'))}</a>`).join('')}</div>`;
@@ -265,7 +274,7 @@ function dealsPage(title, extra = {}, activeCat = '') {
   const r = filterOffers(liveOffers(), { ...S.pf, ...extra });
   if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   const ex = S.pf.q ? searchExtras(S.pf.q) : '';
-  return `${storeStrip()}<div class="lay">${sideCats(activeCat)}<div class="mainc">
+  return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats(activeCat)}<div class="mainc">
     <div class="phead"><h1>${esc(title)}</h1>${S.pf.q && !r.length ? '' : hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
     ${catRail(activeCat)}${filters(['cat'])}${ex}${ex ? `<div class="sech" style="margin-top:22px"><h2>${esc(t('deals'))} <span class="note">${r.length}</span></h2></div>` : ''}${grid(r, liveOffers().length ? (ex ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
 }
@@ -367,7 +376,7 @@ function welcomeCard(lo) {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-ws-lang],[data-ws-em],[data-ws-fav],[data-ws-done]'); if (!b) return; e.preventDefault();
   if (b.dataset.wsLang) { LANG = b.dataset.wsLang; setMe({ lang: LANG }); }
-  else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); }
+  else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); if (b.classList.contains('stb')) setMe({ setup: 1 }); }
   else if (b.dataset.wsFav) { const id = b.dataset.wsFav, f = ME.fav || []; setMe({ fav: f.includes(id) ? f.filter((x) => x !== id) : [...f, id] }); S.wsKeep = true; }
   else if (b.hasAttribute('data-ws-done')) { setMe({ setup: 1 }); S.wsKeep = false; }
   render(true);
@@ -378,8 +387,29 @@ function newSince(lo) {
   const w = (ME.watches || []).map((x) => wordRes(x));
   return lo.filter((o) => (o.createdAt || 0) > since && ((ME.fav || []).includes(o.storeId) || w.some((rs) => rs.every((r) => r.test(hay(o)))))).sort((a, b) => promoPct(b) - promoPct(a));
 }
+// First visit: ask where the shopper is before anything else, so the first offers they see are local.
+const needStart = () => !ME.setup && !S.pf.em && !(ME.fav || []).length && !S.loc;
+function vStart() {
+  const B = (attr, v, on, label, cls = 'chip') => `<button type="button" class="${cls}${on ? ' on' : ''}" ${attr}="${esc(v)}" aria-pressed="${on}">${label}</button>`;
+  return `<section class="start" aria-labelledby="stH"><div class="chips stlang">${LANGS.map(([k, n]) => B('data-ws-lang', k, LANG === k, esc(n))).join('')}</div>
+    <h1 id="stH">${esc(t('st_title'))}</h1><p class="sub">${esc(t('st_sub'))}</p>
+    <button type="button" class="pri stloc" data-act="stloc"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>${esc(t('st_loc'))}</button>
+    <p class="stor"><span>${esc(t('st_or'))}</span></p>
+    <div class="stem">${EM.map((e) => B('data-ws-em', e, S.pf.em === e, esc(emName(e)), 'stb')).join('')}</div>
+    <p class="note stpriv"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>${esc(t('st_priv'))}</p>
+    <p><button type="button" class="ghost" data-ws-done="skip">${esc(t('ws_skip'))}</button></p></section>`;
+}
+document.addEventListener('click', (e) => { if (!e.target.closest('[data-act="stloc"]')) return; e.preventDefault(); setMe({ setup: 1 }); askLocation(); location.hash = '#near'; });
+// Home: the shopper's list priced at nearby stores, in one line, above the deals.
+function listMini() {
+  if (typeof computeBasket !== 'function' || !ME.list.some((i) => !i.done)) return '';
+  const prev = S.bk; S.bk = 'mine'; let B; try { B = computeBasket(); } finally { S.bk = prev; }
+  const n = ME.list.filter((i) => !i.done).length, best = B.perStore[0];
+  return `<a class="lmini" href="#compare" data-act="lsfull"><span><span class="lmt">${esc(t('lm_title', { n }))}</span><b>${best ? esc(t('lm_best', { s: sname(best.st), p: money(Math.round(best.total * 100) / 100) })) : esc(t('bk_none'))}</b></span><span class="lmb">${esc(t('nav_compare'))}</span></a>`;
+}
 function vHome() {
   if (S.pf.q) return dealsPage(t('deals'));
+  if (needStart()) return vStart();
   const lo = filterOffers(liveOffers(), { em: S.pf.em });
   const fl = liveFlyers().filter(isStoreFlyer).filter((f) => !S.pf.em || !(f.emirates || []).length || f.emirates.includes(S.pf.em));
   const tab = S.ftab, tc = trendingCounts();
@@ -391,10 +421,10 @@ function vHome() {
   const mine = lo.filter((o) => ME.fav.includes(o.storeId)).sort((a, b) => promoPct(b) - promoPct(a));
   const ending = lo.filter((o) => left(o.end) <= 1).sort((a, b) => promoPct(b) - promoPct(a));
   const T = (k, l) => `<button class="tab" data-act="ftab" data-k="${k}" aria-pressed="${tab === k}">${esc(t(l))}</button>`;
-  return `${storeStrip()}<div class="lay">${sideCats('')}<div class="mainc">
-    ${welcomeCard(lo)}
-    <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/UAE|الإمارات/, S.pf.em) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
+  return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats('')}<div class="mainc">
+    <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/the UAE|UAE|الإمارات/, emName(S.pf.em)) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
     ${catRail('')}
+    ${listMini()}
     ${camps.length ? `<div class="chips">${camps.map((c) => `<a class="chip camp" href="#campaign-${esc(c)}">${esc(CAMPAIGNS[c])}</a>`).join('')}</div>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2><div class="tabs2">${T('top', 'top_picks')}${T('latest', 'latest')}${T('ending', 'ending_soon')}</div></div>
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
