@@ -142060,18 +142060,18 @@
  },
  "meta": {
   "updated": "2026-12-08",
-  "ranAt": "2026-12-08T04:41:23.988Z",
+  "ranAt": "2026-12-08T06:06:54.590Z",
   "runs": [
    {
-    "id": "bodyshop-sale",
-    "title": "Body care sale",
+    "id": "lulu-px-chicken",
+    "title": "Fresh chicken – everyday prices",
     "ok": true,
     "found": 0,
+    "prices": 24,
     "added": 0,
     "changed": 0,
     "drops": 0,
-    "gone": 120,
-    "note": "feed empty: sale over"
+    "gone": 0
    }
   ],
   "imgCache": {
