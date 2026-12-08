@@ -50,8 +50,6 @@
   "owndays": "https://commons.wikimedia.org/wiki/Special:FilePath/Owndays.png"
  },
  "skip": [
-  "adnoc-oasis",
-  "splash",
   "2xl",
   "grandiose",
   "hamleys",
@@ -64,7 +62,6 @@
   "dubai-optical",
   "rivoli-eyezone",
   "lenskart",
-  "mothercare",
   "claires"
  ],
  "keep": [
@@ -178,7 +175,27 @@
   "rawabi-market",
   "select-market",
   "souk-al-mubarak-hypermarket",
-  "sun-and-sand-hypermarket"
+  "sun-and-sand-hypermarket",
+  "trolleys-supermarket",
+  "zain-mart-supermarket",
+  "coops-supermarket",
+  "gate",
+  "rishees-the-new-gen-hypermarket",
+  "renewed-ae",
+  "hylomart",
+  "peekabox",
+  "platable",
+  "yabalash",
+  "adnoc-oasis",
+  "zoom",
+  "splash",
+  "community-pharmacy",
+  "royal-furniture",
+  "mothercare",
+  "early-learning-centre",
+  "the-toy-store",
+  "healthhub-pharmacy",
+  "medon-pharmacy"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
