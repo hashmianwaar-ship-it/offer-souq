@@ -81,7 +81,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);flex-wrap:wrap}
 .welcome{border:2px solid #d61f26;margin-bottom:16px}.welcome h3{font-size:14px;margin:12px 0 6px}.welcome .chips{flex-wrap:wrap;overflow:visible}.welcome .chip.on{background:#1f2a37;color:#fff;border-color:#1f2a37}
 .fbbtn{position:fixed;bottom:16px;inset-inline-end:16px;z-index:60;background:#1f2a37;color:#fff;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:600;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}.fbbtn:hover,.fbbtn:focus-visible{background:#d61f26;color:#fff}@media print{.fbbtn{display:none}}
-.meta .chk{color:var(--grn,#0f8a4a);font-size:12px}
+.meta .chk{color:#0b6b37;font-size:12px}
 .hot{color:var(--redt);font-weight:700}
 .empty{grid-column:1/-1;text-align:center;padding:40px 16px;border:2px dashed var(--line);border-radius:14px;color:var(--mut)}
 .empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
@@ -158,7 +158,7 @@ label.chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;fon
 @keyframes artbubble{0%{opacity:0;transform:translateY(6px)}30%{opacity:.9}100%{opacity:0;transform:translateY(-10px)}}
 @keyframes artwave{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}
 @media (prefers-reduced-motion:reduce){.tile svg.art,.art *{animation:none!important}}
-.dropb{position:absolute;bottom:8px;inset-inline-start:8px;background:#0f8a4a;color:#fff;font-weight:600;font-size:12px;padding:3px 7px;border-radius:6px}
+.dropb{position:absolute;bottom:8px;inset-inline-start:8px;background:#0b7a3e;color:#fff;font-weight:600;font-size:12px;padding:3px 7px;border-radius:6px}
 .foot a{color:inherit;font-weight:700}
 .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
 table.t{border-collapse:collapse;width:100%;font-size:15px}
@@ -361,7 +361,7 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .mini{display:flex;flex-direction:column;height:100%;background:#fff;color:#1c1b22;border-top:8px solid var(--k)}
 .mband{background:var(--k);color:#fff;padding:10px 12px 12px;display:grid;gap:2px}
 .mband b{font-size:15.5px;font-weight:700;letter-spacing:-.01em}
-.mband span{font-size:12.5px;line-height:1.25;opacity:.92}
+.mband span{font-size:12.5px;line-height:1.25;opacity:1}
 .mrow{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;align-items:center;padding:7px 10px;border-bottom:1px dashed #e3e3e8}
 .mtxt{display:grid;gap:3px;justify-items:start;min-width:0}
 .mic{width:34px;height:34px;border-radius:8px;background:var(--k);display:grid;place-items:center}
@@ -526,7 +526,7 @@ h2{font-size:clamp(17px,1.7vw,20px);font-weight:600;letter-spacing:-.01em}
 .stile .stl{display:grid;place-items:center;width:100%;height:56px;font-weight:700;font-size:18px;color:var(--mut)}
 .stile .stl .slogo{max-width:120px;max-height:52px;width:auto;height:auto;object-fit:contain}
 .stile b{font-size:13.5px;font-weight:600;line-height:1.25}
-.stile span:last-child{font-size:12px;color:var(--grn,#0f8a4a)}
+.stile span:last-child{font-size:12px;color:var(--grn,#0b7a3e)}
 @media(max-width:600px){.stiles{grid-template-columns:repeat(2,minmax(0,1fr))}.segs{margin-top:12px}}
 /* price comparison */
 .cmpq input { width: 100%; max-width: 560px; padding: 10px 14px; border: 1px solid var(--line, #d9d9de); border-radius: 10px; font: inherit; }
@@ -559,7 +559,7 @@ ul.fuel .frow { display: flex; gap: 12px; align-items: flex-start; }
 .dsfbanner:focus-visible { outline: 3px solid #fde68a; outline-offset: 2px; }
 .dsfhigh { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
 .dsfhigh li { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); display: grid; gap: 4px; } .dsfhigh p { margin: 4px 0 0; }
-.goldstrip { background: #fefce8; border-color: #fde68a; } .goldstrip b { color: #a16207; }
+.goldstrip { background: #fefce8; border-color: #fde68a; } .goldstrip b { color: #8a5306; }
 .moneystrip { background: #ecfdf5; border-color: #a7f3d0; } .moneystrip b { color: #047857; }
 .fuelstrip .up { color: #b91c1c; font-weight: 700; } .fuelstrip .down { color: #047857; font-weight: 700; }
 .goldtbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -569,14 +569,14 @@ ul.fuel .frow { display: flex; gap: 12px; align-items: flex-start; }
 .fxtbl tr.on { background: color-mix(in srgb, #047857 8%, transparent); }
 .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: start; }
 .linkbtn small { color: var(--muted); margin-inline-start: 4px; }
-.trendbox { color: #a16207; } .trend { width: 100%; height: auto; max-width: 720px; }
+.trendbox { color: #8a5306; } .trend { width: 100%; height: auto; max-width: 720px; }
 .trend .tl { font-size: 12px; fill: var(--muted); } .trend .tv { font-size: 13px; font-weight: 700; fill: currentColor; }
 .gdcalc, .mnconv { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 12px; }
 .gdcalc label, .mnconv label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
 .gdcalc input, .gdcalc select, .mnconv input { font: inherit; font-size: 16px; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text, inherit); min-width: 130px; }
 .gdsum { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0; }
 .gdsum div { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; } .gdsum dt { font-size: 13px; color: var(--muted); } .gdsum dd { margin: 2px 0 0; font-weight: 700; font-variant-numeric: tabular-nums; }
-.gdsum .tot { border-color: #a16207; } .gdsum .tot dd { color: #a16207; font-size: 18px; }
+.gdsum .tot { border-color: #8a5306; } .gdsum .tot dd { color: #8a5306; font-size: 18px; }
 .fmark.aukind { font-size: 22px; background: var(--card); }
 .aushops { display: flex; flex-wrap: wrap; gap: 10px; }
 .aushop { display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: inherit; text-decoration: none; font-weight: 600; font-size: 14px; }
@@ -990,14 +990,14 @@ const EM = ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al K
 const EM_AR = { 'Abu Dhabi': 'أبوظبي', Dubai: 'دبي', Sharjah: 'الشارقة', Ajman: 'عجمان', 'Umm Al Quwain': 'أم القيوين', 'Ras Al Khaimah': 'رأس الخيمة', Fujairah: 'الفجيرة' };
 const emName = (e) => (typeof LANG !== 'undefined' && LANG === 'ar' && EM_AR[e]) || e;
 const CATS = [
-  ['groc', '#0f8a4a'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
-  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#e0661b'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#a16207'], ['money', '#047857'],
+  ['groc', '#0b7a3e'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
+  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#b8500f'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#8a5306'], ['money', '#047857'],
 ];
 const CATKEYS = CATS.map((c) => c[0]);
 const CATCOLOR = Object.fromEntries(CATS);
 const STYPES = { fuel: 'Petrol station', autocare: 'Car service & tyres', autoparts: 'Spare parts & accessories', motoparts: 'Motorbike parts & repair', jewel: 'Gold & jewellery', money: 'Money transfer & exchange', fashacc: 'Fashion jewellery & accessories', abaya: 'Abayas & modest wear', ent: 'Entertainment & cinemas', optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', play: 'Entertainment & play', travel: 'Travel & tourism', refurb: 'Refurbished electronics', other: 'Other' };
 // Service businesses (offers posted by the business through the portal; nearby listings from OpenStreetMap)
-const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#a16207'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['play', '🎠', '#e8590c'], ['travel', '✈️', '#0284c7']];
+const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#8a5306'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['play', '🎠', '#e8590c'], ['travel', '✈️', '#0284c7']];
 const SVC_KEYS = SVC.map((x) => x[0]);
 // Refurbished, renewed, open-box and pre-owned items: from refurbished stores, or marked so by the store's own listing
 const REFURB_RE = /\b(refurbished|renewed|open[ -]?box|pre-?owned|certified used|like new)\b/i;

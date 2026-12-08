@@ -4,14 +4,14 @@ const EM = ['Abu Dhabi', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al K
 const EM_AR = { 'Abu Dhabi': 'أبوظبي', Dubai: 'دبي', Sharjah: 'الشارقة', Ajman: 'عجمان', 'Umm Al Quwain': 'أم القيوين', 'Ras Al Khaimah': 'رأس الخيمة', Fujairah: 'الفجيرة' };
 const emName = (e) => (typeof LANG !== 'undefined' && LANG === 'ar' && EM_AR[e]) || e;
 const CATS = [
-  ['groc', '#0f8a4a'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
-  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#e0661b'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#a16207'], ['money', '#047857'],
+  ['groc', '#0b7a3e'], ['fresh', '#4b8f17'], ['bev', '#0b6fb8'], ['house', '#4f5fc9'], ['beau', '#0b8a8a'], ['baby', '#c2557e'], ['health', '#c62828'], ['elec', '#23317a'],
+  ['mobile', '#37474f'], ['appl', '#546e7a'], ['home', '#b8500f'], ['fash', '#ad1457'], ['kids', '#2a8be0'], ['sports', '#e65100'], ['pets', '#7b5e52'], ['stat', '#6a3d9a'], ['eye', '#0e7490'], ['fuel', '#b45309'], ['auto', '#1d4ed8'], ['gold', '#8a5306'], ['money', '#047857'],
 ];
 const CATKEYS = CATS.map((c) => c[0]);
 const CATCOLOR = Object.fromEntries(CATS);
 const STYPES = { fuel: 'Petrol station', autocare: 'Car service & tyres', autoparts: 'Spare parts & accessories', motoparts: 'Motorbike parts & repair', jewel: 'Gold & jewellery', money: 'Money transfer & exchange', fashacc: 'Fashion jewellery & accessories', abaya: 'Abayas & modest wear', ent: 'Entertainment & cinemas', optical: 'Eyewear & optical', aesthetic: 'Aesthetics & skin clinic', hyper: 'Hypermarket', super: 'Supermarket', elec: 'Electronics', fashion: 'Fashion', pharmacy: 'Pharmacy', home: 'Home & furniture', wholesale: 'Wholesale', salon: 'Salon & spa', laundry: 'Laundry & dry cleaning', carwash: 'Car wash', food: 'Restaurant & café', gym: 'Gym & fitness', clinic: 'Clinic & dental', tailor: 'Tailoring', repair: 'Phone & device repair', vet: 'Pet clinic & grooming', aesthetic: 'Aesthetics & skin clinic', fun: 'Cinema & fun', play: 'Entertainment & play', travel: 'Travel & tourism', refurb: 'Refurbished electronics', other: 'Other' };
 // Service businesses (offers posted by the business through the portal; nearby listings from OpenStreetMap)
-const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#a16207'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['play', '🎠', '#e8590c'], ['travel', '✈️', '#0284c7']];
+const SVC = [['salon', '✂️', '#d6457a'], ['laundry', '🧺', '#3b82f6'], ['carwash', '🚗', '#0891b2'], ['food', '🍽️', '#ea580c'], ['gym', '🏋️', '#16a34a'], ['clinic', '🩺', '#dc2626'], ['tailor', '🧵', '#7c3aed'], ['repair', '🔧', '#475569'], ['vet', '🐾', '#8a5306'], ['aesthetic', '💉', '#be185d'], ['fun', '🎬', '#9333ea'], ['play', '🎠', '#e8590c'], ['travel', '✈️', '#0284c7']];
 const SVC_KEYS = SVC.map((x) => x[0]);
 // Refurbished, renewed, open-box and pre-owned items: from refurbished stores, or marked so by the store's own listing
 const REFURB_RE = /\b(refurbished|renewed|open[ -]?box|pre-?owned|certified used|like new)\b/i;

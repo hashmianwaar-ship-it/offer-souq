@@ -24,7 +24,7 @@ async function allowed(url) {
 }
 async function page(url, wait) {
   const q = new URLSearchParams({ url, formats: 'text', unwrap: 'true' }); if (wait) q.set('wait', String(wait));
-  const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(150000) });
+  const r = await fetch(ENDPOINT + '?' + q, { headers: { Authorization: 'Bearer ' + TOKEN }, signal: AbortSignal.timeout(240000) });
   if (r.status === 402 || r.status === 403) throw Object.assign(new Error('Apify allowance used up'), { stop: true });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return await r.text();
