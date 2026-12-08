@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-08",
+ "liveOffers": 2516,
+ "coverage": {
+  "Abu Dhabi": 5,
+  "Dubai": 5,
+  "Sharjah": 5,
+  "Ajman": 4,
+  "Umm Al Quwain": 3,
+  "Ras Al Khaimah": 5,
+  "Fujairah": 4
+ },
+ "coverageTarget": 15,
+ "coverageChains": {
+  "Abu Dhabi": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket",
+   "Viva Supermarket"
+  ],
+  "Dubai": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket",
+   "Viva Supermarket"
+  ],
+  "Sharjah": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket",
+   "Sharjah Coop"
+  ],
+  "Ajman": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket"
+  ],
+  "Umm Al Quwain": [
+   "Carrefour",
+   "Kibsons",
+   "LuLu Hypermarket"
+  ],
+  "Ras Al Khaimah": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket",
+   "Viva Supermarket"
+  ],
+  "Fujairah": [
+   "Carrefour",
+   "Choithrams",
+   "Kibsons",
+   "LuLu Hypermarket"
+  ]
+ },
+ "freshPct": 99.8,
+ "freshTarget": 100,
+ "accuracy": {
+  "date": "2026-12-08",
+  "checked": 91,
+  "wrong": 7,
+  "rate": 7.7
+ },
+ "accuracyTarget": "< 3 per 100",
+ "arabicStores": "320 of 321",
+ "speed": "2.9 s to first offers on a simulated 4G phone (8 Dec)",
+ "speedTarget": "3 s"
+}

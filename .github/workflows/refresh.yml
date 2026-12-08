@@ -58,7 +58,8 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           [ -f prices.json ] && cp prices.json app/prices.json
           python3 scripts/slim-data.py
-          git add data.min.json data.json card-offers.json prices.json app/prices.json scripts/card-offers-*.tsv scripts/svc-offers-*.tsv scripts/card-photos.json
+          python3 scripts/readiness.py > /dev/null || true
+          git add data.min.json data.json reports/readiness.json card-offers.json prices.json app/prices.json scripts/card-offers-*.tsv scripts/svc-offers-*.tsv scripts/card-photos.json
           git diff --cached --quiet || git commit -m "Refresh offers $(date -u +%F)"
           git pull --rebase -X theirs || git pull --rebase
           git push
