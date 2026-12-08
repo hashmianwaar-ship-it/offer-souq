@@ -400,6 +400,30 @@ function vStart() {
     <p><button type="button" class="ghost" data-ws-done="skip">${esc(t('ws_skip'))}</button></p></section>`;
 }
 document.addEventListener('click', (e) => { if (!e.target.closest('[data-act="stloc"]')) return; e.preventDefault(); setMe({ setup: 1 }); askLocation(); location.hash = '#near'; });
+// Home: everything near the shopper at a glance: the biggest real discount, their list's cheapest store, this month's
+// petrol price, bank card offers and how many stores are close by. Each tile opens the page behind it.
+function glance(lo) {
+  const place = S.loc && !S.loc.area ? t('bk_you') : placeLabel() ? emName(placeLabel()) : t('all_uae');
+  const ok = (o) => o.now != null && pct(o) > 0 && pct(o) <= 75 && storeOf(o.storeId) && !isSvcStore(storeOf(o.storeId));
+  const EVERY = ['groc', 'fresh', 'bev', 'house', 'baby', 'health', 'beau'];
+  const sc = (o) => ((ME.fav || []).includes(o.storeId) ? 1000 : 0) + (EVERY.includes(catKey(o.cat)) ? 500 : 0) + Math.min(pct(o), 60);
+  const top = lo.filter(ok).sort((a, b) => sc(b) - sc(a) || (b.createdAt || 0) - (a.createdAt || 0))[0];
+  const T = (href, cls, ic, lab, val, sub) => `<a class="gt ${cls}" href="${href}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic}</svg><span class="gl">${esc(lab)}</span><b>${esc(val)}</b>${sub ? `<span class="gs">${esc(sub)}</span>` : ''}</a>`;
+  const out = [];
+  if (top) { const st = storeOf(top.storeId); out.push(`<a class="gtop" href="#offer-${esc(top.id)}"><span class="gtx"><span class="gl">${esc(t('gl_top'))}</span><b class="gtt">${esc(top.title)}</b><span class="gs">${esc(t('gl_top_sub', { s: sname(st), p: pct(top) }))}</span><span class="gp"><b>AED ${esc(money(top.now))}</b> <s>${esc(money(top.was))}</s></span></span><span class="glogo">${mark(st)}</span></a>`); }
+  let B = null; if (typeof computeBasket === 'function' && ME.list.some((i) => !i.done)) { const prev = S.bk; S.bk = 'mine'; try { B = computeBasket(); } finally { S.bk = prev; } }
+  const n = ME.list.filter((i) => !i.done).length, best = B && B.perStore[0];
+  const LI = '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>';
+  out.push(n ? T('#compare', 'gmint', LI, t('lm_title', { n }), best ? t('gl_list_v', { s: sname(best.st), p: money(Math.round(best.total * 100) / 100) }) : t('bk_none'), best ? t('gl_list_sub') : '') : T('#list', 'gmint', LI, t('mylist'), t('gl_list_new'), t('gl_list_new_sub')));
+  const F = window.FUEL && window.FUEL.prices;
+  if (F && F.super98) out.push(T('#fuel', 'gblue', '<path d="M4 20V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v15M3 20h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M7 8h4"/>', t('gl_fuel'), t('gl_fuel_v', { p: money(F.super98) }), F.special95 ? t('gl_fuel_s', { p: money(F.special95) }) : ''));
+  const co = liveCardOffers().filter((o) => !S.pf.em || (o.emirates || []).includes(S.pf.em));
+  if (co.length) out.push(T('#cards', 'gpeach', '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>', t('card_offers'), t('n_offers', { n: co.length }), t('gl_banks', { n: new Set(co.map((o) => o.card)).size })));
+  const real = S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id));
+  const near = S.loc ? real.filter((x) => { const r = nearestBranch(x); return r && r.km <= 5; }).length : S.pf.em ? real.filter((x) => branchesIn(x, S.pf.em) > 0).length : 0;
+  if (near) out.push(T('#stores', 'gwhite', '<path d="M4 9l1.5-5h13L20 9M4 9h16M4 9v11h16V9M9 20v-6h6v6"/>', t('gl_stores'), t('gl_stores_v', { n: near, a: place }), S.loc ? t('gl_5km') : ''));
+  return `<section class="glance" aria-label="${esc(t('gl_aria'))}">${out.join('')}</section>`;
+}
 // Home: the shopper's list priced at nearby stores, in one line, above the deals.
 function listMini() {
   if (typeof computeBasket !== 'function' || !ME.list.some((i) => !i.done)) return '';
@@ -422,9 +446,9 @@ function vHome() {
   const ending = lo.filter((o) => left(o.end) <= 1).sort((a, b) => promoPct(b) - promoPct(a));
   const T = (k, l) => `<button class="tab" data-act="ftab" data-k="${k}" aria-pressed="${tab === k}">${esc(t(l))}</button>`;
   return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats('')}<div class="mainc">
-    <div class="phead"><h1>${esc(areaOf() ? t('hero_area', { a: placeLabel() }) : S.pf.em ? t('hero').replace(/the UAE|UAE|الإمارات/, emName(S.pf.em)) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p>${hl([[lo.length, 'hl_deals'], [fl.length, 'hl_flyers'], [S.stores.filter((x) => !x.hidden && !x.cardOffer && !/^svc-/.test(x.id)).length, 'hl_stores'], [liveServiceOffers().length + liveCardOffers().length, 'hl_more']])}</div>
+    <div class="phead"><h1>${esc(S.loc && !S.loc.area ? t('gl_today_you') : placeLabel() ? t('gl_today', { a: emName(placeLabel()) }) : t('hero'))}</h1><p class="sub">${esc(t('hero_sub', { n: lo.length, s: new Set(lo.map((o) => o.storeId)).size }))}</p></div>
+    ${glance(lo)}
     ${catRail('')}
-    ${listMini()}
     ${camps.length ? `<div class="chips">${camps.map((c) => `<a class="chip camp" href="#campaign-${esc(c)}">${esc(CAMPAIGNS[c])}</a>`).join('')}</div>` : ''}
     <section class="sec"><div class="sech"><h2>${esc(t('flyers'))}</h2><div class="tabs2">${T('top', 'top_picks')}${T('latest', 'latest')}${T('ending', 'ending_soon')}</div></div>
       <div class="fgrid">${sorted.length ? sorted.slice(0, 8).map(flyerCard).join('') : `<div class="empty"><b>${esc(t('no_match'))}</b>${esc(t('nothing_yet'))}</div>`}</div>
