@@ -16,7 +16,13 @@ prices = json.load(open(os.path.join(R, 'prices.json'))).get('items', {})
 chains = {o['storeId'] for o in lo if o['storeId'] in groc} | {v['storeId'] for v in prices.values() if v['storeId'] in groc and v.get('list')}
 def in_em(sid, e):
     s = st[sid]; return e in (s.get('emirates') or []) or any(b.get('emirate') == e for b in s.get('branches', []))
-cov = {e: sorted(st[s]['name'] for s in chains if in_em(s, e)) for e in EMS}
+# A chain counts in an emirate where its prices apply there: an offer's own emirates (a branch flyer covers only its
+# branch's emirates), else the chain's emirates or branches for store-wide prices (website shelves and prices.json).
+shelf = {v['storeId'] for v in prices.values() if v['storeId'] in groc and v.get('list')}
+def applies(sid, e):
+    if sid in shelf and in_em(sid, e): return True
+    return any((e in o['emirates']) if o.get('emirates') else in_em(sid, e) for o in lo if o['storeId'] == sid)
+cov = {e: sorted(st[s]['name'] for s in chains if applies(s, e)) for e in EMS}
 # freshness: share of live auto offers whose list was checked within 2 days
 auto = [o for o in lo if fl[o['flyerId']].get('auto')]
 fresh = sum(1 for o in auto if fl[o['flyerId']].get('seen') and (T - datetime.date.fromisoformat(fl[o['flyerId']]['seen'])).days <= 2)

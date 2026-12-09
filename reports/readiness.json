@@ -2,20 +2,18 @@
  "date": "2026-12-09",
  "liveOffers": 3243,
  "coverage": {
-  "Abu Dhabi": 6,
+  "Abu Dhabi": 4,
   "Dubai": 7,
-  "Sharjah": 5,
-  "Ajman": 6,
+  "Sharjah": 6,
+  "Ajman": 4,
   "Umm Al Quwain": 3,
   "Ras Al Khaimah": 5,
-  "Fujairah": 4
+  "Fujairah": 3
  },
  "coverageTarget": 15,
  "coverageChains": {
   "Abu Dhabi": [
    "Carrefour",
-   "Choithrams",
-   "Grand Hypermarket",
    "Kibsons",
    "LuLu Hypermarket",
    "Viva Supermarket"
@@ -32,15 +30,14 @@
   "Sharjah": [
    "Carrefour",
    "Choithrams",
+   "Grand Hypermarket",
    "Kibsons",
    "LuLu Hypermarket",
    "Sharjah Coop"
   ],
   "Ajman": [
-   "Aswaaq",
    "Carrefour",
    "Choithrams",
-   "Grand Hypermarket",
    "Kibsons",
    "LuLu Hypermarket"
   ],
@@ -58,7 +55,6 @@
   ],
   "Fujairah": [
    "Carrefour",
-   "Choithrams",
    "Kibsons",
    "LuLu Hypermarket"
   ]
