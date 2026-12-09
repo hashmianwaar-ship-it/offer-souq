@@ -962,5 +962,121 @@
  "whsmith": {
   "file": "logos/whsmith.png",
   "from": "https://commons.wikimedia.org/wiki/Special:FilePath/WHSmith_logo.svg"
+ },
+ "elgrocer": {
+  "file": "logos/elgrocer.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/ElGrocer_Logo.png"
+ },
+ "crate-barrel": {
+  "file": "logos/crate-barrel.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/CrateandBarrelLogo.svg"
+ },
+ "lc-waikiki": {
+  "file": "logos/lc-waikiki.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/LC_Waikiki_logo.svg"
+ },
+ "petzone": {
+  "file": "logos/petzone.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/PETZONE-LOGO-MAIN.jpg"
+ },
+ "kinokuniya": {
+  "file": "logos/kinokuniya.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinokuniya_Logo.png"
+ },
+ "enoc": {
+  "file": "logos/enoc.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/ENOC_DL_logo.svg"
+ },
+ "harley-davidson-uae": {
+  "file": "logos/harley-davidson-uae.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Harley_Davidson_orange_logo.svg"
+ },
+ "damas": {
+  "file": "logos/damas.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Damas_Logo.png"
+ },
+ "pure-gold": {
+  "file": "logos/pure-gold.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pure_Gold_Jewellers_logo.jpg"
+ },
+ "bhima-jewellers": {
+  "file": "logos/bhima-jewellers.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhima_Jewellers_logo.svg"
+ },
+ "travelex": {
+  "file": "logos/travelex.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Travelex_logo.svg"
+ },
+ "samsung-store": {
+  "file": "logos/samsung-store.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Orig_Wordmark_BLACK_RGB.png"
+ },
+ "lifestyle": {
+  "file": "logos/lifestyle.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Lifestyle_Stores_-_New.jpg"
+ },
+ "accessorize": {
+  "file": "logos/accessorize.png",
+  "from": "https://www.accessorize.com/on/demandware.static/-/Library-Sites-accessorize-content-global/default/dw95665514/global/logo.svg"
+ },
+ "al-ain-pharmacy": {
+  "file": "logos/al-ain-pharmacy.png",
+  "from": "https://alainpharmacy-ae.gumlet.io/media/logo/stores/1/Logo-with-Flag_1.gif"
+ },
+ "al-ghurair-exchange": {
+  "file": "logos/al-ghurair-exchange.png",
+  "from": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679a5ca0994285a5ccae1bbb_Layer_1.svg"
+ },
+ "al-huzaifa": {
+  "file": "logos/al-huzaifa.png",
+  "from": "https://www.alhuzaifa.com/static/version1796814673/frontend/Primariu/alhuzaifa/en_US/images/logo/logo.svg"
+ },
+ "aldo-accessories": {
+  "file": "logos/aldo-accessories.png",
+  "from": "http://www.aldoshoes.com/cdn/shop/files/Aldo-Logo-Black.png?height=628&pad_color=ffffff&v=1755802087&width=1200"
+ },
+ "barakat": {
+  "file": "logos/barakat.png",
+  "from": "https://media.barakatfresh.ae/media/favicon/stores/3/BKT_PNG.png"
+ },
+ "careem-quik": {
+  "file": "logos/careem-quik.png",
+  "from": "https://www.careem.com/favicon.svg"
+ },
+ "claires": {
+  "file": "logos/claires.png",
+  "from": "https://www.claires.com/cdn/shop/t/29/assets/claires-logo.svg?v=169962703246822770911785902045"
+ },
+ "honda-motorcycles": {
+  "file": "logos/honda-motorcycles.png",
+  "from": "https://edge.sitecorecloud.io/hondamotorc2d92-hondaworldf764-prod3600-398c/media/Honda/Honda-Logo/HeaderNewlogo-Updt.png?h=70&amp;iar=0&amp;w=770"
+ },
+ "joyalukkas-exchange": {
+  "file": "logos/joyalukkas-exchange.png",
+  "from": "https://api.shahidrafi.online/uploads/site_logo_d416c0e672.svg"
+ },
+ "khazana-jewellery": {
+  "file": "logos/khazana-jewellery.png",
+  "from": "https://www.khazanajewellery.com/on/demandware.static/-/Sites-KhazanaJewellery-Library/default/dwffccc6d7/images//Home_Page/Header/Logo header Desktop.svg"
+ },
+ "meena-jewellers": {
+  "file": "logos/meena-jewellers.png",
+  "from": "https://meenajewellers.com/img/cms/meena-jewels-logo-no-tagline.png"
+ },
+ "orient-exchange": {
+  "file": "logos/orient-exchange.png",
+  "from": "https://www.orientexchange.com/TemplateAssets/Images/logoOrient.png"
+ },
+ "sharaf-exchange": {
+  "file": "logos/sharaf-exchange.png",
+  "from": "https://sharafexchange.ae/engine/wp-content/uploads/2024/12/licensed-by-blue.png"
+ },
+ "sporter": {
+  "file": "logos/sporter.png",
+  "from": "https://www.sporter.com/images/new_logo.svg"
+ },
+ "tyreplus": {
+  "file": "logos/tyreplus.png",
+  "from": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
  }
 }
