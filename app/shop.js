@@ -42,7 +42,7 @@ function render(force) {
   }
   $('.foot').style.display = con ? 'none' : '';
   { let fb = $('#fbbtn'); if (!fb) { fb = document.createElement('a'); fb.id = 'fbbtn'; fb.className = 'fbbtn'; fb.href = '#report'; fb.setAttribute('data-fb', ''); document.body.appendChild(fb); }
-    fb.textContent = '💬 ' + t('fb_btn'); fb.style.display = con || cur === 'report' ? 'none' : ''; }
+    fb.innerHTML = `<span aria-hidden="true">💬</span><span class="fbl"> ${esc(t('fb_btn'))}</span>`; fb.setAttribute('aria-label', t('fb_btn')); fb.title = t('fb_btn'); fb.style.display = con || cur === 'report' ? 'none' : ''; }
   document.body.classList.toggle('con', con);
   $('#foottext').innerHTML = `${esc(t('footer'))} <a href="#partner">${esc(t('p_footer'))}</a> · <a href="#credits">${esc(t('credits'))}</a> · <a href="#terms">${esc(t('terms'))}</a> · <a href="#report">${esc(t('rp_link'))}</a><div class="fdisc">${esc(t('disc_short'))} © 2026 Offer Souq. ${esc(t('rights'))}</div>`;
   if (con && S.ready && !team()) { $('#view').innerHTML = `<div class="pagehead"><h1>The console is for the content team</h1><p class="sub">Ask the owner for Contributor or Editor access.</p><p><a class="btn" href="#home">Back to offers</a></p></div>`; return; }
@@ -275,7 +275,7 @@ function dealsPage(title, extra = {}, activeCat = '') {
   if (S.pf.q && !activeCat) title = t('srch_title', { q: S.pf.q });
   const ex = S.pf.q ? searchExtras(S.pf.q) : '';
   return `${storeStrip()}<div class="lay${sideFolded() ? ' folded' : ''}">${sideCats(activeCat)}<div class="mainc">
-    <div class="phead"><h1>${esc(title)}</h1>${S.pf.q && !r.length ? '' : hl([[r.length, 'hl_deals'], [storesOf(r), 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
+    <div class="phead"><h1>${esc(title)}</h1>${S.pf.q && !r.length ? '' : hl([[r.length, 'hl_deals'], [storesOf(r), S.pf.q ? 'hl_stores_deals' : 'hl_stores'], [new Set(r.map((o) => o.cat)).size, 'hl_cats']])}<p class="count">${esc(S.pf.q ? t('results_for', { n: r.length, q: S.pf.q }) : t('results', { n: r.length }))}${filtered() ? ` · <button class="ghost" data-act="clear">${esc(t('clear'))}</button>` : ''}</p></div>
     ${catRail(activeCat)}${filters(['cat'])}${ex}${ex ? `<div class="sech" style="margin-top:22px"><h2>${esc(t('deals'))} <span class="note">${r.length}</span></h2></div>` : ''}${grid(r, liveOffers().length ? (ex ? t('srch_none_deals') : '') : t('nothing_yet'))}</div></div>`;
 }
 // Search also finds stores (by name or type) and their current flyers, so a store with no product deals still shows up.
