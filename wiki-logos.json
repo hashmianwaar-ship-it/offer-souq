@@ -1,0 +1,44 @@
+{
+ "apple-store": {
+  "qid": "Q421253",
+  "label": "Apple Store",
+  "desc": "retail store chain for Apple products",
+  "file": "Apple Store.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_Store.png"
+ },
+ "skechers": {
+  "qid": "Q2945643",
+  "label": "Skechers",
+  "desc": "American shoe company",
+  "file": "Skechers.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skechers.svg"
+ },
+ "whsmith": {
+  "qid": "Q1548712",
+  "label": "WHSmith",
+  "desc": "British retailer",
+  "file": "WHSmith logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:WHSmith_logo.svg"
+ },
+ "circle-k": {
+  "qid": "Q3268010",
+  "label": "Circle K",
+  "desc": "international convenience store chain owned by Alimentation Couche-Tard",
+  "file": "Circle K logo 2015.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Circle_K_logo_2015.svg"
+ },
+ "seven-eleven": {
+  "qid": "Q259340",
+  "label": "7-Eleven",
+  "desc": "American convenience store chain",
+  "file": "7-Eleven logo 2021.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:7-Eleven_logo_2021.svg"
+ },
+ "accessorize": {
+  "qid": "Q3069980",
+  "label": "Monsoon Accessorize",
+  "desc": "British private limited company",
+  "file": "Monsoon accessorize logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monsoon_accessorize_logo.svg"
+ }
+}
