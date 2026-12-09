@@ -1,12 +1,16 @@
-FAIL bateel: HTTP Error 502: Bad Gateway
-FAIL fun-city: no logo found
-FAIL magic-planet: HTTP Error 502: Bad Gateway
-FAIL magrudys: no logo found
-OK   nayomi: https://ae.nayomi.com/cdn/shop/files/Tabby_Logo.svg?v=1736768249&amp;width=39
-FAIL optivision: no logo found
-FAIL petzone: HTTP Error 404: Not Found
-FAIL randb: no logo found
-FAIL sporter: no logo found
+OK   bhima-jewellers: https://commons.wikimedia.org/wiki/Special:FilePath/Bhima_Jewellers_logo.svg
+OK   crate-barrel: https://commons.wikimedia.org/wiki/Special:FilePath/CrateandBarrelLogo.svg
+OK   damas: https://commons.wikimedia.org/wiki/Special:FilePath/Damas_Logo.png
+OK   elgrocer: https://commons.wikimedia.org/wiki/Special:FilePath/ElGrocer_Logo.png
+OK   enoc: https://commons.wikimedia.org/wiki/Special:FilePath/ENOC_DL_logo.svg
+OK   harley-davidson-uae: https://commons.wikimedia.org/wiki/Special:FilePath/Harley_Davidson_orange_logo.svg
+OK   kinokuniya: https://commons.wikimedia.org/wiki/Special:FilePath/Kinokuniya_Logo.png
+OK   lc-waikiki: https://commons.wikimedia.org/wiki/Special:FilePath/LC_Waikiki_logo.svg
+OK   lifestyle: https://commons.wikimedia.org/wiki/Special:FilePath/Lifestyle_Stores_-_New.jpg
+OK   petzone: https://commons.wikimedia.org/wiki/Special:FilePath/PETZONE-LOGO-MAIN.jpg
+OK   pure-gold: https://commons.wikimedia.org/wiki/Special:FilePath/Pure_Gold_Jewellers_logo.jpg
+OK   samsung-store: https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Orig_Wordmark_BLACK_RGB.png
+OK   travelex: https://commons.wikimedia.org/wiki/Special:FilePath/Travelex_logo.svg
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd

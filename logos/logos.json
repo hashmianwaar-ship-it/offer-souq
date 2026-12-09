@@ -1,4 +1,56 @@
 {
+ "bhima-jewellers": {
+  "file": "logos/bhima-jewellers.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhima_Jewellers_logo.svg"
+ },
+ "crate-barrel": {
+  "file": "logos/crate-barrel.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/CrateandBarrelLogo.svg"
+ },
+ "damas": {
+  "file": "logos/damas.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Damas_Logo.png"
+ },
+ "elgrocer": {
+  "file": "logos/elgrocer.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/ElGrocer_Logo.png"
+ },
+ "enoc": {
+  "file": "logos/enoc.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/ENOC_DL_logo.svg"
+ },
+ "harley-davidson-uae": {
+  "file": "logos/harley-davidson-uae.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Harley_Davidson_orange_logo.svg"
+ },
+ "kinokuniya": {
+  "file": "logos/kinokuniya.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinokuniya_Logo.png"
+ },
+ "lc-waikiki": {
+  "file": "logos/lc-waikiki.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/LC_Waikiki_logo.svg"
+ },
+ "lifestyle": {
+  "file": "logos/lifestyle.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Lifestyle_Stores_-_New.jpg"
+ },
+ "petzone": {
+  "file": "logos/petzone.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/PETZONE-LOGO-MAIN.jpg"
+ },
+ "pure-gold": {
+  "file": "logos/pure-gold.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Pure_Gold_Jewellers_logo.jpg"
+ },
+ "samsung-store": {
+  "file": "logos/samsung-store.png",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Orig_Wordmark_BLACK_RGB.png"
+ },
+ "travelex": {
+  "file": "logos/travelex.svg",
+  "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Travelex_logo.svg"
+ },
  "autopro": {
   "file": "logos/autopro.png",
   "from": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
