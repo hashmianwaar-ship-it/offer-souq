@@ -1,0 +1,496 @@
+{
+ "namshi": {
+  "name": "Namshi",
+  "site": "https://www.namshi.com",
+  "hits": [
+   {
+    "n": 2,
+    "url": "https://f.nooncdn.com/s/app/com/namshi/images/namshi_og_en-2.jpg"
+   }
+  ]
+ },
+ "optivision": {
+  "name": "Optivision",
+  "site": "https://www.optivision.ae",
+  "hits": []
+ },
+ "careem-quik": {
+  "name": "Careem Quik",
+  "site": "https://www.careem.com/en-AE/quik/",
+  "hits": [
+   {
+    "n": 2,
+    "url": "https://www.careem.com/favicon.svg"
+   }
+  ]
+ },
+ "bateel": {
+  "name": "Bateel",
+  "site": "https://bateel.com",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://bateel.com/images/icons/Bateel-ico.png"
+   }
+  ]
+ },
+ "barakat": {
+  "name": "Barakat",
+  "site": "https://barakatfresh.ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://media.barakatfresh.ae/media/favicon/stores/3/BKT_PNG.png"
+   },
+   {
+    "n": 2,
+    "url": "https://barakatfresh.ae/_next/static/media/barakat-logo-en-primary.2c1fe12c.png"
+   }
+  ]
+ },
+ "ajmal-perfumes": {
+  "name": "Ajmal Perfumes",
+  "site": "https://www.ajmalperfume.com",
+  "hits": [],
+  "err": "The read operation timed out"
+ },
+ "pottery-barn-kids": {
+  "name": "Pottery Barn Kids",
+  "site": "https://www.potterybarnkids.ae",
+  "hits": [],
+  "err": "HTTP Error 503: Service Unavailable"
+ },
+ "sporter": {
+  "name": "Sporter",
+  "site": "https://www.sporter.com/en-ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.sporter.com/favicon.ico/?v=1"
+   },
+   {
+    "n": 2,
+    "url": "https://www.sporter.com/images/new_logo.svg"
+   }
+  ]
+ },
+ "magrudys": {
+  "name": "Magrudy's",
+  "site": "https://www.magrudy.com",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://ik.imagekit.io/fyhgllupa/IMG-20260521-WA0004.jpg"
+   },
+   {
+    "n": 2,
+    "url": "https://www.magrudy.com/icons/icon-192.png"
+   }
+  ]
+ },
+ "prowash": {
+  "name": "ProWash",
+  "site": "https://www.autopro.ae/prowash",
+  "hits": [
+   {
+    "n": 2,
+    "url": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/favicon/corner-red-32x32.png"
+   },
+   {
+    "n": 4,
+    "url": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
+   }
+  ]
+ },
+ "honda-motorcycles": {
+  "name": "Honda Motorcycles (Trading Enterprises)",
+  "site": "https://honda-mideast.com/en-ae/about-us/dealer-uae",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://edge.sitecorecloud.io/hondamotorc2d92-hondaworldf764-prod3600-398c/media/Honda/Honda-Logo/HeaderNewlogo-Updt.png?h=70&amp;iar=0&amp;w=770"
+   }
+  ]
+ },
+ "hanayen": {
+  "name": "Hanayen",
+  "site": "https://hanayen.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://hanayen.com/cdn/shop/files/black-sheila-with-hanayen-crystal-logo-hanayen-sheila-luxury-abaya-online-43023009612030_2048x2048.jpg?v=1728375615"
+   },
+   {
+    "n": 2,
+    "url": "https://hanayen.com/cdn/shop/files/black-sheila-with-hanayen-crystal-logo-hanayen-sheila-luxury-abaya-online-43023009677566_2048x2048.jpg?v=1728375618"
+   },
+   {
+    "n": 3,
+    "url": "https://hanayen.com/cdn/shop/files/plain-sheila-with-hanayen-small-logo-hanayen-sheila-luxury-abaya-online-43023006040318_2048x2048.jpg?v=1728375628"
+   }
+  ]
+ },
+ "malabar-gold": {
+  "name": "Malabar Gold & Diamonds",
+  "site": "https://www.malabargoldanddiamonds.com",
+  "hits": []
+ },
+ "al-romaizan": {
+  "name": "Al Romaizan Gold & Jewellery",
+  "site": "https://www.alromaizan.com",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://alromaizan.com/favicon.svg"
+   }
+  ]
+ },
+ "al-fardan-exchange": {
+  "name": "Al Fardan Exchange",
+  "site": "https://alfardanexchange.com/",
+  "hits": [],
+  "err": "The read operation timed out"
+ },
+ "joyalukkas-exchange": {
+  "name": "Joyalukkas Exchange",
+  "site": "https://www.joyalukkasexchange.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://api.shahidrafi.online/uploads/site_logo_d416c0e672.svg"
+   }
+  ]
+ },
+ "gcc-exchange": {
+  "name": "GCC Exchange",
+  "site": "https://www.gccexchange.com/",
+  "hits": [],
+  "err": "robots.txt"
+ },
+ "al-huzaifa": {
+  "name": "Al Huzaifa Furniture",
+  "site": "https://www.alhuzaifa.com/en/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.alhuzaifa.com/static/version1796814673/frontend/Primariu/alhuzaifa/en_US/images/logo/logo.svg"
+   },
+   {
+    "n": 2,
+    "url": "https://www.alhuzaifa.com/static/version1796814673/frontend/Primariu/alhuzaifa/en_US/images/logo/logo-fixed.svg"
+   },
+   {
+    "n": 3,
+    "url": "https://www.alhuzaifa.com/media/favicon/stores/1/fav-1.png"
+   }
+  ]
+ },
+ "nayomi": {
+  "name": "Nayomi",
+  "site": "https://ae.nayomi.com",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://ae.nayomi.com/cdn/shop/files/App_Icon_44266b5f-1ddd-4d02-983f-eb2be76050e0.jpg?crop=center&height=32&v=1747117836&width=32"
+   },
+   {
+    "n": 2,
+    "url": "http://ae.nayomi.com/cdn/shop/files/Nayomi_Monogram.png?v=1741849955"
+   }
+  ]
+ },
+ "accessorize": {
+  "name": "Accessorize",
+  "site": "https://www.accessorize.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.accessorize.com/on/demandware.static/-/Library-Sites-accessorize-content-global/default/dw95665514/global/logo.svg"
+   },
+   {
+    "n": 2,
+    "url": "https://www.accessorize.com/on/demandware.static/-/Library-Sites-accessorize-content-global/default/dwfbb74cc8/global/logo_white.svg"
+   },
+   {
+    "n": 3,
+    "url": "https://www.accessorize.com/on/demandware.static/Sites-accessorize-global-Site/-/default/dw126857ed/images/favicons/favicon-32.png"
+   },
+   {
+    "n": 4,
+    "url": "https://www.accessorize.com/on/demandware.static/Sites-accessorize-global-Site/-/default/dw70a7ac51/images/favicons/favicon-57.png"
+   },
+   {
+    "n": 5,
+    "url": "https://www.accessorize.com/on/demandware.static/Sites-accessorize-global-Site/-/default/dw6d0526ad/images/favicons/favicon-76.png"
+   },
+   {
+    "n": 6,
+    "url": "https://www.accessorize.com/on/demandware.static/Sites-accessorize-global-Site/-/default/dw8a03bb4f/images/favicons/favicon-96.png"
+   }
+  ]
+ },
+ "lovisa": {
+  "name": "Lovisa",
+  "site": "https://www.lovisa.com/",
+  "hits": []
+ },
+ "claires": {
+  "name": "Claire's",
+  "site": "https://www.claires.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.claires.com/cdn/shop/t/29/assets/claires-logo.svg?v=169962703246822770911785902045"
+   },
+   {
+    "n": 2,
+    "url": "https://www.claires.com/cdn/shop/files/favicon.png?crop=center&height=32&v=1773163244&width=32"
+   },
+   {
+    "n": 3,
+    "url": "https://www.claires.com/cdn/shop/files/favicon.png?v=1773163244&width=32"
+   },
+   {
+    "n": 4,
+    "url": "https://www.claires.com/cdn/shop/files/favicon.png?v=1773163244&width=180"
+   },
+   {
+    "n": 5,
+    "url": "https://www.claires.com/cdn/shop/files/updatedfavicon.png?v=1784566041&width=1200"
+   }
+  ]
+ },
+ "aldo-accessories": {
+  "name": "Aldo Accessories",
+  "site": "https://www.aldoshoes.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.aldoshoes.com/cdn/shop/files/logo_favi_5d43f08b-962c-4e4b-a979-50df6fcaf0d0.png?crop=center&height=32&v=1756912493&width=32"
+   },
+   {
+    "n": 2,
+    "url": "http://www.aldoshoes.com/cdn/shop/files/Aldo-Logo-Black.png?height=628&pad_color=ffffff&v=1755802087&width=1200"
+   }
+  ]
+ },
+ "lari-exchange": {
+  "name": "Lari Exchange",
+  "site": "https://www.lariexchange.com/",
+  "hits": [],
+  "err": "The read operation timed out"
+ },
+ "orient-exchange": {
+  "name": "Orient Exchange",
+  "site": "https://www.orientexchange.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.orientexchange.com/TemplateAssets/Images/logoOrient.png"
+   },
+   {
+    "n": 2,
+    "url": "https://www.orientexchange.com/TemplateAssets/Images/1.png"
+   },
+   {
+    "n": 3,
+    "url": "https://www.orientexchange.com/TemplateAssets/Images/favICOn.png"
+   }
+  ]
+ },
+ "al-ghurair-exchange": {
+  "name": "Al Ghurair Exchange",
+  "site": "https://www.alghurairexchange.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679a5ca0994285a5ccae1bbb_Layer_1.svg"
+   },
+   {
+    "n": 2,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679b524691f7553e29a83eb6_Frame%201707482130.jpg"
+   },
+   {
+    "n": 3,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679b557edf8d0db98ffbb3f1_Frame%201707482142.jpg"
+   },
+   {
+    "n": 4,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679b557edb55be85d3d830af_Frame%201707482145.jpg"
+   },
+   {
+    "n": 5,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679b557cdefe410aa0b4dea8_Frame%201707482137.jpg"
+   },
+   {
+    "n": 6,
+    "url": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679b557c2b830ac8fd8b011e_Frame%201707482136.jpg"
+   }
+  ]
+ },
+ "wall-street-exchange": {
+  "name": "Wall Street Exchange",
+  "site": "https://www.wallstreet.ae/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "sharaf-exchange": {
+  "name": "Sharaf Exchange",
+  "site": "https://www.sharafexchange.ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://sharafexchange.ae/engine/wp-content/uploads/2024/12/licensed-by-white.png"
+   },
+   {
+    "n": 2,
+    "url": "https://sharafexchange.ae/engine/wp-content/uploads/2024/12/licensed-by-blue.png"
+   },
+   {
+    "n": 3,
+    "url": "https://www.sharafexchange.ae/_next/static/media/logo-white.6ecfec1d.svg"
+   },
+   {
+    "n": 5,
+    "url": "https://www.sharafexchange.ae/icon.png"
+   }
+  ]
+ },
+ "al-ahalia-exchange": {
+  "name": "Al Ahalia Exchange",
+  "site": "https://www.alahaliaexchange.com/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "rak-coop": {
+  "name": "RAK Coop",
+  "site": "https://www.rakcoop.com/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "planet-pharmacy": {
+  "name": "Planet Pharmacy",
+  "site": "https://www.planetpharmacies.com/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "al-ain-pharmacy": {
+  "name": "Al Ain Pharmacy",
+  "site": "https://www.alainpharmacy.ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://alainpharmacy-ae.gumlet.io/media/logo/stores/1/Logo-with-Flag_1.gif"
+   },
+   {
+    "n": 2,
+    "url": "https://alainpharmacy.ae/media/favicon/stores/1/Favicon-Icon_64x64_Final2.png"
+   }
+  ]
+ },
+ "tavola": {
+  "name": "Tavola",
+  "site": "https://www.tavola.ae/",
+  "hits": [],
+  "err": "The read operation timed out"
+ },
+ "probike": {
+  "name": "Probike",
+  "site": "https://www.probike.ae/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "plug-ins": {
+  "name": "Plug-Ins Electronix",
+  "site": "https://www.pluginselectronix.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.pluginselectronix.com/wp-content/uploads/2017/02/pluginselectronixfavicon-150x150.png"
+   },
+   {
+    "n": 2,
+    "url": "https://www.pluginselectronix.com/wp-content/uploads/2017/02/pluginselectronixfavicon-300x300.png"
+   }
+  ]
+ },
+ "dynatrade": {
+  "name": "Dynatrade Auto Service",
+  "site": "https://www.dynatrade.ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://premium.digixonline.com/assets/images/domain-logos/1774370742_dyna.jpg"
+   }
+  ]
+ },
+ "tyreplus": {
+  "name": "TyrePlus",
+  "site": "https://www.tyreplus.ae/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/favicon/tyreplus.png?006171534"
+   },
+   {
+    "n": 2,
+    "url": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
+   }
+  ]
+ },
+ "duseja-motorcycles": {
+  "name": "Duseja Motorcycles",
+  "site": "https://www.dusejamotorcycles.com/",
+  "hits": [],
+  "err": "HTTP Error 502: Bad Gateway"
+ },
+ "sky-jewellery": {
+  "name": "Sky Jewellery",
+  "site": "https://www.skyjewellery.com/",
+  "hits": []
+ },
+ "meena-jewellers": {
+  "name": "Meena Jewellers",
+  "site": "https://www.meenajewellers.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://meenajewellers.com/img/meena-jewels-logo-no-tagline.svg"
+   },
+   {
+    "n": 2,
+    "url": "https://meenajewellers.com/img/cms/meena-jewels-logo-no-tagline.png"
+   },
+   {
+    "n": 4,
+    "url": "https://meenajewellers.com/apple-touch-icon.png"
+   },
+   {
+    "n": 5,
+    "url": "https://meenajewellers.com/favicon-32x32.png"
+   },
+   {
+    "n": 6,
+    "url": "https://meenajewellers.com/favicon-16x16.png"
+   }
+  ]
+ },
+ "khazana-jewellery": {
+  "name": "Khazana Jewellery",
+  "site": "https://www.khazanajewellery.com/",
+  "hits": [
+   {
+    "n": 1,
+    "url": "https://www.khazanajewellery.com/on/demandware.static/-/Sites-KhazanaJewellery-Library/default/dwffccc6d7/images//Home_Page/Header/Logo header Desktop.svg"
+   },
+   {
+    "n": 2,
+    "url": "https://www.khazanajewellery.com/on/demandware.static/Sites-KhazanaJewellery-Site/-/default/dw0cca4642/images/svgs/Logout.svg"
+   },
+   {
+    "n": 3,
+    "url": "https://www.khazanajewellery.com/on/demandware.static/Sites-KhazanaJewellery-Site/-/default/dw42828b99/images/favicons/favicon.svg"
+   }
+  ]
+ }
+}
