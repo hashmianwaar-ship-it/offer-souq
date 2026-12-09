@@ -1154,5 +1154,53 @@
  "probike": {
   "file": "logos/probike.png",
   "from": "shared by owner"
+ },
+ "hamleys": {
+  "file": "logos/hamleys.png",
+  "from": "shared by owner"
+ },
+ "magic-planet": {
+  "file": "logos/magic-planet.png",
+  "from": "shared by owner"
+ },
+ "magrudys": {
+  "file": "logos/magrudys.png",
+  "from": "shared by owner"
+ },
+ "eppco": {
+  "file": "logos/eppco.png",
+  "from": "shared by owner"
+ },
+ "fathima": {
+  "file": "logos/fathima.png",
+  "from": "shared by owner"
+ },
+ "fresh-and-more": {
+  "file": "logos/fresh-and-more.png",
+  "from": "shared by owner"
+ },
+ "sunrise-city": {
+  "file": "logos/sunrise-city.png",
+  "from": "shared by owner"
+ },
+ "fresh-n-plus": {
+  "file": "logos/fresh-n-plus.png",
+  "from": "shared by owner"
+ },
+ "granite-supermarket": {
+  "file": "logos/granite-supermarket.png",
+  "from": "shared by owner"
+ },
+ "rich-and-fresh": {
+  "file": "logos/rich-and-fresh.png",
+  "from": "shared by owner"
+ },
+ "al-rayan-supermarket": {
+  "file": "logos/al-rayan-supermarket.png",
+  "from": "shared by owner"
+ },
+ "kadooli": {
+  "file": "logos/kadooli.png",
+  "from": "shared by owner"
  }
 }

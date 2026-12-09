@@ -83,9 +83,7 @@
   "sporter": "https://www.sporter.com/images/new_logo.svg",
   "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
  },
- "skip": [
-  "hamleys"
- ],
+ "skip": [],
  "keep": [
   "abudhabicoop",
   "sharjahcoop",
@@ -243,7 +241,19 @@
   "planet-pharmacy",
   "plug-ins",
   "tavola",
-  "probike"
+  "probike",
+  "hamleys",
+  "magic-planet",
+  "magrudys",
+  "eppco",
+  "fathima",
+  "fresh-and-more",
+  "sunrise-city",
+  "fresh-n-plus",
+  "granite-supermarket",
+  "rich-and-fresh",
+  "al-rayan-supermarket",
+  "kadooli"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
