@@ -1,14 +1,12 @@
-FAIL al-fardan-exchange: The read operation timed out
-FAIL al-romaizan: no logo found
-FAIL barakat: no logo found
+FAIL bateel: HTTP Error 502: Bad Gateway
 FAIL fun-city: no logo found
-FAIL gcc-exchange: robots.txt
-FAIL hanayen: HTTP Error 404: Not Found
-FAIL joyalukkas-exchange: HTTP Error 502: Bad Gateway
 FAIL magic-planet: HTTP Error 502: Bad Gateway
+FAIL magrudys: no logo found
+OK   nayomi: https://ae.nayomi.com/cdn/shop/files/Tabby_Logo.svg?v=1736768249&amp;width=39
 FAIL optivision: no logo found
-FAIL pan-emirates: The read operation timed out
+FAIL petzone: HTTP Error 404: Not Found
 FAIL randb: no logo found
+FAIL sporter: no logo found
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd

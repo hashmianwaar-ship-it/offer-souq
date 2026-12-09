@@ -1,4 +1,8 @@
 {
+ "nayomi": {
+  "file": "logos/nayomi.svg",
+  "from": "https://ae.nayomi.com/cdn/shop/files/Tabby_Logo.svg?v=1736768249&amp;width=39"
+ },
  "autopro": {
   "file": "logos/autopro.png",
   "from": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png"
