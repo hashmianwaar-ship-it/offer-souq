@@ -84,13 +84,8 @@
   "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
  },
  "skip": [
-  "2xl",
-  "grandiose",
   "hamleys",
-  "plug-ins",
-  "dubai-optical",
-  "rivoli-eyezone",
-  "lenskart"
+  "plug-ins"
  ],
  "keep": [
   "abudhabicoop",
@@ -230,7 +225,17 @@
   "circle-k",
   "seven-eleven",
   "skechers",
-  "whsmith"
+  "whsmith",
+  "namshi",
+  "grandiose",
+  "sava",
+  "2xl",
+  "pan-emirates",
+  "randb",
+  "fun-city",
+  "dubai-optical",
+  "rivoli-eyezone",
+  "lenskart"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",

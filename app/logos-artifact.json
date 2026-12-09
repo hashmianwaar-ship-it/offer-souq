@@ -1078,5 +1078,45 @@
  "tyreplus": {
   "file": "logos/tyreplus.png",
   "from": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
+ },
+ "namshi": {
+  "file": "logos/namshi.png",
+  "from": "shared by owner"
+ },
+ "grandiose": {
+  "file": "logos/grandiose.png",
+  "from": "shared by owner"
+ },
+ "sava": {
+  "file": "logos/sava.png",
+  "from": "shared by owner"
+ },
+ "2xl": {
+  "file": "logos/2xl.png",
+  "from": "shared by owner"
+ },
+ "pan-emirates": {
+  "file": "logos/pan-emirates.png",
+  "from": "shared by owner"
+ },
+ "randb": {
+  "file": "logos/randb.png",
+  "from": "shared by owner"
+ },
+ "fun-city": {
+  "file": "logos/fun-city.png",
+  "from": "shared by owner"
+ },
+ "dubai-optical": {
+  "file": "logos/dubai-optical.png",
+  "from": "shared by owner"
+ },
+ "rivoli-eyezone": {
+  "file": "logos/rivoli-eyezone.png",
+  "from": "shared by owner"
+ },
+ "lenskart": {
+  "file": "logos/lenskart.png",
+  "from": "shared by owner"
  }
 }
