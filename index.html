@@ -2656,7 +2656,7 @@ const STAPLES = [
   ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|water bottle|kettle|indicator|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red|jug|crossbody|\bbag\b|glass|dishwasher|protection|biryani|\bset\b/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|ma.?a?moul|cake|update|milk|shake|pickle|rusk|juice|kefir|powder|premix|instant/],
   ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],
-  ['diapers', 'Diapers', 'حفاضات', /diapers?|nappies|baby pants/, /bag|rash|cream|cake|changing|pail/],
+  ['diapers', 'Diapers', 'حفاضات', /diapers?|nappies|baby pants/, /bag|rash cream|cream|cake|changing|pail/],
   ['tissues', 'Tissues & toilet rolls', 'مناديل', /tissue|toilet roll|kitchen roll|kitchen towel/, /holder|dispenser|box cover/],
 ];
 
@@ -2697,6 +2697,7 @@ function countOf(o) {
   const pk = /pack of (\d+)/.exec(s);
   if (n && pk && !new RegExp('pack of ' + n + '\\b').test(s.slice(0, m.index + 20))) n *= +pk[1];
   else if (!n && pk) n = +pk[1];
+  else if (n && m) { const xm = /^\s*[x×]\s*(\d+)\b(?!\s*(?:ply|g|gm|kg|ml|l|ltr|sheets?)\b)/.exec(s.slice(m.index + m[0].length)); if (xm) n *= +xm[1]; }  // '52 Count x 2' is 104
   return n ? { q: n, b: 'pc' } : null;
 }
 let JAC = 0.6;
