@@ -52,7 +52,7 @@ const results = [];
 const PFILE = new URL('../prices.json', import.meta.url);
 const PR = (() => { try { return JSON.parse(fs.readFileSync(PFILE, 'utf8')); } catch { return { items: {} }; } })();
 PR.items = PR.items || {};
-const GROC = new Set(['groc', 'fresh', 'bev', 'house']);
+const GROC = new Set(['groc', 'fresh', 'bev', 'house', 'baby']);  // categories whose regular prices feed the comparison and basket
 const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean); // manual runs: only these source ids (prefixes)
 const STARTED = Date.now(), BUDGET = 38 * 60e3; // stop starting new pages after 38 minutes so the run always saves
 async function doSource(id, src) {
@@ -81,6 +81,7 @@ async function doSource(id, src) {
     if (src.prices) { Object.assign(row, { ok: true, found: 0, prices: (PR.items[id]?.list || []).length, added: 0, changed: 0, drops: 0, gone: 0 }); console.log(`✓ ${row.title}: ${row.prices} shelf prices`); results.push(row); return; }
     const items = all.filter((x) => (x.was && x.was > x.now) || x.pct > 0).slice(0, 120);
     if (!items.length && feed) { saleOver('no discounted products left'); console.log(`✓ ${row.title}: sale over (${all.length} products, none discounted), ${row.gone} ended`); results.push(row); return; }
+    if (!items.length && PR.items[id]?.seen === T) { Object.assign(row, { ok: true, found: 0, prices: PR.items[id].list.length, added: 0, changed: 0, drops: 0, gone: 0, note: 'no offers today; shelf prices saved' }); console.log(`✓ ${row.title}: no offers today, ${row.prices} shelf prices`); results.push(row); return; }
     if (!items.length) throw new Error(`read ${all.length} products, none on offer`);
     const mine = Object.entries(D.offers).filter(([, o]) => o.flyerId === id);
     const byUrl = new Map(Object.entries(D.offers).filter(([, o]) => o.url && o.storeId === src.storeId).map(([k, o]) => [o.url, k]));

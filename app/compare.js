@@ -62,6 +62,7 @@ const DELIVERY = {
   choithrams: { em: ['Dubai', 'Abu Dhabi'], free: 100, freeEm: ['Dubai'], src: 'Choithrams Grocery Delivery app' },
   lulu: { src: 'luluhypermarket.com FAQ: the fee depends on the area and is shown in the cart' },
   kibsons: { src: 'kibsons.com' },
+  sharjahcoop: { em: ['Sharjah', 'Ajman', 'Dubai', 'Fujairah', 'Ras Al Khaimah', 'Umm Al Quwain'], src: 'sharjahcoop.ae delivery areas; free-delivery conditions not published' },
 };
 const hasShops = (st) => (st?.branches || []).some((b) => b.lat != null);
 // Sells online: a listed grocery delivery, a shop with no branches, or a non-grocery chain whose prices come from its own web shop.
