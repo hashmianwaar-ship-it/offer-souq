@@ -15,6 +15,6 @@ jobs:
       - name: Save
         run: |
           git config user.name "offer-souq-bot"; git config user.email "offer-souq-bot@users.noreply.github.com"
-          git add flyers flyers-demo.json flyers-report.txt
+          git add -A flyers flyers-demo.json flyers-report.txt scripts/flyer-items
           git commit -qm "Demo flyers $(date -u +%F)" || exit 0
           git pull --rebase -X theirs || git pull --rebase; git push

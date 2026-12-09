@@ -148,6 +148,10 @@ def main():
             thumb = f'{d}/thumb.jpg'  # small cover for flyer cards (the full first page is 200-300 KB)
             try: subprocess.run(['convert', pages[0], '-resize', '420x600>', '-strip', '-quality', '72', thumb], check=True, timeout=60)
             except Exception: thumb = ''
+            # A new leaflet under the same id: its items file is for the old one, so remove it and the nightly reading starts afresh.
+            old = prev.get('demo-' + fid, {}); tsv = f'scripts/flyer-items/{fid}.tsv'
+            if old.get('file') and old.get('file') != urls[0] and os.path.exists(tsv):
+                os.remove(tsv); report.append(f'NEW  {fid}: new flyer file, old items removed ({tsv})')
             out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': start, 'end': end, 'file': urls[0],
                         'pages': pages, 'thumb': thumb, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
