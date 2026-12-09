@@ -1,0 +1,20 @@
+name: Logo candidates from Wikimedia Commons
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: 'Store ids (comma-separated); blank = all stores without a logo', required: false, default: '' }
+permissions: { contents: write }
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/logos-commons.mjs
+        env: { ONLY: '${{ inputs.only }}' }
+      - run: |
+          cd out && git init -q -b probe && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "commons logos ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" logo-candidates
