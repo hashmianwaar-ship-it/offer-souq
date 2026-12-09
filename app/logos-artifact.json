@@ -1310,5 +1310,13 @@
  "souq-planet": {
   "file": "logos/souq-planet.png",
   "from": "shared by owner"
+ },
+ "carryfood": {
+  "file": "logos/carryfood.png",
+  "from": "shared by owner"
+ },
+ "seven-days": {
+  "file": "logos/seven-days.png",
+  "from": "shared by owner"
  }
 }
