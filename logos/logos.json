@@ -1118,5 +1118,41 @@
  "lenskart": {
   "file": "logos/lenskart.png",
   "from": "shared by owner"
+ },
+ "optivision": {
+  "file": "logos/optivision.png",
+  "from": "shared by owner"
+ },
+ "rak-coop": {
+  "file": "logos/rak-coop.png",
+  "from": "shared by owner"
+ },
+ "bateel": {
+  "file": "logos/bateel.png",
+  "from": "shared by owner"
+ },
+ "ajmal-perfumes": {
+  "file": "logos/ajmal-perfumes.png",
+  "from": "shared by owner"
+ },
+ "pottery-barn-kids": {
+  "file": "logos/pottery-barn-kids.png",
+  "from": "shared by owner"
+ },
+ "planet-pharmacy": {
+  "file": "logos/planet-pharmacy.png",
+  "from": "shared by owner"
+ },
+ "plug-ins": {
+  "file": "logos/plug-ins.png",
+  "from": "shared by owner"
+ },
+ "tavola": {
+  "file": "logos/tavola.png",
+  "from": "shared by owner"
+ },
+ "probike": {
+  "file": "logos/probike.png",
+  "from": "shared by owner"
  }
 }
