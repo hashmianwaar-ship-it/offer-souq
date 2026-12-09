@@ -1238,5 +1238,21 @@
  "malabar-gold": {
   "file": "logos/malabar-gold.png",
   "from": "shared by owner"
+ },
+ "hanayen": {
+  "file": "logos/hanayen.png",
+  "from": "shared by owner"
+ },
+ "sweet-lady-abaya": {
+  "file": "logos/sweet-lady-abaya.png",
+  "from": "shared by owner"
+ },
+ "al-kholooj": {
+  "file": "logos/al-kholooj.png",
+  "from": "shared by owner"
+ },
+ "lovisa": {
+  "file": "logos/lovisa.png",
+  "from": "shared by owner"
  }
 }
