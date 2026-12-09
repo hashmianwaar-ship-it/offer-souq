@@ -32,35 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-08"
-  },
-  {
-   "id": "demo-almaya-bbq",
-   "storeId": "almaya",
-   "title": "BBQ specials",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "file": "https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf",
-   "pages": [
-    "flyers/almaya-bbq/p1.jpg",
-    "flyers/almaya-bbq/p2.jpg",
-    "flyers/almaya-bbq/p3.jpg",
-    "flyers/almaya-bbq/p4.jpg",
-    "flyers/almaya-bbq/p5.jpg",
-    "flyers/almaya-bbq/p6.jpg",
-    "flyers/almaya-bbq/p7.jpg",
-    "flyers/almaya-bbq/p8.jpg",
-    "flyers/almaya-bbq/p9.jpg",
-    "flyers/almaya-bbq/p10.jpg",
-    "flyers/almaya-bbq/p11.jpg",
-    "flyers/almaya-bbq/p12.jpg"
-   ],
-   "thumb": "flyers/almaya-bbq/thumb.jpg",
-   "sourceUrl": "https://www.almaya.ae/offerdetails.php?id=345",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-aswaaq-national-day",
@@ -88,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -116,7 +88,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-gmj-carnival",
@@ -152,7 +124,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-gcm-carnival",
@@ -171,7 +143,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-gsj-carnival",
@@ -189,7 +161,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-ghw-carnival",
@@ -215,7 +187,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-gms-carnival",
@@ -242,7 +214,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-grand-ghb-carnival",
@@ -263,7 +235,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-almadina-winter",
@@ -277,7 +249,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-geant-cluster2",
@@ -314,7 +286,7 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359",
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -333,7 +305,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   },
   {
    "id": "demo-markandsave-plasto",
@@ -350,7 +322,7 @@
    ],
    "thumb": "flyers/markandsave-plasto/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-09"
   }
  ]
 }
