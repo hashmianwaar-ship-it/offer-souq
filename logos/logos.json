@@ -1266,5 +1266,37 @@
  "popular-auto-parts": {
   "file": "logos/popular-auto-parts.png",
   "from": "shared by owner"
+ },
+ "united-furniture": {
+  "file": "logos/united-furniture.png",
+  "from": "shared by owner"
+ },
+ "nayomi": {
+  "file": "logos/nayomi.png",
+  "from": "shared by owner"
+ },
+ "noor-al-madina": {
+  "file": "logos/noor-al-madina.png",
+  "from": "shared by owner"
+ },
+ "samari": {
+  "file": "logos/samari.png",
+  "from": "shared by owner"
+ },
+ "royal-city-market": {
+  "file": "logos/royal-city-market.png",
+  "from": "shared by owner"
+ },
+ "fresh-fruit-mart": {
+  "file": "logos/fresh-fruit-mart.png",
+  "from": "shared by owner"
+ },
+ "shaheen-supermarket": {
+  "file": "logos/shaheen-supermarket.png",
+  "from": "shared by owner"
+ },
+ "metro-manila": {
+  "file": "logos/metro-manila.png",
+  "from": "shared by owner"
  }
 }
