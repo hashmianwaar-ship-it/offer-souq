@@ -47,7 +47,12 @@
   "autopro": "https://www.autopro.ae/ResourcePackages/Theme/assets/dist/images/logo.png",
   "pandora": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_Logo_2019.svg",
   "swarovski": "https://commons.wikimedia.org/wiki/Special:FilePath/Swarovski_new_logo.svg",
-  "owndays": "https://commons.wikimedia.org/wiki/Special:FilePath/Owndays.png"
+  "owndays": "https://commons.wikimedia.org/wiki/Special:FilePath/Owndays.png",
+  "apple-store": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Store.png",
+  "circle-k": "https://commons.wikimedia.org/wiki/Special:FilePath/Circle_K_logo_2015.svg",
+  "seven-eleven": "https://commons.wikimedia.org/wiki/Special:FilePath/7-Eleven_logo_2021.svg",
+  "skechers": "https://commons.wikimedia.org/wiki/Special:FilePath/Skechers.svg",
+  "whsmith": "https://commons.wikimedia.org/wiki/Special:FilePath/WHSmith_logo.svg"
  },
  "skip": [
   "2xl",
@@ -197,7 +202,12 @@
   "healthhub-pharmacy",
   "medon-pharmacy",
   "kibsons",
-  "jackys"
+  "jackys",
+  "apple-store",
+  "circle-k",
+  "seven-eleven",
+  "skechers",
+  "whsmith"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
@@ -206,5 +216,5 @@
   "ei": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg",
   "rak": "https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png"
  },
- "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it. dubai-optical (site served a Gucci logo), rivoli-eyezone (product photo), lenskart (white icon without the name), mothercare (Alshaya group logo): rejected 2026-12-06."
+ "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it. dubai-optical (site served a Gucci logo), rivoli-eyezone (product photo), lenskart (white icon without the name), mothercare (Alshaya group logo): rejected 2026-12-06. accessorize (Wikidata gives the combined Monsoon Accessorize mark, a parent brand) and nayomi (its site's first logo was Tabby's): rejected 2026-12-09."
 }
