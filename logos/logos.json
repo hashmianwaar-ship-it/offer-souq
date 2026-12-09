@@ -1298,5 +1298,17 @@
  "metro-manila": {
   "file": "logos/metro-manila.png",
   "from": "shared by owner"
+ },
+ "plus-point": {
+  "file": "logos/plus-point.png",
+  "from": "shared by owner"
+ },
+ "quick-supermarket": {
+  "file": "logos/quick-supermarket.png",
+  "from": "shared by owner"
+ },
+ "souq-planet": {
+  "file": "logos/souq-planet.png",
+  "from": "shared by owner"
  }
 }

@@ -277,7 +277,10 @@
   "royal-city-market",
   "fresh-fruit-mart",
   "shaheen-supermarket",
-  "metro-manila"
+  "metro-manila",
+  "plus-point",
+  "quick-supermarket",
+  "souq-planet"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
