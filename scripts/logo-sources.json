@@ -65,18 +65,32 @@
   "bhima-jewellers": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhima_Jewellers_logo.svg",
   "travelex": "https://commons.wikimedia.org/wiki/Special:FilePath/Travelex_logo.svg",
   "samsung-store": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Orig_Wordmark_BLACK_RGB.png",
-  "lifestyle": "https://commons.wikimedia.org/wiki/Special:FilePath/Lifestyle_Stores_-_New.jpg"
+  "lifestyle": "https://commons.wikimedia.org/wiki/Special:FilePath/Lifestyle_Stores_-_New.jpg",
+  "accessorize": "https://www.accessorize.com/on/demandware.static/-/Library-Sites-accessorize-content-global/default/dw95665514/global/logo.svg",
+  "al-ain-pharmacy": "https://alainpharmacy-ae.gumlet.io/media/logo/stores/1/Logo-with-Flag_1.gif",
+  "al-ghurair-exchange": "https://cdn.prod.website-files.com/674d7cb74c5a966cbc83f4bc/679a5ca0994285a5ccae1bbb_Layer_1.svg",
+  "al-huzaifa": "https://www.alhuzaifa.com/static/version1796814673/frontend/Primariu/alhuzaifa/en_US/images/logo/logo.svg",
+  "aldo-accessories": "http://www.aldoshoes.com/cdn/shop/files/Aldo-Logo-Black.png?height=628&pad_color=ffffff&v=1755802087&width=1200",
+  "barakat": "https://media.barakatfresh.ae/media/favicon/stores/3/BKT_PNG.png",
+  "careem-quik": "https://www.careem.com/favicon.svg",
+  "claires": "https://www.claires.com/cdn/shop/t/29/assets/claires-logo.svg?v=169962703246822770911785902045",
+  "honda-motorcycles": "https://edge.sitecorecloud.io/hondamotorc2d92-hondaworldf764-prod3600-398c/media/Honda/Honda-Logo/HeaderNewlogo-Updt.png?h=70&amp;iar=0&amp;w=770",
+  "joyalukkas-exchange": "https://api.shahidrafi.online/uploads/site_logo_d416c0e672.svg",
+  "khazana-jewellery": "https://www.khazanajewellery.com/on/demandware.static/-/Sites-KhazanaJewellery-Library/default/dwffccc6d7/images//Home_Page/Header/Logo header Desktop.svg",
+  "meena-jewellers": "https://meenajewellers.com/img/cms/meena-jewels-logo-no-tagline.png",
+  "orient-exchange": "https://www.orientexchange.com/TemplateAssets/Images/logoOrient.png",
+  "sharaf-exchange": "https://sharafexchange.ae/engine/wp-content/uploads/2024/12/licensed-by-blue.png",
+  "sporter": "https://www.sporter.com/images/new_logo.svg",
+  "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
  },
  "skip": [
   "2xl",
   "grandiose",
   "hamleys",
   "plug-ins",
-  "tyreplus",
   "dubai-optical",
   "rivoli-eyezone",
-  "lenskart",
-  "claires"
+  "lenskart"
  ],
  "keep": [
   "abudhabicoop",
