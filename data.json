@@ -170866,6 +170866,28 @@
    "on": true,
    "wait": 8000,
    "prices": true
+  },
+  "lulu-px-coffee": {
+   "storeId": "lulu",
+   "title": "Instant coffee – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=instant%20coffee&page_size=50",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
+  },
+  "lulu-px-diapers": {
+   "storeId": "lulu",
+   "title": "Diapers – everyday prices",
+   "url": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=diapers&page_size=50",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "listing",
+   "on": true,
+   "wait": 8000,
+   "prices": true
   }
  },
  "meta": {
