@@ -169666,6 +169666,258 @@
    "on": true,
    "wait": 8000,
    "prices": true
+  },
+  "scs-milk": {
+   "storeId": "sharjahcoop",
+   "title": "Milk",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-dairy-full-cream-milk/c/c131315",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-uht": {
+   "storeId": "sharjahcoop",
+   "title": "Long-life milk",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-long-life-powdered-milk-long-life-milk/c/c121501",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-laban": {
+   "storeId": "sharjahcoop",
+   "title": "Laban",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-dairy-laban/c/c131313",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-yoghurt": {
+   "storeId": "sharjahcoop",
+   "title": "Plain yoghurt",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-dairy-plain-yoghurts/c/c131317",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-eggs": {
+   "storeId": "sharjahcoop",
+   "title": "White eggs",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-eggs-white-eggs/c/c130701",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-rice": {
+   "storeId": "sharjahcoop",
+   "title": "Rice",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-rice-pasta-pluses-rice/c/c121302",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-pulses": {
+   "storeId": "sharjahcoop",
+   "title": "Lentils and pulses",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-rice-pasta-pluses-pulses/c/c121305",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-oil": {
+   "storeId": "sharjahcoop",
+   "title": "Oils and ghee",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-cooking-ingredients-oils-ghee/c/c120602",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-sugar": {
+   "storeId": "sharjahcoop",
+   "title": "White sugar",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-sugars-sweeteners-white-sugar/c/c121401",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-flour": {
+   "storeId": "sharjahcoop",
+   "title": "Flour",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-home-baking-flour/c/c121002",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-arabic-bread": {
+   "storeId": "sharjahcoop",
+   "title": "Arabic bread",
+   "url": "https://www.sharjahcoop.ae/en/categories-bakery-bread-arabic-bread/c/c100104",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-sliced-bread": {
+   "storeId": "sharjahcoop",
+   "title": "Sliced bread",
+   "url": "https://www.sharjahcoop.ae/en/categories-bakery-bread-sliced-bread/c/c100101",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-water": {
+   "storeId": "sharjahcoop",
+   "title": "Drinking water",
+   "url": "https://www.sharjahcoop.ae/en/categories-beverages-water-natural-drinking-water/c/c110801",
+   "cat": "bev",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-tea": {
+   "storeId": "sharjahcoop",
+   "title": "Black tea",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-tea-coffee-black-teas/c/c121601",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-coffee": {
+   "storeId": "sharjahcoop",
+   "title": "Instant coffee",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-tea-coffee-instant-coffee/c/c121603",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-chicken": {
+   "storeId": "sharjahcoop",
+   "title": "Chicken portions",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-poultry-chicken-portions/c/c130401",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-whole-chicken": {
+   "storeId": "sharjahcoop",
+   "title": "Whole chicken",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-poultry-whole-chicken/c/c130402",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-onion": {
+   "storeId": "sharjahcoop",
+   "title": "Onions",
+   "url": "https://www.sharjahcoop.ae/en/categories-fruits-vegetables-vegetables-onion-shalots/c/c350106",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-potato": {
+   "storeId": "sharjahcoop",
+   "title": "Potatoes",
+   "url": "https://www.sharjahcoop.ae/en/categories-fruits-vegetables-vegetables-potato/c/c350102",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-tomato": {
+   "storeId": "sharjahcoop",
+   "title": "Tomatoes",
+   "url": "https://www.sharjahcoop.ae/en/categories-fruits-vegetables-vegetables-tomato/c/c350101",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-banana": {
+   "storeId": "sharjahcoop",
+   "title": "Bananas",
+   "url": "https://www.sharjahcoop.ae/en/categories-fruits-vegetables-fruits-banana/c/c350202",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-apple": {
+   "storeId": "sharjahcoop",
+   "title": "Apples",
+   "url": "https://www.sharjahcoop.ae/en/categories-fruits-vegetables-fruits-apple/c/c350203",
+   "cat": "fresh",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-butter": {
+   "storeId": "sharjahcoop",
+   "title": "Butter",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-dairy-fresh-butter/c/c131305",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-cheese": {
+   "storeId": "sharjahcoop",
+   "title": "White cheese",
+   "url": "https://www.sharjahcoop.ae/en/categories-fresh-food-dairy-white-cheeses/c/c131308",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-laundry": {
+   "storeId": "sharjahcoop",
+   "title": "Laundry",
+   "url": "https://www.sharjahcoop.ae/en/categories-home-kitchen-household-supplies-laundry/c/c270506",
+   "cat": "house",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-tissues": {
+   "storeId": "sharjahcoop",
+   "title": "Tissues",
+   "url": "https://www.sharjahcoop.ae/en/categories-home-kitchen-household-supplies-tissues/c/c270510",
+   "cat": "house",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-toilet": {
+   "storeId": "sharjahcoop",
+   "title": "Toilet rolls",
+   "url": "https://www.sharjahcoop.ae/en/categories-home-kitchen-household-supplies-toilet-rolls/c/c270508",
+   "cat": "house",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
+  "scs-diapers": {
+   "storeId": "sharjahcoop",
+   "title": "Diapers",
+   "url": "https://www.sharjahcoop.ae/en/categories-baby-products-diapering-disposable-diapers/c/c210403",
+   "cat": "baby",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
   }
  },
  "meta": {
