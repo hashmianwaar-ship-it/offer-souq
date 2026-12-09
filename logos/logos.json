@@ -1202,5 +1202,41 @@
  "kadooli": {
   "file": "logos/kadooli.png",
   "from": "shared by owner"
+ },
+ "gcc-exchange": {
+  "file": "logos/gcc-exchange.png",
+  "from": "shared by owner"
+ },
+ "al-ahalia-exchange": {
+  "file": "logos/al-ahalia-exchange.png",
+  "from": "shared by owner"
+ },
+ "wall-street-exchange": {
+  "file": "logos/wall-street-exchange.png",
+  "from": "shared by owner"
+ },
+ "lari-exchange": {
+  "file": "logos/lari-exchange.png",
+  "from": "shared by owner"
+ },
+ "al-fardan-exchange": {
+  "file": "logos/al-fardan-exchange.png",
+  "from": "shared by owner"
+ },
+ "sky-jewellery": {
+  "file": "logos/sky-jewellery.png",
+  "from": "shared by owner"
+ },
+ "al-romaizan": {
+  "file": "logos/al-romaizan.png",
+  "from": "shared by owner"
+ },
+ "duseja-motorcycles": {
+  "file": "logos/duseja-motorcycles.png",
+  "from": "shared by owner"
+ },
+ "malabar-gold": {
+  "file": "logos/malabar-gold.png",
+  "from": "shared by owner"
  }
 }

@@ -253,7 +253,16 @@
   "granite-supermarket",
   "rich-and-fresh",
   "al-rayan-supermarket",
-  "kadooli"
+  "kadooli",
+  "gcc-exchange",
+  "al-ahalia-exchange",
+  "wall-street-exchange",
+  "lari-exchange",
+  "al-fardan-exchange",
+  "sky-jewellery",
+  "al-romaizan",
+  "duseja-motorcycles",
+  "malabar-gold"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
