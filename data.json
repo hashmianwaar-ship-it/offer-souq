@@ -43327,6 +43327,23 @@
      "lng": 55.7266
     }
    ]
+  },
+  "nayomi": {
+   "name": "Nayomi",
+   "type": "fashion",
+   "cat": "fash",
+   "emirates": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah",
+    "Fujairah"
+   ],
+   "online": "https://ae.nayomi.com",
+   "perm": "not-asked",
+   "createdAt": 1796795189081,
+   "local": false,
+   "notes": "Lingerie, nightwear and loungewear chain founded in Saudi Arabia in 1992, with over 180 stores in the Gulf, including mall stores in Dubai (Mirdif City Centre, Dubai Hills Mall) and City Centre Fujairah. Website checked Dec 2026; offers appear here once the store publishes them on its own website.",
+   "branches": []
   }
  },
  "flyers": {
