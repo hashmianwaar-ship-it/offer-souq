@@ -410,7 +410,10 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .detail .tile svg{max-width:150px}
 /* bottom nav (phones) */
 .bnav{display:none}
-@media(max-width:1000px){.lay{grid-template-columns:minmax(0,1fr)}.side{display:none}.crail{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.crail .chip{flex:none}}
+@media(max-width:760px){.lay{grid-template-columns:minmax(0,1fr)}.side{display:none}.crail{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.crail .chip{flex:none}}
+/* tablets keep the category menu, folded to icons unless the shopper opens it */
+@media(min-width:761px) and (max-width:1000px){.lay{grid-template-columns:200px minmax(0,1fr)}.lay.folded{grid-template-columns:62px minmax(0,1fr)}}
+@media(min-width:761px) and (max-width:1000px){.lay:not(.folded) .glance{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
  .hbar{grid-template-columns:auto minmax(0,1fr);row-gap:8px;column-gap:8px;padding-top:8px;padding-bottom:8px}
  .tools{grid-column:2;grid-row:1;justify-self:end}
@@ -2126,7 +2129,7 @@ function storeStrip(active) {
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><span class="sn">${esc(sname(x))}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
 // The category menu on computers folds to a slim strip of icons; the choice is kept on this device.
-function sideFolded() { try { return localStorage.getItem('os_side') === 'folded'; } catch (e) { return false; } }
+function sideFolded() { let v = null; try { v = localStorage.getItem('os_side'); } catch (e) { /* private mode */ } return v ? v === 'folded' : window.innerWidth <= 1000; }  // no choice yet: folded on tablets, open on computers
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-act="sfold"]'); if (!b) return; e.preventDefault();
   const f = !sideFolded(); try { localStorage.setItem('os_side', f ? 'folded' : 'open'); } catch (err) { /* private mode: fold for this visit only */ }
   document.querySelectorAll('.lay').forEach((l) => l.classList.toggle('folded', f)); render(true); const nb = document.querySelector('[data-act="sfold"]'); if (nb) nb.focus(); });

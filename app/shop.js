@@ -258,7 +258,7 @@ function storeStrip(active) {
   return `<section class="strip" aria-label="${esc(t('retailers'))}">${list.map((x) => `<a class="sbub${x.local && !n.get(x.id) ? ' loc' : ''}" href="#store-${esc(x.id)}"${active === x.id ? ' aria-current="page"' : ''}><span class="logo-b" style="--k:${CATCOLOR[catKey(x.cat)]}">${mark(x)}</span><span class="sn">${esc(sname(x))}</span><span class="sc">${esc(sub(x))}</span></a>`).join('')}</section>`;
 }
 // The category menu on computers folds to a slim strip of icons; the choice is kept on this device.
-function sideFolded() { try { return localStorage.getItem('os_side') === 'folded'; } catch (e) { return false; } }
+function sideFolded() { let v = null; try { v = localStorage.getItem('os_side'); } catch (e) { /* private mode */ } return v ? v === 'folded' : window.innerWidth <= 1000; }  // no choice yet: folded on tablets, open on computers
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-act="sfold"]'); if (!b) return; e.preventDefault();
   const f = !sideFolded(); try { localStorage.setItem('os_side', f ? 'folded' : 'open'); } catch (err) { /* private mode: fold for this visit only */ }
   document.querySelectorAll('.lay').forEach((l) => l.classList.toggle('folded', f)); render(true); const nb = document.querySelector('[data-act="sfold"]'); if (nb) nb.focus(); });

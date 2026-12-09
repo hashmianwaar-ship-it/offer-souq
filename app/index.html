@@ -409,7 +409,10 @@ body.con .hbar{grid-template-columns:auto 1fr}
 .detail .tile svg{max-width:150px}
 /* bottom nav (phones) */
 .bnav{display:none}
-@media(max-width:1000px){.lay{grid-template-columns:minmax(0,1fr)}.side{display:none}.crail{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.crail .chip{flex:none}}
+@media(max-width:760px){.lay{grid-template-columns:minmax(0,1fr)}.side{display:none}.crail{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.crail .chip{flex:none}}
+/* tablets keep the category menu, folded to icons unless the shopper opens it */
+@media(min-width:761px) and (max-width:1000px){.lay{grid-template-columns:200px minmax(0,1fr)}.lay.folded{grid-template-columns:62px minmax(0,1fr)}}
+@media(min-width:761px) and (max-width:1000px){.lay:not(.folded) .glance{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
  .hbar{grid-template-columns:auto minmax(0,1fr);row-gap:8px;column-gap:8px;padding-top:8px;padding-bottom:8px}
  .tools{grid-column:2;grid-row:1;justify-self:end}
