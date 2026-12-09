@@ -1254,5 +1254,17 @@
  "lovisa": {
   "file": "logos/lovisa.png",
   "from": "shared by owner"
+ },
+ "prowash": {
+  "file": "logos/prowash.png",
+  "from": "shared by owner"
+ },
+ "dynatrade": {
+  "file": "logos/dynatrade.png",
+  "from": "shared by owner"
+ },
+ "popular-auto-parts": {
+  "file": "logos/popular-auto-parts.png",
+  "from": "shared by owner"
  }
 }
