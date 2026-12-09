@@ -150,7 +150,10 @@ def main():
             except Exception: thumb = ''
             # A new leaflet under the same id: its items file is for the old one, so remove it and the nightly reading starts afresh.
             old = prev.get('demo-' + fid, {}); tsv = f'scripts/flyer-items/{fid}.tsv'
-            if old.get('file') and old.get('file') != urls[0] and os.path.exists(tsv):
+            tsv_end = ''
+            if os.path.exists(tsv):
+                m = re.search(r'end=(\d{4}-\d{2}-\d{2})', open(tsv).readline()); tsv_end = m.group(1) if m else ''
+            if os.path.exists(tsv) and ((old.get('file') and old.get('file') != urls[0]) or (tsv_end and tsv_end < today)):
                 os.remove(tsv); report.append(f'NEW  {fid}: new flyer file, old items removed ({tsv})')
             out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': start, 'end': end, 'file': urls[0],
                         'pages': pages, 'thumb': thumb, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
