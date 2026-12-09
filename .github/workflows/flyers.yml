@@ -2,7 +2,7 @@ name: Store flyers (demo)
 # Downloads the flyers listed in scripts/flyer-sources.json from each store's own site, turns them into page images and saves them on main.
 on:
   workflow_dispatch: {}
-  schedule: [ { cron: '41 4 * * *' } ]
+  schedule: [ { cron: '41 4 * * *' }, { cron: '41 10 * * *' } ]  # 08:41 and 14:41 Dubai: a leaflet posted in the morning is still read the same night
 permissions: { contents: write }
 jobs:
   flyers:
