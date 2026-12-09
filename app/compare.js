@@ -54,6 +54,49 @@ function shelfItems() {
 // Offers link to their page; shelf prices link to the product on the store's own site.
 const cmpHref = (o) => (o.shelf ? `href="${esc(safeUrl(o.url) || safeUrl(storeOf(o.storeId)?.online) || '#')}" target="_blank" rel="noopener nofollow"` : `href="#offer-${esc(o.id)}"`);
 const shelfTag = (o) => (o.shelf ? ` <span class="note shelf">${esc(t('cmp_regular'))}</span>` : '');
+
+// ---------- where a price applies: in a store near the shopper, or delivered from the store's website ----------
+// Delivery terms are only what each store publishes (checked Dec 2026); where a store publishes none, the fee is shown at its checkout.
+const DELIVERY = {
+  carrefour: { free: 150, src: 'carrefouruae.com product pages' },
+  choithrams: { em: ['Dubai', 'Abu Dhabi'], free: 100, freeEm: ['Dubai'], src: 'Choithrams Grocery Delivery app' },
+  lulu: { src: 'luluhypermarket.com FAQ: the fee depends on the area and is shown in the cart' },
+  kibsons: { src: 'kibsons.com' },
+};
+const hasShops = (st) => (st?.branches || []).some((b) => b.lat != null);
+// Sells online: a listed grocery delivery, a shop with no branches, or a non-grocery chain whose prices come from its own web shop.
+const sellsOnline = (st) => !!st && (!!DELIVERY[st.id] || (!!st.online && (!hasShops(st) || st.cat !== 'groc')));
+const deliversTo = (st) => { const d = DELIVERY[st?.id]; const em = S.pf.em; if (!em) return true; return d && d.em ? d.em.includes(em) : !(st.emirates || []).length || st.emirates.includes(em); };
+// A price read from a printed flyer applies in store; one read from the store's website is its online price.
+function chanOf(o) { const st = storeOf(o.storeId); if (!hasShops(st)) return 'online'; const f = o.flyerId && flyerOf(o.flyerId); return o.fromFlyer || (f && (f.pages || []).length) ? 'store' : 'online'; }
+const kmOf = (o) => { const nb = S.loc && nearestBranch(storeOf(o.storeId)); return nb ? nb.km : null; };
+const inReach = (st) => { if (!hasShops(st)) return false; if (S.loc) { const nb = nearestBranch(st); return !!nb && nb.km <= Number(S.bkR || 10); } return !S.pf.em || branchesIn(st, S.pf.em) > 0 || (st.emirates || []).includes(S.pf.em); };
+function delivTxt(st, total) {
+  const d = DELIVERY[st.id] || {};
+  if (d.free && (!d.freeEm || !S.pf.em || d.freeEm.includes(S.pf.em))) return total != null && total < d.free ? t('dl_short', { a: money(Math.ceil((d.free - total) * 100) / 100), f: d.free }) : t('dl_free', { f: d.free });
+  return t('dl_checkout');
+}
+// The small label on every compared price: in store (and how far), or online (and whether the store also has a branch near you).
+function whereTag(o) {
+  const st = storeOf(o.storeId), km = kmOf(o), c = chanOf(o);
+  const txt = c === 'store' ? (km != null ? t('wh_store_km', { k: kmTxt(km) }) : t('wh_store')) : !hasShops(st) ? t('wh_online_only') : km != null ? t('wh_online_km', { k: kmTxt(km) }) : t('wh_online');
+  return ` <span class="wh ${c === 'store' ? 'whs' : 'who'}">${esc(txt)}</span>`;
+}
+// For one product: the cheapest store within reach, and the cheapest that delivers.
+// Packs of different sizes are compared by price per piece, kg or litre; otherwise by price.
+const valOf = (o) => { const u = typeof unitPrice === 'function' ? unitPrice(o) : null; return u != null ? u : o.now; };
+function nearOnline(rows) {
+  const near = rows.filter((o) => inReach(storeOf(o.storeId))).sort((a, b) => valOf(a) - valOf(b) || (kmOf(a) ?? 1e9) - (kmOf(b) ?? 1e9))[0];
+  const onl = rows.filter((o) => { const st = storeOf(o.storeId); return chanOf(o) === 'online' && sellsOnline(st) && deliversTo(st) && st.type !== 'wholesale'; }).sort((a, b) => valOf(a) - valOf(b))[0];
+  return { near, onl };
+}
+function nearOnlineHtml(rows) {
+  const { near, onl } = nearOnline(rows); if (!near && !onl) return '';
+  const line = (cls, lab, o, extra) => `<div class="no ${cls}"><span class="nol">${esc(lab)}</span><b>${o ? `${esc(sname(storeOf(o.storeId)))} · AED ${esc(money(o.now))}` : esc(t('no_none'))}</b>${o && typeof unitPrice === 'function' && unitPrice(o) != null && rows.some((x) => x.now !== o.now && packOf(x) && packOf(o) && packOf(x).q !== packOf(o).q) ? `<span class="note">${esc(o.title)} · ${esc(unitTxt(o))}</span>` : ''}${o && extra ? `<span class="note">${esc(extra)}</span>` : ''}</div>`;
+  const km = near && kmOf(near);
+  return `<div class="nobox">${line('nonear', t('no_near'), near, near ? [km != null ? kmTxt(km) : '', chanOf(near) === 'online' ? t('no_webprice') : ''].filter(Boolean).join(' · ') : '')}${line('noonl', t('no_onl'), onl, onl ? delivTxt(storeOf(onl.storeId), null) : '')}</div>`;
+}
+const cmpSort = (rows) => (S.csort === 'near' && S.loc ? rows.slice().sort((a, b) => (kmOf(a) ?? 1e9) - (kmOf(b) ?? 1e9) || a.now - b.now) : rows);
 function cmpPool() {
   const deals = filterOffers(liveOffers(), { em: S.pf.em }).filter((o) => o.now != null && o.now > 0 && !o.card);
   const have = new Set(deals.map((o) => o.storeId + '|' + String(o.title).toLowerCase()));
@@ -124,8 +167,8 @@ function groupNow(pool) {
 }
 
 function cmpTable(rows, unit) {
-  const best = rows[0];
-  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}</td><td><a ${cmpHref(o)}>${esc(o.title)}</a>${shelfTag(o)}<div class="note">${esc(endsTxt(o.end))}</div></td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+  const best = rows[0]; rows = cmpSort(rows);
+  return `<div class="tbl"><table class="t cmpt"><thead><tr><th>${esc(t('cmp_store'))}</th><th>${esc(t('cmp_item'))}</th>${unit ? `<th>${esc(t('cmp_pack'))}</th>` : ''}<th class="r">${esc(t('cmp_price'))}</th>${unit ? `<th class="r">${esc(t('cmp_unit'))}</th>` : ''}</tr></thead><tbody>${rows.map((o) => `<tr${o === best ? ' class="best"' : ''}><td>${lname(storeOf(o.storeId))}${o === best ? ` <span class="bestb">${esc(t('cmp_cheapest'))}</span>` : ''}${whereTag(o)}</td><td><a ${cmpHref(o)}>${esc(o.title)}</a>${shelfTag(o)}${o.end ? `<div class="note">${esc(endsTxt(o.end))}</div>` : ''}</td>${unit ? `<td>${esc(packTxt(packOf(o)))}</td>` : ''}<td class="r"><b>AED ${esc(money(o.now))}</b>${pct(o) ? `<div class="note"><s>${esc(money(o.was))}</s></div>` : ''}</td>${unit ? `<td class="r">${esc(unitTxt(o))}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
 }
 
 function stapleBest(st, pool) {
@@ -144,6 +187,7 @@ function vCompare() {
   return `<div class="pagehead"><h1>${esc(t('cmp_title'))}</h1><p class="sub">${esc(t('cmp_sub'))}</p></div>
   ${typeof vBasket === 'function' ? vBasket() : ''}
   <div class="cmpq"><input id="cmpq" type="search" autocomplete="off" placeholder="${esc(t('cmp_ph'))}" value="${esc(S.cq || '')}" aria-label="${esc(t('cmp_ph'))}"></div>
+  <div class="cmpsort" role="group" aria-label="${esc(t('cs_label'))}"><span class="note">${esc(t('cs_label'))}</span><button type="button" class="tab" data-csort="price" aria-pressed="${S.csort !== 'near' || !S.loc}">${esc(t('cs_price'))}</button><button type="button" class="tab" data-csort="near" aria-pressed="${S.csort === 'near' && !!S.loc}">${esc(t('cs_near'))}</button></div>
   <section class="sec"><h2>${esc(t('cmp_staples'))}</h2><div class="cmpgrid">${cards}</div></section>
   <div id="cmpres">${cmpResults(pool)}</div>
   <p class="note cmpdisc">${esc(t('cmp_disc'))} <a href="#terms">${esc(t('terms'))}</a></p>`;
@@ -158,10 +202,10 @@ function cmpResults(pool) {
     const withU = list.filter((o) => unitPrice(o) != null), bases = [...new Set(withU.map((o) => packOf(o).b))];
     const parts = bases.map((b) => withU.filter((o) => packOf(o).b === b).sort((x, y) => unitPrice(x) - unitPrice(y)).slice(0, 40));
     const noU = list.filter((o) => unitPrice(o) == null).sort((a, b) => a.now - b.now).slice(0, 20);
-    out += `<section class="sec"><div class="sech"><h2>${esc(LANG === 'ar' ? sel[2] : sel[1])}</h2><button class="small" data-cst="">${esc(t('cmp_clear'))}</button></div>${parts.map((r) => cmpTable(r, true)).join('')}${noU.length ? `<h3 class="cmph3">${esc(t('cmp_nosize'))}</h3>${cmpTable(noU, false)}` : ''}${!list.length ? `<div class="empty">${esc(t('cmp_none'))}</div>` : ''}</section>`;
+    out += `<section class="sec"><div class="sech"><h2>${esc(LANG === 'ar' ? sel[2] : sel[1])}</h2><button class="small" data-cst="">${esc(t('cmp_clear'))}</button></div>${parts[0] ? nearOnlineHtml(parts[0]) : ''}${parts.map((r) => cmpTable(r, true)).join('')}${noU.length ? `<h3 class="cmph3">${esc(t('cmp_nosize'))}</h3>${cmpTable(noU, false)}` : ''}${!list.length ? `<div class="empty">${esc(t('cmp_none'))}</div>` : ''}</section>`;
   }
   const groups = sameProductGroups(pool).filter((g) => g.rows.some(cmpQueryOk));
-  out += `<section class="sec"><h2>${esc(t('cmp_same'))}</h2>${groups.length ? `<div class="cmpgl">${groups.slice(0, 40).map((g) => { const c = g.rows[0], save = g.max - g.min; return `<details class="cmpg"><summary><div class="grow"><b>${esc(c.title)}</b><div class="note">${esc(t('cmp_stores', { n: g.rows.length }))} · ${esc(t('cmp_best', { p: 'AED ' + money(c.now), s: storeOf(c.storeId)?.name || '' }))}</div></div><span class="cmpsave">${esc(t('cmp_save', { a: money(save), p: Math.round((save / g.max) * 100) }))}</span></summary>${cmpTable(g.rows, !!packOf(c))}</details>`; }).join('')}</div>` : `<div class="empty">${esc(t('cmp_none'))}</div>`}</section>`;
+  out += `<section class="sec"><h2>${esc(t('cmp_same'))}</h2>${groups.length ? `<div class="cmpgl">${groups.slice(0, 40).map((g) => { const c = g.rows[0], save = g.max - g.min; return `<details class="cmpg"><summary><div class="grow"><b>${esc(c.title)}</b><div class="note">${esc(t('cmp_stores', { n: g.rows.length }))} · ${esc(t('cmp_best', { p: 'AED ' + money(c.now), s: storeOf(c.storeId)?.name || '' }))}</div></div><span class="cmpsave">${esc(t('cmp_save', { a: money(save), p: Math.round((save / g.max) * 100) }))}</span></summary>${nearOnlineHtml(g.rows)}${cmpTable(g.rows, !!packOf(c))}</details>`; }).join('')}</div>` : `<div class="empty">${esc(t('cmp_none'))}</div>`}</section>`;
   return out;
 }
 
@@ -189,3 +233,5 @@ document.addEventListener('input', (e) => {
   S.cq = e.target.value; clearTimeout(S._cqT);
   S._cqT = setTimeout(() => { const r = document.getElementById('cmpres'); if (r) r.innerHTML = cmpResults(); }, 200);
 });
+
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-csort]'); if (!b) return; e.preventDefault(); S.csort = b.dataset.csort; if (S.csort === 'near' && !S.loc) askLocation(); render(true); });

@@ -61,15 +61,18 @@ function basketItems() {
   const list = S.bk === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily');
   return list.filter((it) => !(S.bkOff || []).includes(it[0])).map((it) => ({ it, label: itemName(it) }));
 }
-// Stores in scope: branches within the radius of the shopper's spot (area or GPS), else in the chosen emirate; online shops optional.
+// Stores in scope, by how the shopper wants to buy: in store (a branch within the radius, or in the chosen emirate),
+// online (stores that deliver there, using their online prices only), or both.
+const bkMode = () => S.bkMode || (S.bkOnline ? 'both' : 'store');
 function basketStores(pool) {
-  const R = Number(S.bkR || 10), ids = [...new Set(pool.map((o) => o.storeId))];
-  return ids.map((id) => storeOf(id)).filter(Boolean).map((st) => {
-    const online = !(st.branches || []).some((b) => b.lat != null);
-    if (online) return S.bkOnline ? { st, online: true } : null;
-    if (S.loc) { const nb = nearestBranch(st); return nb && nb.km <= R ? { st, km: nb.km, branch: nb.b } : null; }
-    if (S.pf.em) return branchesIn(st, S.pf.em) || (st.emirates || []).includes(S.pf.em) ? { st } : null; // the store's own emirate list counts where map data has no branch there yet
-    return { st };
+  const mode = bkMode(), ids = [...new Set(pool.map((o) => o.storeId))];
+  // Wholesalers sell by the carton to businesses: their prices are not a household basket.
+  return ids.map((id) => storeOf(id)).filter((st) => st && st.type !== 'wholesale').map((st) => {
+    const near = inReach(st), nb = S.loc && hasShops(st) ? nearestBranch(st) : null, onl = sellsOnline(st) && deliversTo(st);
+    const shop = near ? { st, km: nb ? nb.km : null, branch: nb ? nb.b : null, via: 'store' } : null, web = onl ? { st, online: true, via: 'online' } : null;
+    if (mode === 'store') return shop;
+    if (mode === 'online') return web;
+    return shop || web;
   }).filter(Boolean);
 }
 function pickFor(entry, offers) {
@@ -85,7 +88,10 @@ function pickFor(entry, offers) {
 function computeBasket() {
   const pool = cmpPool(), items = basketItems(), stores = basketStores(pool);
   const inScope = new Set(stores.map((x) => x.st.id));
-  const cands = items.map((e) => (e.it ? itemOffers(e.it, pool) : dealsForText(e.text)).filter((o) => inScope.has(o.storeId)));
+  const via = new Map(stores.map((x) => [x.st.id, x.via]));
+  // Online, a store's flyer prices may not apply: use only the prices read from its website.
+  const okFor = (o) => via.get(o.storeId) !== 'online' || chanOf(o) === 'online';
+  const cands = items.map((e) => (e.it ? itemOffers(e.it, pool) : dealsForText(e.text)).filter((o) => inScope.has(o.storeId) && okFor(o)));
   const perStore = stores.map((x) => {
     const picks = items.map((e, i) => pickFor(e, cands[i].filter((o) => o.storeId === x.st.id)));
     const found = picks.filter(Boolean);
@@ -99,9 +105,9 @@ function vBasket() {
   const B = computeBasket(), m = B.items.length;
   const src = (k, l) => `<button type="button" class="tab" data-bk="${k}" aria-pressed="${(S.bk || 'daily') === k}">${esc(t(l))}</button>`;
   const chips = S.bk === 'mine' ? '' : `<div class="bkchips">${(S.bk === 'weekly' ? ITEMS : ITEMS.filter((it) => it[6] === 'daily')).map((it) => { const on = !(S.bkOff || []).includes(it[0]); return `<button type="button" class="bkchip${on ? ' on' : ''}" data-bkitem="${it[0]}" aria-pressed="${on}">${esc(itemName(it))}${it[5] ? ` <small>${esc(qtyTxt(it[5]))}</small>` : ''}</button>`; }).join('')}</div>`;
-  const where = S.loc ? t('bk_near', { r: S.bkR || 10, p: S.loc.area ? placeLabel() : t('bk_you') }) : t('bk_noloc', { e: S.pf.em || t('all_uae') });
-  const row = (e, p) => `<li class="row"><div class="grow"><b>${esc(e.label)}</b>${p ? `<div class="note"><a ${cmpHref(p.o)}>${esc(p.o.title)}</a>${shelfTag(p.o)}${p.scaled && e.it ? ` · ${esc(t('bk_scaled', { q: qtyTxt(e.it[5]), u: unitTxt(p.o) }))}` : ''}</div>` : `<div class="note">${esc(t('bk_notfound'))}</div>`}</div>${p ? `<b class="r">AED ${esc(money(Math.round(p.cost * 100) / 100))}</b>` : ''}</li>`;
-  const storeCard = (x, i) => { const miss = B.items.filter((_, k) => !x.picks[k]).map((e) => e.label); return `<details class="cmpg bks"${i === 0 ? ' open' : ''}><summary><div class="grow"><b>${lname(x.st)}</b><div class="note">${x.km != null ? esc(kmTxt(x.km)) + ' · ' : ''}${x.online ? esc(t('bk_onl')) + ' · ' : ''}${esc(t('bk_found', { n: x.n, m }))}</div></div><span class="bktot">AED ${esc(money(Math.round(x.total * 100) / 100))}</span></summary><ul class="list">${B.items.map((e, k) => (x.picks[k] ? row(e, x.picks[k]) : '')).join('')}</ul>${miss.length ? `<p class="note bkmiss">${esc(t('bk_missing', { x: miss.join(', ') }))}</p>` : ''}</details>`; };
+  const where = bkMode() === 'online' ? t('bm_online_note', { e: S.pf.em ? emName(S.pf.em) : t('all_uae') }) : S.loc ? t('bk_near', { r: S.bkR || 10, p: S.loc.area ? placeLabel() : t('bk_you') }) : t('bk_noloc', { e: S.pf.em || t('all_uae') });
+  const row = (e, p) => `<li class="row"><div class="grow"><b>${esc(e.label)}</b>${p ? `<div class="note"><a ${cmpHref(p.o)}>${esc(p.o.title)}</a>${shelfTag(p.o)}${whereTag(p.o)}${p.scaled && e.it ? ` · ${esc(t('bk_scaled', { q: qtyTxt(e.it[5]), u: unitTxt(p.o) }))}` : ''}</div>` : `<div class="note">${esc(t('bk_notfound'))}</div>`}</div>${p ? `<b class="r">AED ${esc(money(Math.round(p.cost * 100) / 100))}</b>` : ''}</li>`;
+  const storeCard = (x, i) => { const miss = B.items.filter((_, k) => !x.picks[k]).map((e) => e.label); return `<details class="cmpg bks"${i === 0 ? ' open' : ''}><summary><div class="grow"><b>${lname(x.st)}</b><div class="note">${x.via === 'online' ? `<span class="wh who">${esc(t('wh_deliv'))}</span> ${esc(delivTxt(x.st, x.total))} · ` : `<span class="wh whs">${esc(x.km != null ? t('wh_store_km', { k: kmTxt(x.km) }) : t('wh_store'))}</span> `}${esc(t('bk_found', { n: x.n, m }))}</div></div><span class="bktot">AED ${esc(money(Math.round(x.total * 100) / 100))}</span></summary><ul class="list">${B.items.map((e, k) => (x.picks[k] ? row(e, x.picks[k]) : '')).join('')}</ul>${miss.length ? `<p class="note bkmiss">${esc(t('bk_missing', { x: miss.join(', ') }))}</p>` : ''}</details>`; };
   const sp = B.split.filter(Boolean), spStores = [...new Set(sp.map((p) => p.o.storeId))];
   const body = !m ? `<div class="empty">${esc(t('bk_empty_mine'))} <a href="#list">${esc(t('mylist'))}</a></div>`
     : !B.perStore.length ? `<div class="empty">${esc(t('bk_none'))}</div>`
@@ -110,7 +116,7 @@ function vBasket() {
   return `<section class="sec bkwrap" id="basket"><div class="sech"><h2>${esc(t('bk_title'))}</h2></div><p class="sub">${esc(t('bk_sub'))}</p>
     <div class="bkbar"><div class="tabs2">${src('daily', 'bk_daily')}${src('weekly', 'bk_weekly')}${src('mine', 'bk_mine')}</div>
     <label class="bkr">${esc(t('bk_within'))} <select id="bkR">${[3, 5, 10, 20, 50].map((r) => `<option value="${r}" ${Number(S.bkR || 10) === r ? 'selected' : ''}>${r} km</option>`).join('')}</select></label>
-    <label class="bkr"><input type="checkbox" id="bkOnline" ${S.bkOnline ? 'checked' : ''}> ${esc(t('bk_online'))}</label>
+    <div class="tabs2 bkmode" role="group" aria-label="${esc(t('bm_label'))}">${['store', 'online', 'both'].map((k) => `<button type="button" class="tab" data-bkmode="${k}" aria-pressed="${bkMode() === k}">${esc(t('bm_' + k))}</button>`).join('')}</div>
     ${S.bk !== 'mine' ? `<button type="button" class="small" data-bkadd>${esc(t('bk_add_list'))}</button>` : ''}</div>
     ${chips}<p class="note">${esc(where)} ${!S.loc ? `<button type="button" class="small" data-bknear>${esc(t('near_me'))}</button>` : ''}</p>
     ${body}<p class="note cmpdisc">${esc(t('bk_note'))} <a href="#terms">${esc(t('terms'))}</a></p></section>`;
@@ -129,7 +135,8 @@ function addItemsToList(which) {
 }
 
 document.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-bk],[data-bkitem],[data-bkadd],[data-bknear],[data-qladd]'); if (!b) return;
+  const b = e.target.closest('[data-bk],[data-bkitem],[data-bkadd],[data-bknear],[data-qladd],[data-bkmode]'); if (!b) return;
+  if (b.dataset.bkmode) { e.preventDefault(); S.bkMode = b.dataset.bkmode; render(true); return; }
   if (b.dataset.bk) { S.bk = b.dataset.bk; if (b.tagName === 'A') { if (S.route.name !== 'compare') return; e.preventDefault(); } render(true); return; }
   e.preventDefault();
   if (b.dataset.bkitem) { const k = b.dataset.bkitem, off = new Set(S.bkOff || []); off.has(k) ? off.delete(k) : off.add(k); S.bkOff = [...off]; render(true); }
