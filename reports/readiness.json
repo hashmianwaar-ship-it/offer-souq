@@ -1,13 +1,13 @@
 {
- "date": "2026-12-09",
- "liveOffers": 3373,
+ "date": "2026-12-10",
+ "liveOffers": 3282,
  "coverage": {
   "Abu Dhabi": 4,
-  "Dubai": 7,
-  "Sharjah": 6,
-  "Ajman": 4,
+  "Dubai": 8,
+  "Sharjah": 7,
+  "Ajman": 5,
   "Umm Al Quwain": 3,
-  "Ras Al Khaimah": 5,
+  "Ras Al Khaimah": 4,
   "Fujairah": 3
  },
  "coverageTarget": 15,
@@ -16,30 +16,33 @@
    "Carrefour",
    "Kibsons",
    "LuLu Hypermarket",
-   "Viva Supermarket"
+   "Mark & Save"
   ],
   "Dubai": [
    "Aswaaq",
    "Carrefour",
    "Choithrams",
    "Grand Hypermarket",
+   "Géant",
    "Kibsons",
    "LuLu Hypermarket",
-   "Viva Supermarket"
+   "Mark & Save"
   ],
   "Sharjah": [
    "Carrefour",
    "Choithrams",
-   "Grand Hypermarket",
+   "Géant",
    "Kibsons",
    "LuLu Hypermarket",
+   "Mark & Save",
    "Sharjah Coop"
   ],
   "Ajman": [
    "Carrefour",
    "Choithrams",
    "Kibsons",
-   "LuLu Hypermarket"
+   "LuLu Hypermarket",
+   "Mark & Save"
   ],
   "Umm Al Quwain": [
    "Carrefour",
@@ -50,8 +53,7 @@
    "Carrefour",
    "Choithrams",
    "Kibsons",
-   "LuLu Hypermarket",
-   "Viva Supermarket"
+   "LuLu Hypermarket"
   ],
   "Fujairah": [
    "Carrefour",
