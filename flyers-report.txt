@@ -1,15 +1,10 @@
+LIST grand: 6 current flyers on https://ae.grandhyper.com/ae/en/flyer
 FAIL viva-weekly: flyer ended 2026-12-09: https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf
 FAIL almaya-bbq: flyer ended 2026-12-08: https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf
 OK   aswaaq-national-day: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-27112026.webp']
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
 FAIL nesto-national-day: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf
 FAIL nesto-camp-vibe: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf
-OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
-OK   grand-gcm-carnival: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
-FAIL grand-gsj-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
-FAIL grand-ghw-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
-FAIL grand-gms-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
-FAIL grand-ghb-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
@@ -31,3 +26,12 @@ FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
 FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
+OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
+OK   grand-gcm-carnival: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
+OK   grand-gcm-thursday-deal: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796876741016-GCM%20Thursday%20Deal%2010%20Dec.pdf']
+NEW  grand-gsj-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gsj-carnival.tsv)
+OK   grand-gsj-carnival: 17 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878111698-GSJ%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
+NEW  grand-ghw-carnival: new flyer file, old items removed (scripts/flyer-items/grand-ghw-carnival.tsv)
+OK   grand-ghw-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796877782230-GHW%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
+NEW  grand-gms-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gms-carnival.tsv)
+OK   grand-gms-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878880633-GMS%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
