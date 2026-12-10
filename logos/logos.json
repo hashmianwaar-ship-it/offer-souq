@@ -1,4 +1,12 @@
 {
+ "novo-cinemas": {
+  "file": "logos/novo-cinemas.svg",
+  "from": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg"
+ },
+ "vox-cinemas": {
+  "file": "logos/vox-cinemas.svg",
+  "from": "https://uae.voxcinemas.com/_next/static/media/vox-logo.47763cab.svg"
+ },
  "accessorize": {
   "file": "logos/accessorize.svg",
   "from": "https://www.accessorize.com/on/demandware.static/-/Library-Sites-accessorize-content-global/default/dw95665514/global/logo.svg"
