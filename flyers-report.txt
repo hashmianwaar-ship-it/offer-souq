@@ -16,7 +16,7 @@ OK   geant-cluster2: 24 pages from ['https://geantuae.com/wp-content/uploads/clu
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
 FAIL afcoop-month: flyer file not updated in the last 14 days: https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF
-FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/
+OK   kenz-latest: 24 pages from ['https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Big-Boom-Blast-10-DEC-7AM-to-13-DEC-2026.pdf']
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
 FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
@@ -29,9 +29,6 @@ OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/fl
 OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
 OK   grand-gcm-carnival: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
 OK   grand-gcm-thursday-deal: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796876741016-GCM%20Thursday%20Deal%2010%20Dec.pdf']
-NEW  grand-gsj-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gsj-carnival.tsv)
 OK   grand-gsj-carnival: 17 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878111698-GSJ%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
-NEW  grand-ghw-carnival: new flyer file, old items removed (scripts/flyer-items/grand-ghw-carnival.tsv)
 OK   grand-ghw-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796877782230-GHW%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
-NEW  grand-gms-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gms-carnival.tsv)
 OK   grand-gms-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878880633-GMS%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
