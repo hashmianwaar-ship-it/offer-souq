@@ -1,4 +1,4 @@
-OK   viva-weekly: 20 pages from ['https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf']
+FAIL viva-weekly: flyer ended 2026-12-09: https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf
 FAIL almaya-bbq: flyer ended 2026-12-08: https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf
 OK   aswaaq-national-day: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-27112026.webp']
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
@@ -6,10 +6,10 @@ FAIL nesto-national-day: flyer ended 2026-12-06: https://nestooffers.s3.ap-south
 FAIL nesto-camp-vibe: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf
 OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
 OK   grand-gcm-carnival: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
-OK   grand-gsj-carnival: 2 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf']
-OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf']
-OK   grand-gms-carnival: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf']
-OK   grand-ghb-carnival: 5 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf']
+FAIL grand-gsj-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
+FAIL grand-ghw-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
+FAIL grand-gms-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
+FAIL grand-ghb-carnival: flyer ended 2026-12-09: https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
