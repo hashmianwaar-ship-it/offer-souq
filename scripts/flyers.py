@@ -103,8 +103,46 @@ def to_jpgs(src_bytes, ctype, out_dir, max_pages):
             out.append(dst)
         return out
     finally: shutil.rmtree(tmp, ignore_errors=True)
+def next_flyers(s):
+    """Expand a 'nextflyers' source: a store flyer page built with Next.js whose server HTML carries a "flyers":[...] list
+    (id, name, path = PDF, startDate, endDate in UTC, outlets), as on ae.grandhyper.com. One source per current flyer.
+    The branch code comes from the PDF name ('1796878111698-GSJ Grand ...pdf'); emirates from the source's 'outlets' map."""
+    pg = s['nextflyers']
+    if not allowed(pg): raise Exception('robots.txt disallows ' + pg)
+    body, _ = get(pg); html = body.decode('utf-8', 'replace').replace('\\"', '"')
+    i = html.find('"flyers":[')
+    if i < 0: raise Exception('no flyer list on ' + pg)
+    items, _ = json.JSONDecoder().raw_decode(html[i + 9:])
+    today = datetime.date.today(); uae = datetime.timedelta(hours=4); out = []
+    def day(t): return (datetime.datetime.fromisoformat(t.replace('Z', '+00:00')) + uae).date()
+    for f in items:
+        try: a, b = day(f['startDate']), day(f['endDate'])
+        except Exception: continue
+        if b < today or not f.get('path', '').lower().endswith('.pdf'): continue
+        name = ' '.join(f.get('name', '').split()) or 'Flyer'
+        fn = f['path'].rsplit('/', 1)[-1]
+        m = re.match(r'\d+-([A-Za-z]{2,4})\s', fn); code = m.group(1).upper() if m else f['id'][-6:]
+        slug = 'carnival' if 'carnival' in name.lower() else re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')[:24]
+        outlets = f.get('outlets') or []
+        em = sorted({e for o in outlets for e in (s.get('outlets', {}).get(o) or [])}) or s.get('emirates')
+        out.append({'id': f"{s['id']}-{code.lower()}-{slug}", 'store': s['store'], 'title': f'{name} · ' + (', '.join(outlets) or f'branch {code}'),
+                    'page': pg, 'pdfs': [urllib.parse.quote(f['path'], safe=':/%')], 'maxPages': s.get('maxPages', 20),
+                    'start': a.isoformat(), 'end': b.isoformat(), 'emirates': em})
+    newest = {}  # the same branch's old and new flyer can overlap for a day: keep the newer one
+    for x in out:
+        if x['id'] not in newest or (x['start'], x['end']) > (newest[x['id']]['start'], newest[x['id']]['end']): newest[x['id']] = x
+    return list(newest.values())
 def main():
     srcs = json.load(open('scripts/flyer-sources.json'))
+    # 'nextflyers' sources replace the fixed entries that share their id prefix, when the store's page can be read.
+    for s in [x for x in srcs if x.get('nextflyers')]:
+        try:
+            got = next_flyers(s)
+            srcs = [x for x in srcs if x is not s and not x['id'].startswith(s['id'] + '-')] + got
+            print(f'LIST {s["id"]}: {len(got)} current flyers on {s["nextflyers"]}')
+        except Exception as e:
+            srcs = [x for x in srcs if x is not s]
+            print(f'FAIL {s["id"]}: {e}; keeping the fixed entries')
     prev = {}
     if os.path.exists('flyers-demo.json'):
         for f in json.load(open('flyers-demo.json')).get('flyers', []): prev[f['id']] = f

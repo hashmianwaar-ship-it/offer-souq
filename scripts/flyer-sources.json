@@ -103,15 +103,45 @@
   "end": "2026-12-06"
  },
  {
+  "id": "grand",
+  "store": "grand",
+  "title": "Grand flyers (read from the store's flyer list)",
+  "nextflyers": "https://ae.grandhyper.com/ae/en/flyer",
+  "maxPages": 20,
+  "emirates": [
+   "Dubai"
+  ],
+  "outlets": {
+   "Grand Hyper Wasl Village": [
+    "Dubai"
+   ],
+   "Grand City Mall": [
+    "Dubai"
+   ],
+   "Grand Hypermarket Jebel Ali": [
+    "Dubai"
+   ],
+   "Grand Hyper Muhaisnah": [
+    "Dubai"
+   ],
+   "Grand Hypermarket Souq Al Jubail": [
+    "Sharjah"
+   ],
+   "Grand Mall Sharjah": [
+    "Sharjah"
+   ]
+  }
+ },
+ {
   "id": "grand-gmj-carnival",
   "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GMJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1638b61130283dbb49895b",
+  "title": "Grand Fresh Food Carnival · Grand Hypermarket Jebel Ali",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-07",
+  "start": "2026-12-06",
   "end": "2026-12-10",
   "emirates": [
    "Dubai"
@@ -120,13 +150,28 @@
  {
   "id": "grand-gcm-carnival",
   "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GCM",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639271130283dbb49895c",
+  "title": "Grand Fresh Food Carnival · Grand City Mall",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
    "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-07",
+  "start": "2026-12-06",
+  "end": "2026-12-10",
+  "emirates": [
+   "Dubai"
+  ]
+ },
+ {
+  "id": "grand-gcm-thursday-deal",
+  "store": "grand",
+  "title": "Thursday Deal · Grand City Mall",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
+  "pdfs": [
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796876741016-GCM%20Thursday%20Deal%2010%20Dec.pdf"
+  ],
+  "maxPages": 20,
+  "start": "2026-12-09",
   "end": "2026-12-10",
   "emirates": [
    "Dubai"
@@ -135,14 +180,14 @@
  {
   "id": "grand-gsj-carnival",
   "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GSJ",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a4f1130283dbb498983",
+  "title": "Grand Fresh Food Carnival · Grand Hypermarket Souq Al Jubail",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618830929-GSJ%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878111698-GSJ%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-07",
-  "end": "2026-12-09",
+  "start": "2026-12-09",
+  "end": "2026-12-13",
   "emirates": [
    "Sharjah"
   ]
@@ -150,14 +195,14 @@
  {
   "id": "grand-ghw-carnival",
   "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GHW",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b16398a1130283dbb498968",
+  "title": "Grand Fresh Food Carnival · Grand Hyper Wasl Village",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618634043-GHW%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796877782230-GHW%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-07",
-  "end": "2026-12-10",
+  "start": "2026-12-09",
+  "end": "2026-12-13",
   "emirates": [
    "Dubai"
   ]
@@ -165,31 +210,16 @@
  {
   "id": "grand-gms-carnival",
   "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GMS",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b1639e11130283dbb498970",
+  "title": "Grand Fresh Food Carnival · Grand Mall Sharjah",
+  "page": "https://ae.grandhyper.com/ae/en/flyer",
   "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618721585-GMS%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
+   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878880633-GMS%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf"
   ],
   "maxPages": 20,
-  "start": "2026-12-07",
-  "end": "2026-12-09",
+  "start": "2026-12-09",
+  "end": "2026-12-13",
   "emirates": [
    "Sharjah"
-  ]
- },
- {
-  "id": "grand-ghb-carnival",
-  "store": "grand",
-  "title": "Grand Fresh Food Carnival · branch GHB",
-  "page": "https://ae.grandhyper.com/ae/en/flyer/info/6b163a9b1130283dbb498984",
-  "pdfs": [
-   "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618906972-GHB%20Grand%20Fresh%20Food%20Carnival%207%20to%209%20Dec.pdf"
-  ],
-  "maxPages": 20,
-  "start": "2026-12-07",
-  "end": "2026-12-09",
-  "emirates": [
-   "Dubai"
   ]
  },
  {
