@@ -81,7 +81,9 @@
   "orient-exchange": "https://www.orientexchange.com/TemplateAssets/Images/logoOrient.png",
   "sharaf-exchange": "https://sharafexchange.ae/engine/wp-content/uploads/2024/12/licensed-by-blue.png",
   "sporter": "https://www.sporter.com/images/new_logo.svg",
-  "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657"
+  "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657",
+  "vox-cinemas": "https://uae.voxcinemas.com/_next/static/media/vox-logo.47763cab.svg",
+  "novo-cinemas": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg"
  },
  "skip": [],
  "keep": [
@@ -282,7 +284,9 @@
   "quick-supermarket",
   "souq-planet",
   "carryfood",
-  "seven-days"
+  "seven-days",
+  "vox-cinemas",
+  "novo-cinemas"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
