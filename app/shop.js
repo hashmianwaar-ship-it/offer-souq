@@ -379,7 +379,8 @@ document.addEventListener('click', (e) => {
   else if (b.dataset.wsEm) { S.pf.em = b.dataset.wsEm; setArea(''); setMe({ em: S.pf.em, area: '' }); if (b.classList.contains('stb')) setMe({ setup: 1 }); }
   else if (b.dataset.wsFav) { const id = b.dataset.wsFav, f = ME.fav || []; setMe({ fav: f.includes(id) ? f.filter((x) => x !== id) : [...f, id] }); S.wsKeep = true; }
   else if (b.hasAttribute('data-ws-done')) { setMe({ setup: 1 }); S.wsKeep = false; }
-  render(true);
+  const leaving = b.hasAttribute('data-ws-done') || b.classList.contains('stb');  // the start card is tall on phones: open Home at its top
+  render(true); if (leaving) scrollTo(0, 0);
 });
 // Offers added since the shopper's previous visit, from their favourite stores or matching their watch words.
 function newSince(lo) {
