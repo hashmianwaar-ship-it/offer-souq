@@ -4,7 +4,8 @@
 const UNIT_RE = '(kg|kgs|g|gm|gms|gr|grams?|ml|l|ltrs?|litres?|liters?|lts?)';
 function packOf(o) {
   if (o._pack !== undefined) return o._pack;
-  const s = (String(o.title || '') + ' ' + String(o.unit || '')).toLowerCase().replace(/(\d),(\d)/g, '$1.$2');
+  let s = (String(o.title || '') + ' ' + String(o.unit || '')).toLowerCase().replace(/(\d),(\d)/g, '$1.$2');
+  if (/diaper|nappies|\bpants\b|pull-?ups/.test(s)) s = s.replace(/\+?\d+\s*(?:[-–]\s*\d+\s*)?kgs?\s*\+?/g, ' ');  // a diaper size's weight range ('9-14kg', '16+kg') is not the pack
   const per = String(o.per || o.unit || '').toLowerCase();
   const conv = (n, u) => (/^(kg|kgs)$/.test(u) ? [n, 'kg'] : /^(g|gm|gms|gr|grams?)$/.test(u) ? [n / 1000, 'kg'] : /^ml$/.test(u) ? [n / 1000, 'L'] : [n, 'L']);
   let r = null, m;
@@ -13,7 +14,11 @@ function packOf(o) {
     const [q, b] = conv(+m[1], m[2]); let mult = m[3] ? +m[3] : 1;
     const pk = /pack of (\d+)|(\d+)\s*(?:pack|pcs pack)\b/.exec(s); if (!m[3] && pk) mult = +(pk[1] || pk[2]);
     r = { q: q * mult, b };
-  } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) r = { q: +m[1], b: 'pc' };
+  } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) {
+    let q = +m[1]; const xm = /^\s*[x×]\s*(\d+)\b(?!\s*(?:ply|g|gm|kg|ml|l|ltr|sheets?)\b)/.exec(s.slice(m.index + m[0].length));  // '52 Count x 2' is 104
+    const pk = /pack of (\d+)/.exec(s); if (xm) q *= +xm[1]; else if (pk && +pk[1] !== q) q *= +pk[1];
+    r = { q, b: 'pc' };
+  }
   else if (/per\s*(kg|kilo)/.test(per) || /per\s*kg/.test(s)) r = { q: 1, b: 'kg' };
   if (r && r.b !== 'pc' && (m = new RegExp('\\+\\s*(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\s*(?:free|extra)?\\b').exec(s))) { const [q, b] = conv(+m[1], m[2]); if (b === r.b) r.q += q; }  // '2 kg + 1 kg' bonus packs
   if (r && (!(r.q > 0) || r.q > 500)) r = null;
@@ -25,13 +30,13 @@ const unitTxt = (o) => { const u = unitPrice(o), p = packOf(o); return u == null
 
 const STAPLES = [
   ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer|powder|fried rice|chinese style|ready to eat|microwave|cooked|curry|vegetable rice/],
-  ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
+  ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|spread|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
   ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal|date sugar/],
-  ['milk', 'Milk', 'حليب', /\bmilk\b/, /bread|\bbuns?\b|rolls?\b|toast|loaf|rusk|chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce|cocoa|chips|flavou?r|banana|strawberry|\bdates?\b|juice|protein|shake|frother|dessert|yogh?urt/],
+  ['milk', 'Milk', 'حليب', /\bmilk\b/, /bread|\bbuns?\b|rolls?\b|toast|loaf|rusk|chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce|cocoa|chips|flavou?r|banana|strawberry|\bdates?\b|juice|protein|shake|frother|dessert|yogh?urt|kefir|growing|optipro/],
   ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker|quail|mixer|fried rice|egg whites/],
-  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated|mandi|\bfry\b|biriyani|charcoal|combo|broasted|kadai|\b65\b|hong kong|\bbun\b|grilled|machboos|schnitzel|fries|cooked|gravy|feet|curry|bones/],
+  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated|mandi|\bfry\b|biriyani|charcoal|combo|broasted|kadai|\b65\b|hong kong|\bbun\b|grilled|machboos|schnitzel|fries|cooked|gravy|feet|curry|bones|mandhi|chill?y|felix|whiskas|friskies|purina/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
-  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b|buckwheat|herbal|chamomile|camomile|rooibos|hibiscus|sweet nights|carnitine/],
+  ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b|buckwheat|herbal|chamomile|camomile|rooibos|hibiscus|sweet nights|carnitine|peppermint|anise|za.?a?tar|diet tea|slim/],
   ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister|\bcans?\b|can drinks?|drink|latte|iced|\d\s*ml\b/],
   ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|water bottle|kettle|indicator|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red|jug|crossbody|\bbag\b|glass|dishwasher|protection|biryani|\bset\b/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|ma.?a?moul|cake|update|milk|shake|pickle|rusk|juice|kefir|powder|premix|instant/],
@@ -134,7 +139,7 @@ function cmpQueryOk(o) {
 // Words that name a variant (scent, flavour, colour): two titles that each have a different one are different products.
 const VARIANT = new Set('rose sandalwood lavender jasmine oud musk vanilla lemon lime garlic onion orange apple mango strawberry cherry berry blueberry raspberry peach banana pineapple coconut mint chocolate caramel honey cinnamon cardamom saffron original classic spicy hot mild sweet salted cheese tomato ocean citrus floral fresh black white blue red green pink grey gray silver purple yellow brown beige navy small medium large xl xxl jumbo'.split(' '));
 const GROC_CATS = new Set(['groc', 'fresh', 'bev', 'house', 'baby']), BRAND_SKIP = new Set(['al', 'el', 'the']);
-const SPECIAL = new Set('omega organic selenium vitamin b12 d3 lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior cubes cube tempura gouda cheddar mozzarella edam halloumi'.split(' '));
+const SPECIAL = new Set('omega organic selenium vitamin b12 d3 lutein dha pasteurised pasteurized lactose lactofree diet zero light decaf sugarfree gluten keto protein kids junior cubes cube tempura gouda cheddar mozzarella edam halloumi uht patent milk proactiv'.split(' '));
 let _grpKey = '', _grp = [];
 function sameProductGroups(pool) {
   const key = _liveKey + '|' + (S.pf.em || '') + '|' + JAC + '|' + pool.length;
@@ -142,7 +147,7 @@ function sameProductGroups(pool) {
   _grpKey = key; _grp = groupNow(pool); return _grp;
 }
 function groupNow(pool) {
-  const items = pool.filter((o) => !o.bb).map((o) => ({ o, tk: new Set(tokens(o.title)), gb: (String(o.title).toLowerCase().match(/\d+\s*(gb|tb|inch|inches|in\b|"|-inch)/g) || []).map((x) => x.replace(/\s/g, '')).sort().join(','), p: packOf(o), c: packOf(o) ? null : (countOf(o)?.q || +(/(\d+)\s*sheets\b/i.exec(o.title)?.[1]) || null), as: /\bassorted\b/i.test(o.title), r: isRefurb(o), br: tokens(o.title).find((w) => !BRAND_SKIP.has(w)) || '', wash: /\b(semi-?automatic|automatic|front load|top load)\b/i.exec(o.title)?.[1]?.toLowerCase() || '' })).filter((x) => x.tk.size >= 2);
+  const items = pool.filter((o) => !o.bb).map((o) => ({ o, tk: new Set(tokens(o.title)), gb: (String(o.title).toLowerCase().match(/\d+\s*(gb|tb|inch|inches|in\b|"|-inch)/g) || []).map((x) => x.replace(/\s/g, '')).sort().join(','), p: packOf(o), c: packOf(o) ? null : (countOf(o)?.q || +(/(\d+)\s*sheets\b/i.exec(o.title)?.[1]) || null), as: /\bassorted\b/i.test(o.title), r: isRefurb(o), br: tokens(o.title).find((w) => !BRAND_SKIP.has(w)) || '', wash: /\b(semi-?automatic|automatic|front load|top load)\b/i.exec(o.title)?.[1]?.toLowerCase() || '', ll: /\b(uht|long[ -]life)\b/i.test(o.title) })).filter((x) => x.tk.size >= 2);
   const par = items.map((_, i) => i), find = (i) => (par[i] === i ? i : (par[i] = find(par[i])));
   const samePack = (a, b) => (!a.p && !b.p) || (a.p && b.p && a.p.b === b.p.b && Math.abs(a.p.q - b.p.q) <= a.p.q * 0.03);
   for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
@@ -153,6 +158,7 @@ function groupNow(pool) {
     if ([...a.tk].some((w) => VARIANT.has(w) && !b.tk.has(w)) && [...b.tk].some((w) => VARIANT.has(w) && !a.tk.has(w))) continue;
     if ([...a.tk].some((w) => SPECIAL.has(w) && !b.tk.has(w)) || [...b.tk].some((w) => SPECIAL.has(w) && !a.tk.has(w))) continue;  // 'Omega 3 eggs' are not plain eggs
     if (a.wash !== b.wash) continue;  // automatic vs hand-wash detergent
+    if (a.ll !== b.ll) continue;  // UHT / long-life milk is not fresh milk
     // Groceries and household goods: the brand (first word of the title) must be in both titles, so Saha eggs are not grouped with LuLu eggs.
     if (a.br && b.br && (GROC_CATS.has(a.o.cat) || GROC_CATS.has(b.o.cat) || a.o.shelf || b.o.shelf) && !(b.tk.has(a.br) && a.tk.has(b.br))) continue;
     let n = 0; for (const w of a.tk) if (b.tk.has(w)) n++;

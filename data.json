@@ -192784,6 +192784,15 @@
    "parser": "scs",
    "on": true
   },
+  "scs-dates": {
+   "storeId": "sharjahcoop",
+   "title": "Dates",
+   "url": "https://www.sharjahcoop.ae/en/categories-food-cupboard-dates-dates-syrup-dates/c/c120702",
+   "cat": "groc",
+   "campaign": "",
+   "parser": "scs",
+   "on": true
+  },
   "scs-coffee": {
    "storeId": "sharjahcoop",
    "title": "Instant coffee",
