@@ -663,6 +663,7 @@ img, svg, .tile, .vwsc { -webkit-user-drag: none; user-select: none; -webkit-use
 .lay.folded .sidet{justify-content:center;margin-bottom:6px}
 .lay.folded .side a{grid-template-columns:28px;justify-content:center;padding:7px 0}
 .lay.folded .side a>span:not(.sic),.lay.folded .side a>b{display:none}
+@media(max-width:760px){.lay.folded{grid-template-columns:minmax(0,1fr)}}  /* phones: no side menu, folded or not */
 /* list card on Home */
 .lmini{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 4px;padding:12px 16px;border-radius:14px;background:var(--mint);border:1px solid var(--mintb);color:var(--ink);text-decoration:none}
 .lmini .lmt{display:block;font-size:13px;color:var(--mintt)}
