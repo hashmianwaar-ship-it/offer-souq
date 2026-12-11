@@ -166,7 +166,10 @@ def main():
                 if not allowed(u): raise Exception('robots.txt disallows ' + u)
             if s.get('fresh') and not recent(urls[0], s['fresh']):
                 raise Stale(f'flyer file not updated in the last {s["fresh"]} days: {urls[0]}')
-            d = f'flyers/{fid}'; shutil.rmtree(d, ignore_errors=True); pages = []
+            # Keep the last good pages aside until the new ones are in: a failed download must not leave a listed flyer without pages.
+            d = f'flyers/{fid}'; bak = d + '.prev'; shutil.rmtree(bak, ignore_errors=True)
+            if os.path.isdir(d): os.replace(d, bak)
+            pages = []
             for n, u in enumerate(urls):
                 try: body, ct = get(u, 120)
                 except Exception:
@@ -200,9 +203,13 @@ def main():
             out.append({ 'id': 'demo-' + fid, 'storeId': s['store'], 'title': s.get('title', ''), 'start': start, 'end': end, 'file': urls[0],
                         'pages': pages, 'thumb': thumb, 'sourceUrl': s.get('page') or urls[0], 'emirates': s.get('emirates'), 'fetched': today })
             report.append(f'OK   {fid}: {len(pages)} pages from {urls}')
+            shutil.rmtree(f'flyers/{fid}.prev', ignore_errors=True)
         except Exception as e:
             report.append(f'FAIL {fid}: {e}')
-            if ('demo-' + fid) in prev and not isinstance(e, Stale): out.append(prev['demo-' + fid])
+            d, bak = f'flyers/{fid}', f'flyers/{fid}.prev'
+            if os.path.isdir(bak): shutil.rmtree(d, ignore_errors=True); os.replace(bak, d)  # put the last good pages back
+            old = prev.get('demo-' + fid)
+            if old and not isinstance(e, Stale) and all(os.path.exists(p) for p in old.get('pages', [])): out.append(old)
     out = [f for f in out if f['end'] >= today]  # never keep an ended flyer
     keep = {f['id'][5:] for f in out}
     for k in os.listdir('flyers') if os.path.isdir('flyers') else []:
