@@ -5849,5 +5849,49 @@
   "notes": "Lingerie, nightwear and loungewear chain founded in Saudi Arabia in 1992, with over 180 stores in the Gulf, including mall stores in Dubai (Mirdif City Centre, Dubai Hills Mall) and City Centre Fujairah. Website checked Dec 2026; offers appear here once the store publishes them on its own website.",
   "branches": [],
   "re": "^nayomi|نعومي"
+ },
+ "roxy-cinemas": {
+  "name": "Roxy Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.theroxycinemas.com/en/cinemas",
+  "perm": "not-asked",
+  "createdAt": 1796967644849,
+  "local": false,
+  "notes": "Cinema chain with six Dubai cinemas (website checked 11 Dec 2026).",
+  "re": "^roxy( cinemas?)?\\b"
+ },
+ "star-cinemas": {
+  "name": "Star Cinemas",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Dubai",
+   "Abu Dhabi",
+   "Ajman"
+  ],
+  "online": "https://www.starcinemas.ae",
+  "perm": "not-asked",
+  "createdAt": 1796967644849,
+  "local": false,
+  "notes": "Cinema chain (website checked 11 Dec 2026). Its site says it has cinemas across the Emirates; the branches listed here are the ones confirmed so far.",
+  "re": "^star cinemas?\\b"
+ },
+ "cine-royal": {
+  "name": "Cine Royal",
+  "type": "ent",
+  "cat": "kids",
+  "emirates": [
+   "Abu Dhabi"
+  ],
+  "online": "https://cineroyal.ae",
+  "perm": "not-asked",
+  "createdAt": 1796967644849,
+  "local": false,
+  "notes": "Royal Cinemas, an Abu Dhabi cinema chain with five cinemas (website checked 11 Dec 2026).",
+  "re": "^(cine royal|royal cinemas?)\\b"
  }
 }

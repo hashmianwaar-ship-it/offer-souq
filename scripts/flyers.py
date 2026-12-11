@@ -82,9 +82,13 @@ def dates_from(url, today):
     return None
 def start_from(url, days):
     """A start date written as DDMMYYYY in a file name (e.g. 1-27112026.webp): (start, start + days), or None."""
-    m = re.search(r'(?<!\d)(\d{2})(\d{2})(20\d\d)(?!\d)', urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1]))
+    n = urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1])
+    m = re.search(r'(?<!\d)(\d{2})(\d{2})(20\d\d)(?!\d)', n)
+    if not m:  # DDMMYY right before the extension, as Al Maya names its flipbooks (seasons-greetings-091226.pdf)
+        m = re.search(r'[-_](\d{2})(\d{2})(2[4-9])\.(?:pdf|jpe?g|png|webp)$', n, re.I)
     try:
-        a = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        y = int(m.group(3)); y = y + 2000 if y < 100 else y
+        a = datetime.date(y, int(m.group(2)), int(m.group(1)))
         return a, a + datetime.timedelta(days=days)
     except Exception: return None
 def to_jpgs(src_bytes, ctype, out_dir, max_pages):

@@ -9,47 +9,6 @@
   "maxPages": 20
  },
  {
-  "id": "almaya-bbq",
-  "store": "almaya",
-  "title": "BBQ specials",
-  "page": "https://www.almaya.ae/offerdetails.php?id=345",
-  "pdfs": [
-   "https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf"
-  ],
-  "maxPages": 12,
-  "start": "2026-12-02",
-  "emirates": [
-   "Dubai"
-  ],
-  "end": "2026-12-08"
- },
- {
-  "id": "aswaaq-national-day",
-  "store": "aswaaq",
-  "title": "National Day offers",
-  "page": "https://aswaaq.ae/offers/",
-  "images": [
-   "https://aswaaq.ae/wp-content/uploads/1-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/2-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/3-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/4-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/5-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/6-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/7-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/8-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/9-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/10-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/11-27112026.webp",
-   "https://aswaaq.ae/wp-content/uploads/12-27112026.webp"
-  ],
-  "optional": true,
-  "start": "2026-11-27",
-  "end": "2026-12-10",
-  "emirates": [
-   "Dubai"
-  ]
- },
- {
   "id": "aswaaq-outdoor",
   "store": "aswaaq",
   "title": "Outdoor living deals",
@@ -74,33 +33,6 @@
   "emirates": [
    "Dubai"
   ]
- },
- {
-  "id": "nesto-national-day",
-  "store": "nesto",
-  "title": "55th UAE National Day",
-  "page": "https://nestooffers.com/offer-details?store_id=16&offer=46468&pdf=46457&page=1",
-  "pdfs": [
-   "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf"
-  ],
-  "maxPages": 20,
-  "start": "2026-12-01",
-  "end": "2026-12-06",
-  "emirates": [
-   "Sharjah"
-  ]
- },
- {
-  "id": "nesto-camp-vibe",
-  "store": "nesto",
-  "title": "Camp Vibe offers",
-  "page": "https://nestooffers.com/offer-details?store_id=16&offer=46086&pdf=46075&page=1",
-  "pdfs": [
-   "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf"
-  ],
-  "maxPages": 20,
-  "start": "2026-11-20",
-  "end": "2026-12-06"
  },
  {
   "id": "grand",
@@ -448,5 +380,17 @@
   "maxPages": 16,
   "start": "2026-11-27",
   "end": "2026-12-15"
+ },
+ {
+  "id": "almaya-latest",
+  "store": "almaya",
+  "title": "Latest offers",
+  "watch": [
+   "https://www.almaya.ae/offers.php"
+  ],
+  "match": "[-_]\\d{6}\\.pdf$",
+  "take": 1,
+  "maxPages": 16,
+  "days": 13
  }
 ]

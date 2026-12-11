@@ -43344,6 +43344,143 @@
    "local": false,
    "notes": "Lingerie, nightwear and loungewear chain founded in Saudi Arabia in 1992, with over 180 stores in the Gulf, including mall stores in Dubai (Mirdif City Centre, Dubai Hills Mall) and City Centre Fujairah. Website checked Dec 2026; offers appear here once the store publishes them on its own website.",
    "branches": []
+  },
+  "roxy-cinemas": {
+   "name": "Roxy Cinemas",
+   "type": "ent",
+   "cat": "kids",
+   "emirates": [
+    "Dubai"
+   ],
+   "online": "https://www.theroxycinemas.com/en/cinemas",
+   "perm": "not-asked",
+   "createdAt": 1796967644849,
+   "local": false,
+   "notes": "Cinema chain with six Dubai cinemas (website checked 11 Dec 2026).",
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Dubai Hills Mall",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b2",
+     "name": "Al Khawaneej",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b3",
+     "name": "The Beach, JBR",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b4",
+     "name": "City Walk",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b5",
+     "name": "Boxpark",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b6",
+     "name": "Circle Mall, JVC",
+     "emirate": "Dubai",
+     "address": ""
+    }
+   ]
+  },
+  "star-cinemas": {
+   "name": "Star Cinemas",
+   "type": "ent",
+   "cat": "kids",
+   "emirates": [
+    "Dubai",
+    "Abu Dhabi",
+    "Ajman"
+   ],
+   "online": "https://www.starcinemas.ae",
+   "perm": "not-asked",
+   "createdAt": 1796967644849,
+   "local": false,
+   "notes": "Cinema chain (website checked 11 Dec 2026). Its site says it has cinemas across the Emirates; the branches listed here are the ones confirmed so far.",
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Al Ghurair Centre",
+     "emirate": "Dubai",
+     "address": ""
+    },
+    {
+     "id": "b2",
+     "name": "Al Wahda Mall",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b3",
+     "name": "Khalifa City",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b4",
+     "name": "Grand Mall",
+     "emirate": "Ajman",
+     "address": ""
+    }
+   ]
+  },
+  "cine-royal": {
+   "name": "Cine Royal",
+   "type": "ent",
+   "cat": "kids",
+   "emirates": [
+    "Abu Dhabi"
+   ],
+   "online": "https://cineroyal.ae",
+   "perm": "not-asked",
+   "createdAt": 1796967644849,
+   "local": false,
+   "notes": "Royal Cinemas, an Abu Dhabi cinema chain with five cinemas (website checked 11 Dec 2026).",
+   "branches": [
+    {
+     "id": "b1",
+     "name": "Khalidiyah Mall",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b2",
+     "name": "Dalma Mall",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b3",
+     "name": "Al Dhannah Mall, Ruwais",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b4",
+     "name": "Deerfields Mall",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    },
+    {
+     "id": "b5",
+     "name": "WTC Mall",
+     "emirate": "Abu Dhabi",
+     "address": ""
+    }
+   ]
   }
  },
  "flyers": {
