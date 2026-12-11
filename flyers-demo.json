@@ -136,9 +136,9 @@
   {
    "id": "demo-almaya-latest",
    "storeId": "almaya",
-   "title": "Latest offers",
+   "title": "Weekly offers",
    "start": "2026-12-09",
-   "end": "2026-12-22",
+   "end": "2026-12-15",
    "file": "https://www.almaya.ae/flipbook/seasons-greetings-christmas-gifts-091226.pdf",
    "pages": [
     "flyers/almaya-latest/p1.jpg",

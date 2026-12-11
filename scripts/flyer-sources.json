@@ -384,13 +384,13 @@
  {
   "id": "almaya-latest",
   "store": "almaya",
-  "title": "Latest offers",
+  "title": "Weekly offers",
   "watch": [
    "https://www.almaya.ae/offers.php"
   ],
   "match": "[-_]\\d{6}\\.pdf$",
   "take": 1,
   "maxPages": 16,
-  "days": 13
+  "days": 6
  }
 ]
