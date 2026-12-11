@@ -1,7 +1,7 @@
-LIST grand: 6 current flyers on https://ae.grandhyper.com/ae/en/flyer
+LIST grand: 5 current flyers on https://ae.grandhyper.com/ae/en/flyer
 FAIL viva-weekly: flyer ended 2026-12-09: https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf
 FAIL almaya-bbq: flyer ended 2026-12-08: https://www.almaya.ae/flipbook/bbq-specials-old-dubai-011226.pdf
-OK   aswaaq-national-day: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-27112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-27112026.webp']
+FAIL aswaaq-national-day: flyer ended 2026-12-10: https://aswaaq.ae/wp-content/uploads/1-27112026.webp
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
 FAIL nesto-national-day: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1796089607_bpw3UO7wkj1mQSup99Mv.pdf
 FAIL nesto-camp-vibe: flyer ended 2026-12-06: https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1795198215_QkrPSW3Nia4oiO5su7Dg.pdf
@@ -12,10 +12,10 @@ FAIL westzone-latest: no new flyer on https://www.newwestzone.com/promotions/, h
 FAIL daytoday-latest: no new flyer on https://daytoday.ae/
 FAIL aiko-latest: no new flyer on https://www.aikohyper.com/
 FAIL unioncoop-latest: no new flyer on https://corporate.unioncoop.ae/en/promotions-2/, https://corporate.unioncoop.ae/en/online-store-offers/
-OK   geant-cluster2: 24 pages from ['https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359', 'https://geantuae.com/wp-content/uploads/cluster/c2/2-27112026.webp?v=1795747365', 'https://geantuae.com/wp-content/uploads/cluster/c2/3-27112026.webp?v=1795747368', 'https://geantuae.com/wp-content/uploads/cluster/c2/4-27112026.webp?v=1795747368', 'https://geantuae.com/wp-content/uploads/cluster/c2/5-27112026.webp?v=1795747368', 'https://geantuae.com/wp-content/uploads/cluster/c2/6-27112026.webp?v=1795747369', 'https://geantuae.com/wp-content/uploads/cluster/c2/7-27112026.webp?v=1795747369', 'https://geantuae.com/wp-content/uploads/cluster/c2/8-27112026.webp?v=1795747370', 'https://geantuae.com/wp-content/uploads/cluster/c2/9-27112026.webp?v=1795747370', 'https://geantuae.com/wp-content/uploads/cluster/c2/10-27112026.webp?v=1795747360', 'https://geantuae.com/wp-content/uploads/cluster/c2/11-27112026.webp?v=1795747360', 'https://geantuae.com/wp-content/uploads/cluster/c2/12-27112026.webp?v=1795747361', 'https://geantuae.com/wp-content/uploads/cluster/c2/13-27112026.webp?v=1795747361', 'https://geantuae.com/wp-content/uploads/cluster/c2/14-27112026.webp?v=1795747362', 'https://geantuae.com/wp-content/uploads/cluster/c2/15-27112026.webp?v=1795747362', 'https://geantuae.com/wp-content/uploads/cluster/c2/16-27112026.webp?v=1795747363', 'https://geantuae.com/wp-content/uploads/cluster/c2/17-27112026.webp?v=1795747363', 'https://geantuae.com/wp-content/uploads/cluster/c2/18-27112026.webp?v=1795747364', 'https://geantuae.com/wp-content/uploads/cluster/c2/19-27112026.webp?v=1795747364', 'https://geantuae.com/wp-content/uploads/cluster/c2/20-27112026.webp?v=1795747365', 'https://geantuae.com/wp-content/uploads/cluster/c2/21-27112026.webp?v=1795747366', 'https://geantuae.com/wp-content/uploads/cluster/c2/22-27112026.webp?v=1795747366', 'https://geantuae.com/wp-content/uploads/cluster/c2/23-27112026.webp?v=1795747367', 'https://geantuae.com/wp-content/uploads/cluster/c2/24-27112026.webp?v=1795747367']
+FAIL geant-cluster2: flyer ended 2026-12-10: https://geantuae.com/wp-content/uploads/cluster/c2/1-27112026.webp?v=1795747359
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
-FAIL afcoop-month: flyer file not updated in the last 14 days: https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF
+OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
 OK   kenz-latest: 24 pages from ['https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-Big-Boom-Blast-10-DEC-7AM-to-13-DEC-2026.pdf']
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
@@ -26,9 +26,12 @@ FAIL gem-latest: no new flyer on https://grandemiratesmarket.com/
 FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
-OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618422466-GMJ%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
-OK   grand-gcm-carnival: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796618534929-GCM%20Grand%20Fresh%20Food%20Carnival%207%20to%2010%20Dec.pdf']
-OK   grand-gcm-thursday-deal: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796876741016-GCM%20Thursday%20Deal%2010%20Dec.pdf']
+NEW  grand-gcm-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gcm-carnival.tsv)
+OK   grand-gcm-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796967169402-GCM%20Grand%20Fresh%20Food%20Carnival%2011%20to%2013%20Dec.pdf']
 OK   grand-gsj-carnival: 17 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878111698-GSJ%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
 OK   grand-ghw-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796877782230-GHW%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
 OK   grand-gms-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878880633-GMS%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
+NEW  grand-ghb-carnival: new flyer file, old items removed (scripts/flyer-items/grand-ghb-carnival.tsv)
+OK   grand-ghb-carnival: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796967316537-GHB%20Grand%20Fresh%20Food%20Carnival%2011%20to%2013%20Dec.pdf']
+DEL  grand-gmj-carnival: ended or no longer available
+DEL  grand-gcm-thursday-deal: ended or no longer available
