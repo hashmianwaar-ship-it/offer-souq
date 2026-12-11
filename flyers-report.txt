@@ -1,7 +1,7 @@
 LIST grand: 6 current flyers on https://ae.grandhyper.com/ae/en/flyer
 FAIL viva-weekly: flyer ended 2026-12-09: https://myviva.com/wp-content/uploads/2021/09/WK-492026_LEAFLET_SSD_A4_FInal.pdf
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
-FAIL almadina-winter: <urlopen error timed out>
+OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
 FAIL westzone-latest: no new flyer on https://www.newwestzone.com/promotions/, https://www.newwestzone.com/
@@ -12,7 +12,7 @@ FAIL geant-cluster2: flyer ended 2026-12-10: https://geantuae.com/wp-content/upl
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
 OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
-FAIL kenz-latest: HTTP Error 403: Forbidden
+FAIL kenz-latest: IncompleteRead(0 bytes read, 18225305 more expected)
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
 FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
@@ -23,7 +23,6 @@ FAIL baniyas-latest: no new flyer on https://www.baniyasspike.com/
 OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/christmas_Wonderland__Mark__Save.pdf']
 OK   markandsave-plasto: 4 pages from ['https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf']
 OK   almaya-latest: 16 pages from ['https://www.almaya.ae/flipbook/seasons-greetings-christmas-gifts-091226.pdf']
-NEW  grand-gmj-carnival: new flyer file, old items removed (scripts/flyer-items/grand-gmj-carnival.tsv)
 OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796967441642-GMJ%20Grand%20Fresh%20Food%20Carnival%2011%20to%2013%20Dec.pdf']
 OK   grand-gcm-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796967169402-GCM%20Grand%20Fresh%20Food%20Carnival%2011%20to%2013%20Dec.pdf']
 OK   grand-gsj-carnival: 17 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1796878111698-GSJ%20Grand%20Fresh%20Food%20Carnival%2010%20to%2013%20Dec.pdf']
