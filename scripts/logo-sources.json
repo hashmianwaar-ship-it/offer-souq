@@ -83,7 +83,9 @@
   "sporter": "https://www.sporter.com/images/new_logo.svg",
   "tyreplus": "https://cdn-prod-sg.yepgarage.info/upload/tyreplus-me/logo/logotyreplus.png?306011657",
   "vox-cinemas": "https://uae.voxcinemas.com/_next/static/media/vox-logo.47763cab.svg",
-  "novo-cinemas": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg"
+  "novo-cinemas": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg",
+  "roxy-cinemas": "https://www.theroxycinemas.com/sites/default/files/roxy-logo.png",
+  "cine-royal": "https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png"
  },
  "skip": [],
  "keep": [
@@ -286,7 +288,9 @@
   "carryfood",
   "seven-days",
   "vox-cinemas",
-  "novo-cinemas"
+  "novo-cinemas",
+  "roxy-cinemas",
+  "cine-royal"
  ],
  "banks": {
   "hsbc": "https://www.hsbc.ae/content/dam/hsbc/ae/images/logos/hsbc-logo.svg",
@@ -295,5 +299,5 @@
   "ei": "https://www.emiratesislamic.ae/-/media/ei/images/header/logo_white_ei_new.svg",
   "rak": "https://www.rakbank.ae/globalassets/rakbank/header/brand-refresh-logos/rak-logo-conv.png"
  },
- "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it. dubai-optical (site served a Gucci logo), rivoli-eyezone (product photo), lenskart (white icon without the name), mothercare (Alshaya group logo): rejected 2026-12-06. accessorize (Wikidata gives the combined Monsoon Accessorize mark, a parent brand) and nayomi (its site's first logo was Tabby's): rejected 2026-12-09."
+ "skipNote": "2xl, grandiose, hamleys: their sites only offer a white logo or another brand's mark (checked 2026-12-05); add one from the Missing logos sheet when the owner supplies it. dubai-optical (site served a Gucci logo), rivoli-eyezone (product photo), lenskart (white icon without the name), mothercare (Alshaya group logo): rejected 2026-12-06. accessorize (Wikidata gives the combined Monsoon Accessorize mark, a parent brand) and nayomi (its site's first logo was Tabby's): rejected 2026-12-09. star-cinemas: its site carries only its ticketing platform's logo, rejected 2026-12-11."
 }

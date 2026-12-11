@@ -1326,5 +1326,13 @@
  "novo-cinemas": {
   "file": "logos/novo-cinemas.png",
   "from": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg"
+ },
+ "roxy-cinemas": {
+  "file": "logos/roxy-cinemas.png",
+  "from": "https://www.theroxycinemas.com/sites/default/files/roxy-logo.png"
+ },
+ "cine-royal": {
+  "file": "logos/cine-royal.png",
+  "from": "https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png"
  }
 }
