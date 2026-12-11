@@ -71,7 +71,7 @@
   "rate": 7.7
  },
  "accuracyTarget": "< 3 per 100",
- "arabicStores": "320 of 322",
+ "arabicStores": "320 of 325",
  "speed": "2.9 s to first offers on a simulated 4G phone (8 Dec)",
  "speedTarget": "3 s"
 }
