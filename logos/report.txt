@@ -1,6 +1,6 @@
-OK   novo-cinemas: https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg
-FAIL reel-cinemas: HTTP Error 502: Bad Gateway
-OK   vox-cinemas: https://uae.voxcinemas.com/_next/static/media/vox-logo.47763cab.svg
+OK   cine-royal: https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png
+OK   roxy-cinemas: https://www.theroxycinemas.com/sites/default/files/roxy-logo.png
+FAIL star-cinemas: no logo found
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
