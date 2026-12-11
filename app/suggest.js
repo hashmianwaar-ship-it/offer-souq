@@ -96,6 +96,6 @@ document.addEventListener('keydown', (e) => {
   else if (e.key === 'Escape') sgHide();
 });
 document.addEventListener('mousedown', (e) => { const b = e.target.closest('[data-sg]'); if (b) { e.preventDefault(); sgPick(Number(b.dataset.sg)); } else if (SG.el && !SG.el.hidden && !e.target.closest('#gsearch')) sgHide(); });
-document.addEventListener('submit', (e) => { if (e.target.id === 'gsearch') sgHide(); }, true);
+document.addEventListener('submit', (e) => { if (e.target.id === 'gsearch') { clearTimeout(SG.t); sgHide(); } }, true);  // a quick Enter must not let the pending suggestion box reopen over the results
 addEventListener('resize', () => { if (SG.el && !SG.el.hidden) sgHide(); });
 addEventListener('hashchange', sgHide);
