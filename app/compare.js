@@ -8,11 +8,12 @@ function packOf(o) {
   if (/diaper|nappies|\bpants\b|pull-?ups/.test(s)) s = s.replace(/\+?\d+\s*(?:[-–]\s*\d+\s*)?kgs?\s*\+?/g, ' ');  // a diaper size's weight range ('9-14kg', '16+kg') is not the pack
   const per = String(o.per || o.unit || '').toLowerCase();
   const conv = (n, u) => (/^(kg|kgs)$/.test(u) ? [n, 'kg'] : /^(g|gm|gms|gr|grams?)$/.test(u) ? [n / 1000, 'kg'] : /^ml$/.test(u) ? [n / 1000, 'L'] : [n, 'L']);
-  let r = null, m;
+  let r = null, m, pk2;
   if ((m = new RegExp('(\\d+)\\s*[x×]\\s*(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b').exec(s))) { const [q, b] = conv(+m[2], m[3]); r = { q: q * +m[1], b }; }
   else if ((m = new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + UNIT_RE + '\\b(?:\\s*[x×]\\s*(\\d+))?').exec(s))) {
     const [q, b] = conv(+m[1], m[2]); let mult = m[3] ? +m[3] : 1;
     const pk = /pack of (\d+)|(\d+)\s*(?:pack|pcs pack)\b/.exec(s); if (!m[3] && pk) mult = +(pk[1] || pk[2]);
+    else if (!m[3] && (pk2 = /^\s*,?\s*(\d+)\s*(?:pcs|pieces|pc)\b/.exec(s.slice(m.index + m[0].length)))) mult = +pk2[1];  // 'UHT Milk 1L 4pcs' is 4 L
     r = { q: q * mult, b };
   } else if ((m = /(\d+)\s*(pcs|pieces|piece|pc|eggs|rolls|count|ct|bags|diapers|nappies|sachets)\b/.exec(s))) {
     let q = +m[1]; const xm = /^\s*[x×]\s*(\d+)\b(?!\s*(?:ply|g|gm|kg|ml|l|ltr|sheets?)\b)/.exec(s.slice(m.index + m[0].length));  // '52 Count x 2' is 104
@@ -29,15 +30,15 @@ const packTxt = (p) => (!p ? '' : p.b === 'pc' ? `${p.q} pcs` : p.b === 'kg' ? (
 const unitTxt = (o) => { const u = unitPrice(o), p = packOf(o); return u == null ? '' : `AED ${u < 1 ? u.toFixed(3) : u.toFixed(2)} / ${p.b === 'pc' ? t('cmp_pc') : p.b}`; };
 
 const STAPLES = [
-  ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer|powder|fried rice|chinese style|ready to eat|microwave|cooked|curry|vegetable rice|barrel|dispenser|container|storage/],
+  ['rice', 'Rice', 'أرز', /\brice\b|basmati/, /cake|noodle|vinegar|cooker|flour|bran|paper|crisp|cracker|pudding|milk|wine|krispies|bowl|steamer|powder|fried rice|chinese style|ready to eat|microwave|cooked|curry|vegetable rice|barrel|dispenser|container|storage|flakes|insta\b/],
   ['oil', 'Cooking oil', 'زيت طبخ', /(sunflower|vegetable|corn|canola|cooking|olive|frying|palm)\s+oil/, /hair|baby|massage|body|skin|serum|essential|spray|spread|tuna|sardine|mackerel|\bin (vegetable|sunflower|olive|corn) oil|in oil/],
   ['sugar', 'Sugar', 'سكر', /\bsugar\b/, /free|candy|syrup|coated|no added|no sugar|protein|less|zero|scrub|wax|cookie|biscuit|cereal|date sugar/],
   ['milk', 'Milk', 'حليب', /\bmilk\b/, /bread|\bbuns?\b|rolls?\b|toast|loaf|rusk|chocolate|choco|powder|condensed|evaporated|rainbow|carnation|\bideal\b|catering|coconut|almond|oat|soy|cleanser|lotion|body|shake|biscuit|bath|formula|cookie|tea|coffee|bar|cereal|cake|cream|cheese|wafer|candy|dulce|cocoa|chips|flavou?r|banana|strawberry|\bdates?\b|juice|protein|shake|frother|dessert|yogh?urt|kefir|growing|optipro|toblerone|\btiny\b/],
-  ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker|quail|mixer|fried rice|egg whites|poacher/],
-  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated|mandi|\bfry\b|biriyani|charcoal|combo|broasted|kadai|\b65\b|hong kong|\bbun\b|grilled|machboos|schnitzel|fries|cooked|gravy|feet|curry|bones|mandhi|chill?y|felix|whiskas|friskies|purina|breaded|nacho|ice cream|sandwich|vindaloo|pizza/],
+  ['eggs', 'Eggs', 'بيض', /\beggs?\b/, /noodle|plant|chocolate|kinder|pasta|easter|toy|surprise|boiler|cooker|quail|mixer|fried rice|egg whites|poacher|plastic|holder/],
+  ['chicken', 'Chicken', 'دجاج', /chicken/, /stock|cube|soup|noodle|sausage|nugget|frank|seasoning|masala|feed|flavou?r|spread|burger|popcorn|pet|cat|dog|strips|luncheon|mortadella|biryani|kabsa|sauce|chips|bites|shawarma|liver|gizzard|heart|skewer|tikka|marinated|mandi|\bfry\b|biriyani|charcoal|combo|broasted|kadai|\b65\b|hong kong|\bbun\b|grilled|machboos|schnitzel|fries|cooked|gravy|feet|curry|bones|mandhi|chill?y|felix|whiskas|friskies|purina|breaded|nacho|ice cream|sandwich|vindaloo|pizza|soft drink|\+\s*drink/],
   ['flour', 'Flour & atta', 'طحين', /\b(atta|flour|maida)\b/, /corn ?flour|tortilla|bread|cake mix|pancake/],
   ['tea', 'Tea', 'شاي', /\btea\b/, /towel|pot|light|cup|kettle|biscuit|tree|spoon|set|bag holder|infuser|ice tea|iced|\d\s*ml\b|buckwheat|herbal|chamomile|camomile|rooibos|hibiscus|sweet nights|carnitine|peppermint|anise|za.?a?tar|diet tea|slim|instant|premix|3\s*in\s*1|karak|\bchai\b/],
-  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister|\bcans?\b|can drinks?|drink|latte|iced|\d\s*ml\b|mixer/],
+  ['coffee', 'Coffee', 'قهوة', /coffee/, /machine|maker|mug|table|grinder|cup|capsule holder|cream|mate|scrub|kettle|filter paper|biscuit|chocolate|canister|\bcans?\b|can drinks?|drink|latte|iced|\d\s*ml\b|mixer|\bpot\b|electric|percolator|dripper/],
   ['water', 'Drinking water', 'مياه شرب', /\bwater\b/, /rose|coconut|micellar|heater|gun|proof|filter|cleaner|purifier|resistant|melon|cress|water bottle|kettle|indicator|flosser|pump|dispenser|cooler|tank|spray|wipes|colou?r|paint|sports bottle|toilet|softener|bath|sparkling|perrier|pellegrino|borjomi|flavou?red|jug|crossbody|\bbag\b|glass|dishwasher|protection|biryani|\bset\b/],
   ['dates', 'Dates', 'تمور', /\bdates?\b/, /syrup|paste|bar|biscuit|ma.?a?moul|cake|update|milk|shake|pickle|rusk|juice|kefir|powder|premix|instant|choco/],
   ['detergent', 'Laundry detergent', 'منظف غسيل', /detergent|washing powder|laundry (liquid|powder|gel)|laundry detergent/, /dish|machine cleaner|softener/],
