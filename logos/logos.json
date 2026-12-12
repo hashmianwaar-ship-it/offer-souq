@@ -1,4 +1,12 @@
 {
+ "massimo-dutti": {
+  "file": "logos/massimo-dutti.png",
+  "from": "https://static.massimodutti.net/3/static2/itxwebstandard/logo/logo.png"
+ },
+ "pull-and-bear": {
+  "file": "logos/pull-and-bear.png",
+  "from": "https://static.pullandbear.net/2/static2/itxwebstandard/logo/logo.png"
+ },
  "cine-royal": {
   "file": "logos/cine-royal.png",
   "from": "https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png"

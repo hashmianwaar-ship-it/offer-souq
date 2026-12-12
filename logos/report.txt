@@ -1,6 +1,6 @@
-OK   cine-royal: https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png
-OK   roxy-cinemas: https://www.theroxycinemas.com/sites/default/files/roxy-logo.png
-FAIL star-cinemas: no logo found
+FAIL bershka: HTTP Error 404: Not Found
+OK   massimo-dutti: https://static.massimodutti.net/3/static2/itxwebstandard/logo/logo.png
+OK   pull-and-bear: https://static.pullandbear.net/2/static2/itxwebstandard/logo/logo.png
 OK   bank hsbc
 OK   bank fab
 OK   bank enbd
