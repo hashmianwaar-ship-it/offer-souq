@@ -5893,5 +5893,144 @@
   "local": false,
   "notes": "Royal Cinemas, an Abu Dhabi cinema chain with five cinemas (website checked 11 Dec 2026).",
   "re": "^(cine royal|royal cinemas?)\\b"
+ },
+ "massimo-dutti": {
+  "name": "Massimo Dutti",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Abu Dhabi",
+   "Dubai"
+  ],
+  "online": "https://www.massimodutti.com/ae/",
+  "perm": "not-asked",
+  "createdAt": 1797054505578,
+  "local": false,
+  "notes": "Fashion (Inditex). 11 stores listed on its own UAE store locator (checked 12 Dec 2026).",
+  "re": "^massimo dutti\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "The Galleria",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Yas Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "Reem Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b4",
+    "name": "Marina Mall",
+    "emirate": "Abu Dhabi",
+    "address": ""
+   },
+   {
+    "id": "b5",
+    "name": "Mercato",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b6",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b7",
+    "name": "Dubai Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b8",
+    "name": "Festival City",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b9",
+    "name": "Mirdif City Centre",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b10",
+    "name": "Dubai Hills Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b11",
+    "name": "Palm Jumeirah Mall",
+    "emirate": "Dubai",
+    "address": ""
+   }
+  ]
+ },
+ "bershka": {
+  "name": "Bershka",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.bershka.com/ae/",
+  "perm": "not-asked",
+  "createdAt": 1797054505578,
+  "local": false,
+  "notes": "Fashion (Inditex). Website checked 12 Dec 2026; branches confirmed on mall directories (more to come from OpenStreetMap).",
+  "re": "^bershka\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Dubai Mall",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b2",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": ""
+   },
+   {
+    "id": "b3",
+    "name": "Emaar Square Mall",
+    "emirate": "Dubai",
+    "address": ""
+   }
+  ]
+ },
+ "pull-and-bear": {
+  "name": "Pull&Bear",
+  "type": "fashion",
+  "cat": "fash",
+  "emirates": [
+   "Dubai"
+  ],
+  "online": "https://www.pullandbear.com/ae/",
+  "perm": "not-asked",
+  "createdAt": 1797054505578,
+  "local": false,
+  "notes": "Fashion (Inditex). Website checked 12 Dec 2026; branch confirmed on the mall's directory (more to come from OpenStreetMap).",
+  "re": "^pull ?(&|and) ?bear\\b",
+  "branches": [
+   {
+    "id": "b1",
+    "name": "Mall of the Emirates",
+    "emirate": "Dubai",
+    "address": ""
+   }
+  ]
  }
 }

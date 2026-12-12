@@ -85,7 +85,10 @@
   "vox-cinemas": "https://uae.voxcinemas.com/_next/static/media/vox-logo.47763cab.svg",
   "novo-cinemas": "https://images-novo.nuviotech.co/S3/uploads/website/1789125281546-1746115207497_logo.svg",
   "roxy-cinemas": "https://www.theroxycinemas.com/sites/default/files/roxy-logo.png",
-  "cine-royal": "https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png"
+  "cine-royal": "https://cineroyal.ae/assets/logo-cineroyal-4a80cf9b59aac375bbc645489a62e893.png",
+  "massimo-dutti": "https://static.massimodutti.net/3/static2/itxwebstandard/logo/logo.png",
+  "pull-and-bear": "https://static.pullandbear.net/2/static2/itxwebstandard/logo/logo.png",
+  "bershka": "https://www.bershka.com/ae/assets/images/logo.svg"
  },
  "skip": [],
  "keep": [
