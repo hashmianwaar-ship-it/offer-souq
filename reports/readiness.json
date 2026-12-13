@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "liveOffers": 4494,
+ "date": "2026-12-13",
+ "liveOffers": 4452,
  "coverage": {
   "Abu Dhabi": 5,
   "Dubai": 6,
@@ -62,7 +62,7 @@
    "LuLu Hypermarket"
   ]
  },
- "freshPct": 99.6,
+ "freshPct": 99.9,
  "freshTarget": 100,
  "accuracy": {
   "date": "2026-12-08",
@@ -71,7 +71,7 @@
   "rate": 7.7
  },
  "accuracyTarget": "< 3 per 100",
- "arabicStores": "320 of 325",
+ "arabicStores": "320 of 328",
  "speed": "2.9 s to first offers on a simulated 4G phone (8 Dec)",
  "speedTarget": "3 s"
 }
