@@ -1,11 +1,11 @@
 {
- "date": "2026-12-13",
- "liveOffers": 4452,
+ "date": "2026-12-14",
+ "liveOffers": 3410,
  "coverage": {
   "Abu Dhabi": 5,
   "Dubai": 6,
   "Sharjah": 7,
-  "Ajman": 6,
+  "Ajman": 5,
   "Umm Al Quwain": 3,
   "Ras Al Khaimah": 4,
   "Fujairah": 4
@@ -39,7 +39,6 @@
   "Ajman": [
    "Carrefour",
    "Choithrams",
-   "Kenz Hypermarket",
    "Kibsons",
    "LuLu Hypermarket",
    "Mark & Save"
@@ -62,7 +61,7 @@
    "LuLu Hypermarket"
   ]
  },
- "freshPct": 99.9,
+ "freshPct": 99.2,
  "freshTarget": 100,
  "accuracy": {
   "date": "2026-12-08",
