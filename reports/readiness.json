@@ -1,27 +1,25 @@
 {
- "date": "2026-12-14",
- "liveOffers": 3410,
+ "date": "2026-12-15",
+ "liveOffers": 3353,
  "coverage": {
-  "Abu Dhabi": 5,
-  "Dubai": 6,
-  "Sharjah": 7,
-  "Ajman": 5,
+  "Abu Dhabi": 4,
+  "Dubai": 5,
+  "Sharjah": 6,
+  "Ajman": 4,
   "Umm Al Quwain": 3,
-  "Ras Al Khaimah": 4,
-  "Fujairah": 4
+  "Ras Al Khaimah": 3,
+  "Fujairah": 3
  },
  "coverageTarget": 15,
  "coverageChains": {
   "Abu Dhabi": [
    "Carrefour",
-   "Choithrams",
    "Kibsons",
    "LuLu Hypermarket",
    "Mark & Save"
   ],
   "Dubai": [
    "Carrefour",
-   "Choithrams",
    "Grand Hypermarket",
    "Kibsons",
    "LuLu Hypermarket",
@@ -29,7 +27,6 @@
   ],
   "Sharjah": [
    "Carrefour",
-   "Choithrams",
    "Grand Hypermarket",
    "Kibsons",
    "LuLu Hypermarket",
@@ -38,7 +35,6 @@
   ],
   "Ajman": [
    "Carrefour",
-   "Choithrams",
    "Kibsons",
    "LuLu Hypermarket",
    "Mark & Save"
@@ -50,24 +46,22 @@
   ],
   "Ras Al Khaimah": [
    "Carrefour",
-   "Choithrams",
    "Kibsons",
    "LuLu Hypermarket"
   ],
   "Fujairah": [
    "Carrefour",
-   "Choithrams",
    "Kibsons",
    "LuLu Hypermarket"
   ]
  },
- "freshPct": 99.2,
+ "freshPct": 100.0,
  "freshTarget": 100,
  "accuracy": {
-  "date": "2026-12-08",
-  "checked": 91,
+  "date": "2026-12-14",
+  "checked": 89,
   "wrong": 7,
-  "rate": 7.7
+  "rate": 7.9
  },
  "accuracyTarget": "< 3 per 100",
  "arabicStores": "320 of 328",
