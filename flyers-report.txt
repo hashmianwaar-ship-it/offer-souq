@@ -12,7 +12,7 @@ OK   geant-cluster2: 28 pages from ['https://geantuae.com/wp-content/uploads/clu
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
 OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
-OK   kenz-latest: 23 pages from ['https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-GRAB-SAVE-14DEC-7-AM-TO-16-DEC-2026.pdf']
+FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
 FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
@@ -24,9 +24,12 @@ OK   markandsave-christmas: 6 pages from ['https://d17uyary4mty88.cloudfront.net
 FAIL markandsave-plasto: flyer ended 2026-12-15: https://d17uyary4mty88.cloudfront.net/flyers/Plasto_Craze.pdf
 OK   almaya-latest: 16 pages from ['https://www.almaya.ae/flipbook/christmas-deals-old-dubai-161226.pdf']
 OK   grand-gmj-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227867892-GMJ%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf']
-OK   grand-gcm-viral-deals: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797397234679-GCM%20Viral%20Deals%2016%20Dec.pdf']
 OK   grand-gcm-carnival: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227448826-GCM%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf']
-OK   grand-gsj-carnival: 2 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797228234028-GSJ%20Grand%20Fresh%20Food%20Carnival%2014%20to%2016%20Dec.pdf']
-OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227746135-GHW%20Grand%20Fresh%20Food%20Carnival%2014%20to%2016%20Dec.pdf']
-OK   grand-gms-carnival: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797228053215-GMS%20Grand%20Fresh%20Food%20Carnival%2014%20to%2016%20Dec.pdf']
+NEW  grand-gcm-thursday-deal: new flyer file, old items removed (scripts/flyer-items/grand-gcm-thursday-deal.tsv)
+OK   grand-gcm-thursday-deal: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797483283219-GCM%20Thursday%20Deal%2017%20Dec.pdf']
+OK   grand-gsj-carnival: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797483948899-GSJ%20Grand%20Fresh%20Food%20Carnival%2017%20to%2020%20Dec.pdf']
+OK   grand-ghw-carnival: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797483514696-GHW%20Grand%20Fresh%20Food%20Carnival%2017%20to%2020%20Dec.pdf']
+OK   grand-gms-carnival: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797483664296-GMS%20Grand%20Fresh%20Food%20Carnival%2017%20to%2020%20Dec.pdf']
 OK   grand-ghb-carnival: 4 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227606588-GHB%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf']
+DEL  kenz-latest: ended or no longer available
+DEL  grand-gcm-viral-deals: ended or no longer available
