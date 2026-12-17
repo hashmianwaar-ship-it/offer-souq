@@ -257,6 +257,24 @@
    "fetched": "2026-12-17"
   },
   {
+   "id": "demo-grand-gcm-fresh-deal",
+   "storeId": "grand",
+   "title": "Fresh Deal \u00b7 Grand City Mall",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797491822666-GCM%20Fresh%20Deal%2017%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-fresh-deal/p1.jpg",
+    "flyers/grand-gcm-fresh-deal/p2.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-fresh-deal/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-17"
+  },
+  {
    "id": "demo-grand-gsj-carnival",
    "storeId": "grand",
    "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Souq Al Jubail",
