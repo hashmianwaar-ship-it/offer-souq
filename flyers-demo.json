@@ -77,6 +77,35 @@
    "fetched": "2026-12-18"
   },
   {
+   "id": "demo-westzone-latest",
+   "storeId": "westzone",
+   "title": "Latest flyer",
+   "start": "2026-12-18",
+   "end": "2026-12-25",
+   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/Merry-Christmas-18th-to-25th-Dec-2026.pdf",
+   "pages": [
+    "flyers/westzone-latest/p1.jpg",
+    "flyers/westzone-latest/p2.jpg",
+    "flyers/westzone-latest/p3.jpg",
+    "flyers/westzone-latest/p4.jpg",
+    "flyers/westzone-latest/p5.jpg",
+    "flyers/westzone-latest/p6.jpg",
+    "flyers/westzone-latest/p7.jpg",
+    "flyers/westzone-latest/p8.jpg",
+    "flyers/westzone-latest/p9.jpg",
+    "flyers/westzone-latest/p10.jpg",
+    "flyers/westzone-latest/p11.jpg",
+    "flyers/westzone-latest/p12.jpg",
+    "flyers/westzone-latest/p13.jpg",
+    "flyers/westzone-latest/p14.jpg",
+    "flyers/westzone-latest/p15.jpg",
+    "flyers/westzone-latest/p16.jpg"
+   ],
+   "thumb": "flyers/westzone-latest/thumb.jpg",
+   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/Merry-Christmas-18th-to-25th-Dec-2026.pdf",
+   "fetched": "2026-12-18"
+  },
+  {
    "id": "demo-geant-cluster2",
    "storeId": "geant",
    "title": "Weekly offers (Sahara Centre cluster)",
@@ -183,6 +212,112 @@
    "fetched": "2026-12-18"
   },
   {
+   "id": "demo-grand-gmj-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Jebel Ali",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797572047484-GMJ%20Grand%20Fresh%20Food%20Carnival%2018%20to%2020%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gmj-carnival/p1.jpg",
+    "flyers/grand-gmj-carnival/p2.jpg",
+    "flyers/grand-gmj-carnival/p3.jpg",
+    "flyers/grand-gmj-carnival/p4.jpg",
+    "flyers/grand-gmj-carnival/p5.jpg",
+    "flyers/grand-gmj-carnival/p6.jpg",
+    "flyers/grand-gmj-carnival/p7.jpg",
+    "flyers/grand-gmj-carnival/p8.jpg",
+    "flyers/grand-gmj-carnival/p9.jpg",
+    "flyers/grand-gmj-carnival/p10.jpg",
+    "flyers/grand-gmj-carnival/p11.jpg",
+    "flyers/grand-gmj-carnival/p12.jpg",
+    "flyers/grand-gmj-carnival/p13.jpg",
+    "flyers/grand-gmj-carnival/p14.jpg",
+    "flyers/grand-gmj-carnival/p15.jpg",
+    "flyers/grand-gmj-carnival/p16.jpg",
+    "flyers/grand-gmj-carnival/p17.jpg",
+    "flyers/grand-gmj-carnival/p18.jpg",
+    "flyers/grand-gmj-carnival/p19.jpg",
+    "flyers/grand-gmj-carnival/p20.jpg"
+   ],
+   "thumb": "flyers/grand-gmj-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-18"
+  },
+  {
+   "id": "demo-grand-gmj-year-end-shopping-blast",
+   "storeId": "grand",
+   "title": "Year End Shopping Blast \u00b7 Grand Hypermarket Jebel Ali",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797572137441-GMJ%20Year%20End%20Shopping%20Blast%2018%20to%2024%20Dec%202026.pdf",
+   "pages": [
+    "flyers/grand-gmj-year-end-shopping-blast/p1.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p2.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p3.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p4.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p5.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p6.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p7.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p8.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p9.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p10.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p11.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p12.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p13.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p14.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p15.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p16.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p17.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p18.jpg"
+   ],
+   "thumb": "flyers/grand-gmj-year-end-shopping-blast/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-18"
+  },
+  {
+   "id": "demo-grand-gcm-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand City Mall",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797571863405-GCM%20Grand%20Fresh%20Food%20Carnival%2018%20to%2020%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-carnival/p1.jpg",
+    "flyers/grand-gcm-carnival/p2.jpg",
+    "flyers/grand-gcm-carnival/p3.jpg",
+    "flyers/grand-gcm-carnival/p4.jpg",
+    "flyers/grand-gcm-carnival/p5.jpg",
+    "flyers/grand-gcm-carnival/p6.jpg",
+    "flyers/grand-gcm-carnival/p7.jpg",
+    "flyers/grand-gcm-carnival/p8.jpg",
+    "flyers/grand-gcm-carnival/p9.jpg",
+    "flyers/grand-gcm-carnival/p10.jpg",
+    "flyers/grand-gcm-carnival/p11.jpg",
+    "flyers/grand-gcm-carnival/p12.jpg",
+    "flyers/grand-gcm-carnival/p13.jpg",
+    "flyers/grand-gcm-carnival/p14.jpg",
+    "flyers/grand-gcm-carnival/p15.jpg",
+    "flyers/grand-gcm-carnival/p16.jpg",
+    "flyers/grand-gcm-carnival/p17.jpg",
+    "flyers/grand-gcm-carnival/p18.jpg",
+    "flyers/grand-gcm-carnival/p19.jpg",
+    "flyers/grand-gcm-carnival/p20.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-18"
+  },
+  {
    "id": "demo-grand-gsj-carnival",
    "storeId": "grand",
    "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Souq Al Jubail",
@@ -278,6 +413,42 @@
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Sharjah"
+   ],
+   "fetched": "2026-12-18"
+  },
+  {
+   "id": "demo-grand-ghb-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Muhaisnah",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797572238703-GHB%20Grand%20Fresh%20Food%20Carnival%2018%20to%2020%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghb-carnival/p1.jpg",
+    "flyers/grand-ghb-carnival/p2.jpg",
+    "flyers/grand-ghb-carnival/p3.jpg",
+    "flyers/grand-ghb-carnival/p4.jpg",
+    "flyers/grand-ghb-carnival/p5.jpg",
+    "flyers/grand-ghb-carnival/p6.jpg",
+    "flyers/grand-ghb-carnival/p7.jpg",
+    "flyers/grand-ghb-carnival/p8.jpg",
+    "flyers/grand-ghb-carnival/p9.jpg",
+    "flyers/grand-ghb-carnival/p10.jpg",
+    "flyers/grand-ghb-carnival/p11.jpg",
+    "flyers/grand-ghb-carnival/p12.jpg",
+    "flyers/grand-ghb-carnival/p13.jpg",
+    "flyers/grand-ghb-carnival/p14.jpg",
+    "flyers/grand-ghb-carnival/p15.jpg",
+    "flyers/grand-ghb-carnival/p16.jpg",
+    "flyers/grand-ghb-carnival/p17.jpg",
+    "flyers/grand-ghb-carnival/p18.jpg",
+    "flyers/grand-ghb-carnival/p19.jpg",
+    "flyers/grand-ghb-carnival/p20.jpg"
+   ],
+   "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
    ],
    "fetched": "2026-12-18"
   }
