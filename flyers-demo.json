@@ -2,6 +2,39 @@
  "note": "Demo flyers taken from each store's own website. Remove a store here if it asks.",
  "flyers": [
   {
+   "id": "demo-viva-weekly",
+   "storeId": "viva",
+   "title": "Weekly leaflet",
+   "start": "2026-12-17",
+   "end": "2026-12-23",
+   "file": "https://myviva.com/wp-content/uploads/2021/09/WK-512026_LEAFLET_SSD_A4_FINAL.pdf",
+   "pages": [
+    "flyers/viva-weekly/p1.jpg",
+    "flyers/viva-weekly/p2.jpg",
+    "flyers/viva-weekly/p3.jpg",
+    "flyers/viva-weekly/p4.jpg",
+    "flyers/viva-weekly/p5.jpg",
+    "flyers/viva-weekly/p6.jpg",
+    "flyers/viva-weekly/p7.jpg",
+    "flyers/viva-weekly/p8.jpg",
+    "flyers/viva-weekly/p9.jpg",
+    "flyers/viva-weekly/p10.jpg",
+    "flyers/viva-weekly/p11.jpg",
+    "flyers/viva-weekly/p12.jpg",
+    "flyers/viva-weekly/p13.jpg",
+    "flyers/viva-weekly/p14.jpg",
+    "flyers/viva-weekly/p15.jpg",
+    "flyers/viva-weekly/p16.jpg",
+    "flyers/viva-weekly/p17.jpg",
+    "flyers/viva-weekly/p18.jpg",
+    "flyers/viva-weekly/p19.jpg",
+    "flyers/viva-weekly/p20.jpg"
+   ],
+   "thumb": "flyers/viva-weekly/thumb.jpg",
+   "sourceUrl": "https://myviva.com/promotions/",
+   "fetched": "2026-12-18"
+  },
+  {
    "id": "demo-aswaaq-outdoor",
    "storeId": "aswaaq",
    "title": "Outdoor living deals",
@@ -27,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-almadina-winter",
@@ -41,23 +74,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-westzone-latest",
-   "storeId": "westzone",
-   "title": "Latest flyer",
-   "start": "2026-12-15",
-   "end": "2026-12-17",
-   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/15th-17th-Dec-FnV-Promotion-Final.pdf",
-   "pages": [
-    "flyers/westzone-latest/p1.jpg",
-    "flyers/westzone-latest/p2.jpg",
-    "flyers/westzone-latest/p3.jpg"
-   ],
-   "thumb": "flyers/westzone-latest/thumb.jpg",
-   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/15th-17th-Dec-FnV-Promotion-Final.pdf",
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-geant-cluster2",
@@ -98,14 +115,14 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -115,7 +132,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -134,7 +151,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-almaya-latest",
@@ -163,116 +180,7 @@
    ],
    "thumb": "flyers/almaya-latest/thumb.jpg",
    "sourceUrl": "https://www.almaya.ae/flipbook/christmas-deals-old-dubai-161226.pdf",
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-grand-gmj-carnival",
-   "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Jebel Ali",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227867892-GMJ%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gmj-carnival/p1.jpg",
-    "flyers/grand-gmj-carnival/p2.jpg",
-    "flyers/grand-gmj-carnival/p3.jpg",
-    "flyers/grand-gmj-carnival/p4.jpg",
-    "flyers/grand-gmj-carnival/p5.jpg",
-    "flyers/grand-gmj-carnival/p6.jpg",
-    "flyers/grand-gmj-carnival/p7.jpg",
-    "flyers/grand-gmj-carnival/p8.jpg",
-    "flyers/grand-gmj-carnival/p9.jpg",
-    "flyers/grand-gmj-carnival/p10.jpg",
-    "flyers/grand-gmj-carnival/p11.jpg",
-    "flyers/grand-gmj-carnival/p12.jpg",
-    "flyers/grand-gmj-carnival/p13.jpg",
-    "flyers/grand-gmj-carnival/p14.jpg",
-    "flyers/grand-gmj-carnival/p15.jpg",
-    "flyers/grand-gmj-carnival/p16.jpg",
-    "flyers/grand-gmj-carnival/p17.jpg",
-    "flyers/grand-gmj-carnival/p18.jpg",
-    "flyers/grand-gmj-carnival/p19.jpg",
-    "flyers/grand-gmj-carnival/p20.jpg"
-   ],
-   "thumb": "flyers/grand-gmj-carnival/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-grand-gcm-carnival",
-   "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand City Mall",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227448826-GCM%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gcm-carnival/p1.jpg",
-    "flyers/grand-gcm-carnival/p2.jpg",
-    "flyers/grand-gcm-carnival/p3.jpg",
-    "flyers/grand-gcm-carnival/p4.jpg",
-    "flyers/grand-gcm-carnival/p5.jpg",
-    "flyers/grand-gcm-carnival/p6.jpg",
-    "flyers/grand-gcm-carnival/p7.jpg",
-    "flyers/grand-gcm-carnival/p8.jpg",
-    "flyers/grand-gcm-carnival/p9.jpg",
-    "flyers/grand-gcm-carnival/p10.jpg",
-    "flyers/grand-gcm-carnival/p11.jpg"
-   ],
-   "thumb": "flyers/grand-gcm-carnival/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-grand-gcm-thursday-deal",
-   "storeId": "grand",
-   "title": "Thursday Deal \u00b7 Grand City Mall",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797483283219-GCM%20Thursday%20Deal%2017%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gcm-thursday-deal/p1.jpg",
-    "flyers/grand-gcm-thursday-deal/p2.jpg",
-    "flyers/grand-gcm-thursday-deal/p3.jpg",
-    "flyers/grand-gcm-thursday-deal/p4.jpg",
-    "flyers/grand-gcm-thursday-deal/p5.jpg",
-    "flyers/grand-gcm-thursday-deal/p6.jpg",
-    "flyers/grand-gcm-thursday-deal/p7.jpg",
-    "flyers/grand-gcm-thursday-deal/p8.jpg",
-    "flyers/grand-gcm-thursday-deal/p9.jpg",
-    "flyers/grand-gcm-thursday-deal/p10.jpg",
-    "flyers/grand-gcm-thursday-deal/p11.jpg",
-    "flyers/grand-gcm-thursday-deal/p12.jpg"
-   ],
-   "thumb": "flyers/grand-gcm-thursday-deal/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-grand-gcm-fresh-deal",
-   "storeId": "grand",
-   "title": "Fresh Deal \u00b7 Grand City Mall",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797491822666-GCM%20Fresh%20Deal%2017%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gcm-fresh-deal/p1.jpg",
-    "flyers/grand-gcm-fresh-deal/p2.jpg"
-   ],
-   "thumb": "flyers/grand-gcm-fresh-deal/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-grand-gsj-carnival",
@@ -307,7 +215,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-grand-ghw-carnival",
@@ -335,7 +243,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   },
   {
    "id": "demo-grand-gms-carnival",
@@ -371,27 +279,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-17"
-  },
-  {
-   "id": "demo-grand-ghb-carnival",
-   "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Muhaisnah",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797227606588-GHB%20Grand%20Fresh%20Food%20Carnival%2014%20to%2017%20Dec.pdf",
-   "pages": [
-    "flyers/grand-ghb-carnival/p1.jpg",
-    "flyers/grand-ghb-carnival/p2.jpg",
-    "flyers/grand-ghb-carnival/p3.jpg",
-    "flyers/grand-ghb-carnival/p4.jpg"
-   ],
-   "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-17"
+   "fetched": "2026-12-18"
   }
  ]
 }
