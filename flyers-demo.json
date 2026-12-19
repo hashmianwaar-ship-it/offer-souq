@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,7 +74,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-westzone-latest",
@@ -144,7 +144,7 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-afcoop-month",
@@ -180,7 +180,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-almaya-latest",
@@ -245,7 +245,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-gmj-year-end-shopping-blast",
@@ -279,7 +279,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-gcm-carnival",
@@ -315,7 +315,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-gsj-carnival",
@@ -350,7 +350,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-ghw-carnival",
@@ -378,7 +378,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-gms-carnival",
@@ -414,7 +414,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-ghb-carnival",
@@ -450,7 +450,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   }
  ]
 }
