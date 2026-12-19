@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -103,7 +103,7 @@
    ],
    "thumb": "flyers/westzone-latest/thumb.jpg",
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/Merry-Christmas-18th-to-25th-Dec-2026.pdf",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-geant-cluster2",
@@ -150,8 +150,8 @@
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-18",
-   "end": "2026-12-24",
+   "start": "2026-12-19",
+   "end": "2026-12-25",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -161,7 +161,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -209,7 +209,7 @@
    ],
    "thumb": "flyers/almaya-latest/thumb.jpg",
    "sourceUrl": "https://www.almaya.ae/flipbook/christmas-deals-old-dubai-161226.pdf",
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-19"
   },
   {
    "id": "demo-grand-gmj-carnival",
