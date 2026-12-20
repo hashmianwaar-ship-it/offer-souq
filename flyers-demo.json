@@ -318,6 +318,24 @@
    "fetched": "2026-12-20"
   },
   {
+   "id": "demo-grand-gcm-sunday-special",
+   "storeId": "grand",
+   "title": "Sunday Special \u00b7 Grand City Mall",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797763639141-GCM%20Sunday%20Special%2020%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-sunday-special/p1.jpg",
+    "flyers/grand-gcm-sunday-special/p2.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-sunday-special/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-20"
+  },
+  {
    "id": "demo-grand-gsj-carnival",
    "storeId": "grand",
    "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Souq Al Jubail",
@@ -446,6 +464,33 @@
     "flyers/grand-ghb-carnival/p20.jpg"
    ],
    "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-20"
+  },
+  {
+   "id": "demo-grand-ghb-year-end-shopping-blast",
+   "storeId": "grand",
+   "title": "Year End Shopping Blast \u00b7 Grand Hyper Muhaisnah",
+   "start": "2026-12-20",
+   "end": "2026-12-31",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf",
+   "pages": [
+    "flyers/grand-ghb-year-end-shopping-blast/p1.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p2.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p3.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p4.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p5.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p6.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p7.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p8.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p9.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p10.jpg",
+    "flyers/grand-ghb-year-end-shopping-blast/p11.jpg"
+   ],
+   "thumb": "flyers/grand-ghb-year-end-shopping-blast/thumb.jpg",
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Dubai"
