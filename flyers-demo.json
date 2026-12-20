@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,7 +74,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-westzone-latest",
@@ -103,7 +103,7 @@
    ],
    "thumb": "flyers/westzone-latest/thumb.jpg",
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/Merry-Christmas-18th-to-25th-Dec-2026.pdf",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-geant-cluster2",
@@ -144,14 +144,14 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-19",
-   "end": "2026-12-25",
+   "start": "2026-12-20",
+   "end": "2026-12-26",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -161,7 +161,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -180,7 +180,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-almaya-latest",
@@ -209,7 +209,7 @@
    ],
    "thumb": "flyers/almaya-latest/thumb.jpg",
    "sourceUrl": "https://www.almaya.ae/flipbook/christmas-deals-old-dubai-161226.pdf",
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-gmj-carnival",
@@ -245,7 +245,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-gmj-year-end-shopping-blast",
@@ -279,7 +279,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-gcm-carnival",
@@ -315,7 +315,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-gsj-carnival",
@@ -350,7 +350,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-ghw-carnival",
@@ -378,7 +378,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-gms-carnival",
@@ -414,7 +414,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   {
    "id": "demo-grand-ghb-carnival",
@@ -450,7 +450,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   }
  ]
 }
