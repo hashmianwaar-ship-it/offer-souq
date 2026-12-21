@@ -1,0 +1,1090 @@
+{
+ "date": "2026-12-21",
+ "sampled": 100,
+ "live": 2575,
+ "checked": 95,
+ "wrong": 10,
+ "rate": 10.5,
+ "results": [
+  {
+   "id": "a1hucz2k",
+   "store": "Jashanmal",
+   "title": "BaByliss Airbrush, 1000W & 3 Attachments with Storage Pouch, Black - BABAS128SDE (ESMA Cer",
+   "now": 249,
+   "was": 299,
+   "url": "https://www.jashanmal.com/products/babyliss-airbrush-1000w-3acc-pouch-black-babas128sde",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "athksek",
+   "store": "GNC",
+   "title": "GNC Pro Performance® Bulk 1340",
+   "now": 342.86,
+   "was": 457.14,
+   "url": "https://gnc-mena.com/products/gnc-pro-performance-bulk-1340-chocolate-12-lb",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "at0sr1i",
+   "store": "Refab",
+   "title": "iPad air 1st Gen (2013) Wi-Fi - Renewed",
+   "now": 349,
+   "was": 795,
+   "url": "https://www.refab.me/products/apple-ipad-air-1st-gen-2013",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a8krowo",
+   "store": "Hanayen",
+   "title": "Black Abaya With Floral Embroidery",
+   "now": 1300,
+   "was": 1800,
+   "url": "https://hanayen.com/products/black-abaya-with-floral-embroidery",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1kpg8nz",
+   "store": "Sharjah Coop",
+   "title": "Tanmiah Fresh Chicken Whole Legs 900g",
+   "now": 21.9,
+   "was": 23.9,
+   "url": "https://www.sharjahcoop.ae/en/tanmiah-fresh-chicken-whole-legs-900g/p/6281040048144",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1c97rl",
+   "store": "Carrefour",
+   "title": "Samsung 65-Inch 4K Ultra HD, Smart Crystal LED TV, UA65U8000FUXZN, Black",
+   "now": 1697.92,
+   "was": 1739,
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/samsung-uhd-tv-65-ua65u8000fuxzn/p/2249649",
+   "result": "differs",
+   "seen": [
+    1697.4,
+    1739,
+    2025,
+    2026
+   ],
+   "oos": false
+  },
+  {
+   "id": "a170sc42",
+   "store": "Revibe",
+   "title": "Apple Imac Late 2013 Intel Iris Pro 27",
+   "now": 1279,
+   "was": 2425,
+   "url": "https://revibe.me/products/apple-imac-late-2013-intel-iris-pro-27",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1i22758",
+   "store": "LuLu Hypermarket",
+   "title": "Americana Marble Pound Cake Value Pack 2 x 290 g",
+   "now": 12.5,
+   "was": 27.9,
+   "url": "https://gcc.luluhypermarket.com/en-ae/americana-marble-pound-cake-value-pack-2-x-290-g/p/1616792/",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "aliv2is",
+   "store": "Dubai Optical",
+   "title": "RAY-BAN SUNGLASSES - RB3768 003/80 56",
+   "now": 546,
+   "was": 780,
+   "url": "https://www.dubaioptical.com/products/rayban-sunglasses-rb3768-003-80-56",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a17inxng",
+   "store": "ThrowMeNot",
+   "title": "Daily Fresh Chipotle Mayonnaise 300 ml, pack of 12",
+   "now": 81.82,
+   "was": 129.46,
+   "url": "https://throwmenot.ae/products/d-f-chipotle-mayonnaise",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1ch7w0c",
+   "store": "Virgin Megastore",
+   "title": "Kodak Compact Camera Yellow Pixpro Wpz2 Waterproof 15M 16MP Digital 4X Optical Zoom Shockp",
+   "now": 599,
+   "was": 799,
+   "url": "https://www.virginmegastore.ae/electronics-accessories/cameras-photography/digital-cameras/kodak-compact-camera-yellow-pixpro-wpz2-waterproof-15m-16mp-digital-4x-optical-zoom-shockproof-video-720p-lcd-screen-2-7-li-ion-battery/p/1049001",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1bcehdy",
+   "store": "Kibsons",
+   "title": "PlumTomatoes 500g - 5 to 8 pieces",
+   "now": 18.75,
+   "was": 20.75,
+   "url": "https://www.kibsons.com/en/product/vegetables/tomatoes/kibsons-plumtomatoes-tomptesxxpacao",
+   "result": "unreadable",
+   "seen": [
+    20.75,
+    18
+   ],
+   "oos": false
+  },
+  {
+   "id": "aafsms7",
+   "store": "Tradeling",
+   "title": "Snugberi Diaper Size 1 New Born 2-5Kg 32's",
+   "now": 33.11,
+   "was": 44.7,
+   "url": "https://www.tradeling.com/ae-en/product-details/snugberi-diaper-size-1-new-born-2-5kg-32s-68d6944200b2f7c22b5b7d05-5fba0c6142480f001bed85d4",
+   "result": "error",
+   "err": "HTTP 502"
+  },
+  {
+   "id": "a1wz5qgo",
+   "store": "Danube Home",
+   "title": "Topaz TV Unit for TVs upto 50 Inches with Storage-1 Year Warranty",
+   "now": 199,
+   "was": 279,
+   "url": "https://www.danubehome.com/ae/en/p/topaz-tv-cabinet-dark-grey-white-810300300264",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "axsvhr",
+   "store": "eyewa",
+   "title": "Ingrid ROAV",
+   "now": 299,
+   "was": 639,
+   "url": "https://eyewa.com/ae-en/roav-ingrid-ss007-13-25.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1s86o9f",
+   "store": "Jumbo Electronics",
+   "title": "LG UltraGear 32 Inch UHD 4K 144Hz Gaming Monitor with webOS 24",
+   "now": 2499,
+   "was": 2799,
+   "url": "https://www.jumbo.ae/lg-32-inch-ultrageartm-uhd-4k-gaming-monitor-with-144hz-refresh-rate-and-webos-24-lg-32g810sa-w.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aeqlmfj",
+   "store": "Yateem Optician",
+   "title": "Giorgio Armani 0AR6189 300173",
+   "now": 1052,
+   "was": 1315,
+   "url": "https://yateem.com/ae-en/product/0ar6189-300173",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1fru7be",
+   "store": "GNC",
+   "title": "GNC Pro Performance® AMP Gold Series BCAA Advanced",
+   "now": 121.14,
+   "was": 151.43,
+   "url": "https://gnc-mena.com/products/gnc-pro-performance-gold-series-bcaa-advanced",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1zf7jg",
+   "store": "Jashanmal",
+   "title": "Kipling New Fundamental S Rapid Navy Small Backpack C2I5254-BP6",
+   "now": 174,
+   "was": 349,
+   "url": "https://www.jashanmal.com/products/kipling-new-fundamental-s-small-backpack-rapid-navy-i5254-bp6",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "atez3r9",
+   "store": "Refab",
+   "title": "JBL Wave200 Small True Wireless Earbud Headphones - Black",
+   "now": 115,
+   "was": 249,
+   "url": "https://www.refab.me/products/jbl-wave200-small-true-wireless-earbud-headphones-black",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1o9p2zs",
+   "store": "Life Pharmacy",
+   "title": "Ensure Powder 850g",
+   "now": 39.95,
+   "was": 54.54,
+   "url": "https://www.lifepharmacy.com/product/ensure-powder-850-g",
+   "result": "differs",
+   "seen": [
+    39,
+    29,
+    24,
+    45,
+    32,
+    55
+   ],
+   "oos": false
+  },
+  {
+   "id": "a1vpraow",
+   "store": "Sharjah Coop",
+   "title": "Al Marai Feta Cheese Full Fat Easy Open 400g",
+   "now": 9.5,
+   "was": 10.5,
+   "url": "https://www.sharjahcoop.ae/en/al-marai-feta-cheese-full-fat-easy-open-400g/p/6281007031257",
+   "result": "differs",
+   "seen": [
+    10.5,
+    5,
+    15
+   ],
+   "oos": false
+  },
+  {
+   "id": "a1914nv1",
+   "store": "Hanayen",
+   "title": "Special Black Abaya With Lace Details",
+   "now": 1500,
+   "was": 2200,
+   "url": "https://hanayen.com/products/special-black-abaya-with-lace-details",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1erkje3",
+   "store": "LuLu Hypermarket",
+   "title": "L'oreal Paris Glycolic-Bright Glowing Cream Night 50 ml + Glowing Cream Day 50 ml",
+   "now": 59.5,
+   "was": 125.9,
+   "url": "https://gcc.luluhypermarket.com/en-ae/loreal-paris-glycolicbright-glowing-cream-night-50-ml-glowing-cream-day-50/p/2109592/",
+   "result": "differs",
+   "seen": [
+    50,
+    64.85,
+    30,
+    87.05,
+    67.85,
+    50.4
+   ],
+   "oos": false
+  },
+  {
+   "id": "akgksw",
+   "store": "Carrefour",
+   "title": "Air Wick Air Freshener, Sparkling Citrus Scent, 300ml Pack of 3",
+   "now": 19.99,
+   "was": null,
+   "url": "https://www.carrefouruae.com/mafuae/en/autosprays-refills/airwick-aerosol-citrus-300mlx3/p/1850000",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ahf2sec",
+   "store": "Revibe",
+   "title": "HP Elitebook 840 G5 Core i5 - 8th Gen",
+   "now": 829,
+   "was": 1575,
+   "url": "https://revibe.me/products/hp-elitebook-840-g5-core-i5-8th-gen",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aiy2md3",
+   "store": "MAGRABi",
+   "title": "Ray-Ban State Street Unisex Square Sunglasses",
+   "now": 672,
+   "was": 840,
+   "url": "https://www.magrabi.com/ae-en/sunglasses/ray-ban-state-street-unisex-square-sunglasses-157738/157738001-p-157738001",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a12ncsn5",
+   "store": "Dubai Optical",
+   "title": "BURBERRY SUNGLASSES KNIGHT - BE4358 300185 57",
+   "now": 714,
+   "was": 1020,
+   "url": "https://www.dubaioptical.com/products/burberry-sunglass-be4358-300185-57",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "awbasuv",
+   "store": "ThrowMeNot",
+   "title": "Bombbar Protein Brownie Cake Double Chocolate Filling Gluten Free and No Sugar Added 45 g,",
+   "now": 232.6,
+   "was": 318.65,
+   "url": "https://throwmenot.ae/products/bombbar-protein-brownie-cake-double-chocolate-filling-gluten-free-and-no-sugar-added-20x45g",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a12tohrb",
+   "store": "Tradeling",
+   "title": "Clorox Liquid Bleach 18 x 950ml",
+   "now": 109.98,
+   "was": 133.08,
+   "url": "https://www.tradeling.com/ae-en/product-details/clorox-liquid-bleach-18-x-950ml-6634c678d646ba16204d49fe-5fba0c6142480f001bed85d4",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ab2ip0p",
+   "store": "Kibsons",
+   "title": "Greek Yogurt (per pack)",
+   "now": 4.88,
+   "was": 9.75,
+   "url": "https://www.kibsons.com/en/product/dairy/yoghurt/movenpick-greek-yogurt-gryvagrmp400s1",
+   "result": "unreadable",
+   "seen": [
+    4
+   ],
+   "oos": false
+  },
+  {
+   "id": "ak2vvwn",
+   "store": "Virgin Megastore",
+   "title": "Razer Huntsman Mini 60 Gaming Keyboard  - Linear Optical Switch Red - Black (US English)",
+   "now": 399,
+   "was": 579,
+   "url": "https://www.virginmegastore.ae/gaming/pc-gaming-hardware-accessories/gaming-keyboards/razer-huntsman-mini-60-gaming-keyboard---linear-optical-switch-red---black-us-english-/p/182959",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ahienij",
+   "store": "eyewa",
+   "title": "SQUARE ONE 30Sundays",
+   "now": 160,
+   "was": 399,
+   "url": "https://eyewa.com/ae-en/30sundays-square-one-000120-0110.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1usdryr",
+   "store": "Jumbo Electronics",
+   "title": "Oppo A7 Pro 6GB RAM, 5G Smartphone, Surfing Blue, 256 GB",
+   "now": 1579,
+   "was": 1649,
+   "url": "https://www.jumbo.ae/oppo-a7-pro-6gb-ram-5g-smartphone-surfing-blue-256-gb.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a10ca4rg",
+   "store": "Yateem Optician",
+   "title": "Montblanc CN Capsule MB0448OA 001",
+   "now": 1786.5,
+   "was": 1985,
+   "url": "https://yateem.com/ae-en/product/cn-capsule-mb0448oa-001",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1uew1ss",
+   "store": "Life Pharmacy",
+   "title": "Skin1004 Centella Tone Brightening Capsule Ampoule 100ml",
+   "now": 31.9,
+   "was": 43.58,
+   "url": "https://www.lifepharmacy.com/product/skin1004-centella-tone-brightening-capsule-amp-100ml-61172",
+   "result": "differs",
+   "seen": [
+    31,
+    29,
+    24,
+    50,
+    30,
+    40
+   ],
+   "oos": false
+  },
+  {
+   "id": "ay6ruaa",
+   "store": "GNC",
+   "title": "One of One Sport Pre-Workout (EXPIRY FEB 2027)",
+   "now": 98,
+   "was": 142.86,
+   "url": "https://gnc-mena.com/products/one-of-one-sport-pre-workout-expiry-feb-2027",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "algbvmv",
+   "store": "Jashanmal",
+   "title": "The Great Gatsby",
+   "now": 19,
+   "was": 35,
+   "url": "https://www.jashanmal.com/products/the-great-gatsby",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "auyzkvz",
+   "store": "Refab",
+   "title": "JBL Wave200 True Wireless Earbud Headphones, Deep Powerful Bass, 20H Battery, Dual Connect",
+   "now": 112,
+   "was": 249,
+   "url": "https://www.refab.me/products/jbl-wave200-true-wireless-earbud-headphones-deep-powerful-bass-white",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1kwse5m",
+   "store": "MAGRABi",
+   "title": "PERSOL Ida Unisex Oval Sunglasses",
+   "now": 1069.42,
+   "was": 1527.75,
+   "url": "https://www.magrabi.com/ae-en/sunglasses/persol-ida-unisex-oval-sunglasses-192628/green-gold-narrow-p-192628001",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aa2qyvl",
+   "store": "Sharjah Coop",
+   "title": "Tanmiah Fresh Chicken Drumsticks 900g",
+   "now": 22.75,
+   "was": 24.9,
+   "url": "https://www.sharjahcoop.ae/en/tanmiah-fresh-chicken-drumsticks-900g/p/6281040048113",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "azqh2r3",
+   "store": "Hanayen",
+   "title": "Modern Black Color Abaya with Embroidery Detailing",
+   "now": 950,
+   "was": 1800,
+   "url": "https://hanayen.com/products/modern-black-color-abaya-with-embroidery-detailing",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a5p0s6t",
+   "store": "Danube Home",
+   "title": "King 2 Seater Fabric Sofa Bed - Beige",
+   "now": 1245,
+   "was": 1665,
+   "url": "https://www.danubehome.com/ae/en/p/king-2-seater-fabric-sofa-beige-810400200103",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a1b26rtw",
+   "store": "LuLu Hypermarket",
+   "title": "Double Horse Jaya Rice 5 kg",
+   "now": 22.9,
+   "was": 28.75,
+   "url": "https://gcc.luluhypermarket.com/en-ae/double-horse-jaya-rice-5-kg/p/1010775/",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ai5i63j",
+   "store": "Revibe",
+   "title": "iPhone 7",
+   "now": 209,
+   "was": 2599,
+   "url": "https://revibe.me/products/iphone-7",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aipf736",
+   "store": "Carrefour",
+   "title": "Country Bloomer Sourdough Bread",
+   "now": 5.99,
+   "was": 10.49,
+   "url": "https://www.carrefouruae.com/mafuae/en/sourdough-bread/wb-country-bloomer-sourdough-pc/p/1885818",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a1g499em",
+   "store": "Dubai Optical",
+   "title": "RAY-BAN SUNGLASSES JUSTIN - RB4165 622/55 54-55",
+   "now": 546,
+   "was": 780,
+   "url": "https://www.dubaioptical.com/products/rayban-sunglass-rb4165-622-55-54-55",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1426a9a",
+   "store": "ThrowMeNot",
+   "title": "Dr. Melaxin Peel Shot Black Rice Gommage Ampoule 80ml",
+   "now": 55,
+   "was": 79.7,
+   "url": "https://throwmenot.ae/products/dr-melaxin-peel-shot-black-rice-gommage-ampoule-80ml",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a26hro4",
+   "store": "Virgin Megastore",
+   "title": "Ooni Cast Iron Grizzler Pan",
+   "now": 132,
+   "was": 165,
+   "url": "https://www.virginmegastore.ae/house/kitchenware-accessories/cookware/ooni-cast-iron-grizzler-pan/p/1148122",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1y6kan8",
+   "store": "Kibsons",
+   "title": "Zucchinis 500g- 2 Pcs",
+   "now": 22,
+   "was": 24.25,
+   "url": "https://www.kibsons.com/en/product/vegetables/eggplants-marrows/kibsons-zucchinis-zucgresxxpacao",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a6tgzxq",
+   "store": "Tradeling",
+   "title": "Tp-Link RE305 AC1200 Wi-Fi Range Extender White",
+   "now": 128.25,
+   "was": 135,
+   "url": "https://www.tradeling.com/ae-en/product-details/tp-link-re305-ac1200-wi-fi-range-extender-white-691aefa8924c9b826fc80714-5fba0c6142480f001bed85d4",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ai5t89h",
+   "store": "eyewa",
+   "title": "Ingrid ROAV",
+   "now": 299,
+   "was": 639,
+   "url": "https://eyewa.com/ae-en/roav-ingrid-ss007-14-22.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1lrbid3",
+   "store": "Danube Home",
+   "title": "Elvie L 60 x W 60 x H 54 cm End Table-2 Years Warranty",
+   "now": 189,
+   "was": 439,
+   "url": "https://www.danubehome.com/ae/en/p/elvie-end-table-white-golden-812700100066",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "ad6mxv4",
+   "store": "Jumbo Electronics",
+   "title": "Dyson PH05 Purifier Humidify+Cool PH2 De-NOx - White/Gold",
+   "now": 3099,
+   "was": 3199,
+   "url": "https://www.jumbo.ae/dyson-ph05-purifier-humidify-cool-ph2-de-nox-white-gold.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "amvk9t2",
+   "store": "Life Pharmacy",
+   "title": "Sunshine Nutrition Chelated Magnesium 400mg Tablet 100's",
+   "now": 60.4,
+   "was": 120.75,
+   "url": "https://www.lifepharmacy.com/product/sunshine-nutrition-chelated-magnesium-400mg-tablet-100-s",
+   "result": "differs",
+   "seen": [
+    60,
+    63,
+    50,
+    90,
+    40,
+    87
+   ],
+   "oos": false
+  },
+  {
+   "id": "agl63ru",
+   "store": "GNC",
+   "title": "HumanN® SuperBeets® Heart Chews",
+   "now": 153.57,
+   "was": 204.76,
+   "url": "https://gnc-mena.com/products/humann®-superbeets®-heart-chews-pomegranate-berry",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "abm7o68",
+   "store": "Jashanmal",
+   "title": "Bassam Fattouh Lipliner Nude Mood Toffee",
+   "now": 40,
+   "was": 80,
+   "url": "https://www.jashanmal.com/products/lipliner-nude-mood-toffee-376013925394",
+   "result": "ok",
+   "oos": true
+  },
+  {
+   "id": "a1itue7z",
+   "store": "Refab",
+   "title": "DJI RS 4 Pro, 3-Axis Gimbal Stabilizer for DSLR & Cinema Cameras Canon/Sony/Panasonic/Niko",
+   "now": 2905.32,
+   "was": 3299,
+   "url": "https://www.refab.me/products/dji-rs-4-pro-3-axis-gimbal-stabilizer-for-dslr-cinema-cameras",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1itlabe",
+   "store": "Yateem Optician",
+   "title": "Ray Ban 0RB8069D 165/87",
+   "now": 704,
+   "was": 880,
+   "url": "https://yateem.com/ae-en/product/0rb8069d-165-87",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a10lu3k4",
+   "store": "Sharjah Coop",
+   "title": "Tea Break Chai Adan With Ginger 25g",
+   "now": 10.95,
+   "was": 14.5,
+   "url": "https://www.sharjahcoop.ae/en/tea-break-chai-adan-with-ginger-25g/p/6223000274620",
+   "result": "differs",
+   "seen": [
+    14.5
+   ],
+   "oos": false
+  },
+  {
+   "id": "a1fgg22y",
+   "store": "Hanayen",
+   "title": "Traditional Modest Black Abaya",
+   "now": 1000,
+   "was": 1250,
+   "url": "https://hanayen.com/products/traditional-modest-black-abaya",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1erzks1",
+   "store": "LuLu Hypermarket",
+   "title": "Al Balad Biryani Rice 5 kg",
+   "now": 20.9,
+   "was": 24.95,
+   "url": "https://gcc.luluhypermarket.com/en-ae/al-balad-biryani-rice-5-kg/p/1943946/",
+   "result": "differs",
+   "seen": [
+    24.95,
+    19.9,
+    25.95,
+    10.75,
+    24.65,
+    30.9
+   ],
+   "oos": false
+  },
+  {
+   "id": "achhnmr",
+   "store": "Carrefour",
+   "title": "Pampers Ultimate Comfort Diapers with Aloe Vera Plus Vitamin E Size 4 9-14kg Mega Pack 54 ",
+   "now": 145,
+   "was": null,
+   "url": "https://www.carrefouruae.com/mafuae/en/baby-diapers/pampers-pc-taped-mp-s4-3x54s-pk/p/2229630",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ayx5v8n",
+   "store": "Revibe",
+   "title": "Dell Latitude 7450 Core i7 - 5th Gen",
+   "now": 939,
+   "was": 1775,
+   "url": "https://revibe.me/products/dell-latitude-7450-core-i7-5th-gen",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "augm6l9",
+   "store": "Tradeling",
+   "title": "HP Cartridge 651 Tri Color",
+   "now": 89.25,
+   "was": 99.75,
+   "url": "https://www.tradeling.com/ae-en/product-details/hp-cartridge-651-tri-color-68b83f259d1dd6b98fdd13c4-5fba0c6142480f001bed85d4",
+   "result": "error",
+   "err": "HTTP 502"
+  },
+  {
+   "id": "a1ni4lz6",
+   "store": "Dubai Optical",
+   "title": "PRADA SUNGLASSES - PR 19ZS 1AB5S0 55",
+   "now": 1393,
+   "was": 1990,
+   "url": "https://www.dubaioptical.com/products/prada-sunglass-pr-19zs-1ab5s0-55",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aaszqgn",
+   "store": "MAGRABi",
+   "title": "Ray-Ban Junior Kids New Wayfarer Square Sunglasses",
+   "now": 298.2,
+   "was": 372.75,
+   "url": "https://www.magrabi.com/ae-en/sunglasses/ray-ban-junior-kids-new-wayfarer-square-sunglasses-96101/grey-gradient-dark-blue-transparent-blue-narrow-p-96101038",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "avfugj",
+   "store": "ThrowMeNot",
+   "title": "Sospiro Collection Deep Ocean Amber Eau de Parfum 100 ml (no box)",
+   "now": 569,
+   "was": 1393,
+   "url": "https://throwmenot.ae/products/sospiro-collection-deep-ocean-amber-eau-de-parfum-100-ml-no-box",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1wgtjle",
+   "store": "Virgin Megastore",
+   "title": "Dyson Hs08 Airwrap - Ceramic Apricot",
+   "now": 2049,
+   "was": 2299,
+   "url": "https://www.virginmegastore.ae/beauty/hair/hair-dryers-straighteners/dyson-hs08-airwrap---ceramic-apricot/p/1137309",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aesmw6q",
+   "store": "Kibsons",
+   "title": "Cheddar Cheese (per pack)",
+   "now": 20,
+   "was": 25,
+   "url": "https://www.kibsons.com/en/product/dairy/cheese/sainsburys-cheddar-cheese-checouksb2xxah",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1rg3rb",
+   "store": "Jumbo Electronics",
+   "title": "Samsung Galaxy S26 Ultra 12GB RAM 5G Smartphone, Cobalt Violet, 256 GB",
+   "now": 4199,
+   "was": 5099,
+   "url": "https://www.jumbo.ae/samsung-galaxy-s26-ultra-12gb-ram-5g-smartphone-cobalt-violet-256-gb.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1bk6ib7",
+   "store": "Danube Home",
+   "title": "Salvatore Bookshelf-White",
+   "now": 179,
+   "was": 329,
+   "url": "https://www.danubehome.com/ae/en/p/salvatore-bookshelf-white-812800200047",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a1sevigf",
+   "store": "Yateem Optician",
+   "title": "Prada 0PS C01S 12P08Z",
+   "now": 1036,
+   "was": 1295,
+   "url": "https://yateem.com/ae-en/product/0ps-c01s-12p08z",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "afn54m1",
+   "store": "eyewa",
+   "title": "TURN UP 30Sundays",
+   "now": 160,
+   "was": 399,
+   "url": "https://eyewa.com/ae-en/30sundays-turn-up-000207-0106.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ap8gtav",
+   "store": "GNC",
+   "title": "Chikalab Chika Layers Protein Bar 60g (EXPIRY JAN 2027)",
+   "now": 9,
+   "was": 13.81,
+   "url": "https://gnc-mena.com/products/chikalab-chika-layers-protein-bar-60g-expiry-jan-2027",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1emilyo",
+   "store": "Jashanmal",
+   "title": "Bassam Fattouh Strobing Highlighter Set of 3 Sticks",
+   "now": 103,
+   "was": 205,
+   "url": "https://www.jashanmal.com/products/strobing-highlighter-set-of-3-sticks-376013925317",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "avvrtak",
+   "store": "Refab",
+   "title": "Fujifilm Instax Mini 12 Instant Camera - Pastel Blue",
+   "now": 284,
+   "was": 359,
+   "url": "https://www.refab.me/products/fujifilm-instax-mini-12-instant-camera-pastel-blue",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "acpoo93",
+   "store": "Life Pharmacy",
+   "title": "Radiant Platinum Magnesium 400mg, Stress Relief, Sleep, Muscle Recovery & Nerve Support 90",
+   "now": 40.01,
+   "was": 110.25,
+   "url": "https://www.lifepharmacy.com/product/radiant-platinum-chelated-magnesium-400-mg-90-tabs-08911",
+   "result": "differs",
+   "seen": [
+    40,
+    29,
+    24,
+    61,
+    64,
+    30
+   ],
+   "oos": false
+  },
+  {
+   "id": "a16timnc",
+   "store": "Sharjah Coop",
+   "title": "Saha Chicken Drumsticks With Bones",
+   "now": 12.95,
+   "was": 19.5,
+   "url": "https://www.sharjahcoop.ae/en/saha-chicken-drumsticks-with-bones/p/6297001010556",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a15ratx2",
+   "store": "Hanayen",
+   "title": "Pink Abaya With Beads Element",
+   "now": 1020,
+   "was": 1200,
+   "url": "https://hanayen.com/products/pink-abaya-with-beads-element",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a59wo9i",
+   "store": "MAGRABi",
+   "title": "Ray-Ban Junior New Wayfarer Kids Square Sunglasses",
+   "now": 352.8,
+   "was": 441,
+   "url": "https://www.magrabi.com/ae-en/sunglasses/ray-ban-junior-new-wayfarer-kids-square-sunglasses-96101/light-brown-opal-red-narrow-p-96101042",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aiu2z22",
+   "store": "Tradeling",
+   "title": "Modest Post It Pad 3 x 5 MS655",
+   "now": 2.57,
+   "was": 3.68,
+   "url": "https://www.tradeling.com/ae-en/product-details/modest-post-it-pad-3-x-5-ms655-61c3273b01b80f001c70e633-632da82c5a07c795997db6e6",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a6fenvt",
+   "store": "Revibe",
+   "title": "Microsoft Surface Pro 5 Core-i5",
+   "now": 689,
+   "was": 1325,
+   "url": "https://revibe.me/products/microsoft-surface-pro-5-core-i5",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ay3tz92",
+   "store": "Carrefour",
+   "title": "Hisense A6N Series 50-Inch UHD Smart DLED TV A61N Black 2024",
+   "now": 1198,
+   "was": 1199,
+   "url": "https://www.carrefouruae.com/mafuae/en/uhd-tv/hisense-uhd-4k-tv-50-a61n/p/2166321",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aoiq1f2",
+   "store": "Dubai Optical",
+   "title": "OAKLEY SUNGLASSES FROGSKINS - OO9013 9013H7 55",
+   "now": 497,
+   "was": 710,
+   "url": "https://www.dubaioptical.com/products/oakley-sunglass-oo9013-9013h7-55",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aulokzc",
+   "store": "LuLu Hypermarket",
+   "title": "Kellogg's Corn Flakes The Original Value Pack 500 g",
+   "now": 17.95,
+   "was": 22.8,
+   "url": "https://gcc.luluhypermarket.com/en-ae/kellogg-s-corn-flakes-the-original-value-pack-500-g/p/932947/",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a1qwmw9k",
+   "store": "ThrowMeNot",
+   "title": "Gramas Natural Dried Apricots 550 g",
+   "now": 48.24,
+   "was": 89.37,
+   "url": "https://throwmenot.ae/products/gramas-natural-dried-apricots-550-g",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1pkmz9o",
+   "store": "Kibsons",
+   "title": "Greek Style Yoghurt (per pack)",
+   "now": 4.88,
+   "was": 9.75,
+   "url": "https://www.kibsons.com/en/product/dairy/yoghurt/movenpick-greek-style-yoghurt-gryvlgrmp400s1",
+   "result": "unreadable",
+   "seen": [
+    4
+   ],
+   "oos": false
+  },
+  {
+   "id": "ai5w08z",
+   "store": "Virgin Megastore",
+   "title": "Plaud Note Pro Ai Voice Recorder - Black",
+   "now": 599,
+   "was": 699,
+   "url": "https://www.virginmegastore.ae/electronics-accessories/headphones-audio/speakers/voice-recorders/plaud-note-pro-ai-voice-recorder---black/p/1130555",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "aq39qqa",
+   "store": "eyewa",
+   "title": "Xtra Champagne For Art's Sake",
+   "now": 299,
+   "was": 799,
+   "url": "https://eyewa.com/ae-en/for-arts-sake-xtra-champagne-kh2.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1af6ehu",
+   "store": "Danube Home",
+   "title": "Vincenzo Display Cabinet-Walnut/Black",
+   "now": 215,
+   "was": 459,
+   "url": "https://www.danubehome.com/ae/en/p/vincenzo-display-cabinet-walnut-black-812700200091",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a10ym6uc",
+   "store": "Yateem Optician",
+   "title": "Prada 0PR D18SD 26O20S",
+   "now": 1184,
+   "was": 1480,
+   "url": "https://yateem.com/ae-en/product/0pr-d18sd-26o20s",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1vhynya",
+   "store": "Jumbo Electronics",
+   "title": "Nutribullet Blender Combo 1000",
+   "now": 469,
+   "was": 499,
+   "url": "https://www.jumbo.ae/nutribullet-blender-combo-1000.html",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1b5mgwg",
+   "store": "GNC",
+   "title": "GNC Herbal Plus® Triple Ginsa (EXPIRY FEB 2027)",
+   "now": 203,
+   "was": 352.38,
+   "url": "https://gnc-mena.com/products/gnc-herbal-plus®-triple-ginsa-expiry-feb-2027",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "ajtjkr0",
+   "store": "Jashanmal",
+   "title": "Mepal Take a Break Midi Lunch Box Nordic Blue – 900ml",
+   "now": 53,
+   "was": 64,
+   "url": "https://www.jashanmal.com/products/mepal-take-a-break-midi-lunch-box-nordic-blue-900ml",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "akk58ke",
+   "store": "Refab",
+   "title": "Insta360 Flow Pro - AI-Powered Gimbal Stabilizer for Smartphone, Apple DockKit Enabled, 36",
+   "now": 389,
+   "was": 799,
+   "url": "https://www.refab.me/products/insta360-flow-pro-ai-powered-foldable-gimbal-stabilizer-for-smartphones",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "anres66",
+   "store": "Life Pharmacy",
+   "title": "Sunshine Nutrition Hair Max 100 Tablets",
+   "now": 142,
+   "was": 236.25,
+   "url": "https://www.lifepharmacy.com/product/sunshine-nutrition-hair-max-100-tablets",
+   "result": "ok_was_differs",
+   "oos": false
+  },
+  {
+   "id": "a64qlul",
+   "store": "LuLu Hypermarket",
+   "title": "Al Balad Calligraphy White Facial Tissues 150 Sheets 4+1",
+   "now": 10.55,
+   "was": 11.2,
+   "url": "https://gcc.luluhypermarket.com/en-ae/al-balad-calligraphy-white-facial-tissues-150-sheets-41/p/1927732/",
+   "result": "differs",
+   "seen": [
+    11,
+    6,
+    15.95,
+    12.85,
+    14,
+    14.95
+   ],
+   "oos": false
+  },
+  {
+   "id": "aome4hb",
+   "store": "MAGRABi",
+   "title": "Ray-Ban Junior Kids Panthos Sunglasses",
+   "now": 344.4,
+   "was": 430.5,
+   "url": "https://www.magrabi.com/ae-en/sunglasses/ray-ban-junior-kids-panthos-sunglasses-115131/115131005-p-115131005",
+   "result": "ok",
+   "oos": false
+  },
+  {
+   "id": "a1cn73c",
+   "store": "Tradeling",
+   "title": "TLM Flawless Color Changing Foundation 30ML",
+   "now": 26.25,
+   "was": 51.45,
+   "url": "https://www.tradeling.com/ae-en/product-details/tlm-flawless-color-changing-foundation-30ml-6576eee8d6875792238f5480-60741f1b33a0f6001ce3102c",
+   "result": "ok",
+   "oos": false
+  }
+ ]
+}
