@@ -363,6 +363,81 @@
    "fetched": "2026-12-21"
   },
   {
+   "id": "demo-grand-ghw-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Wasl Village",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797831686666-GHW%20Grand%20Fresh%20Food%20Carnival%2021%20to%2023%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghw-carnival/p1.jpg",
+    "flyers/grand-ghw-carnival/p2.jpg",
+    "flyers/grand-ghw-carnival/p3.jpg",
+    "flyers/grand-ghw-carnival/p4.jpg",
+    "flyers/grand-ghw-carnival/p5.jpg",
+    "flyers/grand-ghw-carnival/p6.jpg",
+    "flyers/grand-ghw-carnival/p7.jpg",
+    "flyers/grand-ghw-carnival/p8.jpg",
+    "flyers/grand-ghw-carnival/p9.jpg",
+    "flyers/grand-ghw-carnival/p10.jpg"
+   ],
+   "thumb": "flyers/grand-ghw-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-21"
+  },
+  {
+   "id": "demo-grand-gms-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand Mall Sharjah",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797831823792-GMS%20Grand%20Fresh%20Food%20Carnival%2021%20to%2023%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gms-carnival/p1.jpg",
+    "flyers/grand-gms-carnival/p2.jpg",
+    "flyers/grand-gms-carnival/p3.jpg",
+    "flyers/grand-gms-carnival/p4.jpg",
+    "flyers/grand-gms-carnival/p5.jpg",
+    "flyers/grand-gms-carnival/p6.jpg",
+    "flyers/grand-gms-carnival/p7.jpg",
+    "flyers/grand-gms-carnival/p8.jpg",
+    "flyers/grand-gms-carnival/p9.jpg",
+    "flyers/grand-gms-carnival/p10.jpg",
+    "flyers/grand-gms-carnival/p11.jpg",
+    "flyers/grand-gms-carnival/p12.jpg"
+   ],
+   "thumb": "flyers/grand-gms-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Sharjah"
+   ],
+   "fetched": "2026-12-21"
+  },
+  {
+   "id": "demo-grand-ghb-carnival",
+   "storeId": "grand",
+   "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Muhaisnah",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797832177994-GHB%20Grand%20Fresh%20Food%20Carnival%2021%20to%2024%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghb-carnival/p1.jpg",
+    "flyers/grand-ghb-carnival/p2.jpg",
+    "flyers/grand-ghb-carnival/p3.jpg",
+    "flyers/grand-ghb-carnival/p4.jpg",
+    "flyers/grand-ghb-carnival/p5.jpg"
+   ],
+   "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-21"
+  },
+  {
    "id": "demo-grand-ghb-year-end-shopping-blast",
    "storeId": "grand",
    "title": "Year End Shopping Blast \u00b7 Grand Hyper Muhaisnah",
