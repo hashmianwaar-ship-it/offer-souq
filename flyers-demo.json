@@ -425,6 +425,40 @@
    "fetched": "2026-12-22"
   },
   {
+   "id": "demo-grand-gms-digital-shopping-festiva",
+   "storeId": "grand",
+   "title": "Digital Shopping Festival \u00b7 Grand Mall Sharjah",
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797934598695-GMS%20Digital%20Shopping%20Festival%2022%20to%2027%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gms-digital-shopping-festiva/p1.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p2.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p3.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p4.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p5.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p6.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p7.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p8.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p9.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p10.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p11.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p12.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p13.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p14.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p15.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p16.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p17.jpg",
+    "flyers/grand-gms-digital-shopping-festiva/p18.jpg"
+   ],
+   "thumb": "flyers/grand-gms-digital-shopping-festiva/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Sharjah"
+   ],
+   "fetched": "2026-12-22"
+  },
+  {
    "id": "demo-grand-ghb-carnival",
    "storeId": "grand",
    "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Muhaisnah",

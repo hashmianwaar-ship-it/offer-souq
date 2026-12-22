@@ -1,4 +1,4 @@
-LIST grand: 10 current flyers on https://ae.grandhyper.com/ae/en/flyer
+LIST grand: 11 current flyers on https://ae.grandhyper.com/ae/en/flyer
 OK   viva-weekly: 20 pages from ['https://myviva.com/wp-content/uploads/2021/09/WK-512026_LEAFLET_SSD_A4_FINAL.pdf']
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
@@ -31,7 +31,6 @@ OK   grand-gcm-carnival: 17 pages from ['https://uae-image-bucket.s3.ap-south-1.
 OK   grand-gsj-carnival: 2 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797831540475-GSJ%20Grand%20Fresh%20Food%20Carnival%2021%20to%2023%20Dec.pdf']
 OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797831686666-GHW%20Grand%20Fresh%20Food%20Carnival%2021%20to%2023%20Dec.pdf']
 OK   grand-gms-carnival: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797831823792-GMS%20Grand%20Fresh%20Food%20Carnival%2021%20to%2023%20Dec.pdf']
+OK   grand-gms-digital-shopping-festiva: 18 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797934598695-GMS%20Digital%20Shopping%20Festival%2022%20to%2027%20Dec.pdf']
 OK   grand-ghb-carnival: 5 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797832177994-GHB%20Grand%20Fresh%20Food%20Carnival%2021%20to%2024%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
-DEL  grand-gcm-pick-it-monday: ended or no longer available
-DEL  grand-ghw-smart-start-monday: ended or no longer available
