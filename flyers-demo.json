@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,7 +74,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-westzone-latest",
@@ -103,7 +103,7 @@
    ],
    "thumb": "flyers/westzone-latest/thumb.jpg",
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/Merry-Christmas-18th-to-25th-Dec-2026.pdf",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-geant-cluster2",
@@ -144,14 +144,14 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
+   "start": "2026-12-22",
+   "end": "2026-12-28",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -161,7 +161,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -180,7 +180,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-almaya-latest",
@@ -209,7 +209,7 @@
    ],
    "thumb": "flyers/almaya-latest/thumb.jpg",
    "sourceUrl": "https://www.almaya.ae/flipbook/christmas-deals-old-dubai-161226.pdf",
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-gmj-carnival",
@@ -237,7 +237,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-gmj-year-end-shopping-blast",
@@ -271,26 +271,53 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
-   "id": "demo-grand-gcm-pick-it-monday",
+   "id": "demo-grand-gcm-the-big-bang-deals",
    "storeId": "grand",
-   "title": "PICK IT MONDAY \u00b7 Grand City Mall",
-   "start": "2026-12-20",
-   "end": "2026-12-21",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797830612178-GCM%20PICK%20IT%20MONDAY%2021%20Dec%202026.pdf",
+   "title": "The Big Bang Deals \u00b7 Grand City Mall",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797914891697-GCM%20The%20Big%20Bang%20Deals%2022%20Dec.pdf",
    "pages": [
-    "flyers/grand-gcm-pick-it-monday/p1.jpg",
-    "flyers/grand-gcm-pick-it-monday/p2.jpg",
-    "flyers/grand-gcm-pick-it-monday/p3.jpg"
+    "flyers/grand-gcm-the-big-bang-deals/p1.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p2.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p3.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p4.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p5.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p6.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p7.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p8.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p9.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p10.jpg",
+    "flyers/grand-gcm-the-big-bang-deals/p11.jpg"
    ],
-   "thumb": "flyers/grand-gcm-pick-it-monday/thumb.jpg",
+   "thumb": "flyers/grand-gcm-the-big-bang-deals/thumb.jpg",
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
+  },
+  {
+   "id": "demo-grand-gcm-load-it-tuesday",
+   "storeId": "grand",
+   "title": "Load It Tuesday \u00b7 Grand City Mall",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797914976976-GCM%20Load%20It%20Tuesday%2022%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-load-it-tuesday/p1.jpg",
+    "flyers/grand-gcm-load-it-tuesday/p2.jpg",
+    "flyers/grand-gcm-load-it-tuesday/p3.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-load-it-tuesday/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-gcm-carnival",
@@ -323,7 +350,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-gsj-carnival",
@@ -341,26 +368,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-21"
-  },
-  {
-   "id": "demo-grand-ghw-smart-start-monday",
-   "storeId": "grand",
-   "title": "Smart Start Monday \u00b7 Grand Hyper Wasl Village",
-   "start": "2026-12-20",
-   "end": "2026-12-21",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797830358775-GHW%20Smart%20Start%20Monday%2021%20Dec%202026.pdf",
-   "pages": [
-    "flyers/grand-ghw-smart-start-monday/p1.jpg",
-    "flyers/grand-ghw-smart-start-monday/p2.jpg",
-    "flyers/grand-ghw-smart-start-monday/p3.jpg"
-   ],
-   "thumb": "flyers/grand-ghw-smart-start-monday/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-ghw-carnival",
@@ -386,7 +394,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-gms-carnival",
@@ -414,7 +422,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-ghb-carnival",
@@ -435,7 +443,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   },
   {
    "id": "demo-grand-ghb-year-end-shopping-blast",
@@ -462,7 +470,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-21"
+   "fetched": "2026-12-22"
   }
  ]
 }
