@@ -33,6 +33,3 @@ OK   grand-gms-carnival: 12 pages from ['https://uae-image-bucket.s3.ap-south-1.
 OK   grand-gms-digital-shopping-festiva: 18 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797934598695-GMS%20Digital%20Shopping%20Festival%2022%20to%2027%20Dec.pdf']
 OK   grand-ghb-carnival: 5 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797832177994-GHB%20Grand%20Fresh%20Food%20Carnival%2021%20to%2024%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
-DEL  grand-gcm-load-it-tuesday: ended or no longer available
-DEL  almaya-latest: ended or no longer available
-DEL  grand-gcm-the-big-bang-deals: ended or no longer available
