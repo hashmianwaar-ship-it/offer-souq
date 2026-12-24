@@ -96,9 +96,9 @@
    "id": "demo-geant-cluster2",
    "storeId": "geant",
    "title": "Weekly offers (Sahara Centre cluster)",
-   "start": "2026-12-11",
-   "end": "2026-12-24",
-   "file": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
+   "start": "2026-12-24",
+   "end": "2027-01-06",
+   "file": "https://geantuae.com/wp-content/uploads/cluster/c2/1-24122026.webp?v=1798110867",
    "pages": [
     "flyers/geant-cluster2/p1.jpg",
     "flyers/geant-cluster2/p2.jpg",
@@ -123,14 +123,10 @@
     "flyers/geant-cluster2/p21.jpg",
     "flyers/geant-cluster2/p22.jpg",
     "flyers/geant-cluster2/p23.jpg",
-    "flyers/geant-cluster2/p24.jpg",
-    "flyers/geant-cluster2/p25.jpg",
-    "flyers/geant-cluster2/p26.jpg",
-    "flyers/geant-cluster2/p27.jpg",
-    "flyers/geant-cluster2/p28.jpg"
+    "flyers/geant-cluster2/p24.jpg"
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
-   "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-11122026.webp?v=1796983938",
+   "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-24122026.webp?v=1798110867",
    "fetched": "2026-12-24"
   },
   {
