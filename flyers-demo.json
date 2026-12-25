@@ -203,6 +203,77 @@
    "fetched": "2026-12-25"
   },
   {
+   "id": "demo-grand-gmj-grand-christmas-feast",
+   "storeId": "grand",
+   "title": "GRAND CHRISTMAS FEAST \u00b7 Grand Hypermarket Jebel Ali",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798179768516-GMJ%20GRAND%20CHRISTMAS%20FEAST%2025%20to%2027%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gmj-grand-christmas-feast/p1.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p2.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p3.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p4.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p5.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p6.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p7.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p8.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p9.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p10.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p11.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p12.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p13.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p14.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p15.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p16.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p17.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p18.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p19.jpg",
+    "flyers/grand-gmj-grand-christmas-feast/p20.jpg"
+   ],
+   "thumb": "flyers/grand-gmj-grand-christmas-feast/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-25"
+  },
+  {
+   "id": "demo-grand-gmj-year-end-shopping-blast",
+   "storeId": "grand",
+   "title": "Year End Shopping Blast \u00b7 Grand Hypermarket Jebel Ali",
+   "start": "2026-12-25",
+   "end": "2026-12-31",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798179472506-GMJ%20Year%20End%20Shopping%20Blast%2025%20to%2031%20Dec%202026.pdf",
+   "pages": [
+    "flyers/grand-gmj-year-end-shopping-blast/p1.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p2.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p3.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p4.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p5.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p6.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p7.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p8.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p9.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p10.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p11.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p12.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p13.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p14.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p15.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p16.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p17.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p18.jpg",
+    "flyers/grand-gmj-year-end-shopping-blast/p19.jpg"
+   ],
+   "thumb": "flyers/grand-gmj-year-end-shopping-blast/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
+   ],
+   "fetched": "2026-12-25"
+  },
+  {
    "id": "demo-grand-803dd0-grand-digital-shopping-f",
    "storeId": "grand",
    "title": "Grand Digital Shopping Festival \u00b7 Grand City Mall, Grand Hyper Muhaisnah, Grand Hypermarket Jebel Ali, Grand Hyper Wasl Village, Grand Mall Sharjah, Grand Hypermarket Souq Al Jubail",
@@ -231,6 +302,42 @@
    "emirates": [
     "Dubai",
     "Sharjah"
+   ],
+   "fetched": "2026-12-25"
+  },
+  {
+   "id": "demo-grand-gcm-grand-christmas-feast",
+   "storeId": "grand",
+   "title": "GRAND CHRISTMAS FEAST \u00b7 Grand City Mall",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798180032173-GCM%20GRAND%20CHRISTMAS%20FEAST%2025%20to%2027%20Dec.pdf",
+   "pages": [
+    "flyers/grand-gcm-grand-christmas-feast/p1.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p2.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p3.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p4.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p5.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p6.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p7.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p8.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p9.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p10.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p11.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p12.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p13.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p14.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p15.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p16.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p17.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p18.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p19.jpg",
+    "flyers/grand-gcm-grand-christmas-feast/p20.jpg"
+   ],
+   "thumb": "flyers/grand-gcm-grand-christmas-feast/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
    ],
    "fetched": "2026-12-25"
   },
@@ -367,6 +474,42 @@
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Sharjah"
+   ],
+   "fetched": "2026-12-25"
+  },
+  {
+   "id": "demo-grand-ghb-grand-christmas-feast",
+   "storeId": "grand",
+   "title": "GRAND CHRISTMAS FEAST \u00b7 Grand Hyper Muhaisnah",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798180575116-GHB%20GRAND%20CHRISTMAS%20FEAST%2025%20to%2027%20Dec.pdf",
+   "pages": [
+    "flyers/grand-ghb-grand-christmas-feast/p1.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p2.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p3.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p4.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p5.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p6.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p7.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p8.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p9.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p10.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p11.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p12.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p13.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p14.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p15.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p16.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p17.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p18.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p19.jpg",
+    "flyers/grand-ghb-grand-christmas-feast/p20.jpg"
+   ],
+   "thumb": "flyers/grand-ghb-grand-christmas-feast/thumb.jpg",
+   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
+   "emirates": [
+    "Dubai"
    ],
    "fetched": "2026-12-25"
   },
