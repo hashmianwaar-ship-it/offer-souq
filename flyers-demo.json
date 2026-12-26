@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -77,6 +77,35 @@
    "fetched": "2026-12-26"
   },
   {
+   "id": "demo-westzone-latest",
+   "storeId": "westzone",
+   "title": "Latest flyer",
+   "start": "2026-12-26",
+   "end": "2027-01-01",
+   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/26th-Dec-2026-to-3rd-Jan-2027-Happy-New-Year-Promotion-WZ-.pdf",
+   "pages": [
+    "flyers/westzone-latest/p1.jpg",
+    "flyers/westzone-latest/p2.jpg",
+    "flyers/westzone-latest/p3.jpg",
+    "flyers/westzone-latest/p4.jpg",
+    "flyers/westzone-latest/p5.jpg",
+    "flyers/westzone-latest/p6.jpg",
+    "flyers/westzone-latest/p7.jpg",
+    "flyers/westzone-latest/p8.jpg",
+    "flyers/westzone-latest/p9.jpg",
+    "flyers/westzone-latest/p10.jpg",
+    "flyers/westzone-latest/p11.jpg",
+    "flyers/westzone-latest/p12.jpg",
+    "flyers/westzone-latest/p13.jpg",
+    "flyers/westzone-latest/p14.jpg",
+    "flyers/westzone-latest/p15.jpg",
+    "flyers/westzone-latest/p16.jpg"
+   ],
+   "thumb": "flyers/westzone-latest/thumb.jpg",
+   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/26th-Dec-2026-to-3rd-Jan-2027-Happy-New-Year-Promotion-WZ-.pdf",
+   "fetched": "2026-12-26"
+  },
+  {
    "id": "demo-geant-cluster2",
    "storeId": "geant",
    "title": "Weekly offers (Sahara Centre cluster)",
@@ -117,8 +146,8 @@
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-25",
-   "end": "2026-12-31",
+   "start": "2026-12-26",
+   "end": "2027-01-01",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -128,7 +157,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-kenz-latest",
