@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,23 +74,7 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-25"
-  },
-  {
-   "id": "demo-westzone-latest",
-   "storeId": "westzone",
-   "title": "Latest flyer",
-   "start": "2026-12-23",
-   "end": "2026-12-25",
-   "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/23rd-to-25th-Dec-2026-FnV-Promotion-OL.pdf",
-   "pages": [
-    "flyers/westzone-latest/p1.jpg",
-    "flyers/westzone-latest/p2.jpg",
-    "flyers/westzone-latest/p3.jpg"
-   ],
-   "thumb": "flyers/westzone-latest/thumb.jpg",
-   "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/23rd-to-25th-Dec-2026-FnV-Promotion-OL.pdf",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-geant-cluster2",
@@ -127,7 +111,7 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-24122026.webp?v=1798110867",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-afcoop-month",
@@ -181,7 +165,7 @@
    ],
    "thumb": "flyers/kenz-latest/thumb.jpg",
    "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/Kenz-Merry-Weekend-Crazy-figures-24-Dec-7am-to-27-Dec-2026.pdf",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -200,7 +184,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gmj-grand-christmas-feast",
@@ -236,7 +220,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gmj-year-end-shopping-blast",
@@ -271,7 +255,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-803dd0-grand-digital-shopping-f",
@@ -303,7 +287,7 @@
     "Dubai",
     "Sharjah"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gcm-grand-christmas-feast",
@@ -339,7 +323,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gsj-grand-christmas-feast",
@@ -372,7 +356,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-ghw-grand-christmas-feast",
@@ -405,7 +389,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gms-digital-shopping-festiva",
@@ -439,7 +423,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-gms-grand-christmas-feast",
@@ -475,7 +459,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-ghb-grand-christmas-feast",
@@ -511,7 +495,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   },
   {
    "id": "demo-grand-ghb-year-end-shopping-blast",
@@ -538,7 +522,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-26"
   }
  ]
 }
