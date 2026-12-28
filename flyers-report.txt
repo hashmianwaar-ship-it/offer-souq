@@ -12,7 +12,7 @@ OK   geant-cluster2: 24 pages from ['https://geantuae.com/wp-content/uploads/clu
 FAIL mohebi-latest: no new flyer on https://mohebi.com/
 FAIL shaklan-latest: no new flyer on https://shaklangroup.com/
 OK   afcoop-month: 4 pages from ['https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF']
-FAIL kenz-latest: no new flyer on https://kenzhypermarket.com/offers/
+OK   kenz-latest: 24 pages from ['https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-MIDWEEK-SPECIAL-YEAR-END-BUDGET-DEALS-28-DEC-7AM-to-30-DEC-2026.pdf']
 FAIL hashim-latest: no new flyer on https://hashimhypermarket.com/offers
 FAIL grandmart-latest: no new flyer on https://www.grandmart.ae/promotions
 FAIL ajmancoop-latest: no new flyer on https://ajmancoop.ae/promotion/, https://www.ajmancoop.ae/
@@ -34,11 +34,3 @@ OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.
 OK   grand-gms-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798434455180-GMS%20Grand%20Fresh%20Food%20Carnival%2028%20to%2030%20Dec.pdf']
 OK   grand-ghb-carnival: 4 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433967904-GHB%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
-DEL  grand-gmj-grand-christmas-feast: ended or no longer available
-DEL  kenz-latest: ended or no longer available
-DEL  grand-gms-digital-shopping-festiva: ended or no longer available
-DEL  grand-gms-grand-christmas-feast: ended or no longer available
-DEL  grand-gcm-grand-christmas-feast: ended or no longer available
-DEL  grand-gsj-grand-christmas-feast: ended or no longer available
-DEL  grand-ghb-grand-christmas-feast: ended or no longer available
-DEL  grand-ghw-grand-christmas-feast: ended or no longer available
