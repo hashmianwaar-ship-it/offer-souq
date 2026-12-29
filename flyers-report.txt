@@ -26,11 +26,13 @@ FAIL almaya-latest: no new flyer on https://www.almaya.ae/offers.php
 OK   grand-gmj-year-end-shopping-blast: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798179472506-GMJ%20Year%20End%20Shopping%20Blast%2025%20to%2031%20Dec%202026.pdf']
 OK   grand-gmj-carnival: 18 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433504299-GMJ%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-803dd0-grand-digital-shopping-f: 15 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798089823510-Grand%20Digital%20Shopping%20Festival%2024%20Dec%202026%20to%2006%20Jan%202027.pdf']
-OK   grand-gcm-pick-it-monday: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798432829138-GCM%20PICK%20IT%20MONDAY%2028%20Dec%202026.pdf']
+OK   grand-gcm-load-it-tuesday: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798520430877-GCM%20Load%20It%20Tuesday%2029%20Dec.pdf']
+OK   grand-gcm-the-big-bang-deals: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798520826983-GCM%20The%20Big%20Bang%20Deals%2029%20Dec.pdf']
 OK   grand-gcm-carnival: 13 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433728882-GCM%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-gsj-carnival: 2 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798435009022-GSJ%20Grand%20Fresh%20Food%20Carnival%2028%20to%2030%20Dec.pdf']
-OK   grand-ghw-smart-start-monday: 3 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798432588079-GHW%20Smart%20Start%20Monday%2028%20Dec%202026.pdf']
 OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798434315472-GHW%20Grand%20Fresh%20Food%20Carnival%2028%20to%2030%20Dec.pdf']
 OK   grand-gms-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798434455180-GMS%20Grand%20Fresh%20Food%20Carnival%2028%20to%2030%20Dec.pdf']
 OK   grand-ghb-carnival: 4 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433967904-GHB%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
+DEL  grand-gcm-pick-it-monday: ended or no longer available
+DEL  grand-ghw-smart-start-monday: ended or no longer available
