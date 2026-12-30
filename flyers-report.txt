@@ -4,7 +4,7 @@ OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-3011
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
 FAIL safeer-latest: no new flyer on https://www.safeermarket.ae/
-OK   westzone-latest: 16 pages from ['https://www.newwestzone.com/wp-content/uploads/2026/12/26th-Dec-2026-to-3rd-Jan-2027-Happy-New-Year-Promotion-WZ-.pdf']
+OK   westzone-latest: 3 pages from ['https://www.newwestzone.com/wp-content/uploads/2026/12/30th-Dec-2026-1st-Jan-2027-FnV-Promotion.pdf']
 FAIL daytoday-latest: no new flyer on https://daytoday.ae/
 FAIL aiko-latest: no new flyer on https://www.aikohyper.com/
 FAIL unioncoop-latest: no new flyer on https://corporate.unioncoop.ae/en/promotions-2/, https://corporate.unioncoop.ae/en/online-store-offers/
@@ -33,5 +33,3 @@ OK   grand-ghw-carnival: 10 pages from ['https://uae-image-bucket.s3.ap-south-1.
 OK   grand-gms-carnival: 8 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798434455180-GMS%20Grand%20Fresh%20Food%20Carnival%2028%20to%2030%20Dec.pdf']
 OK   grand-ghb-carnival: 4 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433967904-GHB%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
-DEL  grand-gcm-load-it-tuesday: ended or no longer available
-DEL  grand-gcm-the-big-bang-deals: ended or no longer available
