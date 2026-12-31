@@ -1,5 +1,5 @@
 LIST grand: 10 current flyers on https://ae.grandhyper.com/ae/en/flyer
-FAIL viva-weekly: flyer ended 2026-12-30: https://myviva.com/wp-content/uploads/2021/09/WK522026_LEAFLET_GFD_A4_20PP_FAOL.pdf
+OK   viva-weekly: 20 pages from ['https://myviva.com/wp-content/uploads/2021/09/WK01-2027_LEAFLET_SSD_A4_FINAL.pdf']
 OK   aswaaq-outdoor: 12 pages from ['https://aswaaq.ae/wp-content/uploads/1-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/2-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/3-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/4-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/5-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/6-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/7-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/8-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/9-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/10-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/11-30112026.webp', 'https://aswaaq.ae/wp-content/uploads/12-30112026.webp']
 OK   almadina-winter: 1 pages from ['https://almadinahypermarket.com/wp-content/uploads/2026/11/Winter-Dreams-Shopping-Spectacular.png']
 FAIL safari-latest: no new flyer on https://safarihypermarket.ae/, https://safarihypermarket.ae/en
@@ -33,9 +33,3 @@ OK   grand-ghw-mega-new-year-sale: 15 pages from ['https://uae-image-bucket.s3.a
 OK   grand-gms-mega-new-year-sale: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798692181621-GMS%20Mega%20New%20Year%20Sale%2031%20Dec%202026%20to%2003%20Jan%202027.pdf']
 OK   grand-ghb-carnival: 4 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433967904-GHB%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf']
 OK   grand-ghb-year-end-shopping-blast: 11 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf']
-DEL  grand-gcm-viral-deals: ended or no longer available
-DEL  grand-gms-carnival: ended or no longer available
-DEL  grand-ghw-carnival: ended or no longer available
-DEL  grand-gsj-carnival: ended or no longer available
-DEL  viva-weekly: ended or no longer available
-DEL  kenz-latest: ended or no longer available
