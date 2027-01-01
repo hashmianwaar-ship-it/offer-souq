@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,14 +74,14 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-westzone-latest",
    "storeId": "westzone",
    "title": "Latest flyer",
-   "start": "2026-12-31",
-   "end": "2027-01-06",
+   "start": "2027-01-01",
+   "end": "2027-01-07",
    "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/30th-Dec-2026-1st-Jan-2027-FnV-Promotion.pdf",
    "pages": [
     "flyers/westzone-latest/p1.jpg",
@@ -90,7 +90,7 @@
    ],
    "thumb": "flyers/westzone-latest/thumb.jpg",
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/30th-Dec-2026-1st-Jan-2027-FnV-Promotion.pdf",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-geant-cluster2",
@@ -127,14 +127,14 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-24122026.webp?v=1798110867",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2026-12-31",
-   "end": "2027-01-06",
+   "start": "2027-01-01",
+   "end": "2027-01-07",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -144,7 +144,44 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
+  },
+  {
+   "id": "demo-kenz-latest",
+   "storeId": "kenz-hypermarket",
+   "title": "Latest flyer",
+   "start": "2027-12-28",
+   "end": "2027-12-30",
+   "file": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-MIDWEEK-SPECIAL-YEAR-END-BUDGET-DEALS-28-DEC-7AM-to-30-DEC-2026.pdf",
+   "pages": [
+    "flyers/kenz-latest/p1.jpg",
+    "flyers/kenz-latest/p2.jpg",
+    "flyers/kenz-latest/p3.jpg",
+    "flyers/kenz-latest/p4.jpg",
+    "flyers/kenz-latest/p5.jpg",
+    "flyers/kenz-latest/p6.jpg",
+    "flyers/kenz-latest/p7.jpg",
+    "flyers/kenz-latest/p8.jpg",
+    "flyers/kenz-latest/p9.jpg",
+    "flyers/kenz-latest/p10.jpg",
+    "flyers/kenz-latest/p11.jpg",
+    "flyers/kenz-latest/p12.jpg",
+    "flyers/kenz-latest/p13.jpg",
+    "flyers/kenz-latest/p14.jpg",
+    "flyers/kenz-latest/p15.jpg",
+    "flyers/kenz-latest/p16.jpg",
+    "flyers/kenz-latest/p17.jpg",
+    "flyers/kenz-latest/p18.jpg",
+    "flyers/kenz-latest/p19.jpg",
+    "flyers/kenz-latest/p20.jpg",
+    "flyers/kenz-latest/p21.jpg",
+    "flyers/kenz-latest/p22.jpg",
+    "flyers/kenz-latest/p23.jpg",
+    "flyers/kenz-latest/p24.jpg"
+   ],
+   "thumb": "flyers/kenz-latest/thumb.jpg",
+   "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-MIDWEEK-SPECIAL-YEAR-END-BUDGET-DEALS-28-DEC-7AM-to-30-DEC-2026.pdf",
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -163,76 +200,43 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
-   "id": "demo-grand-gmj-year-end-shopping-blast",
+   "id": "demo-grand-gmj-mega-new-year-sale",
    "storeId": "grand",
-   "title": "Year End Shopping Blast \u00b7 Grand Hypermarket Jebel Ali",
-   "start": "2026-12-25",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798179472506-GMJ%20Year%20End%20Shopping%20Blast%2025%20to%2031%20Dec%202026.pdf",
+   "title": "Mega New Year Sale \u00b7 Grand Hypermarket Jebel Ali",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798783307867-GMJ%20Mega%20New%20Year%20Sale%2001%20to%2003%20Jan%202027.pdf",
    "pages": [
-    "flyers/grand-gmj-year-end-shopping-blast/p1.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p2.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p3.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p4.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p5.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p6.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p7.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p8.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p9.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p10.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p11.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p12.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p13.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p14.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p15.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p16.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p17.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p18.jpg",
-    "flyers/grand-gmj-year-end-shopping-blast/p19.jpg"
+    "flyers/grand-gmj-mega-new-year-sale/p1.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p2.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p3.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p4.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p5.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p6.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p7.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p8.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p9.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p10.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p11.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p12.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p13.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p14.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p15.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p16.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p17.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p18.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p19.jpg",
+    "flyers/grand-gmj-mega-new-year-sale/p20.jpg"
    ],
-   "thumb": "flyers/grand-gmj-year-end-shopping-blast/thumb.jpg",
+   "thumb": "flyers/grand-gmj-mega-new-year-sale/thumb.jpg",
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-31"
-  },
-  {
-   "id": "demo-grand-gmj-carnival",
-   "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand Hypermarket Jebel Ali",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433504299-GMJ%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gmj-carnival/p1.jpg",
-    "flyers/grand-gmj-carnival/p2.jpg",
-    "flyers/grand-gmj-carnival/p3.jpg",
-    "flyers/grand-gmj-carnival/p4.jpg",
-    "flyers/grand-gmj-carnival/p5.jpg",
-    "flyers/grand-gmj-carnival/p6.jpg",
-    "flyers/grand-gmj-carnival/p7.jpg",
-    "flyers/grand-gmj-carnival/p8.jpg",
-    "flyers/grand-gmj-carnival/p9.jpg",
-    "flyers/grand-gmj-carnival/p10.jpg",
-    "flyers/grand-gmj-carnival/p11.jpg",
-    "flyers/grand-gmj-carnival/p12.jpg",
-    "flyers/grand-gmj-carnival/p13.jpg",
-    "flyers/grand-gmj-carnival/p14.jpg",
-    "flyers/grand-gmj-carnival/p15.jpg",
-    "flyers/grand-gmj-carnival/p16.jpg",
-    "flyers/grand-gmj-carnival/p17.jpg",
-    "flyers/grand-gmj-carnival/p18.jpg"
-   ],
-   "thumb": "flyers/grand-gmj-carnival/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-grand-803dd0-grand-digital-shopping-f",
@@ -264,64 +268,43 @@
     "Dubai",
     "Sharjah"
    ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
-   "id": "demo-grand-gcm-carnival",
+   "id": "demo-grand-gcm-1-to-30-deals",
    "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand City Mall",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433728882-GCM%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf",
+   "title": "1 to 30 Deals \u00b7 Grand City Mall",
+   "start": "2026-12-31",
+   "end": "2027-01-03",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798782766737-GCM%201%20to%2030%20Deals%201%20to%203%20Jan.pdf",
    "pages": [
-    "flyers/grand-gcm-carnival/p1.jpg",
-    "flyers/grand-gcm-carnival/p2.jpg",
-    "flyers/grand-gcm-carnival/p3.jpg",
-    "flyers/grand-gcm-carnival/p4.jpg",
-    "flyers/grand-gcm-carnival/p5.jpg",
-    "flyers/grand-gcm-carnival/p6.jpg",
-    "flyers/grand-gcm-carnival/p7.jpg",
-    "flyers/grand-gcm-carnival/p8.jpg",
-    "flyers/grand-gcm-carnival/p9.jpg",
-    "flyers/grand-gcm-carnival/p10.jpg",
-    "flyers/grand-gcm-carnival/p11.jpg",
-    "flyers/grand-gcm-carnival/p12.jpg",
-    "flyers/grand-gcm-carnival/p13.jpg"
+    "flyers/grand-gcm-1-to-30-deals/p1.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p2.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p3.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p4.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p5.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p6.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p7.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p8.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p9.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p10.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p11.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p12.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p13.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p14.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p15.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p16.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p17.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p18.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p19.jpg",
+    "flyers/grand-gcm-1-to-30-deals/p20.jpg"
    ],
-   "thumb": "flyers/grand-gcm-carnival/thumb.jpg",
+   "thumb": "flyers/grand-gcm-1-to-30-deals/thumb.jpg",
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-31"
-  },
-  {
-   "id": "demo-grand-gcm-thursday-deal",
-   "storeId": "grand",
-   "title": "Thursday Deal \u00b7 Grand City Mall",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798693185065-GCM%20Thursday%20Deal%2031%20Dec.pdf",
-   "pages": [
-    "flyers/grand-gcm-thursday-deal/p1.jpg",
-    "flyers/grand-gcm-thursday-deal/p2.jpg",
-    "flyers/grand-gcm-thursday-deal/p3.jpg",
-    "flyers/grand-gcm-thursday-deal/p4.jpg",
-    "flyers/grand-gcm-thursday-deal/p5.jpg",
-    "flyers/grand-gcm-thursday-deal/p6.jpg",
-    "flyers/grand-gcm-thursday-deal/p7.jpg",
-    "flyers/grand-gcm-thursday-deal/p8.jpg",
-    "flyers/grand-gcm-thursday-deal/p9.jpg",
-    "flyers/grand-gcm-thursday-deal/p10.jpg",
-    "flyers/grand-gcm-thursday-deal/p11.jpg",
-    "flyers/grand-gcm-thursday-deal/p12.jpg"
-   ],
-   "thumb": "flyers/grand-gcm-thursday-deal/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-grand-gsj-mega-new-year-sale",
@@ -356,7 +339,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-grand-ghw-mega-new-year-sale",
@@ -387,7 +370,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
    "id": "demo-grand-gms-mega-new-year-sale",
@@ -423,54 +406,42 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   {
-   "id": "demo-grand-ghb-carnival",
+   "id": "demo-grand-ghb-mega-new-year-sale",
    "storeId": "grand",
-   "title": "Grand Fresh Food Carnival \u00b7 Grand Hyper Muhaisnah",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798433967904-GHB%20Grand%20Fresh%20Food%20Carnival%2028%20to%2031%20Dec.pdf",
+   "title": "Mega New Year Sale \u00b7 Grand Hyper Muhaisnah",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798782509214-GHB%20Mega%20New%20Year%20Sale%2001%20to%2003%20Jan%202027.pdf",
    "pages": [
-    "flyers/grand-ghb-carnival/p1.jpg",
-    "flyers/grand-ghb-carnival/p2.jpg",
-    "flyers/grand-ghb-carnival/p3.jpg",
-    "flyers/grand-ghb-carnival/p4.jpg"
+    "flyers/grand-ghb-mega-new-year-sale/p1.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p2.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p3.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p4.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p5.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p6.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p7.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p8.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p9.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p10.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p11.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p12.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p13.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p14.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p15.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p16.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p17.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p18.jpg",
+    "flyers/grand-ghb-mega-new-year-sale/p19.jpg"
    ],
-   "thumb": "flyers/grand-ghb-carnival/thumb.jpg",
+   "thumb": "flyers/grand-ghb-mega-new-year-sale/thumb.jpg",
    "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2026-12-31"
-  },
-  {
-   "id": "demo-grand-ghb-year-end-shopping-blast",
-   "storeId": "grand",
-   "title": "Year End Shopping Blast \u00b7 Grand Hyper Muhaisnah",
-   "start": "2026-12-20",
-   "end": "2026-12-31",
-   "file": "https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1797764001114-GHB%20Year%20End%20Shopping%20Blast%2020%20to%2031%20Dec%202026.pdf",
-   "pages": [
-    "flyers/grand-ghb-year-end-shopping-blast/p1.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p2.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p3.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p4.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p5.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p6.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p7.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p8.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p9.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p10.jpg",
-    "flyers/grand-ghb-year-end-shopping-blast/p11.jpg"
-   ],
-   "thumb": "flyers/grand-ghb-year-end-shopping-blast/thumb.jpg",
-   "sourceUrl": "https://ae.grandhyper.com/ae/en/flyer",
-   "emirates": [
-    "Dubai"
-   ],
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   }
  ]
 }
