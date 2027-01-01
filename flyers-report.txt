@@ -30,9 +30,3 @@ OK   grand-gsj-mega-new-year-sale: 19 pages from ['https://uae-image-bucket.s3.a
 OK   grand-ghw-mega-new-year-sale: 15 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798692642183-GHW%20Mega%20New%20Year%20Sale%2031%20Dec%202026%20to%2003%20Jan%202027.pdf']
 OK   grand-gms-mega-new-year-sale: 20 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798692181621-GMS%20Mega%20New%20Year%20Sale%2031%20Dec%202026%20to%2003%20Jan%202027.pdf']
 OK   grand-ghb-mega-new-year-sale: 19 pages from ['https://uae-image-bucket.s3.ap-south-1.amazonaws.com/flyers/1798782509214-GHB%20Mega%20New%20Year%20Sale%2001%20to%2003%20Jan%202027.pdf']
-DEL  grand-gcm-carnival: ended or no longer available
-DEL  grand-gmj-year-end-shopping-blast: ended or no longer available
-DEL  grand-ghb-carnival: ended or no longer available
-DEL  grand-gcm-thursday-deal: ended or no longer available
-DEL  grand-gmj-carnival: ended or no longer available
-DEL  grand-ghb-year-end-shopping-blast: ended or no longer available
