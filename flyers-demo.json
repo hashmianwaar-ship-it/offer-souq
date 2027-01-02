@@ -32,7 +32,7 @@
    ],
    "thumb": "flyers/viva-weekly/thumb.jpg",
    "sourceUrl": "https://myviva.com/promotions/",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-aswaaq-outdoor",
@@ -60,7 +60,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-almadina-winter",
@@ -74,14 +74,14 @@
    ],
    "thumb": "flyers/almadina-winter/thumb.jpg",
    "sourceUrl": "https://almadinahypermarket.com/",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-westzone-latest",
    "storeId": "westzone",
    "title": "Latest flyer",
-   "start": "2027-01-01",
-   "end": "2027-01-07",
+   "start": "2027-01-02",
+   "end": "2027-01-08",
    "file": "https://www.newwestzone.com/wp-content/uploads/2026/12/30th-Dec-2026-1st-Jan-2027-FnV-Promotion.pdf",
    "pages": [
     "flyers/westzone-latest/p1.jpg",
@@ -90,7 +90,7 @@
    ],
    "thumb": "flyers/westzone-latest/thumb.jpg",
    "sourceUrl": "https://www.newwestzone.com/wp-content/uploads/2026/12/30th-Dec-2026-1st-Jan-2027-FnV-Promotion.pdf",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-geant-cluster2",
@@ -127,14 +127,14 @@
    ],
    "thumb": "flyers/geant-cluster2/thumb.jpg",
    "sourceUrl": "https://geantuae.com/wp-content/uploads/cluster/c2/1-24122026.webp?v=1798110867",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-afcoop-month",
    "storeId": "afcoop-hypermarket",
    "title": "This month's promotion",
-   "start": "2027-01-01",
-   "end": "2027-01-07",
+   "start": "2027-01-02",
+   "end": "2027-01-08",
    "file": "https://www.afcoop.ae/images/Promotions/ThisMonth/MonthPromo.PDF",
    "pages": [
     "flyers/afcoop-month/p1.jpg",
@@ -144,7 +144,7 @@
    ],
    "thumb": "flyers/afcoop-month/thumb.jpg",
    "sourceUrl": "https://www.afcoop.ae/",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-kenz-latest",
@@ -181,7 +181,7 @@
    ],
    "thumb": "flyers/kenz-latest/thumb.jpg",
    "sourceUrl": "https://kenzhypermarket.com/wp-content/uploads/2024/11/KENZ-MIDWEEK-SPECIAL-YEAR-END-BUDGET-DEALS-28-DEC-7AM-to-30-DEC-2026.pdf",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-markandsave-christmas",
@@ -200,7 +200,7 @@
    ],
    "thumb": "flyers/markandsave-christmas/thumb.jpg",
    "sourceUrl": "https://uae.markandsave.com/promotion/",
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-gmj-mega-new-year-sale",
@@ -236,7 +236,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-803dd0-grand-digital-shopping-f",
@@ -268,7 +268,7 @@
     "Dubai",
     "Sharjah"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-gcm-1-to-30-deals",
@@ -304,7 +304,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-gsj-mega-new-year-sale",
@@ -339,7 +339,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-ghw-mega-new-year-sale",
@@ -370,7 +370,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-gms-mega-new-year-sale",
@@ -406,7 +406,7 @@
    "emirates": [
     "Sharjah"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   },
   {
    "id": "demo-grand-ghb-mega-new-year-sale",
@@ -441,7 +441,7 @@
    "emirates": [
     "Dubai"
    ],
-   "fetched": "2027-01-01"
+   "fetched": "2027-01-02"
   }
  ]
 }
