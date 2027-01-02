@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "liveOffers": 2839,
+ "date": "2027-01-02",
+ "liveOffers": 2531,
  "coverage": {
   "Abu Dhabi": 4,
   "Dubai": 4,
@@ -53,7 +53,7 @@
    "LuLu Hypermarket"
   ]
  },
- "freshPct": 99.8,
+ "freshPct": 100.0,
  "freshTarget": 100,
  "accuracy": {
   "date": "2026-12-28",
